@@ -3,7 +3,7 @@
     "language": "en",
     "managed_by": "kiekr-team",
     "name": "English",
-    "updated": "2026-11-28"
+    "updated": "2026-12-01"
   },
   "add_channel_duplicate_key": "This key already belongs to \"%1$s\".",
   "add_channel_generate_key": "Generate random key",
@@ -3084,5 +3084,21 @@
   "settings_group_tools_diagnostics": "Tools and diagnostics",
   "battery_profile_not_chosen": "Not chosen",
   "battery_profile_repeater_footer": "The repeater reports only the voltage, never the cell type. Choose the cell to see a percent next to the voltage. Without a choice only the voltage is shown.",
-  "battery_profile_repeater_no_battery": "No battery: the repeater page shows the voltage and no percent."
+  "battery_profile_repeater_no_battery": "No battery: the repeater page shows the voltage and no percent.",
+  "settings_coverage_retention_title": "Map history",
+  "settings_coverage_retention_days": {
+    "plural": {
+      "one": "%1$d day",
+      "other": "%1$d days"
+    }
+  },
+  "settings_coverage_retention_footer": "Coverage cells older than the chosen time are deleted from this device. kiekr.app, mapme and the Analyzer still receive only the last 7 days.",
+  "settings_coverage_retention_confirm_title": "Shorten map history?",
+  "settings_coverage_retention_confirm_body": {
+    "plural": {
+      "one": "Cells older than %1$d day will be deleted at the next cleanup and cannot be restored.",
+      "other": "Cells older than %1$d days will be deleted at the next cleanup and cannot be restored."
+    }
+  },
+  "settings_coverage_retention_confirm_action": "Shorten"
 }
