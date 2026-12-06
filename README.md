@@ -12,9 +12,9 @@ Community-managed translations for the [KiekR](https://kiekr.app) app
 | English        | `en` |       100% |  3293 |         0 | kiekr-team |
 | Deutsch        | `de` |       100% |  3282 |        11 | kiekr-team |
 | Español        | `es` |       100% |  1274 |      2019 | community  |
-| Français       | `fr` |       100% |  1273 |      2020 | community  |
-| Nederlands     | `nl` |       100% |  1274 |      2019 | community  |
-| Italiano       | `it` |       100% |  1359 |      1934 | community  |
+| Français       | `fr` |       100% |  1276 |      2017 | community  |
+| Nederlands     | `nl` |       100% |  1277 |      2016 | community  |
+| Italiano       | `it` |       100% |  1361 |      1932 | community  |
 | Português (Brasil) | `pt-BR` |       100% |     7 |      3286 | community  |
 | Polski         | `pl` |       100% |    17 |      3276 | community  |
 | Български      | `bg` |       100% |     6 |      3287 | community  |
