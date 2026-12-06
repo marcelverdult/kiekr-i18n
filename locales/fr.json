@@ -14186,55 +14186,235 @@
     "_ai": true,
     "_seeded": "2026-12-04"
   },
-  "room_login_sign_in_button": null,
-  "room_login_title": null,
-  "chat_room_compose_needs_login": null,
-  "chat_room_compose_needs_login_hint": null,
-  "chat_room_compose_sign_in": null,
-  "chat_send_once_as": null,
-  "chat_send_once_channel_default": null,
-  "mynode_advert_hint_not_shared": null,
-  "chat_detail_length_bytes": null,
-  "nodes_add_region_parent_label": null,
-  "nodes_region_parent_root": null,
-  "nodes_manage_regions_move": null,
-  "nodes_manage_regions_move_title": null,
-  "nodes_manage_regions_detached_header": null,
-  "nodes_manage_regions_detached_desc": null,
-  "nodes_manage_regions_repair": null,
-  "nodes_manage_regions_refuse_invalid_name": null,
-  "nodes_manage_regions_refuse_name_exists": null,
-  "nodes_manage_regions_refuse_unknown_parent": null,
-  "nodes_manage_regions_refuse_parent_self": null,
-  "nodes_manage_regions_refuse_parent_descendant": null,
-  "nodes_manual_hop_unknown": null,
-  "nodes_manual_hop_ambiguous": null,
-  "ambiguous": null,
-  "nodes_which_repeater": null,
-  "nodes_which_repeater_hint": null,
-  "nodes_advert_received_line": null,
-  "chat_cd_send_long_press_hint": null,
-  "chat_send_long_press_hint": null,
-  "nodes_manual_hop_heard_hint": null,
-  "chat_select_all": null,
-  "chat_selected_count": null,
-  "chat_cd_exit_selection": null,
-  "chat_bulk_delete_button": null,
-  "chat_bulk_delete_title": null,
-  "chat_list_delete_body": null,
-  "nodes_detail_note_title": null,
-  "nodes_detail_note_add": null,
-  "nodes_detail_note_hint": null,
-  "nodes_detail_neighbours_sort_snr": null,
-  "nodes_detail_neighbours_sort_recent": null,
-  "nodes_detail_neighbours_sort_title": null,
-  "signal_direct_reception_distance": null,
+  "room_login_sign_in_button": {
+    "value": "Se connecter à la salle",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "room_login_title": {
+    "value": "Connexion à la salle",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_room_compose_needs_login": {
+    "value": "Vous n'êtes pas connecté à cette salle",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_room_compose_needs_login_hint": {
+    "value": "Connectez-vous à l'aide du mot de passe de la salle pour publier un message.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_room_compose_sign_in": {
+    "value": "Se connecter",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_send_once_as": {
+    "value": "Envoyer une seule fois sous la forme de",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_send_once_channel_default": {
+    "value": "Réglage par défaut du canal radio",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "mynode_advert_hint_not_shared": {
+    "value": "La position est enregistrée sur le nœud, mais elle n'apparaît pas dans l'annonce tant que vous n'avez pas activé l'option « Partager la position dans l'annonce ».",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_detail_length_bytes": {
+    "value": "Longueur (octets)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_add_region_parent_label": {
+    "value": "Région parente",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_region_parent_root": {
+    "value": "Niveau supérieur (*)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_move": {
+    "value": "Déplacer",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_move_title": {
+    "value": "Déplacer %1$s",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_detached_header": {
+    "value": "Non relié à l'arbre",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_detached_desc": {
+    "value": "Le répéteur répertorie ces régions, mais celles-ci ne disposent pas de chemin d'accès vers *. La fonction de réparation déplace chacune d'entre elles au niveau supérieur.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_repair": {
+    "value": "Réparation",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_refuse_invalid_name": {
+    "value": "Ce nom de région n'est pas valide.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_refuse_name_exists": {
+    "value": "Cette région existe déjà. Utilisez la fonction « Déplacer » pour modifier sa région parente.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_refuse_unknown_parent": {
+    "value": "La région parente ne figure pas dans la liste.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_refuse_parent_self": {
+    "value": "Une région ne peut pas être son propre parent.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_refuse_parent_descendant": {
+    "value": "Une région ne peut pas être déplacée sous l'une de ses propres sous-régions.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manual_hop_unknown": {
+    "value": "inconnu",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manual_hop_ambiguous": {
+    "value": "ambigu",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "ambiguous": {
+    "value": "ambigu",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_which_repeater": {
+    "value": "Quel répéteur ?",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_which_repeater_hint": {
+    "value": "Plusieurs répéteurs partagent ce préfixe court. Les résultats les plus pertinents apparaissent en premier.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_advert_received_line": {
+    "value": "Reçu %1$s · %2$s",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_cd_send_long_press_hint": {
+    "value": "Sélectionnez la région pour ce message",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_send_long_press_hint": {
+    "value": "Appuyez longuement pour choisir une région pour ce message",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manual_hop_heard_hint": {
+    "value": "Répéteurs que votre nœud a entendus directement au cours des 30 dernières minutes. Un identifiant court (comme « 85 ») peut correspondre à plusieurs nœuds.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_select_all": {
+    "value": "Tout sélectionner",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_selected_count": {
+    "value": "%1$d sélectionnés",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_cd_exit_selection": {
+    "value": "Quitter le mode de sélection",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_bulk_delete_button": {
+    "value": "Supprimer (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_bulk_delete_title": {
+    "value": "Supprimer %1$d conversations ?",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_list_delete_body": {
+    "value": "Tous les messages des conversations sélectionnées sont supprimés de ce téléphone. Cette action est irréversible. Les canaux de communication restent dans la liste.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_title": {
+    "value": "Remarque",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_add": {
+    "value": "Ajouter une note",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_hint": {
+    "value": "Ces données sont uniquement stockées sur cet appareil ; elles ne sont jamais transmises via le réseau maillé.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_snr": {
+    "value": "Meilleur rapport signal/bruit",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_recent": {
+    "value": "Dernière connexion",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_title": {
+    "value": "Trier les voisins",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "signal_direct_reception_distance": {
+    "value": "Distance : %1$s",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "map_path_pick_reason_contact": {
     "value": "contact",
     "_human": true
   },
-  "nodes_filter_hops_hint_unknown_shown": null,
-  "nodes_detail_avg_snr": null,
+  "nodes_filter_hops_hint_unknown_shown": {
+    "value": "0 = uniquement les nœuds détectés directement par l'appareil appairé. Les nœuds dont le nombre de sauts est inconnu sont toujours affichés.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_avg_snr": {
+    "value": "moyenne %1$.1f dB (n=%2$d)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "live_traffic_type_raw": {
     "value": "brut",
     "_ai": true,

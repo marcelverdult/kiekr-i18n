@@ -14184,55 +14184,235 @@
     "_ai": true,
     "_seeded": "2026-12-04"
   },
-  "room_login_sign_in_button": null,
-  "room_login_title": null,
-  "chat_room_compose_needs_login": null,
-  "chat_room_compose_needs_login_hint": null,
-  "chat_room_compose_sign_in": null,
-  "chat_send_once_as": null,
-  "chat_send_once_channel_default": null,
-  "mynode_advert_hint_not_shared": null,
-  "chat_detail_length_bytes": null,
-  "nodes_add_region_parent_label": null,
-  "nodes_region_parent_root": null,
-  "nodes_manage_regions_move": null,
-  "nodes_manage_regions_move_title": null,
-  "nodes_manage_regions_detached_header": null,
-  "nodes_manage_regions_detached_desc": null,
-  "nodes_manage_regions_repair": null,
-  "nodes_manage_regions_refuse_invalid_name": null,
-  "nodes_manage_regions_refuse_name_exists": null,
-  "nodes_manage_regions_refuse_unknown_parent": null,
-  "nodes_manage_regions_refuse_parent_self": null,
-  "nodes_manage_regions_refuse_parent_descendant": null,
-  "nodes_manual_hop_unknown": null,
-  "nodes_manual_hop_ambiguous": null,
-  "ambiguous": null,
-  "nodes_which_repeater": null,
-  "nodes_which_repeater_hint": null,
-  "nodes_advert_received_line": null,
-  "chat_cd_send_long_press_hint": null,
-  "chat_send_long_press_hint": null,
-  "nodes_manual_hop_heard_hint": null,
-  "chat_select_all": null,
-  "chat_selected_count": null,
-  "chat_cd_exit_selection": null,
-  "chat_bulk_delete_button": null,
-  "chat_bulk_delete_title": null,
-  "chat_list_delete_body": null,
-  "nodes_detail_note_title": null,
-  "nodes_detail_note_add": null,
-  "nodes_detail_note_hint": null,
-  "nodes_detail_neighbours_sort_snr": null,
-  "nodes_detail_neighbours_sort_recent": null,
-  "nodes_detail_neighbours_sort_title": null,
-  "signal_direct_reception_distance": null,
+  "room_login_sign_in_button": {
+    "value": "Meld je aan in de ruimte",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "room_login_title": {
+    "value": "Inloggen op de kamer",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_room_compose_needs_login": {
+    "value": "Je bent niet aangemeld in deze ruimte",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_room_compose_needs_login_hint": {
+    "value": "Log in met het wachtwoord van de ruimte om een bericht te plaatsen.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_room_compose_sign_in": {
+    "value": "Inloggen",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_send_once_as": {
+    "value": "Eenmalig verzenden als",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_send_once_channel_default": {
+    "value": "Standaardinstelling van het kanaal",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "mynode_advert_hint_not_shared": {
+    "value": "De positie wordt opgeslagen op het knooppunt, maar wordt pas in de advertentie weergegeven als je de optie \"Positie in advertentie delen\" inschakelt.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_detail_length_bytes": {
+    "value": "Lengte (bytes)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_add_region_parent_label": {
+    "value": "Bovenliggende regio",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_region_parent_root": {
+    "value": "Hoogste niveau (*)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_move": {
+    "value": "Verplaatsen",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_move_title": {
+    "value": "Verplaats %1$s",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_detached_header": {
+    "value": "Niet verbonden met de boom",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_detached_desc": {
+    "value": "De repeater geeft deze regio’s weer, maar ze hebben geen pad naar *. Met de reparatiefunctie wordt elk van deze regio’s naar het hoogste niveau verplaatst.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_repair": {
+    "value": "Reparatie",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_refuse_invalid_name": {
+    "value": "Dit is geen geldige naam voor een regio.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_refuse_name_exists": {
+    "value": "Deze regio bestaat al. Gebruik ‘Verplaatsen’ om de bovenliggende regio te wijzigen.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_refuse_unknown_parent": {
+    "value": "De bovenliggende regio staat niet in de lijst.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_refuse_parent_self": {
+    "value": "Een regio kan niet zijn eigen bovenliggende entiteit zijn.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_refuse_parent_descendant": {
+    "value": "Een regio kan niet onder een van zijn eigen subregio’s worden geplaatst.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manual_hop_unknown": {
+    "value": "onbekend",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manual_hop_ambiguous": {
+    "value": "dubbelzinnig",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "ambiguous": {
+    "value": "dubbelzinnig",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_which_repeater": {
+    "value": "Welke repeater?",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_which_repeater_hint": {
+    "value": "Meerdere repeaters delen dit korte voorvoegsel. De beste overeenkomst wordt als eerste weergegeven.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_advert_received_line": {
+    "value": "Ontvangen %1$s · %2$s",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_cd_send_long_press_hint": {
+    "value": "Kies de regio voor dit bericht",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_send_long_press_hint": {
+    "value": "Houd de knop ingedrukt om een regio voor dit bericht te kiezen",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manual_hop_heard_hint": {
+    "value": "Repeaters die je node in de afgelopen 30 minuten rechtstreeks heeft ontvangen. Een korte identificatiecode (zoals \"85\") kan bij meer dan één node horen.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_select_all": {
+    "value": "Alles selecteren",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_selected_count": {
+    "value": "%1$d geselecteerd",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_cd_exit_selection": {
+    "value": "De selectiemodus verlaten",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_bulk_delete_button": {
+    "value": "Verwijderen (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_bulk_delete_title": {
+    "value": "%1$d gesprekken verwijderen?",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_list_delete_body": {
+    "value": "Alle berichten van de geselecteerde gesprekken worden van deze telefoon verwijderd. Dit kan niet ongedaan worden gemaakt. De kanalen blijven in de lijst staan.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_title": {
+    "value": "Opmerking",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_add": {
+    "value": "Een notitie toevoegen",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_hint": {
+    "value": "Wordt alleen op dit apparaat opgeslagen en nooit via het mesh-netwerk verzonden.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_snr": {
+    "value": "Hoogste SNR",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_recent": {
+    "value": "Laatst gehoord",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_title": {
+    "value": "Buren sorteren",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "signal_direct_reception_distance": {
+    "value": "Afstand: %1$s",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "map_path_pick_reason_contact": {
     "value": "contact",
     "_human": true
   },
-  "nodes_filter_hops_hint_unknown_shown": null,
-  "nodes_detail_avg_snr": null,
+  "nodes_filter_hops_hint_unknown_shown": {
+    "value": "0 = alleen knooppunten die rechtstreeks door het gekoppelde apparaat worden ontvangen. Knooppunten waarvan het aantal hops onbekend is, worden altijd weergegeven.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_avg_snr": {
+    "value": "gem. %1$.1f dB (n=%2$d)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "live_traffic_type_raw": {
     "value": "ruw",
     "_ai": true,

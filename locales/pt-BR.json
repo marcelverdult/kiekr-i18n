@@ -15454,55 +15454,235 @@
     "_ai": true,
     "_seeded": "2026-12-04"
   },
-  "room_login_sign_in_button": null,
-  "room_login_title": null,
-  "chat_room_compose_needs_login": null,
-  "chat_room_compose_needs_login_hint": null,
-  "chat_room_compose_sign_in": null,
-  "chat_send_once_as": null,
-  "chat_send_once_channel_default": null,
-  "mynode_advert_hint_not_shared": null,
-  "chat_detail_length_bytes": null,
-  "nodes_add_region_parent_label": null,
-  "nodes_region_parent_root": null,
-  "nodes_manage_regions_move": null,
-  "nodes_manage_regions_move_title": null,
-  "nodes_manage_regions_detached_header": null,
-  "nodes_manage_regions_detached_desc": null,
-  "nodes_manage_regions_repair": null,
-  "nodes_manage_regions_refuse_invalid_name": null,
-  "nodes_manage_regions_refuse_name_exists": null,
-  "nodes_manage_regions_refuse_unknown_parent": null,
-  "nodes_manage_regions_refuse_parent_self": null,
-  "nodes_manage_regions_refuse_parent_descendant": null,
-  "nodes_manual_hop_unknown": null,
-  "nodes_manual_hop_ambiguous": null,
-  "ambiguous": null,
-  "nodes_which_repeater": null,
-  "nodes_which_repeater_hint": null,
-  "nodes_advert_received_line": null,
-  "chat_cd_send_long_press_hint": null,
-  "chat_send_long_press_hint": null,
-  "nodes_manual_hop_heard_hint": null,
-  "chat_select_all": null,
-  "chat_selected_count": null,
-  "chat_cd_exit_selection": null,
-  "chat_bulk_delete_button": null,
-  "chat_bulk_delete_title": null,
-  "chat_list_delete_body": null,
-  "nodes_detail_note_title": null,
-  "nodes_detail_note_add": null,
-  "nodes_detail_note_hint": null,
-  "nodes_detail_neighbours_sort_snr": null,
-  "nodes_detail_neighbours_sort_recent": null,
-  "nodes_detail_neighbours_sort_title": null,
-  "signal_direct_reception_distance": null,
+  "room_login_sign_in_button": {
+    "value": "Faça login na sala",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "room_login_title": {
+    "value": "Acesso à sala",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_room_compose_needs_login": {
+    "value": "Não está conectado a esta sala",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_room_compose_needs_login_hint": {
+    "value": "Faça login com a senha da sala para postar.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_room_compose_sign_in": {
+    "value": "Entrar",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_send_once_as": {
+    "value": "Enviar uma vez como",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_send_once_channel_default": {
+    "value": "Configuração padrão do canal",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "mynode_advert_hint_not_shared": {
+    "value": "A posição é armazenada no nó, mas o anúncio não a exibe até que você ative a opção “Compartilhar posição no anúncio”.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_detail_length_bytes": {
+    "value": "Comprimento (bytes)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_add_region_parent_label": {
+    "value": "Região pai",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_region_parent_root": {
+    "value": "Nível superior (*)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_move": {
+    "value": "Mover",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_move_title": {
+    "value": "Mover %1$s",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_detached_header": {
+    "value": "Não está conectado à árvore",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_detached_desc": {
+    "value": "O repetidor lista essas regiões, mas elas não possuem caminho para *. A função de correção move cada uma delas para o nível superior.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_repair": {
+    "value": "Reparo",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_refuse_invalid_name": {
+    "value": "Nome de região inválido.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_refuse_name_exists": {
+    "value": "Essa região já existe. Use a opção “Mover” para alterar seu pai.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_refuse_unknown_parent": {
+    "value": "A região pai não consta da lista.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_refuse_parent_self": {
+    "value": "Uma região não pode ser seu próprio pai.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_refuse_parent_descendant": {
+    "value": "Uma região não pode ser movida para uma posição abaixo de uma de suas próprias sub-regiões.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manual_hop_unknown": {
+    "value": "desconhecido",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manual_hop_ambiguous": {
+    "value": "ambíguo",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "ambiguous": {
+    "value": "ambíguo",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_which_repeater": {
+    "value": "Qual repetidor?",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_which_repeater_hint": {
+    "value": "Vários repetidores compartilham esse prefixo curto. A melhor correspondência aparece primeiro.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_advert_received_line": {
+    "value": "Recebido %1$s · %2$s",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_cd_send_long_press_hint": {
+    "value": "Escolha a região para esta mensagem",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_send_long_press_hint": {
+    "value": "Toque e mantenha pressionado para escolher uma região para esta mensagem",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manual_hop_heard_hint": {
+    "value": "Repetidores que seu nó captou diretamente nos últimos 30 minutos. Um identificador curto (como “85”) pode corresponder a mais de um nó.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_select_all": {
+    "value": "Selecionar tudo",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_selected_count": {
+    "value": "%1$d selecionados",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_cd_exit_selection": {
+    "value": "Sair do modo de seleção",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_bulk_delete_button": {
+    "value": "Excluir (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_bulk_delete_title": {
+    "value": "Excluir %1$d conversas?",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_list_delete_body": {
+    "value": "Todas as mensagens das conversas selecionadas serão excluídas deste celular. Essa ação não pode ser revertida. Os canais permanecem na lista.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_title": {
+    "value": "Nota",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_add": {
+    "value": "Adicionar uma nota",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_hint": {
+    "value": "Armazenados apenas neste dispositivo, nunca enviados pela rede mesh.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_snr": {
+    "value": "SNR mais alto",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_recent": {
+    "value": "Visto pela última vez",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_title": {
+    "value": "Classificar vizinhos",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "signal_direct_reception_distance": {
+    "value": "Distância: %1$s",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "map_path_pick_reason_contact": {
     "value": "contato",
     "_human": true
   },
-  "nodes_filter_hops_hint_unknown_shown": null,
-  "nodes_detail_avg_snr": null,
+  "nodes_filter_hops_hint_unknown_shown": {
+    "value": "0 = apenas os nós detectados diretamente pelo dispositivo emparelhado. Os nós com contagem de saltos desconhecida são sempre exibidos.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_avg_snr": {
+    "value": "média %1$.1f dB (n=%2$d)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "live_traffic_type_raw": {
     "value": "cru",
     "_ai": true,
