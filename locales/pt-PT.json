@@ -3,7 +3,7 @@
     "language": "pt-PT",
     "name": "Português (Portugal)",
     "managed_by": "community",
-    "updated": "2026-12-04"
+    "updated": "2026-12-10"
   },
   "add_channel_duplicate_key": {
     "value": "Esta chave já pertence a «%1$s».",
@@ -15406,42 +15406,13 @@
     "_ai": true,
     "_seeded": "2026-12-04"
   },
-  "map_path_pick_reason_contact": {
-    "value": "contacto",
-    "_human": true
-  },
-  "live_traffic_type_raw": {
-    "value": "em bruto",
+  "room_login_sign_in_button": {
+    "value": "Inicie sessão na sala",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "chat_bulk_delete_button": {
-    "value": "Apagar (%1$d)",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_bulk_delete_title": {
-    "value": "Apagar %1$d conversas?",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_cd_exit_selection": {
-    "value": "Sair do modo de seleção",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_cd_send_long_press_hint": {
-    "value": "Escolha a região para esta mensagem",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_detail_length_bytes": {
-    "value": "Comprimento (bytes)",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_list_delete_body": {
-    "value": "Todas as mensagens das conversas selecionadas são eliminadas deste telemóvel. Esta ação não pode ser revertida. Os canais permanecem na lista.",
+  "room_login_title": {
+    "value": "Início de sessão na sala",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15460,21 +15431,6 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "chat_select_all": {
-    "value": "Selecionar tudo",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_selected_count": {
-    "value": "%1$d selecionados",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_send_long_press_hint": {
-    "value": "Mantenha premido para selecionar uma região para esta mensagem",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
   "chat_send_once_as": {
     "value": "Enviar uma vez como",
     "_ai": true,
@@ -15490,58 +15446,18 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
+  "chat_detail_length_bytes": {
+    "value": "Comprimento (bytes)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "nodes_add_region_parent_label": {
     "value": "Região principal",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_advert_received_line": {
-    "value": "Recebido %1$s · %2$s",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_avg_snr": {
-    "value": "média %1$.1f dB (n=%2$d)",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_neighbours_sort_snr": {
-    "value": "SNR mais elevado",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_neighbours_sort_title": {
-    "value": "Ordenar vizinhos",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_note_add": {
-    "value": "Adicionar uma nota",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_note_hint": {
-    "value": "Apenas armazenados neste dispositivo, nunca enviados através da rede mesh.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_note_title": {
-    "value": "Nota",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_filter_hops_hint_unknown_shown": {
-    "value": "0 = apenas os nós detetados diretamente pelo dispositivo emparelhado. Os nós com contagens de saltos desconhecidas são sempre apresentados.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manage_regions_detached_desc": {
-    "value": "O repetidor lista estas regiões, mas elas não têm um caminho para *. A função de reparação move cada uma delas para o nível superior.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manage_regions_detached_header": {
-    "value": "Não está ligado à árvore",
+  "nodes_region_parent_root": {
+    "value": "Nível superior (*)",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15555,6 +15471,21 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
+  "nodes_manage_regions_detached_header": {
+    "value": "Não está ligado à árvore",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_detached_desc": {
+    "value": "O repetidor lista estas regiões, mas elas não têm um caminho para *. A função de reparação move cada uma delas para o nível superior.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_repair": {
+    "value": "Reparação",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "nodes_manage_regions_refuse_invalid_name": {
     "value": "Não é um nome de região válido.",
     "_ai": true,
@@ -15565,8 +15496,8 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_manage_regions_refuse_parent_descendant": {
-    "value": "Uma região não pode ser deslocada para uma posição inferior a uma das suas próprias sub-regiões.",
+  "nodes_manage_regions_refuse_unknown_parent": {
+    "value": "A região principal não consta da lista.",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15575,23 +15506,8 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_manage_regions_refuse_unknown_parent": {
-    "value": "A região principal não consta da lista.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manage_regions_repair": {
-    "value": "Reparação",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manual_hop_ambiguous": {
-    "value": "ambíguo",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manual_hop_heard_hint": {
-    "value": "Repetidores que o seu nó recebeu diretamente nos últimos 30 minutos. Um identificador curto (como «85») pode corresponder a mais do que um nó.",
+  "nodes_manage_regions_refuse_parent_descendant": {
+    "value": "Uma região não pode ser deslocada para uma posição inferior a uma das suas próprias sub-regiões.",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15600,8 +15516,8 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_region_parent_root": {
-    "value": "Nível superior (*)",
+  "nodes_manual_hop_ambiguous": {
+    "value": "ambíguo",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15615,18 +15531,73 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "room_login_sign_in_button": {
-    "value": "Inicie sessão na sala",
+  "nodes_advert_received_line": {
+    "value": "Recebido %1$s · %2$s",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "room_login_title": {
-    "value": "Início de sessão na sala",
+  "chat_cd_send_long_press_hint": {
+    "value": "Escolha a região para esta mensagem",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "signal_direct_reception_distance": {
-    "value": "Distância: %1$s",
+  "chat_send_long_press_hint": {
+    "value": "Mantenha premido para selecionar uma região para esta mensagem",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manual_hop_heard_hint": {
+    "value": "Repetidores que o seu nó recebeu diretamente nos últimos 30 minutos. Um identificador curto (como «85») pode corresponder a mais do que um nó.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_select_all": {
+    "value": "Selecionar tudo",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_selected_count": {
+    "value": "%1$d selecionados",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_cd_exit_selection": {
+    "value": "Sair do modo de seleção",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_bulk_delete_button": {
+    "value": "Apagar (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_bulk_delete_title": {
+    "value": "Apagar %1$d conversas?",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_list_delete_body": {
+    "value": "Todas as mensagens das conversas selecionadas são eliminadas deste telemóvel. Esta ação não pode ser revertida. Os canais permanecem na lista.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_title": {
+    "value": "Nota",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_add": {
+    "value": "Adicionar uma nota",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_hint": {
+    "value": "Apenas armazenados neste dispositivo, nunca enviados através da rede mesh.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_snr": {
+    "value": "SNR mais elevado",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15635,98 +15606,42 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
+  "nodes_detail_neighbours_sort_title": {
+    "value": "Ordenar vizinhos",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "signal_direct_reception_distance": {
+    "value": "Distância: %1$s",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "map_path_pick_reason_contact": {
+    "value": "contacto",
+    "_human": true
+  },
+  "nodes_filter_hops_hint_unknown_shown": {
+    "value": "0 = apenas os nós detetados diretamente pelo dispositivo emparelhado. Os nós com contagens de saltos desconhecidas são sempre apresentados.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_avg_snr": {
+    "value": "média %1$.1f dB (n=%2$d)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "live_traffic_type_raw": {
+    "value": "em bruto",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "signal_direct_reception_info_window": {
     "value": "Repetidores que o seu nó recebeu diretamente nos últimos 30 minutos. Um identificador curto (como «85») pode corresponder a mais do que um nó.",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "colors_export": {
-    "value": "Exportar cores",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_file_empty": {
-    "value": "As suas cores são a paleta predefinida. O ficheiro não terá alterações.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_file_holds": {
-    "value": "O ficheiro contém %lld cores alteradas.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_accent_tints": {
-    "value": "Tons da cor de destaque",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_brand": {
-    "value": "Marca",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_map": {
-    "value": "Mapa e atualidade",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_node_types": {
-    "value": "Tipos de nó",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_signal": {
-    "value": "Qualidade do sinal",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_status": {
-    "value": "Estado",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_tiles": {
-    "value": "Mosaicos das definições",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_hex_hint": {
-    "value": "Introduza uma cor como #2F6BDB.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import": {
-    "value": "Importar cores",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import_failed_msg": {
-    "value": "O ficheiro não é um ficheiro de cores válido. Nada foi alterado.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import_failed_title": {
-    "value": "Não foi possível importar",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import_none": {
-    "value": "Este ficheiro não altera nenhuma cor.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_low_contrast": {
-    "value": "Contraste baixo",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_mode_footer": {
-    "value": "As cores claras e escuras são guardadas em separado.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_pct_change": {
-    "value": "%lld cores vão mudar",
+  "colors_title": {
+    "value": "Cores",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15735,33 +15650,48 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_pick": {
-    "value": "Escolher uma cor",
+  "colors_pct_change": {
+    "value": "%lld cores vão mudar",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preset_high_contrast": {
-    "value": "Alto contraste",
+  "colors_file_holds": {
+    "value": "O ficheiro contém %lld cores alteradas.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preset_standard": {
-    "value": "Predefinição",
+  "colors_file_empty": {
+    "value": "As suas cores são a paleta predefinida. O ficheiro não terá alterações.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_presets_footer": {
-    "value": "As predefinições alteram apenas as cores.",
+  "colors_import_none": {
+    "value": "Este ficheiro não altera nenhuma cor.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preview_msg": {
-    "value": "Olá da mesh",
+  "colors_import_failed_title": {
+    "value": "Não foi possível importar",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preview_node": {
-    "value": "Repetidor da colina",
+  "colors_import_failed_msg": {
+    "value": "O ficheiro não é um ficheiro de cores válido. Nada foi alterado.",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_export": {
+    "value": "Exportar cores",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_import": {
+    "value": "Importar cores",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_share_file": {
+    "value": "Partilhar ficheiro",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15770,13 +15700,13 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_reset_all_msg": {
-    "value": "As cores claras e escuras voltam à paleta predefinida.",
+  "colors_reset_all_q": {
+    "value": "Repor todas as cores?",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_reset_all_q": {
-    "value": "Repor todas as cores?",
+  "colors_reset_all_msg": {
+    "value": "As cores claras e escuras voltam à paleta predefinida.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15785,93 +15715,18 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_role_accent": {
-    "value": "Cor de destaque",
+  "colors_mode_footer": {
+    "value": "As cores claras e escuras são guardadas em separado.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_role_accent_text": {
-    "value": "Texto de destaque",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_aged": {
-    "value": "Nó desatualizado",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_coverage": {
-    "value": "Cobertura",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_edge": {
-    "value": "Sinal no limite",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_error": {
-    "value": "Erro",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_on_accent": {
-    "value": "Texto sobre a cor de destaque",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_outgoing_bubble": {
-    "value": "Balão enviado",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_outgoing_text": {
-    "value": "Texto do balão enviado",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_path": {
-    "value": "Linha do percurso",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_soft": {
-    "value": "Destaque suave",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_stale": {
-    "value": "Nó inativo",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_strong": {
-    "value": "Sinal forte",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_user": {
-    "value": "Utilizador",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_warning": {
-    "value": "Aviso",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_workable": {
-    "value": "Sinal utilizável",
+  "colors_presets_footer": {
+    "value": "As predefinições alteram apenas as cores.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
   "colors_same_types": {
     "value": "Alguns tipos de nó partilham a mesma cor. São mais difíceis de distinguir no mapa.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_share_file": {
-    "value": "Partilhar ficheiro",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15890,8 +15745,143 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_tile_backup": {
-    "value": "Mosaico Cópia de segurança",
+  "colors_low_contrast": {
+    "value": "Contraste baixo",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_pick": {
+    "value": "Escolher uma cor",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_hex_hint": {
+    "value": "Introduza uma cor como #2F6BDB.",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preview_msg": {
+    "value": "Olá da mesh",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preview_node": {
+    "value": "Repetidor da colina",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_brand": {
+    "value": "Marca",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_node_types": {
+    "value": "Tipos de nó",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_status": {
+    "value": "Estado",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_signal": {
+    "value": "Qualidade do sinal",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_accent_tints": {
+    "value": "Tons da cor de destaque",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_map": {
+    "value": "Mapa e atualidade",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_tiles": {
+    "value": "Mosaicos das definições",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_accent": {
+    "value": "Cor de destaque",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_outgoing_bubble": {
+    "value": "Balão enviado",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_outgoing_text": {
+    "value": "Texto do balão enviado",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_user": {
+    "value": "Utilizador",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_warning": {
+    "value": "Aviso",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_error": {
+    "value": "Erro",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_strong": {
+    "value": "Sinal forte",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_workable": {
+    "value": "Sinal utilizável",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_edge": {
+    "value": "Sinal no limite",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_on_accent": {
+    "value": "Texto sobre a cor de destaque",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_soft": {
+    "value": "Destaque suave",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_accent_text": {
+    "value": "Texto de destaque",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_aged": {
+    "value": "Nó desatualizado",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_stale": {
+    "value": "Nó inativo",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_path": {
+    "value": "Linha do percurso",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_coverage": {
+    "value": "Cobertura",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15905,13 +15895,8 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_tile_info": {
-    "value": "Mosaico Informações",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_tile_look": {
-    "value": "Mosaico Aparência",
+  "colors_tile_regions": {
+    "value": "Mosaico Regiões",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15920,8 +15905,13 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_tile_regions": {
-    "value": "Mosaico Regiões",
+  "colors_tile_look": {
+    "value": "Mosaico Aparência",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_tile_backup": {
+    "value": "Mosaico Cópia de segurança",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15930,8 +15920,18 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_title": {
-    "value": "Cores",
+  "colors_tile_info": {
+    "value": "Mosaico Informações",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preset_standard": {
+    "value": "Predefinição",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preset_high_contrast": {
+    "value": "Alto contraste",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -17013,5 +17013,14 @@
   "kid_parent_telemetry_auto": {
     "value": "Ligado e desligado em conjunto com o modo acompanhado",
     "_ai": true
-  }
+  },
+  "settings_mqtt_wifi_only_default_hint": null,
+  "settings_coverage_retention_privacy_hint": null,
+  "sharing_wardriver_confirm_mapme": null,
+  "sharing_wardriver_confirm_analyzer": null,
+  "sharing_wardriver_confirm_mapper_hint": null,
+  "sharing_observer_hint_zzz_filters": null,
+  "sharing_privacy_cell": null,
+  "sharing_identity_observer_message": null,
+  "sharing_identity_observer_targets_message": null
 }

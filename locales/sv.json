@@ -3,7 +3,7 @@
     "language": "sv",
     "name": "Svenska",
     "managed_by": "community",
-    "updated": "2026-12-04"
+    "updated": "2026-12-10"
   },
   "add_channel_duplicate_key": {
     "value": "Den här nyckeln tillhör redan ”%1$s”.",
@@ -15405,42 +15405,13 @@
     "_ai": true,
     "_seeded": "2026-12-04"
   },
-  "map_path_pick_reason_contact": {
-    "value": "kontakt",
-    "_human": true
-  },
-  "live_traffic_type_raw": {
-    "value": "rå",
+  "room_login_sign_in_button": {
+    "value": "Logga in i rummet",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "chat_bulk_delete_button": {
-    "value": "Ta bort (%1$d)",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_bulk_delete_title": {
-    "value": "Vill du ta bort %1$d konversationer?",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_cd_exit_selection": {
-    "value": "Avsluta valläget",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_cd_send_long_press_hint": {
-    "value": "Välj region för detta meddelande",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_detail_length_bytes": {
-    "value": "Längd (byte)",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_list_delete_body": {
-    "value": "Alla meddelanden i de valda konversationerna raderas från den här telefonen. Detta går inte att ångra. Kanalerna finns kvar i listan.",
+  "room_login_title": {
+    "value": "Inloggning till chattrummet",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15459,21 +15430,6 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "chat_select_all": {
-    "value": "Markera allt",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_selected_count": {
-    "value": "%1$d valda",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_send_long_press_hint": {
-    "value": "Tryck länge för att välja en region för detta meddelande",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
   "chat_send_once_as": {
     "value": "Skicka en gång som",
     "_ai": true,
@@ -15489,63 +15445,18 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
+  "chat_detail_length_bytes": {
+    "value": "Längd (byte)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "nodes_add_region_parent_label": {
     "value": "Överordnad region",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_advert_received_line": {
-    "value": "Mottaget %1$s · %2$s",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_avg_snr": {
-    "value": "genomsnitt %1$.1f dB (n=%2$d)",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_neighbours_sort_recent": {
-    "value": "Senast mottagna",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_neighbours_sort_snr": {
-    "value": "Högsta SNR",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_neighbours_sort_title": {
-    "value": "Sortera grannar",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_note_add": {
-    "value": "Lägg till en anteckning",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_note_hint": {
-    "value": "Lagras endast på den här enheten och skickas aldrig via nätverket.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_note_title": {
-    "value": "Anmärkning",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_filter_hops_hint_unknown_shown": {
-    "value": "0 = endast noder som den parkopplade enheten uppfattar direkt. Noder med okänt antal hopp visas alltid.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manage_regions_detached_desc": {
-    "value": "Repeatern listar dessa regioner, men de saknar sökväg till *. Reparationen flyttar var och en av dem till den översta nivån.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manage_regions_detached_header": {
-    "value": "Inte kopplat till trädet",
+  "nodes_region_parent_root": {
+    "value": "Översta nivån (*)",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15559,6 +15470,21 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
+  "nodes_manage_regions_detached_header": {
+    "value": "Inte kopplat till trädet",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_detached_desc": {
+    "value": "Repeatern listar dessa regioner, men de saknar sökväg till *. Reparationen flyttar var och en av dem till den översta nivån.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_repair": {
+    "value": "Reparera nu",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "nodes_manage_regions_refuse_invalid_name": {
     "value": "Det är inte ett giltigt regionsnamn.",
     "_ai": true,
@@ -15569,8 +15495,8 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_manage_regions_refuse_parent_descendant": {
-    "value": "En region kan inte flyttas under en av sina egna underregioner.",
+  "nodes_manage_regions_refuse_unknown_parent": {
+    "value": "Överordnad region finns inte med i listan.",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15579,23 +15505,8 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_manage_regions_refuse_unknown_parent": {
-    "value": "Överordnad region finns inte med i listan.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manage_regions_repair": {
-    "value": "Reparera nu",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manual_hop_ambiguous": {
-    "value": "tvetydig",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manual_hop_heard_hint": {
-    "value": "Repeatrar som din nod har tagit emot direkt under de senaste 30 minuterna. En kort identifierare (t.ex. ”85”) kan motsvara fler än en nod.",
+  "nodes_manage_regions_refuse_parent_descendant": {
+    "value": "En region kan inte flyttas under en av sina egna underregioner.",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15604,8 +15515,8 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_region_parent_root": {
-    "value": "Översta nivån (*)",
+  "nodes_manual_hop_ambiguous": {
+    "value": "tvetydig",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15619,13 +15530,83 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "room_login_sign_in_button": {
-    "value": "Logga in i rummet",
+  "nodes_advert_received_line": {
+    "value": "Mottaget %1$s · %2$s",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "room_login_title": {
-    "value": "Inloggning till chattrummet",
+  "chat_cd_send_long_press_hint": {
+    "value": "Välj region för detta meddelande",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_send_long_press_hint": {
+    "value": "Tryck länge för att välja en region för detta meddelande",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manual_hop_heard_hint": {
+    "value": "Repeatrar som din nod har tagit emot direkt under de senaste 30 minuterna. En kort identifierare (t.ex. ”85”) kan motsvara fler än en nod.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_select_all": {
+    "value": "Markera allt",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_selected_count": {
+    "value": "%1$d valda",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_cd_exit_selection": {
+    "value": "Avsluta valläget",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_bulk_delete_button": {
+    "value": "Ta bort (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_bulk_delete_title": {
+    "value": "Vill du ta bort %1$d konversationer?",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_list_delete_body": {
+    "value": "Alla meddelanden i de valda konversationerna raderas från den här telefonen. Detta går inte att ångra. Kanalerna finns kvar i listan.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_title": {
+    "value": "Anmärkning",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_add": {
+    "value": "Lägg till en anteckning",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_hint": {
+    "value": "Lagras endast på den här enheten och skickas aldrig via nätverket.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_snr": {
+    "value": "Högsta SNR",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_recent": {
+    "value": "Senast mottagna",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_title": {
+    "value": "Sortera grannar",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15634,98 +15615,32 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
+  "map_path_pick_reason_contact": {
+    "value": "kontakt",
+    "_human": true
+  },
+  "nodes_filter_hops_hint_unknown_shown": {
+    "value": "0 = endast noder som den parkopplade enheten uppfattar direkt. Noder med okänt antal hopp visas alltid.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_avg_snr": {
+    "value": "genomsnitt %1$.1f dB (n=%2$d)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "live_traffic_type_raw": {
+    "value": "rå",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "signal_direct_reception_info_window": {
     "value": "Repeatrar som din nod har tagit emot direkt under de senaste 30 minuterna. En kort identifierare (t.ex. ”85”) kan motsvara fler än en nod.",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "colors_export": {
-    "value": "Exportera färger",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_file_empty": {
-    "value": "Dina färger är standardpaletten. Filen kommer inte att innehålla några ändringar.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_file_holds": {
-    "value": "Filen innehåller %lld ändrade färger.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_accent_tints": {
-    "value": "Nyanser av accentfärgen",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_brand": {
-    "value": "Varumärke",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_map": {
-    "value": "Karta och aktualitet",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_node_types": {
-    "value": "Nodtyper",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_signal": {
-    "value": "Signalkvalitet",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_status": {
-    "value": "Status",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_tiles": {
-    "value": "Inställningsrutor",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_hex_hint": {
-    "value": "Ange en färg som #2F6BDB.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import": {
-    "value": "Importera färger",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import_failed_msg": {
-    "value": "Filen är ingen giltig färgfil. Inget har ändrats.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import_failed_title": {
-    "value": "Det gick inte att importera",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import_none": {
-    "value": "Den här filen ändrar inga färger.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_low_contrast": {
-    "value": "Låg kontrast",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_mode_footer": {
-    "value": "Ljusa och mörka färger sparas separat.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_pct_change": {
-    "value": "%lld färger kommer att ändras",
+  "colors_title": {
+    "value": "Färger",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15734,33 +15649,48 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_pick": {
-    "value": "Välj en färg",
+  "colors_pct_change": {
+    "value": "%lld färger kommer att ändras",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preset_high_contrast": {
-    "value": "Hög kontrast",
+  "colors_file_holds": {
+    "value": "Filen innehåller %lld ändrade färger.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preset_standard": {
-    "value": "Standard",
+  "colors_file_empty": {
+    "value": "Dina färger är standardpaletten. Filen kommer inte att innehålla några ändringar.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_presets_footer": {
-    "value": "Förinställningar ändrar bara färger.",
+  "colors_import_none": {
+    "value": "Den här filen ändrar inga färger.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preview_msg": {
-    "value": "Hej från mesh-nätet",
+  "colors_import_failed_title": {
+    "value": "Det gick inte att importera",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preview_node": {
-    "value": "Repeater på kullen",
+  "colors_import_failed_msg": {
+    "value": "Filen är ingen giltig färgfil. Inget har ändrats.",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_export": {
+    "value": "Exportera färger",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_import": {
+    "value": "Importera färger",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_share_file": {
+    "value": "Dela fil",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15769,13 +15699,13 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_reset_all_msg": {
-    "value": "Ljusa och mörka färger återgår till standardpaletten.",
+  "colors_reset_all_q": {
+    "value": "Återställa alla färger?",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_reset_all_q": {
-    "value": "Återställa alla färger?",
+  "colors_reset_all_msg": {
+    "value": "Ljusa och mörka färger återgår till standardpaletten.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15784,93 +15714,18 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_role_accent": {
-    "value": "Accentfärg",
+  "colors_mode_footer": {
+    "value": "Ljusa och mörka färger sparas separat.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_role_accent_text": {
-    "value": "Accenttext",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_aged": {
-    "value": "Föråldrad nod",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_coverage": {
-    "value": "Täckning",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_edge": {
-    "value": "Svag kantsignal",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_error": {
-    "value": "Fel",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_on_accent": {
-    "value": "Text på accentfärg",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_outgoing_bubble": {
-    "value": "Utgående pratbubbla",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_outgoing_text": {
-    "value": "Text i utgående pratbubbla",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_path": {
-    "value": "Färdväg",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_soft": {
-    "value": "Mjuk accent",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_stale": {
-    "value": "Inaktiv nod",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_strong": {
-    "value": "Stark signal",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_user": {
-    "value": "Användare",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_warning": {
-    "value": "Varning",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_workable": {
-    "value": "Användbar signal",
+  "colors_presets_footer": {
+    "value": "Förinställningar ändrar bara färger.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
   "colors_same_types": {
     "value": "Vissa nodtyper delar en färg. De är svårare att skilja åt på kartan.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_share_file": {
-    "value": "Dela fil",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15889,8 +15744,143 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_tile_backup": {
-    "value": "Ruta Säkerhetskopia",
+  "colors_low_contrast": {
+    "value": "Låg kontrast",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_pick": {
+    "value": "Välj en färg",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_hex_hint": {
+    "value": "Ange en färg som #2F6BDB.",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preview_msg": {
+    "value": "Hej från mesh-nätet",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preview_node": {
+    "value": "Repeater på kullen",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_brand": {
+    "value": "Varumärke",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_node_types": {
+    "value": "Nodtyper",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_status": {
+    "value": "Status",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_signal": {
+    "value": "Signalkvalitet",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_accent_tints": {
+    "value": "Nyanser av accentfärgen",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_map": {
+    "value": "Karta och aktualitet",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_tiles": {
+    "value": "Inställningsrutor",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_accent": {
+    "value": "Accentfärg",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_outgoing_bubble": {
+    "value": "Utgående pratbubbla",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_outgoing_text": {
+    "value": "Text i utgående pratbubbla",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_user": {
+    "value": "Användare",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_warning": {
+    "value": "Varning",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_error": {
+    "value": "Fel",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_strong": {
+    "value": "Stark signal",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_workable": {
+    "value": "Användbar signal",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_edge": {
+    "value": "Svag kantsignal",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_on_accent": {
+    "value": "Text på accentfärg",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_soft": {
+    "value": "Mjuk accent",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_accent_text": {
+    "value": "Accenttext",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_aged": {
+    "value": "Föråldrad nod",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_stale": {
+    "value": "Inaktiv nod",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_path": {
+    "value": "Färdväg",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_coverage": {
+    "value": "Täckning",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15904,13 +15894,8 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_tile_info": {
-    "value": "Ruta Info",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_tile_look": {
-    "value": "Ruta Utseende",
+  "colors_tile_regions": {
+    "value": "Ruta Regioner",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15919,8 +15904,13 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_tile_regions": {
-    "value": "Ruta Regioner",
+  "colors_tile_look": {
+    "value": "Ruta Utseende",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_tile_backup": {
+    "value": "Ruta Säkerhetskopia",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15929,8 +15919,18 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_title": {
-    "value": "Färger",
+  "colors_tile_info": {
+    "value": "Ruta Info",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preset_standard": {
+    "value": "Standard",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preset_high_contrast": {
+    "value": "Hög kontrast",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -17012,5 +17012,14 @@
   "kid_parent_telemetry_auto": {
     "value": "Slås på och av tillsammans med stödläget",
     "_ai": true
-  }
+  },
+  "settings_mqtt_wifi_only_default_hint": null,
+  "settings_coverage_retention_privacy_hint": null,
+  "sharing_wardriver_confirm_mapme": null,
+  "sharing_wardriver_confirm_analyzer": null,
+  "sharing_wardriver_confirm_mapper_hint": null,
+  "sharing_observer_hint_zzz_filters": null,
+  "sharing_privacy_cell": null,
+  "sharing_identity_observer_message": null,
+  "sharing_identity_observer_targets_message": null
 }

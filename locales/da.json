@@ -3,7 +3,7 @@
     "language": "da",
     "name": "Dansk",
     "managed_by": "community",
-    "updated": "2026-12-04"
+    "updated": "2026-12-10"
   },
   "add_channel_duplicate_key": {
     "value": "Denne nøgle tilhører allerede »%1$s«.",
@@ -15405,42 +15405,13 @@
     "_ai": true,
     "_seeded": "2026-12-04"
   },
-  "map_path_pick_reason_contact": {
-    "value": "kontakt",
-    "_human": true
-  },
-  "live_traffic_type_raw": {
-    "value": "rå",
+  "room_login_sign_in_button": {
+    "value": "Log ind på rummet",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "chat_bulk_delete_button": {
-    "value": "Slet (%1$d)",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_bulk_delete_title": {
-    "value": "Skal %1$d samtaler slettes?",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_cd_exit_selection": {
-    "value": "Afslut valgmodus",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_cd_send_long_press_hint": {
-    "value": "Vælg region for denne besked",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_detail_length_bytes": {
-    "value": "Længde (bytes)",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_list_delete_body": {
-    "value": "Alle beskeder i de valgte samtaler slettes fra denne telefon. Dette kan ikke fortrydes. Kanalerne forbliver på listen.",
+  "room_login_title": {
+    "value": "Login til chatrummet",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15459,21 +15430,6 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "chat_select_all": {
-    "value": "Vælg alt",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_selected_count": {
-    "value": "%1$d valgt",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_send_long_press_hint": {
-    "value": "Tryk længe for at vælge en region til denne besked",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
   "chat_send_once_as": {
     "value": "Send én gang som",
     "_ai": true,
@@ -15489,63 +15445,18 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
+  "chat_detail_length_bytes": {
+    "value": "Længde (bytes)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "nodes_add_region_parent_label": {
     "value": "Overordnet region",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_advert_received_line": {
-    "value": "Modtaget %1$s · %2$s",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_avg_snr": {
-    "value": "gennemsnit %1$.1f dB (n=%2$d)",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_neighbours_sort_recent": {
-    "value": "Sidst set",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_neighbours_sort_snr": {
-    "value": "Højeste SNR",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_neighbours_sort_title": {
-    "value": "Sorter naboer",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_note_add": {
-    "value": "Tilføj en note",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_note_hint": {
-    "value": "Gemmes kun på denne enhed og sendes aldrig via mesh-netværket.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_note_title": {
-    "value": "Bemærk",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_filter_hops_hint_unknown_shown": {
-    "value": "0 = kun de noder, som den parrede enhed kan høre direkte. Noder med ukendt antal hop vises altid.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manage_regions_detached_desc": {
-    "value": "Repeateren viser disse regioner, men der er ingen sti til *. Reparationen flytter hver enkelt af dem op på det øverste niveau.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manage_regions_detached_header": {
-    "value": "Ikke forbundet med træet",
+  "nodes_region_parent_root": {
+    "value": "Øverste niveau (*)",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15559,6 +15470,21 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
+  "nodes_manage_regions_detached_header": {
+    "value": "Ikke forbundet med træet",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_detached_desc": {
+    "value": "Repeateren viser disse regioner, men der er ingen sti til *. Reparationen flytter hver enkelt af dem op på det øverste niveau.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_repair": {
+    "value": "Reparationsfunktion",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "nodes_manage_regions_refuse_invalid_name": {
     "value": "Dette er ikke et gyldigt regionsnavn.",
     "_ai": true,
@@ -15569,8 +15495,8 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_manage_regions_refuse_parent_descendant": {
-    "value": "En region kan ikke flyttes under en af sine egne underregioner.",
+  "nodes_manage_regions_refuse_unknown_parent": {
+    "value": "Overordnede regionen er ikke på listen.",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15579,23 +15505,8 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_manage_regions_refuse_unknown_parent": {
-    "value": "Overordnede regionen er ikke på listen.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manage_regions_repair": {
-    "value": "Reparationsfunktion",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manual_hop_ambiguous": {
-    "value": "tvetydig",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manual_hop_heard_hint": {
-    "value": "Repeatere, som din node har modtaget signal fra direkte inden for de sidste 30 minutter. En kort identifikator (f.eks. »85«) kan svare til mere end én node.",
+  "nodes_manage_regions_refuse_parent_descendant": {
+    "value": "En region kan ikke flyttes under en af sine egne underregioner.",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15604,8 +15515,8 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_region_parent_root": {
-    "value": "Øverste niveau (*)",
+  "nodes_manual_hop_ambiguous": {
+    "value": "tvetydig",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15619,13 +15530,83 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "room_login_sign_in_button": {
-    "value": "Log ind på rummet",
+  "nodes_advert_received_line": {
+    "value": "Modtaget %1$s · %2$s",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "room_login_title": {
-    "value": "Login til chatrummet",
+  "chat_cd_send_long_press_hint": {
+    "value": "Vælg region for denne besked",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_send_long_press_hint": {
+    "value": "Tryk længe for at vælge en region til denne besked",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manual_hop_heard_hint": {
+    "value": "Repeatere, som din node har modtaget signal fra direkte inden for de sidste 30 minutter. En kort identifikator (f.eks. »85«) kan svare til mere end én node.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_select_all": {
+    "value": "Vælg alt",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_selected_count": {
+    "value": "%1$d valgt",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_cd_exit_selection": {
+    "value": "Afslut valgmodus",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_bulk_delete_button": {
+    "value": "Slet (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_bulk_delete_title": {
+    "value": "Skal %1$d samtaler slettes?",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_list_delete_body": {
+    "value": "Alle beskeder i de valgte samtaler slettes fra denne telefon. Dette kan ikke fortrydes. Kanalerne forbliver på listen.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_title": {
+    "value": "Bemærk",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_add": {
+    "value": "Tilføj en note",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_hint": {
+    "value": "Gemmes kun på denne enhed og sendes aldrig via mesh-netværket.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_snr": {
+    "value": "Højeste SNR",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_recent": {
+    "value": "Sidst set",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_title": {
+    "value": "Sorter naboer",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15634,98 +15615,32 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
+  "map_path_pick_reason_contact": {
+    "value": "kontakt",
+    "_human": true
+  },
+  "nodes_filter_hops_hint_unknown_shown": {
+    "value": "0 = kun de noder, som den parrede enhed kan høre direkte. Noder med ukendt antal hop vises altid.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_avg_snr": {
+    "value": "gennemsnit %1$.1f dB (n=%2$d)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "live_traffic_type_raw": {
+    "value": "rå",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "signal_direct_reception_info_window": {
     "value": "Repeatere, som din node har modtaget signal fra direkte inden for de sidste 30 minutter. En kort identifikator (f.eks. »85«) kan svare til mere end én node.",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "colors_export": {
-    "value": "Eksportér farver",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_file_empty": {
-    "value": "Dine farver er standardpaletten. Filen vil ikke indeholde ændringer.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_file_holds": {
-    "value": "Filen indeholder %lld ændrede farver.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_accent_tints": {
-    "value": "Accentnuancer",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_brand": {
-    "value": "Mærke",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_map": {
-    "value": "Kort og aktualitet",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_node_types": {
-    "value": "Nodetyper",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_signal": {
-    "value": "Signalkvalitet",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_status": {
-    "value": "Status",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_tiles": {
-    "value": "Indstillingsfliser",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_hex_hint": {
-    "value": "Skriv en farve som #2F6BDB.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import": {
-    "value": "Importér farver",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import_failed_msg": {
-    "value": "Filen er ikke en gyldig farvefil. Intet blev ændret.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import_failed_title": {
-    "value": "Kunne ikke importere",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import_none": {
-    "value": "Denne fil ændrer ingen farver.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_low_contrast": {
-    "value": "Lav kontrast",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_mode_footer": {
-    "value": "Lyse og mørke farver gemmes hver for sig.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_pct_change": {
-    "value": "%lld farver ændres",
+  "colors_title": {
+    "value": "Farver",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15734,33 +15649,48 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_pick": {
-    "value": "Vælg en farve",
+  "colors_pct_change": {
+    "value": "%lld farver ændres",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preset_high_contrast": {
-    "value": "Høj kontrast",
+  "colors_file_holds": {
+    "value": "Filen indeholder %lld ændrede farver.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preset_standard": {
-    "value": "Standard",
+  "colors_file_empty": {
+    "value": "Dine farver er standardpaletten. Filen vil ikke indeholde ændringer.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_presets_footer": {
-    "value": "Forudindstillinger ændrer kun farver.",
+  "colors_import_none": {
+    "value": "Denne fil ændrer ingen farver.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preview_msg": {
-    "value": "Hej fra meshnettet",
+  "colors_import_failed_title": {
+    "value": "Kunne ikke importere",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preview_node": {
-    "value": "Bakkerepeater",
+  "colors_import_failed_msg": {
+    "value": "Filen er ikke en gyldig farvefil. Intet blev ændret.",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_export": {
+    "value": "Eksportér farver",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_import": {
+    "value": "Importér farver",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_share_file": {
+    "value": "Del fil",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15769,13 +15699,13 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_reset_all_msg": {
-    "value": "Lyse og mørke farver vender tilbage til standardpaletten.",
+  "colors_reset_all_q": {
+    "value": "Nulstille alle farver?",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_reset_all_q": {
-    "value": "Nulstille alle farver?",
+  "colors_reset_all_msg": {
+    "value": "Lyse og mørke farver vender tilbage til standardpaletten.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15784,93 +15714,18 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_role_accent": {
-    "value": "Accent",
+  "colors_mode_footer": {
+    "value": "Lyse og mørke farver gemmes hver for sig.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_role_accent_text": {
-    "value": "Accenttekst",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_aged": {
-    "value": "Ældre node",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_coverage": {
-    "value": "Dækning",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_edge": {
-    "value": "Svagt kantsignal",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_error": {
-    "value": "Fejl",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_on_accent": {
-    "value": "Tekst på accent",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_outgoing_bubble": {
-    "value": "Udgående boble",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_outgoing_text": {
-    "value": "Tekst i udgående boble",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_path": {
-    "value": "Stilinje",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_soft": {
-    "value": "Blød accent",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_stale": {
-    "value": "Forældet node",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_strong": {
-    "value": "Stærkt signal",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_user": {
-    "value": "Bruger",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_warning": {
-    "value": "Advarsel",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_workable": {
-    "value": "Brugbart signal",
+  "colors_presets_footer": {
+    "value": "Forudindstillinger ændrer kun farver.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
   "colors_same_types": {
     "value": "Nogle nodetyper deler én farve. De er sværere at skelne på kortet.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_share_file": {
-    "value": "Del fil",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15889,8 +15744,143 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_tile_backup": {
-    "value": "Flise Backup",
+  "colors_low_contrast": {
+    "value": "Lav kontrast",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_pick": {
+    "value": "Vælg en farve",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_hex_hint": {
+    "value": "Skriv en farve som #2F6BDB.",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preview_msg": {
+    "value": "Hej fra meshnettet",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preview_node": {
+    "value": "Bakkerepeater",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_brand": {
+    "value": "Mærke",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_node_types": {
+    "value": "Nodetyper",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_status": {
+    "value": "Status",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_signal": {
+    "value": "Signalkvalitet",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_accent_tints": {
+    "value": "Accentnuancer",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_map": {
+    "value": "Kort og aktualitet",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_tiles": {
+    "value": "Indstillingsfliser",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_accent": {
+    "value": "Accent",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_outgoing_bubble": {
+    "value": "Udgående boble",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_outgoing_text": {
+    "value": "Tekst i udgående boble",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_user": {
+    "value": "Bruger",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_warning": {
+    "value": "Advarsel",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_error": {
+    "value": "Fejl",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_strong": {
+    "value": "Stærkt signal",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_workable": {
+    "value": "Brugbart signal",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_edge": {
+    "value": "Svagt kantsignal",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_on_accent": {
+    "value": "Tekst på accent",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_soft": {
+    "value": "Blød accent",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_accent_text": {
+    "value": "Accenttekst",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_aged": {
+    "value": "Ældre node",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_stale": {
+    "value": "Forældet node",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_path": {
+    "value": "Stilinje",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_coverage": {
+    "value": "Dækning",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15904,13 +15894,8 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_tile_info": {
-    "value": "Flise Info",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_tile_look": {
-    "value": "Flise Udseende",
+  "colors_tile_regions": {
+    "value": "Flise Regioner",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15919,8 +15904,13 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_tile_regions": {
-    "value": "Flise Regioner",
+  "colors_tile_look": {
+    "value": "Flise Udseende",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_tile_backup": {
+    "value": "Flise Backup",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15929,8 +15919,18 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_title": {
-    "value": "Farver",
+  "colors_tile_info": {
+    "value": "Flise Info",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preset_standard": {
+    "value": "Standard",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preset_high_contrast": {
+    "value": "Høj kontrast",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -17012,5 +17012,14 @@
   "kid_parent_telemetry_auto": {
     "value": "Slås til og fra sammen med støttetilstand",
     "_ai": true
-  }
+  },
+  "settings_mqtt_wifi_only_default_hint": null,
+  "settings_coverage_retention_privacy_hint": null,
+  "sharing_wardriver_confirm_mapme": null,
+  "sharing_wardriver_confirm_analyzer": null,
+  "sharing_wardriver_confirm_mapper_hint": null,
+  "sharing_observer_hint_zzz_filters": null,
+  "sharing_privacy_cell": null,
+  "sharing_identity_observer_message": null,
+  "sharing_identity_observer_targets_message": null
 }

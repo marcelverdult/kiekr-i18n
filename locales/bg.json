@@ -3,7 +3,7 @@
     "language": "bg",
     "name": "Български",
     "managed_by": "community",
-    "updated": "2026-12-04"
+    "updated": "2026-12-10"
   },
   "add_channel_duplicate_key": {
     "value": "Този ключ вече принадлежи на „%1$s“.",
@@ -15405,42 +15405,13 @@
     "_ai": true,
     "_seeded": "2026-12-04"
   },
-  "map_path_pick_reason_contact": {
-    "value": "контакт",
-    "_human": true
-  },
-  "live_traffic_type_raw": {
-    "value": "необработен",
+  "room_login_sign_in_button": {
+    "value": "Влезте в стаята",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "chat_bulk_delete_button": {
-    "value": "Изтрий (%1$d)",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_bulk_delete_title": {
-    "value": "Да изтриете ли %1$d разговора?",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_cd_exit_selection": {
-    "value": "Изход от режим на избор",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_cd_send_long_press_hint": {
-    "value": "Изберете регион за това съобщение",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_detail_length_bytes": {
-    "value": "Дължина (байтове)",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_list_delete_body": {
-    "value": "Всички съобщения от избраните разговори се изтриват от този телефон. Тази операция не може да бъде отменена. Каналите остават в списъка.",
+  "room_login_title": {
+    "value": "Вход в стаята",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15459,21 +15430,6 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "chat_select_all": {
-    "value": "Избери всичко",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_selected_count": {
-    "value": "Избрани са %1$d",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_send_long_press_hint": {
-    "value": "Натиснете и задръжте, за да изберете регион за това съобщение",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
   "chat_send_once_as": {
     "value": "Изпрати веднъж като",
     "_ai": true,
@@ -15489,63 +15445,18 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
+  "chat_detail_length_bytes": {
+    "value": "Дължина (байтове)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "nodes_add_region_parent_label": {
     "value": "Родителски регион",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_advert_received_line": {
-    "value": "Получени %1$s · %2$s",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_avg_snr": {
-    "value": "средна стойност %1$.1f dB (n=%2$d)",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_neighbours_sort_recent": {
-    "value": "Последно чуто",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_neighbours_sort_snr": {
-    "value": "Най-високо съотношение сигнал/шум",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_neighbours_sort_title": {
-    "value": "Сортиране на съседи",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_note_add": {
-    "value": "Добави бележка",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_note_hint": {
-    "value": "Съхраняват се само на това устройство и никога не се изпращат през мрежата.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_note_title": {
-    "value": "Забележка",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_filter_hops_hint_unknown_shown": {
-    "value": "0 = само възли, които се чуват директно от сдвоеното устройство. Възлите с неизвестен брой преходи винаги се показват.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manage_regions_detached_desc": {
-    "value": "Повторителят изброява тези региони, но те нямат път към *. Функцията за поправка премества всеки от тях на най-горното ниво.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manage_regions_detached_header": {
-    "value": "Не е свързано с дървото",
+  "nodes_region_parent_root": {
+    "value": "Най-високо ниво (*)",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15559,6 +15470,21 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
+  "nodes_manage_regions_detached_header": {
+    "value": "Не е свързано с дървото",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_detached_desc": {
+    "value": "Повторителят изброява тези региони, но те нямат път към *. Функцията за поправка премества всеки от тях на най-горното ниво.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_repair": {
+    "value": "Ремонт",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "nodes_manage_regions_refuse_invalid_name": {
     "value": "Това не е валидно име на регион.",
     "_ai": true,
@@ -15569,8 +15495,8 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_manage_regions_refuse_parent_descendant": {
-    "value": "Един регион не може да бъде преместен под някой от собствените си подрегиони.",
+  "nodes_manage_regions_refuse_unknown_parent": {
+    "value": "Родителският регион не фигурира в списъка.",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15579,23 +15505,8 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_manage_regions_refuse_unknown_parent": {
-    "value": "Родителският регион не фигурира в списъка.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manage_regions_repair": {
-    "value": "Ремонт",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manual_hop_ambiguous": {
-    "value": "двусмислен",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manual_hop_heard_hint": {
-    "value": "Ретранслатори, които вашият възел е чул директно през последните 30 минути. Кратък идентификатор (като „85“) може да съответства на повече от един възел.",
+  "nodes_manage_regions_refuse_parent_descendant": {
+    "value": "Един регион не може да бъде преместен под някой от собствените си подрегиони.",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15604,8 +15515,8 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_region_parent_root": {
-    "value": "Най-високо ниво (*)",
+  "nodes_manual_hop_ambiguous": {
+    "value": "двусмислен",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15619,13 +15530,83 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "room_login_sign_in_button": {
-    "value": "Влезте в стаята",
+  "nodes_advert_received_line": {
+    "value": "Получени %1$s · %2$s",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "room_login_title": {
-    "value": "Вход в стаята",
+  "chat_cd_send_long_press_hint": {
+    "value": "Изберете регион за това съобщение",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_send_long_press_hint": {
+    "value": "Натиснете и задръжте, за да изберете регион за това съобщение",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manual_hop_heard_hint": {
+    "value": "Ретранслатори, които вашият възел е чул директно през последните 30 минути. Кратък идентификатор (като „85“) може да съответства на повече от един възел.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_select_all": {
+    "value": "Избери всичко",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_selected_count": {
+    "value": "Избрани са %1$d",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_cd_exit_selection": {
+    "value": "Изход от режим на избор",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_bulk_delete_button": {
+    "value": "Изтрий (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_bulk_delete_title": {
+    "value": "Да изтриете ли %1$d разговора?",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_list_delete_body": {
+    "value": "Всички съобщения от избраните разговори се изтриват от този телефон. Тази операция не може да бъде отменена. Каналите остават в списъка.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_title": {
+    "value": "Забележка",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_add": {
+    "value": "Добави бележка",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_hint": {
+    "value": "Съхраняват се само на това устройство и никога не се изпращат през мрежата.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_snr": {
+    "value": "Най-високо съотношение сигнал/шум",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_recent": {
+    "value": "Последно чуто",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_title": {
+    "value": "Сортиране на съседи",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15634,98 +15615,32 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
+  "map_path_pick_reason_contact": {
+    "value": "контакт",
+    "_human": true
+  },
+  "nodes_filter_hops_hint_unknown_shown": {
+    "value": "0 = само възли, които се чуват директно от сдвоеното устройство. Възлите с неизвестен брой преходи винаги се показват.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_avg_snr": {
+    "value": "средна стойност %1$.1f dB (n=%2$d)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "live_traffic_type_raw": {
+    "value": "необработен",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "signal_direct_reception_info_window": {
     "value": "Ретранслатори, които вашият възел е чул директно през последните 30 минути. Кратък идентификатор (като „85“) може да съответства на повече от един възел.",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "colors_export": {
-    "value": "Експорт на цветове",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_file_empty": {
-    "value": "Цветовете ви са стандартната палитра. Файлът няма да съдържа промени.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_file_holds": {
-    "value": "Файлът съдържа %lld променени цвята.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_accent_tints": {
-    "value": "Нюанси на акцента",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_brand": {
-    "value": "Марка",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_map": {
-    "value": "Карта и актуалност",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_node_types": {
-    "value": "Типове възли",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_signal": {
-    "value": "Качество на сигнала",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_status": {
-    "value": "Състояние",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_tiles": {
-    "value": "Плочки в настройките",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_hex_hint": {
-    "value": "Въведете цвят като #2F6BDB.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import": {
-    "value": "Импорт на цветове",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import_failed_msg": {
-    "value": "Файлът не е валиден файл с цветове. Нищо не е променено.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import_failed_title": {
-    "value": "Импортът не беше възможен",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import_none": {
-    "value": "Този файл не променя цветове.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_low_contrast": {
-    "value": "Нисък контраст",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_mode_footer": {
-    "value": "Светлите и тъмните цветове се запазват отделно.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_pct_change": {
-    "value": "%lld цвята ще се променят",
+  "colors_title": {
+    "value": "Цветове",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15734,33 +15649,48 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_pick": {
-    "value": "Избор на цвят",
+  "colors_pct_change": {
+    "value": "%lld цвята ще се променят",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preset_high_contrast": {
-    "value": "Висок контраст",
+  "colors_file_holds": {
+    "value": "Файлът съдържа %lld променени цвята.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preset_standard": {
-    "value": "Стандартно",
+  "colors_file_empty": {
+    "value": "Цветовете ви са стандартната палитра. Файлът няма да съдържа промени.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_presets_footer": {
-    "value": "Предварителните настройки променят само цветовете.",
+  "colors_import_none": {
+    "value": "Този файл не променя цветове.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preview_msg": {
-    "value": "Здравей от мрежата",
+  "colors_import_failed_title": {
+    "value": "Импортът не беше възможен",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preview_node": {
-    "value": "Ретранслатор на хълма",
+  "colors_import_failed_msg": {
+    "value": "Файлът не е валиден файл с цветове. Нищо не е променено.",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_export": {
+    "value": "Експорт на цветове",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_import": {
+    "value": "Импорт на цветове",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_share_file": {
+    "value": "Споделяне на файл",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15769,13 +15699,13 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_reset_all_msg": {
-    "value": "Светлите и тъмните цветове се връщат към стандартната палитра.",
+  "colors_reset_all_q": {
+    "value": "Да се нулират ли всички цветове?",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_reset_all_q": {
-    "value": "Да се нулират ли всички цветове?",
+  "colors_reset_all_msg": {
+    "value": "Светлите и тъмните цветове се връщат към стандартната палитра.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15784,93 +15714,18 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_role_accent": {
-    "value": "Акцент",
+  "colors_mode_footer": {
+    "value": "Светлите и тъмните цветове се запазват отделно.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_role_accent_text": {
-    "value": "Текст в акцентен цвят",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_aged": {
-    "value": "Остарял възел",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_coverage": {
-    "value": "Покритие",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_edge": {
-    "value": "Граничен сигнал",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_error": {
-    "value": "Грешка",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_on_accent": {
-    "value": "Текст върху акцента",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_outgoing_bubble": {
-    "value": "Изходящ балон",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_outgoing_text": {
-    "value": "Текст в изходящ балон",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_path": {
-    "value": "Линия на маршрута",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_soft": {
-    "value": "Мек акцент",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_stale": {
-    "value": "Неактуален възел",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_strong": {
-    "value": "Силен сигнал",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_user": {
-    "value": "Потребител",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_warning": {
-    "value": "Предупреждение",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_workable": {
-    "value": "Използваем сигнал",
+  "colors_presets_footer": {
+    "value": "Предварителните настройки променят само цветовете.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
   "colors_same_types": {
     "value": "Някои типове възли споделят един цвят. На картата се различават по-трудно.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_share_file": {
-    "value": "Споделяне на файл",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15889,8 +15744,143 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_tile_backup": {
-    "value": "Плочка Архивиране",
+  "colors_low_contrast": {
+    "value": "Нисък контраст",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_pick": {
+    "value": "Избор на цвят",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_hex_hint": {
+    "value": "Въведете цвят като #2F6BDB.",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preview_msg": {
+    "value": "Здравей от мрежата",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preview_node": {
+    "value": "Ретранслатор на хълма",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_brand": {
+    "value": "Марка",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_node_types": {
+    "value": "Типове възли",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_status": {
+    "value": "Състояние",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_signal": {
+    "value": "Качество на сигнала",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_accent_tints": {
+    "value": "Нюанси на акцента",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_map": {
+    "value": "Карта и актуалност",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_tiles": {
+    "value": "Плочки в настройките",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_accent": {
+    "value": "Акцент",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_outgoing_bubble": {
+    "value": "Изходящ балон",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_outgoing_text": {
+    "value": "Текст в изходящ балон",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_user": {
+    "value": "Потребител",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_warning": {
+    "value": "Предупреждение",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_error": {
+    "value": "Грешка",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_strong": {
+    "value": "Силен сигнал",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_workable": {
+    "value": "Използваем сигнал",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_edge": {
+    "value": "Граничен сигнал",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_on_accent": {
+    "value": "Текст върху акцента",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_soft": {
+    "value": "Мек акцент",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_accent_text": {
+    "value": "Текст в акцентен цвят",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_aged": {
+    "value": "Остарял възел",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_stale": {
+    "value": "Неактуален възел",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_path": {
+    "value": "Линия на маршрута",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_coverage": {
+    "value": "Покритие",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15904,13 +15894,8 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_tile_info": {
-    "value": "Плочка Информация",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_tile_look": {
-    "value": "Плочка Външен вид",
+  "colors_tile_regions": {
+    "value": "Плочка Региони",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15919,8 +15904,13 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_tile_regions": {
-    "value": "Плочка Региони",
+  "colors_tile_look": {
+    "value": "Плочка Външен вид",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_tile_backup": {
+    "value": "Плочка Архивиране",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15929,8 +15919,18 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_title": {
-    "value": "Цветове",
+  "colors_tile_info": {
+    "value": "Плочка Информация",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preset_standard": {
+    "value": "Стандартно",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preset_high_contrast": {
+    "value": "Висок контраст",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -17012,5 +17012,14 @@
   "kid_parent_telemetry_auto": {
     "value": "Включва и изключва се заедно с режима с доверен човек",
     "_ai": true
-  }
+  },
+  "settings_mqtt_wifi_only_default_hint": null,
+  "settings_coverage_retention_privacy_hint": null,
+  "sharing_wardriver_confirm_mapme": null,
+  "sharing_wardriver_confirm_analyzer": null,
+  "sharing_wardriver_confirm_mapper_hint": null,
+  "sharing_observer_hint_zzz_filters": null,
+  "sharing_privacy_cell": null,
+  "sharing_identity_observer_message": null,
+  "sharing_identity_observer_targets_message": null
 }

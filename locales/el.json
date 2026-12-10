@@ -3,7 +3,7 @@
     "language": "el",
     "name": "Ελληνικά",
     "managed_by": "community",
-    "updated": "2026-12-04"
+    "updated": "2026-12-10"
   },
   "add_channel_duplicate_key": {
     "value": "Αυτό το κλειδί ανήκει ήδη στο «%1$s».",
@@ -15405,42 +15405,13 @@
     "_ai": true,
     "_seeded": "2026-12-04"
   },
-  "map_path_pick_reason_contact": {
-    "value": "επαφή",
-    "_human": true
-  },
-  "live_traffic_type_raw": {
-    "value": "ακατέργαστο",
+  "room_login_sign_in_button": {
+    "value": "Συνδεθείτε στην αίθουσα",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "chat_bulk_delete_button": {
-    "value": "Διαγραφή (%1$d)",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_bulk_delete_title": {
-    "value": "Να διαγραφούν %1$d συνομιλίες;",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_cd_exit_selection": {
-    "value": "Έξοδος από τη λειτουργία επιλογής",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_cd_send_long_press_hint": {
-    "value": "Επιλέξτε την περιοχή για αυτό το μήνυμα",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_detail_length_bytes": {
-    "value": "Μήκος (byte)",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_list_delete_body": {
-    "value": "Όλα τα μηνύματα των επιλεγμένων συνομιλιών διαγράφονται από αυτό το τηλέφωνο. Η ενέργεια αυτή δεν μπορεί να ανακληθεί. Τα κανάλια παραμένουν στη λίστα.",
+  "room_login_title": {
+    "value": "Σύνδεση στο chat room",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15459,21 +15430,6 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "chat_select_all": {
-    "value": "Επιλογή όλων",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_selected_count": {
-    "value": "%1$d επιλεγμένα",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_send_long_press_hint": {
-    "value": "Πατήστε παρατεταμένα για να επιλέξετε μια περιοχή για αυτό το μήνυμα",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
   "chat_send_once_as": {
     "value": "Αποστολή μία φορά ως",
     "_ai": true,
@@ -15489,63 +15445,18 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
+  "chat_detail_length_bytes": {
+    "value": "Μήκος (byte)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "nodes_add_region_parent_label": {
     "value": "Μητρική περιοχή",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_advert_received_line": {
-    "value": "Λήφθηκαν %1$s · %2$s",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_avg_snr": {
-    "value": "μέσος όρος %1$.1f dB (n=%2$d)",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_neighbours_sort_recent": {
-    "value": "Τελευταία εμφάνιση",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_neighbours_sort_snr": {
-    "value": "Μέγιστη αναλογία σήματος προς θόρυβο (SNR)",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_neighbours_sort_title": {
-    "value": "Ταξινόμηση γειτόνων",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_note_add": {
-    "value": "Προσθήκη σημείωσης",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_note_hint": {
-    "value": "Αποθηκεύονται μόνο σε αυτή τη συσκευή, δεν αποστέλλονται ποτέ μέσω του δικτύου mesh.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_note_title": {
-    "value": "Σημείωση",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_filter_hops_hint_unknown_shown": {
-    "value": "0 = μόνο κόμβοι που λαμβάνονται απευθείας από τη συσκευή με την οποία έχει γίνει σύζευξη. Οι κόμβοι με άγνωστο αριθμό αναμεταδόσεων εμφανίζονται πάντα.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manage_regions_detached_desc": {
-    "value": "Ο επαναλήπτης παραθέτει αυτές τις περιοχές, αλλά δεν υπάρχει διαδρομή προς *. Η επιδιόρθωση μετακινεί την καθεμία στο ανώτατο επίπεδο.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manage_regions_detached_header": {
-    "value": "Δεν συνδέεται με το δέντρο",
+  "nodes_region_parent_root": {
+    "value": "Ανώτατο επίπεδο (*)",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15559,6 +15470,21 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
+  "nodes_manage_regions_detached_header": {
+    "value": "Δεν συνδέεται με το δέντρο",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_detached_desc": {
+    "value": "Ο επαναλήπτης παραθέτει αυτές τις περιοχές, αλλά δεν υπάρχει διαδρομή προς *. Η επιδιόρθωση μετακινεί την καθεμία στο ανώτατο επίπεδο.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_repair": {
+    "value": "Λειτουργία επισκευής",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "nodes_manage_regions_refuse_invalid_name": {
     "value": "Δεν είναι έγκυρο όνομα περιοχής.",
     "_ai": true,
@@ -15569,8 +15495,8 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_manage_regions_refuse_parent_descendant": {
-    "value": "Μια περιοχή δεν μπορεί να μετακινηθεί κάτω από μία από τις δικές της υποπεριοχές.",
+  "nodes_manage_regions_refuse_unknown_parent": {
+    "value": "Η μητρική περιοχή δεν περιλαμβάνεται στη λίστα.",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15579,23 +15505,8 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_manage_regions_refuse_unknown_parent": {
-    "value": "Η μητρική περιοχή δεν περιλαμβάνεται στη λίστα.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manage_regions_repair": {
-    "value": "Λειτουργία επισκευής",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manual_hop_ambiguous": {
-    "value": "αμφίβολο",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manual_hop_heard_hint": {
-    "value": "Αναμεταδότες που ο κόμβος σας έχει λάβει απευθείας τα τελευταία 30 λεπτά. Ένας σύντομος αναγνωριστικός κωδικός (όπως το «85») μπορεί να αντιστοιχεί σε περισσότερους από έναν κόμβους.",
+  "nodes_manage_regions_refuse_parent_descendant": {
+    "value": "Μια περιοχή δεν μπορεί να μετακινηθεί κάτω από μία από τις δικές της υποπεριοχές.",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15604,8 +15515,8 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_region_parent_root": {
-    "value": "Ανώτατο επίπεδο (*)",
+  "nodes_manual_hop_ambiguous": {
+    "value": "αμφίβολο",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15619,13 +15530,83 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "room_login_sign_in_button": {
-    "value": "Συνδεθείτε στην αίθουσα",
+  "nodes_advert_received_line": {
+    "value": "Λήφθηκαν %1$s · %2$s",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "room_login_title": {
-    "value": "Σύνδεση στο chat room",
+  "chat_cd_send_long_press_hint": {
+    "value": "Επιλέξτε την περιοχή για αυτό το μήνυμα",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_send_long_press_hint": {
+    "value": "Πατήστε παρατεταμένα για να επιλέξετε μια περιοχή για αυτό το μήνυμα",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manual_hop_heard_hint": {
+    "value": "Αναμεταδότες που ο κόμβος σας έχει λάβει απευθείας τα τελευταία 30 λεπτά. Ένας σύντομος αναγνωριστικός κωδικός (όπως το «85») μπορεί να αντιστοιχεί σε περισσότερους από έναν κόμβους.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_select_all": {
+    "value": "Επιλογή όλων",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_selected_count": {
+    "value": "%1$d επιλεγμένα",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_cd_exit_selection": {
+    "value": "Έξοδος από τη λειτουργία επιλογής",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_bulk_delete_button": {
+    "value": "Διαγραφή (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_bulk_delete_title": {
+    "value": "Να διαγραφούν %1$d συνομιλίες;",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_list_delete_body": {
+    "value": "Όλα τα μηνύματα των επιλεγμένων συνομιλιών διαγράφονται από αυτό το τηλέφωνο. Η ενέργεια αυτή δεν μπορεί να ανακληθεί. Τα κανάλια παραμένουν στη λίστα.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_title": {
+    "value": "Σημείωση",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_add": {
+    "value": "Προσθήκη σημείωσης",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_hint": {
+    "value": "Αποθηκεύονται μόνο σε αυτή τη συσκευή, δεν αποστέλλονται ποτέ μέσω του δικτύου mesh.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_snr": {
+    "value": "Μέγιστη αναλογία σήματος προς θόρυβο (SNR)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_recent": {
+    "value": "Τελευταία εμφάνιση",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_title": {
+    "value": "Ταξινόμηση γειτόνων",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15634,98 +15615,32 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
+  "map_path_pick_reason_contact": {
+    "value": "επαφή",
+    "_human": true
+  },
+  "nodes_filter_hops_hint_unknown_shown": {
+    "value": "0 = μόνο κόμβοι που λαμβάνονται απευθείας από τη συσκευή με την οποία έχει γίνει σύζευξη. Οι κόμβοι με άγνωστο αριθμό αναμεταδόσεων εμφανίζονται πάντα.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_avg_snr": {
+    "value": "μέσος όρος %1$.1f dB (n=%2$d)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "live_traffic_type_raw": {
+    "value": "ακατέργαστο",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "signal_direct_reception_info_window": {
     "value": "Αναμεταδότες που ο κόμβος σας έχει λάβει απευθείας τα τελευταία 30 λεπτά. Ένας σύντομος αναγνωριστικός κωδικός (όπως το «85») μπορεί να αντιστοιχεί σε περισσότερους από έναν κόμβους.",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "colors_export": {
-    "value": "Εξαγωγή χρωμάτων",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_file_empty": {
-    "value": "Τα χρώματά σας είναι η τυπική παλέτα. Το αρχείο δεν θα περιέχει αλλαγές.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_file_holds": {
-    "value": "Το αρχείο περιέχει %lld αλλαγμένα χρώματα.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_accent_tints": {
-    "value": "Αποχρώσεις έμφασης",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_brand": {
-    "value": "Επωνυμία",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_map": {
-    "value": "Χάρτης και επικαιρότητα",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_node_types": {
-    "value": "Τύποι κόμβων",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_signal": {
-    "value": "Ποιότητα σήματος",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_status": {
-    "value": "Κατάσταση",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_tiles": {
-    "value": "Πλακίδια ρυθμίσεων",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_hex_hint": {
-    "value": "Εισαγάγετε ένα χρώμα όπως #2F6BDB.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import": {
-    "value": "Εισαγωγή χρωμάτων",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import_failed_msg": {
-    "value": "Το αρχείο δεν είναι έγκυρο αρχείο χρωμάτων. Δεν άλλαξε τίποτα.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import_failed_title": {
-    "value": "Η εισαγωγή απέτυχε",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import_none": {
-    "value": "Αυτό το αρχείο δεν αλλάζει κανένα χρώμα.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_low_contrast": {
-    "value": "Χαμηλή αντίθεση",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_mode_footer": {
-    "value": "Τα ανοιχτά και τα σκούρα χρώματα αποθηκεύονται ξεχωριστά.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_pct_change": {
-    "value": "%lld χρώματα θα αλλάξουν",
+  "colors_title": {
+    "value": "Χρώματα",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15734,33 +15649,48 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_pick": {
-    "value": "Επιλογή χρώματος",
+  "colors_pct_change": {
+    "value": "%lld χρώματα θα αλλάξουν",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preset_high_contrast": {
-    "value": "Υψηλή αντίθεση",
+  "colors_file_holds": {
+    "value": "Το αρχείο περιέχει %lld αλλαγμένα χρώματα.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preset_standard": {
-    "value": "Προεπιλογή",
+  "colors_file_empty": {
+    "value": "Τα χρώματά σας είναι η τυπική παλέτα. Το αρχείο δεν θα περιέχει αλλαγές.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_presets_footer": {
-    "value": "Οι προεπιλογές αλλάζουν μόνο χρώματα.",
+  "colors_import_none": {
+    "value": "Αυτό το αρχείο δεν αλλάζει κανένα χρώμα.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preview_msg": {
-    "value": "Γεια από το mesh",
+  "colors_import_failed_title": {
+    "value": "Η εισαγωγή απέτυχε",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preview_node": {
-    "value": "Επαναλήπτης λόφου",
+  "colors_import_failed_msg": {
+    "value": "Το αρχείο δεν είναι έγκυρο αρχείο χρωμάτων. Δεν άλλαξε τίποτα.",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_export": {
+    "value": "Εξαγωγή χρωμάτων",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_import": {
+    "value": "Εισαγωγή χρωμάτων",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_share_file": {
+    "value": "Κοινή χρήση αρχείου",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15769,13 +15699,13 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_reset_all_msg": {
-    "value": "Τα ανοιχτά και τα σκούρα χρώματα επιστρέφουν στην τυπική παλέτα.",
+  "colors_reset_all_q": {
+    "value": "Επαναφορά όλων των χρωμάτων;",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_reset_all_q": {
-    "value": "Επαναφορά όλων των χρωμάτων;",
+  "colors_reset_all_msg": {
+    "value": "Τα ανοιχτά και τα σκούρα χρώματα επιστρέφουν στην τυπική παλέτα.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15784,93 +15714,18 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_role_accent": {
-    "value": "Έμφαση",
+  "colors_mode_footer": {
+    "value": "Τα ανοιχτά και τα σκούρα χρώματα αποθηκεύονται ξεχωριστά.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_role_accent_text": {
-    "value": "Κείμενο έμφασης",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_aged": {
-    "value": "Παλιός κόμβος",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_coverage": {
-    "value": "Κάλυψη",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_edge": {
-    "value": "Οριακό σήμα",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_error": {
-    "value": "Σφάλμα",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_on_accent": {
-    "value": "Κείμενο πάνω στην έμφαση",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_outgoing_bubble": {
-    "value": "Εξερχόμενο συννεφάκι",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_outgoing_text": {
-    "value": "Κείμενο εξερχόμενου συννεφακιού",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_path": {
-    "value": "Γραμμή διαδρομής",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_soft": {
-    "value": "Απαλή έμφαση",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_stale": {
-    "value": "Ξεπερασμένος κόμβος",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_strong": {
-    "value": "Ισχυρό σήμα",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_user": {
-    "value": "Χρήστης",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_warning": {
-    "value": "Προειδοποίηση",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_workable": {
-    "value": "Αποδεκτό σήμα",
+  "colors_presets_footer": {
+    "value": "Οι προεπιλογές αλλάζουν μόνο χρώματα.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
   "colors_same_types": {
     "value": "Ορισμένοι τύποι κόμβων μοιράζονται ένα χρώμα. Ξεχωρίζουν πιο δύσκολα στον χάρτη.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_share_file": {
-    "value": "Κοινή χρήση αρχείου",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15889,8 +15744,143 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_tile_backup": {
-    "value": "Πλακίδιο Αντίγραφο ασφαλείας",
+  "colors_low_contrast": {
+    "value": "Χαμηλή αντίθεση",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_pick": {
+    "value": "Επιλογή χρώματος",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_hex_hint": {
+    "value": "Εισαγάγετε ένα χρώμα όπως #2F6BDB.",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preview_msg": {
+    "value": "Γεια από το mesh",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preview_node": {
+    "value": "Επαναλήπτης λόφου",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_brand": {
+    "value": "Επωνυμία",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_node_types": {
+    "value": "Τύποι κόμβων",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_status": {
+    "value": "Κατάσταση",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_signal": {
+    "value": "Ποιότητα σήματος",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_accent_tints": {
+    "value": "Αποχρώσεις έμφασης",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_map": {
+    "value": "Χάρτης και επικαιρότητα",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_tiles": {
+    "value": "Πλακίδια ρυθμίσεων",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_accent": {
+    "value": "Έμφαση",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_outgoing_bubble": {
+    "value": "Εξερχόμενο συννεφάκι",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_outgoing_text": {
+    "value": "Κείμενο εξερχόμενου συννεφακιού",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_user": {
+    "value": "Χρήστης",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_warning": {
+    "value": "Προειδοποίηση",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_error": {
+    "value": "Σφάλμα",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_strong": {
+    "value": "Ισχυρό σήμα",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_workable": {
+    "value": "Αποδεκτό σήμα",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_edge": {
+    "value": "Οριακό σήμα",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_on_accent": {
+    "value": "Κείμενο πάνω στην έμφαση",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_soft": {
+    "value": "Απαλή έμφαση",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_accent_text": {
+    "value": "Κείμενο έμφασης",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_aged": {
+    "value": "Παλιός κόμβος",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_stale": {
+    "value": "Ξεπερασμένος κόμβος",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_path": {
+    "value": "Γραμμή διαδρομής",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_coverage": {
+    "value": "Κάλυψη",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15904,13 +15894,8 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_tile_info": {
-    "value": "Πλακίδιο Πληροφορίες",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_tile_look": {
-    "value": "Πλακίδιο Εμφάνιση",
+  "colors_tile_regions": {
+    "value": "Πλακίδιο Περιοχές",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15919,8 +15904,13 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_tile_regions": {
-    "value": "Πλακίδιο Περιοχές",
+  "colors_tile_look": {
+    "value": "Πλακίδιο Εμφάνιση",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_tile_backup": {
+    "value": "Πλακίδιο Αντίγραφο ασφαλείας",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15929,8 +15919,18 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_title": {
-    "value": "Χρώματα",
+  "colors_tile_info": {
+    "value": "Πλακίδιο Πληροφορίες",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preset_standard": {
+    "value": "Προεπιλογή",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preset_high_contrast": {
+    "value": "Υψηλή αντίθεση",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -17012,5 +17012,14 @@
   "kid_parent_telemetry_auto": {
     "value": "Ενεργοποιείται και απενεργοποιείται μαζί με τη λειτουργία με έμπιστο πρόσωπο",
     "_ai": true
-  }
+  },
+  "settings_mqtt_wifi_only_default_hint": null,
+  "settings_coverage_retention_privacy_hint": null,
+  "sharing_wardriver_confirm_mapme": null,
+  "sharing_wardriver_confirm_analyzer": null,
+  "sharing_wardriver_confirm_mapper_hint": null,
+  "sharing_observer_hint_zzz_filters": null,
+  "sharing_privacy_cell": null,
+  "sharing_identity_observer_message": null,
+  "sharing_identity_observer_targets_message": null
 }

@@ -3,7 +3,7 @@
     "language": "sk",
     "name": "Slovenčina",
     "managed_by": "community",
-    "updated": "2026-12-04"
+    "updated": "2026-12-10"
   },
   "add_channel_duplicate_key": {
     "value": "Tento kľúč už patrí k „%1$s“.",
@@ -15415,42 +15415,13 @@
     "_ai": true,
     "_seeded": "2026-12-04"
   },
-  "map_path_pick_reason_contact": {
-    "value": "kontakt",
-    "_human": true
-  },
-  "live_traffic_type_raw": {
-    "value": "surový",
+  "room_login_sign_in_button": {
+    "value": "Prihláste sa do miestnosti",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "chat_bulk_delete_button": {
-    "value": "Odstrániť (%1$d)",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_bulk_delete_title": {
-    "value": "Chcete odstrániť %1$d konverzácie?",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_cd_exit_selection": {
-    "value": "Ukončiť režim výberu",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_cd_send_long_press_hint": {
-    "value": "Vyberte región pre túto správu",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_detail_length_bytes": {
-    "value": "Dĺžka (bajtov)",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_list_delete_body": {
-    "value": "Všetky správy z vybraných konverzácií sa z tohto telefónu vymažú. Túto akciu nie je možné vrátiť späť. Kanály zostanú v zozname.",
+  "room_login_title": {
+    "value": "Prihlásenie do chatovej miestnosti",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15469,21 +15440,6 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "chat_select_all": {
-    "value": "Vybrať všetko",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_selected_count": {
-    "value": "%1$d vybraných",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_send_long_press_hint": {
-    "value": "Dlhým stlačením vyberte región pre túto správu",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
   "chat_send_once_as": {
     "value": "Odoslať raz ako",
     "_ai": true,
@@ -15499,63 +15455,18 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
+  "chat_detail_length_bytes": {
+    "value": "Dĺžka (bajtov)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "nodes_add_region_parent_label": {
     "value": "Nadradená oblasť",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_advert_received_line": {
-    "value": "Prijaté %1$s · %2$s",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_avg_snr": {
-    "value": "priemer %1$.1f dB (n=%2$d)",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_neighbours_sort_recent": {
-    "value": "Najnovšie prijaté",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_neighbours_sort_snr": {
-    "value": "Najvyšší pomer signálu k šumu (SNR)",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_neighbours_sort_title": {
-    "value": "Zoradiť susedov",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_note_add": {
-    "value": "Pridať poznámku",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_note_hint": {
-    "value": "Sú uložené iba na tomto zariadení, nikdy sa neposielajú cez sieť typu mesh.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_note_title": {
-    "value": "Poznámka",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_filter_hops_hint_unknown_shown": {
-    "value": "0 = iba uzly, ktoré spárované zariadenie zachytilo priamo. Uzly s neznámym počtom skokov sa zobrazujú vždy.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manage_regions_detached_desc": {
-    "value": "Opakovač uvádza zoznam týchto regiónov, avšak nemajú žiadnu trasu k *. Oprava presunie každý z nich na najvyššiu úroveň.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manage_regions_detached_header": {
-    "value": "Nie je pripojené k stromu",
+  "nodes_region_parent_root": {
+    "value": "Najvyššia úroveň (*)",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15569,6 +15480,21 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
+  "nodes_manage_regions_detached_header": {
+    "value": "Nie je pripojené k stromu",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_detached_desc": {
+    "value": "Opakovač uvádza zoznam týchto regiónov, avšak nemajú žiadnu trasu k *. Oprava presunie každý z nich na najvyššiu úroveň.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_repair": {
+    "value": "Oprava",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "nodes_manage_regions_refuse_invalid_name": {
     "value": "Názov regiónu nie je platný.",
     "_ai": true,
@@ -15579,8 +15505,8 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_manage_regions_refuse_parent_descendant": {
-    "value": "Región nemožno presunúť pod jednu zo svojich vlastných podregiónov.",
+  "nodes_manage_regions_refuse_unknown_parent": {
+    "value": "Nadradený región nie je v zozname.",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15589,23 +15515,8 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_manage_regions_refuse_unknown_parent": {
-    "value": "Nadradený región nie je v zozname.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manage_regions_repair": {
-    "value": "Oprava",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manual_hop_ambiguous": {
-    "value": "nejednoznačný",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manual_hop_heard_hint": {
-    "value": "Opakovače, ktoré váš uzol priamo zachytil za posledných 30 minút. Krátky identifikátor (napríklad „85“) môže zodpovedať viacerým uzlom.",
+  "nodes_manage_regions_refuse_parent_descendant": {
+    "value": "Región nemožno presunúť pod jednu zo svojich vlastných podregiónov.",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15614,8 +15525,8 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_region_parent_root": {
-    "value": "Najvyššia úroveň (*)",
+  "nodes_manual_hop_ambiguous": {
+    "value": "nejednoznačný",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15629,13 +15540,83 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "room_login_sign_in_button": {
-    "value": "Prihláste sa do miestnosti",
+  "nodes_advert_received_line": {
+    "value": "Prijaté %1$s · %2$s",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "room_login_title": {
-    "value": "Prihlásenie do chatovej miestnosti",
+  "chat_cd_send_long_press_hint": {
+    "value": "Vyberte región pre túto správu",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_send_long_press_hint": {
+    "value": "Dlhým stlačením vyberte región pre túto správu",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manual_hop_heard_hint": {
+    "value": "Opakovače, ktoré váš uzol priamo zachytil za posledných 30 minút. Krátky identifikátor (napríklad „85“) môže zodpovedať viacerým uzlom.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_select_all": {
+    "value": "Vybrať všetko",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_selected_count": {
+    "value": "%1$d vybraných",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_cd_exit_selection": {
+    "value": "Ukončiť režim výberu",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_bulk_delete_button": {
+    "value": "Odstrániť (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_bulk_delete_title": {
+    "value": "Chcete odstrániť %1$d konverzácie?",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_list_delete_body": {
+    "value": "Všetky správy z vybraných konverzácií sa z tohto telefónu vymažú. Túto akciu nie je možné vrátiť späť. Kanály zostanú v zozname.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_title": {
+    "value": "Poznámka",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_add": {
+    "value": "Pridať poznámku",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_hint": {
+    "value": "Sú uložené iba na tomto zariadení, nikdy sa neposielajú cez sieť typu mesh.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_snr": {
+    "value": "Najvyšší pomer signálu k šumu (SNR)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_recent": {
+    "value": "Najnovšie prijaté",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_title": {
+    "value": "Zoradiť susedov",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15644,98 +15625,32 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
+  "map_path_pick_reason_contact": {
+    "value": "kontakt",
+    "_human": true
+  },
+  "nodes_filter_hops_hint_unknown_shown": {
+    "value": "0 = iba uzly, ktoré spárované zariadenie zachytilo priamo. Uzly s neznámym počtom skokov sa zobrazujú vždy.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_avg_snr": {
+    "value": "priemer %1$.1f dB (n=%2$d)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "live_traffic_type_raw": {
+    "value": "surový",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "signal_direct_reception_info_window": {
     "value": "Opakovače, ktoré váš uzol priamo zachytil za posledných 30 minút. Krátky identifikátor (napríklad „85“) môže zodpovedať viacerým uzlom.",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "colors_export": {
-    "value": "Exportovať farby",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_file_empty": {
-    "value": "Vaše farby sú štandardná paleta. Súbor nebude obsahovať žiadne zmeny.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_file_holds": {
-    "value": "Súbor obsahuje zmenených farieb: %lld.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_accent_tints": {
-    "value": "Odtiene akcentovej farby",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_brand": {
-    "value": "Značka",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_map": {
-    "value": "Mapa a aktuálnosť",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_node_types": {
-    "value": "Typy uzlov",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_signal": {
-    "value": "Kvalita signálu",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_status": {
-    "value": "Stav",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_tiles": {
-    "value": "Dlaždice nastavení",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_hex_hint": {
-    "value": "Zadajte farbu, napríklad #2F6BDB.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import": {
-    "value": "Importovať farby",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import_failed_msg": {
-    "value": "Súbor nie je platný súbor farieb. Nič sa nezmenilo.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import_failed_title": {
-    "value": "Import sa nepodaril",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import_none": {
-    "value": "Tento súbor nemení žiadne farby.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_low_contrast": {
-    "value": "Nízky kontrast",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_mode_footer": {
-    "value": "Svetlé a tmavé farby sa ukladajú samostatne.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_pct_change": {
-    "value": "Zmení sa farieb: %lld",
+  "colors_title": {
+    "value": "Farby",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15744,33 +15659,48 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_pick": {
-    "value": "Vybrať farbu",
+  "colors_pct_change": {
+    "value": "Zmení sa farieb: %lld",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preset_high_contrast": {
-    "value": "Vysoký kontrast",
+  "colors_file_holds": {
+    "value": "Súbor obsahuje zmenených farieb: %lld.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preset_standard": {
-    "value": "Štandardná",
+  "colors_file_empty": {
+    "value": "Vaše farby sú štandardná paleta. Súbor nebude obsahovať žiadne zmeny.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_presets_footer": {
-    "value": "Predvoľby menia iba farby.",
+  "colors_import_none": {
+    "value": "Tento súbor nemení žiadne farby.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preview_msg": {
-    "value": "Pozdrav z mesh siete",
+  "colors_import_failed_title": {
+    "value": "Import sa nepodaril",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preview_node": {
-    "value": "Opakovač na kopci",
+  "colors_import_failed_msg": {
+    "value": "Súbor nie je platný súbor farieb. Nič sa nezmenilo.",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_export": {
+    "value": "Exportovať farby",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_import": {
+    "value": "Importovať farby",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_share_file": {
+    "value": "Zdieľať súbor",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15779,13 +15709,13 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_reset_all_msg": {
-    "value": "Svetlé a tmavé farby sa vrátia na štandardnú paletu.",
+  "colors_reset_all_q": {
+    "value": "Obnoviť všetky farby?",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_reset_all_q": {
-    "value": "Obnoviť všetky farby?",
+  "colors_reset_all_msg": {
+    "value": "Svetlé a tmavé farby sa vrátia na štandardnú paletu.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15794,93 +15724,18 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_role_accent": {
-    "value": "Akcentová farba",
+  "colors_mode_footer": {
+    "value": "Svetlé a tmavé farby sa ukladajú samostatne.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_role_accent_text": {
-    "value": "Text akcentu",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_aged": {
-    "value": "Zastaraný uzol",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_coverage": {
-    "value": "Pokrytie",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_edge": {
-    "value": "Okrajový signál",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_error": {
-    "value": "Chyba",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_on_accent": {
-    "value": "Text na akcentovej farbe",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_outgoing_bubble": {
-    "value": "Odchádzajúca bublina",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_outgoing_text": {
-    "value": "Text odchádzajúcej bubliny",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_path": {
-    "value": "Čiara trasy",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_soft": {
-    "value": "Jemný akcent",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_stale": {
-    "value": "Neaktívny uzol",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_strong": {
-    "value": "Silný signál",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_user": {
-    "value": "Používateľ",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_warning": {
-    "value": "Upozornenie",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_workable": {
-    "value": "Použiteľný signál",
+  "colors_presets_footer": {
+    "value": "Predvoľby menia iba farby.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
   "colors_same_types": {
     "value": "Niektoré typy uzlov majú rovnakú farbu. Na mape sa ťažšie rozlišujú.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_share_file": {
-    "value": "Zdieľať súbor",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15899,8 +15754,143 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_tile_backup": {
-    "value": "Dlaždica Záloha",
+  "colors_low_contrast": {
+    "value": "Nízky kontrast",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_pick": {
+    "value": "Vybrať farbu",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_hex_hint": {
+    "value": "Zadajte farbu, napríklad #2F6BDB.",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preview_msg": {
+    "value": "Pozdrav z mesh siete",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preview_node": {
+    "value": "Opakovač na kopci",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_brand": {
+    "value": "Značka",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_node_types": {
+    "value": "Typy uzlov",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_status": {
+    "value": "Stav",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_signal": {
+    "value": "Kvalita signálu",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_accent_tints": {
+    "value": "Odtiene akcentovej farby",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_map": {
+    "value": "Mapa a aktuálnosť",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_tiles": {
+    "value": "Dlaždice nastavení",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_accent": {
+    "value": "Akcentová farba",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_outgoing_bubble": {
+    "value": "Odchádzajúca bublina",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_outgoing_text": {
+    "value": "Text odchádzajúcej bubliny",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_user": {
+    "value": "Používateľ",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_warning": {
+    "value": "Upozornenie",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_error": {
+    "value": "Chyba",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_strong": {
+    "value": "Silný signál",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_workable": {
+    "value": "Použiteľný signál",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_edge": {
+    "value": "Okrajový signál",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_on_accent": {
+    "value": "Text na akcentovej farbe",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_soft": {
+    "value": "Jemný akcent",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_accent_text": {
+    "value": "Text akcentu",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_aged": {
+    "value": "Zastaraný uzol",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_stale": {
+    "value": "Neaktívny uzol",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_path": {
+    "value": "Čiara trasy",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_coverage": {
+    "value": "Pokrytie",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15914,13 +15904,8 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_tile_info": {
-    "value": "Dlaždica Informácie",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_tile_look": {
-    "value": "Dlaždica Vzhľad",
+  "colors_tile_regions": {
+    "value": "Dlaždica Regióny",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15929,8 +15914,13 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_tile_regions": {
-    "value": "Dlaždica Regióny",
+  "colors_tile_look": {
+    "value": "Dlaždica Vzhľad",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_tile_backup": {
+    "value": "Dlaždica Záloha",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15939,8 +15929,18 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_title": {
-    "value": "Farby",
+  "colors_tile_info": {
+    "value": "Dlaždica Informácie",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preset_standard": {
+    "value": "Štandardná",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preset_high_contrast": {
+    "value": "Vysoký kontrast",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -17022,5 +17022,14 @@
   "kid_parent_telemetry_auto": {
     "value": "Zapína sa a vypína spolu s režimom s dôvernou osobou",
     "_ai": true
-  }
+  },
+  "settings_mqtt_wifi_only_default_hint": null,
+  "settings_coverage_retention_privacy_hint": null,
+  "sharing_wardriver_confirm_mapme": null,
+  "sharing_wardriver_confirm_analyzer": null,
+  "sharing_wardriver_confirm_mapper_hint": null,
+  "sharing_observer_hint_zzz_filters": null,
+  "sharing_privacy_cell": null,
+  "sharing_identity_observer_message": null,
+  "sharing_identity_observer_targets_message": null
 }

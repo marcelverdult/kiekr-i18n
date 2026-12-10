@@ -3,7 +3,7 @@
     "language": "hr",
     "name": "Hrvatski",
     "managed_by": "community",
-    "updated": "2026-12-04"
+    "updated": "2026-12-10"
   },
   "add_channel_duplicate_key": {
     "value": "Ovaj ključ već pripada \"%1$s\".",
@@ -15411,37 +15411,13 @@
     "_ai": true,
     "_seeded": "2026-12-04"
   },
-  "map_path_pick_reason_contact": {
-    "value": "kontakt",
-    "_human": true
-  },
-  "chat_bulk_delete_button": {
-    "value": "Izbriši (%1$d)",
+  "room_login_sign_in_button": {
+    "value": "Prijavite se u sobu",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "chat_bulk_delete_title": {
-    "value": "Izbrisati %1$d razgovora?",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_cd_exit_selection": {
-    "value": "Izlazak iz načina odabira",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_cd_send_long_press_hint": {
-    "value": "Odaberite regiju za ovu poruku",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_detail_length_bytes": {
-    "value": "Duljina (bajti)",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_list_delete_body": {
-    "value": "Sve poruke odabranih razgovora izbrisane su s ovog telefona. To se ne može poništiti. Kanali ostaju na popisu.",
+  "room_login_title": {
+    "value": "Prijava u sobu",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15460,21 +15436,6 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "chat_select_all": {
-    "value": "Odaberi sve",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_selected_count": {
-    "value": "%1$d odabrano",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "chat_send_long_press_hint": {
-    "value": "Dugo pritisnite da odaberete regiju za ovu poruku.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
   "chat_send_once_as": {
     "value": "Pošalji jednom kao",
     "_ai": true,
@@ -15485,13 +15446,13 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "live_traffic_type_raw": {
-    "value": "Sirovi podaci",
+  "mynode_advert_hint_not_shared": {
+    "value": "Pozicija se pohranjuje na čvoru, ali oglas je ne prenosi dok ne uključite \"Dijeljenje pozicije u oglasu\".",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "mynode_advert_hint_not_shared": {
-    "value": "Pozicija se pohranjuje na čvoru, ali oglas je ne prenosi dok ne uključite \"Dijeljenje pozicije u oglasu\".",
+  "chat_detail_length_bytes": {
+    "value": "Duljina (bajti)",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15500,58 +15461,8 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_advert_received_line": {
-    "value": "Primljeno %1$s · %2$s",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_avg_snr": {
-    "value": "prosječno %1$.1f dB (n=%2$d)",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_neighbours_sort_recent": {
-    "value": "Posljednji put čuto",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_neighbours_sort_snr": {
-    "value": "Najjači SNR",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_neighbours_sort_title": {
-    "value": "Sortiraj susjede",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_note_add": {
-    "value": "Dodaj bilješku",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_note_hint": {
-    "value": "Samo pohranjen na ovom uređaju, nikada poslan preko mreže.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_detail_note_title": {
-    "value": "Napomena",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_filter_hops_hint_unknown_shown": {
-    "value": "0 = samo čvorovi koje je uparena jedinica izravno čula. Čvorovi s nepoznatim brojem preskoka uvijek su prikazani.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manage_regions_detached_desc": {
-    "value": "Ponavljač navodi ove regije, ali one nemaju put do *. Funkcija popravka premješta svaku na najvišu razinu.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manage_regions_detached_header": {
-    "value": "Nije povezan s drvetom",
+  "nodes_region_parent_root": {
+    "value": "Najviša razina (*)",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15565,6 +15476,21 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
+  "nodes_manage_regions_detached_header": {
+    "value": "Nije povezan s drvetom",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_detached_desc": {
+    "value": "Ponavljač navodi ove regije, ali one nemaju put do *. Funkcija popravka premješta svaku na najvišu razinu.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manage_regions_repair": {
+    "value": "Popravak",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "nodes_manage_regions_refuse_invalid_name": {
     "value": "Nije valjano ime regije.",
     "_ai": true,
@@ -15575,8 +15501,8 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_manage_regions_refuse_parent_descendant": {
-    "value": "Regija se ne može premjestiti ispod jedne od svojih podregija.",
+  "nodes_manage_regions_refuse_unknown_parent": {
+    "value": "Nadređena regija nije na popisu.",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15585,23 +15511,8 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_manage_regions_refuse_unknown_parent": {
-    "value": "Nadređena regija nije na popisu.",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manage_regions_repair": {
-    "value": "Popravak",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manual_hop_ambiguous": {
-    "value": "dvosmislen",
-    "_ai": true,
-    "_seeded": "2026-12-06"
-  },
-  "nodes_manual_hop_heard_hint": {
-    "value": "Ponavljači koje je vaš čvor čuo izravno u posljednjih 30 minuta. Kratki identifikator (poput \"85\") može odgovarati više od jednog čvora.",
+  "nodes_manage_regions_refuse_parent_descendant": {
+    "value": "Regija se ne može premjestiti ispod jedne od svojih podregija.",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15610,8 +15521,8 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "nodes_region_parent_root": {
-    "value": "Najviša razina (*)",
+  "nodes_manual_hop_ambiguous": {
+    "value": "dvosmislen",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15625,13 +15536,83 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "room_login_sign_in_button": {
-    "value": "Prijavite se u sobu",
+  "nodes_advert_received_line": {
+    "value": "Primljeno %1$s · %2$s",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "room_login_title": {
-    "value": "Prijava u sobu",
+  "chat_cd_send_long_press_hint": {
+    "value": "Odaberite regiju za ovu poruku",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_send_long_press_hint": {
+    "value": "Dugo pritisnite da odaberete regiju za ovu poruku.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_manual_hop_heard_hint": {
+    "value": "Ponavljači koje je vaš čvor čuo izravno u posljednjih 30 minuta. Kratki identifikator (poput \"85\") može odgovarati više od jednog čvora.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_select_all": {
+    "value": "Odaberi sve",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_selected_count": {
+    "value": "%1$d odabrano",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_cd_exit_selection": {
+    "value": "Izlazak iz načina odabira",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_bulk_delete_button": {
+    "value": "Izbriši (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_bulk_delete_title": {
+    "value": "Izbrisati %1$d razgovora?",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "chat_list_delete_body": {
+    "value": "Sve poruke odabranih razgovora izbrisane su s ovog telefona. To se ne može poništiti. Kanali ostaju na popisu.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_title": {
+    "value": "Napomena",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_add": {
+    "value": "Dodaj bilješku",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_note_hint": {
+    "value": "Samo pohranjen na ovom uređaju, nikada poslan preko mreže.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_snr": {
+    "value": "Najjači SNR",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_recent": {
+    "value": "Posljednji put čuto",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_neighbours_sort_title": {
+    "value": "Sortiraj susjede",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
@@ -15640,98 +15621,32 @@
     "_ai": true,
     "_seeded": "2026-12-06"
   },
+  "map_path_pick_reason_contact": {
+    "value": "kontakt",
+    "_human": true
+  },
+  "nodes_filter_hops_hint_unknown_shown": {
+    "value": "0 = samo čvorovi koje je uparena jedinica izravno čula. Čvorovi s nepoznatim brojem preskoka uvijek su prikazani.",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "nodes_detail_avg_snr": {
+    "value": "prosječno %1$.1f dB (n=%2$d)",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
+  "live_traffic_type_raw": {
+    "value": "Sirovi podaci",
+    "_ai": true,
+    "_seeded": "2026-12-06"
+  },
   "signal_direct_reception_info_window": {
     "value": "Ponavljači koje je vaš čvor čuo izravno u posljednjih 30 minuta. Kratki identifikator (poput \"85\") može odgovarati više od jednog čvora.",
     "_ai": true,
     "_seeded": "2026-12-06"
   },
-  "colors_export": {
-    "value": "Izvezi boje",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_file_empty": {
-    "value": "Tvoje boje su standardna paleta. Datoteka neće sadržavati promjene.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_file_holds": {
-    "value": "Datoteka sadrži promijenjenih boja: %lld.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_accent_tints": {
-    "value": "Nijanse akcenta",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_brand": {
-    "value": "Marka",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_map": {
-    "value": "Karta i svježina",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_node_types": {
-    "value": "Vrste čvorova",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_signal": {
-    "value": "Kvaliteta signala",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_status": {
-    "value": "Status",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_group_tiles": {
-    "value": "Pločice postavki",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_hex_hint": {
-    "value": "Unesi boju poput #2F6BDB.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import": {
-    "value": "Uvezi boje",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import_failed_msg": {
-    "value": "Datoteka nije valjana datoteka boja. Ništa nije promijenjeno.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import_failed_title": {
-    "value": "Uvoz nije uspio",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_import_none": {
-    "value": "Ova datoteka ne mijenja nijednu boju.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_low_contrast": {
-    "value": "Nizak kontrast",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_mode_footer": {
-    "value": "Svijetle i tamne boje spremaju se zasebno.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_pct_change": {
-    "value": "Mijenja se boja: %lld",
+  "colors_title": {
+    "value": "Boje",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15740,33 +15655,48 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_pick": {
-    "value": "Odaberi boju",
+  "colors_pct_change": {
+    "value": "Mijenja se boja: %lld",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preset_high_contrast": {
-    "value": "Visoki kontrast",
+  "colors_file_holds": {
+    "value": "Datoteka sadrži promijenjenih boja: %lld.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preset_standard": {
-    "value": "Standardno",
+  "colors_file_empty": {
+    "value": "Tvoje boje su standardna paleta. Datoteka neće sadržavati promjene.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_presets_footer": {
-    "value": "Predlošci mijenjaju samo boje.",
+  "colors_import_none": {
+    "value": "Ova datoteka ne mijenja nijednu boju.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preview_msg": {
-    "value": "Pozdrav iz mesha",
+  "colors_import_failed_title": {
+    "value": "Uvoz nije uspio",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_preview_node": {
-    "value": "Repeater na brdu",
+  "colors_import_failed_msg": {
+    "value": "Datoteka nije valjana datoteka boja. Ništa nije promijenjeno.",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_export": {
+    "value": "Izvezi boje",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_import": {
+    "value": "Uvezi boje",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_share_file": {
+    "value": "Podijeli datoteku",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15775,13 +15705,13 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_reset_all_msg": {
-    "value": "Svijetle i tamne boje vraćaju se na standardnu paletu.",
+  "colors_reset_all_q": {
+    "value": "Vratiti sve boje?",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_reset_all_q": {
-    "value": "Vratiti sve boje?",
+  "colors_reset_all_msg": {
+    "value": "Svijetle i tamne boje vraćaju se na standardnu paletu.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15790,93 +15720,18 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_role_accent": {
-    "value": "Akcent",
+  "colors_mode_footer": {
+    "value": "Svijetle i tamne boje spremaju se zasebno.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_role_accent_text": {
-    "value": "Tekst akcenta",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_aged": {
-    "value": "Stari čvor",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_coverage": {
-    "value": "Pokrivenost",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_edge": {
-    "value": "Rubni signal",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_error": {
-    "value": "Greška",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_on_accent": {
-    "value": "Tekst na akcentu",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_outgoing_bubble": {
-    "value": "Odlazni oblačić",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_outgoing_text": {
-    "value": "Tekst odlaznog oblačića",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_path": {
-    "value": "Linija puta",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_soft": {
-    "value": "Blagi akcent",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_stale": {
-    "value": "Zastarjeli čvor",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_strong": {
-    "value": "Jak signal",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_user": {
-    "value": "Korisnik",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_warning": {
-    "value": "Upozorenje",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_role_workable": {
-    "value": "Upotrebljiv signal",
+  "colors_presets_footer": {
+    "value": "Predlošci mijenjaju samo boje.",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
   "colors_same_types": {
     "value": "Neke vrste čvorova dijele istu boju. Na karti ih je teže razlikovati.",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_share_file": {
-    "value": "Podijeli datoteku",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15895,8 +15750,143 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_tile_backup": {
-    "value": "Pločica Sigurnosna kopija",
+  "colors_low_contrast": {
+    "value": "Nizak kontrast",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_pick": {
+    "value": "Odaberi boju",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_hex_hint": {
+    "value": "Unesi boju poput #2F6BDB.",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preview_msg": {
+    "value": "Pozdrav iz mesha",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preview_node": {
+    "value": "Repeater na brdu",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_brand": {
+    "value": "Marka",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_node_types": {
+    "value": "Vrste čvorova",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_status": {
+    "value": "Status",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_signal": {
+    "value": "Kvaliteta signala",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_accent_tints": {
+    "value": "Nijanse akcenta",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_map": {
+    "value": "Karta i svježina",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_group_tiles": {
+    "value": "Pločice postavki",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_accent": {
+    "value": "Akcent",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_outgoing_bubble": {
+    "value": "Odlazni oblačić",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_outgoing_text": {
+    "value": "Tekst odlaznog oblačića",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_user": {
+    "value": "Korisnik",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_warning": {
+    "value": "Upozorenje",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_error": {
+    "value": "Greška",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_strong": {
+    "value": "Jak signal",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_workable": {
+    "value": "Upotrebljiv signal",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_edge": {
+    "value": "Rubni signal",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_on_accent": {
+    "value": "Tekst na akcentu",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_soft": {
+    "value": "Blagi akcent",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_accent_text": {
+    "value": "Tekst akcenta",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_aged": {
+    "value": "Stari čvor",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_stale": {
+    "value": "Zastarjeli čvor",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_path": {
+    "value": "Linija puta",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_role_coverage": {
+    "value": "Pokrivenost",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15910,13 +15900,8 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_tile_info": {
-    "value": "Pločica Informacije",
-    "_ai": true,
-    "_seeded": "2026-12-02"
-  },
-  "colors_tile_look": {
-    "value": "Pločica Izgled",
+  "colors_tile_regions": {
+    "value": "Pločica Regije",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15925,8 +15910,13 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_tile_regions": {
-    "value": "Pločica Regije",
+  "colors_tile_look": {
+    "value": "Pločica Izgled",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_tile_backup": {
+    "value": "Pločica Sigurnosna kopija",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -15935,8 +15925,18 @@
     "_ai": true,
     "_seeded": "2026-12-02"
   },
-  "colors_title": {
-    "value": "Boje",
+  "colors_tile_info": {
+    "value": "Pločica Informacije",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preset_standard": {
+    "value": "Standardno",
+    "_ai": true,
+    "_seeded": "2026-12-02"
+  },
+  "colors_preset_high_contrast": {
+    "value": "Visoki kontrast",
     "_ai": true,
     "_seeded": "2026-12-02"
   },
@@ -17018,5 +17018,14 @@
   "kid_parent_telemetry_auto": {
     "value": "Uključuje se i isključuje zajedno s načinom s osobom od povjerenja",
     "_ai": true
-  }
+  },
+  "settings_mqtt_wifi_only_default_hint": null,
+  "settings_coverage_retention_privacy_hint": null,
+  "sharing_wardriver_confirm_mapme": null,
+  "sharing_wardriver_confirm_analyzer": null,
+  "sharing_wardriver_confirm_mapper_hint": null,
+  "sharing_observer_hint_zzz_filters": null,
+  "sharing_privacy_cell": null,
+  "sharing_identity_observer_message": null,
+  "sharing_identity_observer_targets_message": null
 }
