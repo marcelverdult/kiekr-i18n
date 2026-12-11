@@ -12502,7 +12502,11 @@
     "_ai": true,
     "_seeded": "2026-09-29"
   },
-  "coverage_map_off_hint": null,
+  "coverage_map_off_hint": {
+    "value": "Сбор покрытия отключён. Переключите этот телефон в режим Wardriver, чтобы нанести на карту ваш маршрут.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
+  },
   "sensor_login_title": {
     "value": "Вход в датчик",
     "_ai": true,
@@ -17026,16 +17030,56 @@
     "_ai": true,
     "_seeded": "2026-12-11"
   },
-  "settings_coverage_retention_privacy_hint": null,
-  "sharing_wardriver_confirm_mapme": null,
-  "sharing_wardriver_confirm_analyzer": null,
-  "sharing_wardriver_confirm_mapper_hint": null,
-  "sharing_observer_hint_zzz_filters": null,
-  "sharing_privacy_cell": null,
-  "sharing_identity_observer_message": null,
-  "sharing_identity_observer_targets_message": null,
-  "sharing_coverage_settings": null,
-  "coverage_map_open_sharing": null,
+  "settings_coverage_retention_privacy_hint": {
+    "value": "Каждая ячейка хранит время суток своего первого и последнего приёма. Это остаётся на этом устройстве на срок выбранной истории карты. Если вы делитесь покрытием с kiekr.app, эти времена передаются вместе с ячейками за последние 7 дней.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
+  },
+  "sharing_wardriver_confirm_mapme": {
+    "value": "Также отправляется на mapme.sh, общественную карту покрытия, под вашим именем картографа.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
+  },
+  "sharing_wardriver_confirm_analyzer": {
+    "value": "Также отправляется на meshcore-analyzer.eu как покрытие, под вашим именем картографа.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
+  },
+  "sharing_wardriver_confirm_mapper_hint": {
+    "value": "Имя картографа может быть вашим настоящим именем. Выберите такое, которым вы готовы делиться.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
+  },
+  "sharing_observer_hint_zzz_filters": {
+    "value": "Пока анализатор не обновлён, этот телефон может не отображаться в его фильтрах по стране и региону.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
+  },
+  "sharing_privacy_cell": {
+    "value": "Каждый отчёт содержит грубую ячейку карты вашей позиции, выбранную по точности GPS: в пределах 200 м, 1200 м или 3200 м. При худшей точности ячейка не отправляется. Она уходит только на meshcore-analyzer.eu.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
+  },
+  "sharing_identity_observer_message": {
+    "value": "Наблюдатель и Wardriver публикуют под вашим кодом IATA, когда отправляют данные в LetsMesh или на собственный брокер, а Наблюдатель ещё и под вашим именем наблюдателя. Сначала задайте их в разделе Загрузка пользователями сообщества, затем снова выберите этот режим.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
+  },
+  "sharing_identity_observer_targets_message": {
+    "value": "Брокеры и Наблюдатель публикуют под вашим именем наблюдателя и кодом IATA. Сначала задайте оба в разделе Цели, затем повторите попытку.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
+  },
+  "sharing_coverage_settings": {
+    "value": "Настройки покрытия",
+    "_ai": true,
+    "_seeded": "2026-12-11"
+  },
+  "coverage_map_open_sharing": {
+    "value": "Открыть Общий доступ",
+    "_ai": true,
+    "_seeded": "2026-12-11"
+  },
   "demo_entry_button": {
     "value": "Попробовать демо без устройства",
     "_ai": true,

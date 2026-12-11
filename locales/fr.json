@@ -11237,7 +11237,11 @@
     "_ai": true,
     "_seeded": "2026-09-29"
   },
-  "coverage_map_off_hint": null,
+  "coverage_map_off_hint": {
+    "value": "La collecte de couverture est désactivée. Passe ce téléphone en Wardriver pour cartographier ton trajet.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
+  },
   "sensor_login_title": {
     "value": "Connexion au capteur",
     "_ai": true,
@@ -15752,16 +15756,56 @@
     "_ai": true,
     "_seeded": "2026-12-11"
   },
-  "settings_coverage_retention_privacy_hint": null,
-  "sharing_wardriver_confirm_mapme": null,
-  "sharing_wardriver_confirm_analyzer": null,
-  "sharing_wardriver_confirm_mapper_hint": null,
-  "sharing_observer_hint_zzz_filters": null,
-  "sharing_privacy_cell": null,
-  "sharing_identity_observer_message": null,
-  "sharing_identity_observer_targets_message": null,
-  "sharing_coverage_settings": null,
-  "coverage_map_open_sharing": null,
+  "settings_coverage_retention_privacy_hint": {
+    "value": "Chaque cellule conserve l'heure de sa première et de sa dernière réception. Cela reste sur cet appareil pendant la durée d'historique de carte choisie. Si tu partages la couverture avec kiekr.app, ces heures partent avec les cellules des 7 derniers jours.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
+  },
+  "sharing_wardriver_confirm_mapme": {
+    "value": "Également envoyé à mapme.sh, une carte de couverture communautaire, sous ton nom de cartographe.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
+  },
+  "sharing_wardriver_confirm_analyzer": {
+    "value": "Également envoyé à meshcore-analyzer.eu comme couverture, sous ton nom de cartographe.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
+  },
+  "sharing_wardriver_confirm_mapper_hint": {
+    "value": "Un nom de cartographe peut être ton vrai nom. Choisis-en un que tu acceptes de partager.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
+  },
+  "sharing_observer_hint_zzz_filters": {
+    "value": "Tant que l'analyseur n'est pas mis à jour, ce téléphone peut ne pas apparaître dans ses filtres par pays et par région.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
+  },
+  "sharing_privacy_cell": {
+    "value": "Chaque rapport contient une cellule de carte approximative de ta position, choisie selon la précision du GPS : à moins de 200 m, 1200 m ou 3200 m. Avec un positionnement moins précis, aucune cellule n'est envoyée. Elle va uniquement à meshcore-analyzer.eu.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
+  },
+  "sharing_identity_observer_message": {
+    "value": "Observateur et Wardriver publient sous ton code IATA quand ils envoient à LetsMesh ou à un broker personnalisé, et Observateur aussi sous ton nom d'observateur. Renseigne-les d'abord dans Envoi communautaire, puis choisis de nouveau ce mode.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
+  },
+  "sharing_identity_observer_targets_message": {
+    "value": "Les brokers et Observateur publient sous ton nom d'observateur et ton code IATA. Renseigne les deux d'abord dans Cibles, puis réessaie.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
+  },
+  "sharing_coverage_settings": {
+    "value": "Paramètres de couverture",
+    "_ai": true,
+    "_seeded": "2026-12-11"
+  },
+  "coverage_map_open_sharing": {
+    "value": "Ouvrir le partage",
+    "_ai": true,
+    "_seeded": "2026-12-11"
+  },
   "demo_entry_button": {
     "value": "Essayer la démo sans appareil",
     "_ai": true,
