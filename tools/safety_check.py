@@ -111,8 +111,13 @@ INFORMAL_ADDRESS: dict[str, list[str]] = {
     "uk": [r"\bви\b", r"\bвас\b", r"\bвам\b", r"\bвами\b", r"\bваш\w*\b"],
 }
 
-# Flip to True to make an informal-address hit fail the run instead of warning.
-INFORMAL_ADDRESS_FAILS = False
+# A formal or plural address hit fails the run (Marcel 2026-12-11: the reader
+# is addressed with "du" in EVERY language). Set False to only warn.
+INFORMAL_ADDRESS_FAILS = True
+
+# False positives are NOT fixed by loosening the patterns above. List the exact
+# entry here: (key, language) -> reason it is not an address to the reader.
+INFORMAL_ADDRESS_ALLOW: dict[tuple[str, str], str] = {}
 
 # A hit right after a number or a numeric placeholder is a unit, not a
 # pronoun: Dutch "sinds %d u" (since %d h).
@@ -286,7 +291,7 @@ def main() -> int:
                 errors += check_length_ratio(path, key, value, en_value)
                 errors += check_glossary(path, key, value, en_value, glossary)
                 hits = address_hits(value, lang)
-                if hits:
+                if hits and (key, lang) not in INFORMAL_ADDRESS_ALLOW:
                     address_found.append((key, value, hits))
         errors += check_informal_address(path, address_found, details)
 
