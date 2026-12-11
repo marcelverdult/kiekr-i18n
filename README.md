@@ -9,34 +9,34 @@ Community-managed translations for the [KiekR](https://kiekr.app) app
 
 | Language       | Code | Completion | Human | AI seeded | Manager    |
 |----------------|------|-----------:|------:|----------:|------------|
-| English        | `en` |       100% |  3457 |         0 | kiekr-team |
-| Deutsch        | `de` |       100% |  3446 |        11 | kiekr-team |
-| Español        | `es` |       100% |  1266 |      2191 | community  |
-| Français       | `fr` |       100% |  1269 |      2188 | community  |
-| Nederlands     | `nl` |       100% |  1269 |      2188 | community  |
-| Italiano       | `it` |       100% |  1353 |      2104 | community  |
-| Português (Brasil) | `pt-BR` |       100% |     7 |      3450 | community  |
-| Polski         | `pl` |       100% |    16 |      3441 | community  |
-| Български      | `bg` |       100% |     5 |      3452 | community  |
-| Čeština        | `cs` |       100% |     6 |      3451 | community  |
-| Dansk          | `da` |       100% |     6 |      3451 | community  |
-| Ελληνικά       | `el` |       100% |     5 |      3452 | community  |
-| Eesti          | `et` |       100% |     5 |      3452 | community  |
-| Suomi          | `fi` |       100% |     6 |      3451 | community  |
-| Gaeilge        | `ga` |       100% |     6 |      3451 | community  |
-| Hrvatski       | `hr` |       100% |     5 |      3452 | community  |
-| Magyar         | `hu` |       100% |     6 |      3451 | community  |
-| Lietuvių       | `lt` |       100% |     5 |      3452 | community  |
-| Latviešu       | `lv` |       100% |     5 |      3452 | community  |
-| Malti          | `mt` |       100% |     6 |      3451 | community  |
-| Norsk bokmål   | `nb` |       100% |     6 |      3451 | community  |
-| Português (Portugal) | `pt-PT` |       100% |     6 |      3451 | community  |
-| Română         | `ro` |       100% |     6 |      3451 | community  |
-| Русский        | `ru` |       100% |     5 |      3452 | community  |
-| Slovenčina     | `sk` |       100% |     5 |      3452 | community  |
-| Slovenščina    | `sl` |       100% |     5 |      3452 | community  |
-| Svenska        | `sv` |       100% |     6 |      3451 | community  |
-| Українська     | `uk` |       100% |     5 |      3452 | community  |
+| English        | `en` |       100% |  3458 |         0 | kiekr-team |
+| Deutsch        | `de` |       100% |  3447 |        11 | kiekr-team |
+| Español        | `es` |       100% |  1266 |      2192 | community  |
+| Français       | `fr` |       100% |  1269 |      2189 | community  |
+| Nederlands     | `nl` |       100% |  1269 |      2189 | community  |
+| Italiano       | `it` |       100% |  1353 |      2105 | community  |
+| Português (Brasil) | `pt-BR` |       100% |     7 |      3451 | community  |
+| Polski         | `pl` |       100% |    16 |      3442 | community  |
+| Български      | `bg` |       100% |     5 |      3453 | community  |
+| Čeština        | `cs` |       100% |     6 |      3452 | community  |
+| Dansk          | `da` |       100% |     6 |      3452 | community  |
+| Ελληνικά       | `el` |       100% |     5 |      3453 | community  |
+| Eesti          | `et` |       100% |     5 |      3453 | community  |
+| Suomi          | `fi` |       100% |     6 |      3452 | community  |
+| Gaeilge        | `ga` |       100% |     6 |      3452 | community  |
+| Hrvatski       | `hr` |       100% |     5 |      3453 | community  |
+| Magyar         | `hu` |       100% |     6 |      3452 | community  |
+| Lietuvių       | `lt` |       100% |     5 |      3453 | community  |
+| Latviešu       | `lv` |       100% |     5 |      3453 | community  |
+| Malti          | `mt` |       100% |     6 |      3452 | community  |
+| Norsk bokmål   | `nb` |       100% |     6 |      3452 | community  |
+| Português (Portugal) | `pt-PT` |       100% |     6 |      3452 | community  |
+| Română         | `ro` |       100% |     6 |      3452 | community  |
+| Русский        | `ru` |       100% |     5 |      3453 | community  |
+| Slovenčina     | `sk` |       100% |     5 |      3453 | community  |
+| Slovenščina    | `sl` |       100% |     5 |      3453 | community  |
+| Svenska        | `sv` |       100% |     6 |      3452 | community  |
+| Українська     | `uk` |       100% |     5 |      3453 | community  |
 
 <!-- status:end -->
 
