@@ -11,7 +11,7 @@ Layers:
   5. Diff-size limit (PR that rewrites > 50% of a locale)
   6. Glossary adherence (when EN has glossary term, translation must
      contain the canonical mapping)
-  7. Informal address in machine-filled values (`_ai`): formal or plural
+  7. Informal address in every value, `_human` included: formal or plural
      "you" forms are reported as one warning per locale file. Pass
      --address-details to list every value.
 
@@ -58,16 +58,18 @@ SCRIPT_PROTO = re.compile(r"\b(?:javascript|data|vbscript):", re.IGNORECASE)
 LENGTH_MIN_RATIO = 0.3
 LENGTH_MAX_RATIO = 3.0
 
-# KiekR addresses the reader informally (Dutch "je", not "u"). Machine
-# translations tend to slip into the formal or plural form, so values
-# marked `_ai` are searched for it. `_human` values are never checked.
+# KiekR addresses the reader informally in every language, without exception
+# (Marcel, 11 Dec 2026: "all addresses of the user are always du"). That
+# includes fr (tu, never vous) and ru (ty, never vy), and it includes `_human`
+# values. Machine translations tend to slip into the formal or plural form, so
+# every value is searched for it.
 #
 # The patterns are adapted from `ADDRESS` in tools/copy_rules.py of
 # https://github.com/meshcore-europe/meshcore-info.eu_i18n, whose code is
 # MIT licensed (https://github.com/meshcore-europe/meshcore-info.eu/blob/main/LICENSE):
 #   Copyright (c) 2026 the meshcore-info.eu contributors
-# Changes: keys follow KiekR locale codes (pt -> pt-PT); fr and ru are left
-# out (see below); the two guards in address_hits() are new.
+# Changes: keys follow KiekR locale codes (pt -> pt-PT); fr and ru are new
+# (pronouns plus the plural imperative); the guards in address_hits() are new.
 #
 # A pattern starting with "MID:" counts only in the middle of a sentence and
 # is matched case-sensitively (German "Sie" at the start of a sentence can
@@ -75,11 +77,10 @@ LENGTH_MAX_RATIO = 3.0
 #
 # Not checked, on purpose:
 #   en     no formal address.
-#   pt-BR  "voce" is the normal address there.
-#   fr     the `_human` values are formal ("vous", "votre"), so the register
-#          is an open product question (issue 56).
-#   ru     copy_rules.py has no patterns, and there is no `_human` text to
-#          tell the register.
+#   pt-BR  "voce" is the normal informal address there.
+# The patterns see pronouns and, for fr and ru, the plural imperative. A formal
+# imperative without a pronoun in the other languages (pt-PT "Adicione-o",
+# it "scelga") is only found by review.
 INFORMAL_ADDRESS: dict[str, list[str]] = {
     "nl": [r"\bu\b(?!\.\w)", r"\buw\b", r"\bjullie\b"],
     "de": [r"MID:\bSie\b", r"MID:\bIhnen\b", r"MID:\bIhre?[mnrs]?\b", r"\beuch\b", r"\beure[mnrs]?\b"],
@@ -87,7 +88,7 @@ INFORMAL_ADDRESS: dict[str, list[str]] = {
     "it": [r"MID:\bLei\b", r"MID:\bSu[oae]i?\b", r"\bvoi\b", r"\bvostr[oaie]\b"],
     "pl": [r"\bpan(a|u|em|ie)?\b", r"\bpani\b", r"\bpaństw(o|a|u|em)\b(?! członkowsk)", r"\bwasz\w*\b"],
     "pt-PT": [r"\bvocês?\b", r"\bo senhor\b", r"\ba senhora\b"],
-    "cs": [r"\bvy\b", r"\bvám\b", r"\bvás\b", r"\bváš\b", r"\bvaš(e|i|eho|emu|ím|ich|im|imi)\b"],
+    "cs": [r"\bvy\b", r"\bvám\b", r"\bvás\b", r"\bváš\b", r"\bvaš(e|i|eho|emu|ím|em|ich|im|imi)\b"],
     "sv": [r"\bni\b", r"\ber\b", r"\bert\b", r"\bera\b"],
     "da": [r"MID:\bDe\b", r"MID:\bDem\b", r"MID:\bDeres\b", r"\bjer\b", r"\bjeres\b"],
     "nb": [r"MID:\bDe\b", r"MID:\bDem\b", r"\bdere\b"],
@@ -104,6 +105,9 @@ INFORMAL_ADDRESS: dict[str, list[str]] = {
     "mt": [r"\bintom\b", r"\btagħkom\b"],
     "sk": [r"\bvy\b", r"\bvám\b", r"\bvás\b", r"\bváš\b", r"\bvaš(a|e|i|u|ou|ho|mu|om|ich|im|imi)\b"],
     "sl": [r"\bvi\b", r"\bvas\b", r"\bvam\b", r"\bvaš\w*\b"],
+    "fr": [r"\bvous\b", r"\bvotre\b", r"\bvos\b", r"\bvôtres?\b", r"\bveuillez\b",
+           r"\b(?!chez\b|assez\b|nez\b)\w+ez\b(?!-)", r"\b(?!chez\b|assez\b|nez\b)\w+ez-(?:vous|le|la|les|y|moi|en)\b"],
+    "ru": [r"\bвы\b", r"\bвас\b", r"\bвам\b", r"\bвами\b", r"\bваш\w*", r"\b(?!сайте\b)\w+(?:йте|ьте)(?:сь)?\b"],
     "uk": [r"\bви\b", r"\bвас\b", r"\bвам\b", r"\bвами\b", r"\bваш\w*\b"],
 }
 
@@ -216,11 +220,6 @@ def check_glossary(file: Path, key: str, value: str, en_value: str | None, gloss
     return 0
 
 
-def is_machine_filled(entry) -> bool:
-    """True for `_ai` values. A value also marked `_human` counts as human."""
-    return isinstance(entry, dict) and bool(entry.get("_ai")) and not entry.get("_human")
-
-
 def mid_sentence(text: str, start: int) -> bool:
     before = text[:start].rstrip(" \t*_\"'„“«(-")
     return bool(before) and before[-1] not in ".!?:\n#|"
@@ -252,7 +251,7 @@ def check_informal_address(file: Path, found: list[tuple[str, str, list[str]]], 
         for key, value, hits in found:
             print(f"{file.name} [{key}] {sorted(set(hits))}: {value}")
     sample = "; ".join(f"{key}: {hits[0]}" for key, _, hits in found[:3])
-    msg = (f"{len(found)} machine-filled value(s) use formal or plural address, "
+    msg = (f"{len(found)} value(s) use formal or plural address, "
            f"KiekR addresses the reader informally (e.g. {sample})")
     if INFORMAL_ADDRESS_FAILS:
         err(file, "informal-address", msg)
@@ -286,10 +285,9 @@ def main() -> int:
                 errors += check_unicode(path, key, value)
                 errors += check_length_ratio(path, key, value, en_value)
                 errors += check_glossary(path, key, value, en_value, glossary)
-                if is_machine_filled(entry):
-                    hits = address_hits(value, lang)
-                    if hits:
-                        address_found.append((key, value, hits))
+                hits = address_hits(value, lang)
+                if hits:
+                    address_found.append((key, value, hits))
         errors += check_informal_address(path, address_found, details)
 
     if errors:
