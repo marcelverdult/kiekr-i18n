@@ -1121,9 +1121,9 @@
     "_seeded": "2026-06-26"
   },
   "map_filter_hops_hint": {
-    "value": "0 = vain solmut, jotka pariksi liitetty laite on havainnut suoraan. Solmut, joiden hyppymäärä on tuntematon, näytetään aina.",
+    "value": "0 = vain solmut, jotka pariksi liitetty laite on havainnut suoraan. Solmut, joiden hyppymäärä on tuntematon, piilotetaan.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "map_filter_limit_by_hop": {
     "value": "Rajoitus hyppyjen lukumäärän mukaan",
@@ -3364,9 +3364,9 @@
     "_seeded": "2026-06-26"
   },
   "nodes_filter_hops_hint": {
-    "value": "0 = vain solmut, jotka pariksi liitetty laite on havainnut suoraan. Solmut, joiden hyppymäärä ei ole tiedossa, näytetään aina.",
+    "value": "0 = vain solmut, jotka pariksi liitetty laite on havainnut suoraan. Solmut, joiden hyppymäärä on tuntematon, piilotetaan.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "nodes_filter_include_online_directory": {
     "value": "Lisää verkkohakemistomerkinnät",
@@ -5779,9 +5779,9 @@
     "_seeded": "2026-06-26"
   },
   "settings_community_mqtt_footer": {
-    "value": "MQTT välittää viestejä vain silloin, kun laite on yhdistetty Bluetoothin kautta. Laitteen mesh-tunnistetta ei ladata koskaan: jokainen välittäjä käyttää omaa, itse luomaansa avainparia. Tarkkailijoiden nimet alkavat aina merkkijonolla ”KiekR_”.",
+    "value": "MQTT välittää viestejä vain silloin, kun laite on yhdistetty Bluetoothin kautta. Laitteen mesh-tunnistetta ei ladata koskaan: jokainen välittäjä näkee saman pseudonyymin tarkkailijan avaimen, joka on johdettu tässä puhelimessa. Tarkkailijoiden nimet alkavat aina merkkijonolla ”KiekR_”.",
     "_ai": true,
-    "_seeded": "2026-11-03"
+    "_seeded": "2026-12-11"
   },
   "settings_community_mqtt_header": {
     "value": "MQTT-lähetys",
@@ -5869,9 +5869,9 @@
     "_seeded": "2026-06-26"
   },
   "settings_community_privacy_dialog_body": {
-    "value": "MQTT-lähetystoiminto välittää kaikki laitteesi vastaanottamat raakamuotoiset LoRa-paketit (mukaan lukien salatut tavut, joita et itse pysty lukemaan) määrittämällesi välittäjälle. Oletusasetuksena toiminto on pois päältä; voit ottaa sen käyttöön välittäjäkohtaisesti. Jokainen välittäjä käyttää omaa luomaansa avainparia, joten laitteesi verkko-tunnus pysyy aina laitteessa.",
+    "value": "MQTT-lähetystoiminto välittää kaikki laitteesi vastaanottamat raakamuotoiset LoRa-paketit (mukaan lukien salatut tavut, joita et itse pysty lukemaan) määrittämällesi välittäjälle. Oletusasetuksena toiminto on pois päältä; voit ottaa sen käyttöön välittäjäkohtaisesti. Jokainen välittäjä näkee saman pseudonyymin tarkkailijan avaimen, joka on johdettu tässä puhelimessa, joten laitteesi verkko-tunnus pysyy aina laitteessa.",
     "_ai": true,
-    "_seeded": "2026-11-03"
+    "_seeded": "2026-12-11"
   },
   "settings_community_privacy_dialog_title": {
     "value": "Välitetäänkö jokainen paketti eteenpäin?",
@@ -15086,9 +15086,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_mode_wardriver_desc": {
-    "value": "Välittää kuuluvuusnäytteitä sijaintisi kanssa ajaessasi tai kävellessäsi.",
+    "value": "Välittää kuuluvuusnäytteitä, joissa on sijaintisi karkea karttaruutu, ajaessasi tai kävellessäsi.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_this_phone": {
     "value": "Tämä puhelin",
@@ -15121,9 +15121,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_wardriver_confirm_message": {
-    "value": "Tämä puhelin välittää internetiin kuuluvuusnäytteitä sijaintisi kanssa kuullessaan meshin. Ne liittyvät nimettömään sovellustunnisteeseen, ei solmuusi. Voit vaihtaa takaisin milloin tahansa.",
+    "value": "Tämä puhelin välittää kuuluvuusnäytteitä internetiin kuullessaan meshin. Ne liittyvät nimettömään sovellustunnisteeseen, ei solmuusi. Jokaisessa näytteessä on sijaintisi karkea karttaruutu, ei koskaan tarkka sijaintisi. Voit vaihtaa takaisin milloin tahansa.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_wardriver_confirm_action": {
     "value": "Vaihda Wardriveriin",

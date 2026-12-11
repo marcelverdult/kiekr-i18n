@@ -706,7 +706,7 @@
     "_human": true
   },
   "map_filter_hops_hint": {
-    "value": "0 = nur Nodes, die das gekoppelte Gerät direkt gehört hat. Nodes mit unbekannter Hop-Zahl werden immer angezeigt.",
+    "value": "0 = nur Nodes, die das gekoppelte Gerät direkt gehört hat. Nodes mit unbekannter Hop-Zahl werden ausgeblendet.",
     "_human": true
   },
   "map_filter_limit_by_hop": {
@@ -2250,7 +2250,7 @@
     "_human": true
   },
   "nodes_filter_hops_hint": {
-    "value": "0 = nur Nodes, die das gekoppelte Gerät direkt gehört hat. Nodes mit unbekannter Hop-Zahl werden immer angezeigt.",
+    "value": "0 = nur Nodes, die das gekoppelte Gerät direkt gehört hat. Nodes mit unbekannter Hop-Zahl werden ausgeblendet.",
     "_human": true
   },
   "nodes_filter_include_online_directory": {
@@ -3855,7 +3855,7 @@
     "_human": true
   },
   "settings_community_mqtt_footer": {
-    "value": "MQTT leitet nur weiter, solange du über Bluetooth mit deinem Gerät gekoppelt bist. Die Mesh-Identität deines Geräts wird nie hochgeladen: Jeder Broker nutzt sein eigenes erzeugtes Schlüsselpaar. Observer-Namen beginnen immer mit „KiekR_“.",
+    "value": "MQTT leitet nur weiter, solange du über Bluetooth mit deinem Gerät gekoppelt bist. Die Mesh-Identität deines Geräts wird nie hochgeladen: Jeder Broker sieht denselben pseudonymen Observer-Schlüssel, der auf diesem Handy abgeleitet wird. Observer-Namen beginnen immer mit „KiekR_“.",
     "_human": true
   },
   "settings_community_mqtt_header": {
@@ -3927,7 +3927,7 @@
     "_human": true
   },
   "settings_community_privacy_dialog_body": {
-    "value": "Der MQTT-Upload leitet jedes rohe LoRa-Paket, das dein Gerät hört (auch verschlüsselte Bytes, die du selbst nicht lesen kannst), an den von dir konfigurierten Broker weiter. Standardmäßig aus; du schaltest ihn pro Broker ein. Jeder Broker nutzt sein eigenes erzeugtes Schlüsselpaar, damit die Mesh-Identität deines Geräts das Gerät nie verlässt.",
+    "value": "Der MQTT-Upload leitet jedes rohe LoRa-Paket, das dein Gerät hört (auch verschlüsselte Bytes, die du selbst nicht lesen kannst), an den von dir konfigurierten Broker weiter. Standardmäßig aus; du schaltest ihn pro Broker ein. Jeder Broker sieht denselben pseudonymen Observer-Schlüssel, der auf diesem Handy abgeleitet wird, damit die Mesh-Identität deines Geräts das Gerät nie verlässt.",
     "_human": true
   },
   "settings_community_privacy_dialog_title": {
@@ -12292,7 +12292,7 @@
     "_human": true
   },
   "sharing_mode_wardriver_desc": {
-    "value": "Leitet Abdeckungsmessungen mit deiner Position weiter, während du fährst oder gehst.",
+    "value": "Leitet Abdeckungsmessungen mit einer groben Kartenzelle deiner Position weiter, während du fährst oder gehst.",
     "_human": true
   },
   "sharing_this_phone": {
@@ -12320,7 +12320,7 @@
     "_human": true
   },
   "sharing_wardriver_confirm_message": {
-    "value": "Dieses Handy leitet Abdeckungsmessungen mit deiner Position ins Internet weiter, während es das Mesh hört. Sie hängen an einer pseudonymen App-Identität, nicht an deinem Node. Du kannst jederzeit zurückwechseln.",
+    "value": "Dieses Handy leitet Abdeckungsmessungen ins Internet weiter, während es das Mesh hört. Sie hängen an einer pseudonymen App-Identität, nicht an deinem Node. Jede Messung enthält nur eine grobe Kartenzelle deiner Position, nie deine genaue Position. Du kannst jederzeit zurückwechseln.",
     "_human": true
   },
   "sharing_wardriver_confirm_action": {

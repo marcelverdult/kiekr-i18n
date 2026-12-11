@@ -1121,9 +1121,9 @@
     "_seeded": "2026-06-26"
   },
   "map_filter_hops_hint": {
-    "value": "0 = ainult need sõlmed, mida paaris olev seade on otseselt kuulnud. Sõlmed, mille hüppearv on teadmata, kuvatakse alati.",
+    "value": "0 = ainult need sõlmed, mida paaris olev seade on otseselt kuulnud. Sõlmed, mille hüppearv on teadmata, on peidetud.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "map_filter_limit_by_hop": {
     "value": "Piirang hüppede arvu järgi",
@@ -3364,9 +3364,9 @@
     "_seeded": "2026-06-26"
   },
   "nodes_filter_hops_hint": {
-    "value": "0 = ainult need sõlmed, mida paaris olev seade on otse kuulnud. Sõlmed, mille hüppearv on teadmata, kuvatakse alati.",
+    "value": "0 = ainult need sõlmed, mida paaris olev seade on otse kuulnud. Sõlmed, mille hüppearv on teadmata, on peidetud.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "nodes_filter_include_online_directory": {
     "value": "Lisada veebikataloogi kanded",
@@ -5779,9 +5779,9 @@
     "_seeded": "2026-06-26"
   },
   "settings_community_mqtt_footer": {
-    "value": "MQTT edastab andmeid ainult siis, kui oled seadmega Bluetoothi kaudu ühendatud. Seadme võrgustiku identiteeti ei laadita kunagi üles: iga vahendaja kasutab omaenda genereeritud võtmepaari. Vaatlejate nimed algavad alati tähtedega „KiekR_”.",
+    "value": "MQTT edastab andmeid ainult siis, kui oled seadmega Bluetoothi kaudu ühendatud. Sinu seadme võrgustiku identiteeti ei laadita kunagi üles: iga vahendaja näeb sama pseudonüümse vaatleja võtit, mis on tuletatud sellel telefonil. Vaatlejate nimed algavad alati tähtedega „KiekR_”.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "settings_community_mqtt_header": {
     "value": "MQTT-üleslaadimine",
@@ -5869,9 +5869,9 @@
     "_seeded": "2026-06-26"
   },
   "settings_community_privacy_dialog_body": {
-    "value": "MQTT-üleslaadimine edastab iga töötlemata LoRa-paketi, mida teie seade vastu võtab (sealhulgas krüpteeritud baitid, mida te ise lugeda ei saa), teie poolt konfigureeritud vahendajale. Vaikimisi on see funktsioon välja lülitatud; selle saab sisse lülitada iga vahendaja puhul eraldi. Iga vahendaja kasutab omaenda genereeritud võtmepaari, mistõttu teie seadme võrgustiku identiteet ei lahku kunagi seadmest.",
+    "value": "MQTT-üleslaadimine edastab iga töötlemata LoRa-paketi, mida teie seade vastu võtab (sealhulgas krüpteeritud baitid, mida te ise lugeda ei saa), teie poolt konfigureeritud vahendajale. Vaikimisi on see funktsioon välja lülitatud; selle saab sisse lülitada iga vahendaja puhul eraldi. Iga vahendaja näeb sama pseudonüümse vaatleja võtit, mis on tuletatud sellel telefonil, mistõttu teie seadme võrgustiku identiteet ei lahku kunagi seadmest.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "settings_community_privacy_dialog_title": {
     "value": "Edastada iga pakett?",
@@ -15086,9 +15086,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_mode_wardriver_desc": {
-    "value": "Edastab leviulatuse proovid sinu asukohaga, kui sõidad või kõnnid.",
+    "value": "Edastab leviulatuse proovid koos sinu asukoha jämeda kaardiruuduga, kui sõidad või kõnnid.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_this_phone": {
     "value": "See telefon",
@@ -15121,9 +15121,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_wardriver_confirm_message": {
-    "value": "See telefon edastab internetti leviulatuse proovid sinu asukohaga, kui kuuleb meshi. Need on seotud pseudonüümse rakenduse identiteediga, mitte sinu sõlmega. Saad igal ajal tagasi lülituda.",
+    "value": "See telefon edastab internetti leviulatuse proovid, kui kuuleb meshi. Need on seotud pseudonüümse rakenduse identiteediga, mitte sinu sõlmega. Iga proov sisaldab sinu asukoha jämedat kaardiruutu, kuid mitte kunagi sinu täpset asukohta. Saad igal ajal tagasi lülituda.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_wardriver_confirm_action": {
     "value": "Lülitu Wardriverile",

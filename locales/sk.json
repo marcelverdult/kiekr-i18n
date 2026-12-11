@@ -1121,9 +1121,9 @@
     "_seeded": "2026-06-26"
   },
   "map_filter_hops_hint": {
-    "value": "0 = iba uzly, ktoré spárované zariadenie priamo zachytilo. Uzly s neznámym počtom skokov sa zobrazujú vždy.",
+    "value": "0 = iba uzly, ktoré spárované zariadenie priamo zachytilo. Uzly s neznámym počtom skokov sú skryté.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "map_filter_limit_by_hop": {
     "value": "Obmedzenie podľa počtu skokov",
@@ -3365,9 +3365,9 @@
     "_seeded": "2026-06-26"
   },
   "nodes_filter_hops_hint": {
-    "value": "0 = iba uzly, ktoré spárované zariadenie priamo zachytilo. Uzly s neznámym počtom skokov sa vždy zobrazujú.",
+    "value": "0 = iba uzly, ktoré spárované zariadenie priamo zachytilo. Uzly s neznámym počtom skokov sú skryté.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "nodes_filter_include_online_directory": {
     "value": "Zahrnúť záznamy z online adresárov",
@@ -5780,9 +5780,9 @@
     "_seeded": "2026-06-26"
   },
   "settings_community_mqtt_footer": {
-    "value": "Protokol MQTT prenáša dáta len vtedy, keď ste so zariadením spárovaní cez Bluetooth. Identita zariadenia v sieti typu mesh sa nikdy neodosiela: každý broker používa vlastný vygenerovaný pár kľúčov. Názvy pozorovateľov vždy začínajú na „KiekR_“.",
+    "value": "Protokol MQTT prenáša dáta len vtedy, keď ste so zariadením spárovaní cez Bluetooth. Identita vášho zariadenia v sieti typu mesh sa nikdy neodosiela: každý broker vidí rovnaký kľúč pseudonymného pozorovateľa, odvodený na tomto telefóne. Názvy pozorovateľov vždy začínajú na „KiekR_“.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "settings_community_mqtt_header": {
     "value": "Nahrávanie cez MQTT",
@@ -5870,9 +5870,9 @@
     "_seeded": "2026-06-26"
   },
   "settings_community_privacy_dialog_body": {
-    "value": "Funkcia MQTT upload odosiela každý surový paket LoRa, ktorý vaše zariadenie zachytí (vrátane šifrovaných bajtov, ktoré sami nemôžete prečítať) na broker, ktorého nastavíte. Predvolene je táto funkcia vypnutá; zapína sa pre každého brokera zvlášť. Každý broker používa vlastnú generovanú dvojicu kľúčov, takže identita vášho zariadenia v sieti nikdy neopustí samotné zariadenie.",
+    "value": "Funkcia MQTT upload odosiela každý surový paket LoRa, ktorý vaše zariadenie zachytí (vrátane šifrovaných bajtov, ktoré sami nemôžete prečítať) na broker, ktorého nastavíte. Predvolene je táto funkcia vypnutá; zapína sa pre každého brokera zvlášť. Každý broker vidí rovnaký kľúč pseudonymného pozorovateľa, odvodený na tomto telefóne, takže identita vášho zariadenia v sieti typu mesh nikdy neopustí zariadenie.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "settings_community_privacy_dialog_title": {
     "value": "Prenášať každý paket?",
@@ -15092,9 +15092,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_mode_wardriver_desc": {
-    "value": "Preposiela vzorky pokrytia s vašou polohou, keď idete alebo kráčate.",
+    "value": "Preposiela vzorky pokrytia s hrubou bunkou mapy vašej polohy, keď idete alebo kráčate.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_this_phone": {
     "value": "Tento telefón",
@@ -15127,9 +15127,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_wardriver_confirm_message": {
-    "value": "Tento telefón bude na internet preposielať vzorky pokrytia s vašou polohou, keď počuje sieť mesh. Sú viazané na pseudonymnú identitu aplikácie, nie na váš uzol. Môžete sa kedykoľvek vrátiť.",
+    "value": "Tento telefón bude na internet preposielať vzorky pokrytia, keď počuje sieť mesh. Sú viazané na pseudonymnú identitu aplikácie, nie na váš uzol. Každá vzorka obsahuje hrubú bunku mapy vašej polohy, nikdy vašu presnú polohu. Môžete sa kedykoľvek vrátiť.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_wardriver_confirm_action": {
     "value": "Prepnúť na Wardriver",

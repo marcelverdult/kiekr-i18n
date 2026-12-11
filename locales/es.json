@@ -946,8 +946,9 @@
     "_human": true
   },
   "map_filter_hops_hint": {
-    "value": "0 = solo los nodos oídos directamente por el dispositivo emparejado. Los nodos con saltos desconocidos siempre se muestran.",
-    "_human": true
+    "value": "0 = solo los nodos oídos directamente por el dispositivo emparejado. Los nodos con saltos desconocidos no se muestran.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
   },
   "map_filter_limit_by_hop": {
     "value": "Limitar por número de saltos",
@@ -2817,8 +2818,9 @@
     "_human": true
   },
   "nodes_filter_hops_hint": {
-    "value": "0 = solo los nodos oídos directamente por el dispositivo emparejado. Los nodos con saltos desconocidos siempre se muestran.",
-    "_human": true
+    "value": "0 = solo los nodos oídos directamente por el dispositivo emparejado. Los nodos con saltos desconocidos no se muestran.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
   },
   "nodes_filter_include_online_directory": {
     "value": "Incluir entradas del directorio en línea",
@@ -4833,8 +4835,9 @@
     "_human": true
   },
   "settings_community_mqtt_footer": {
-    "value": "MQTT solo retransmite mientras estás emparejado con tu dispositivo por Bluetooth. La identidad de mesh de tu dispositivo nunca se sube: cada broker usa su propio par de claves generado. Los nombres de observador siempre empiezan por “KiekR_”.",
-    "_human": true
+    "value": "MQTT solo retransmite mientras estás emparejado con tu dispositivo por Bluetooth. La identidad de mesh de tu dispositivo nunca se sube: todos los brokers ven la misma clave de observador pseudónima, derivada en este teléfono. Los nombres de observador siempre empiezan por “KiekR_”.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
   },
   "settings_community_mqtt_header": {
     "value": "Subida MQTT",
@@ -4905,8 +4908,9 @@
     "_human": true
   },
   "settings_community_privacy_dialog_body": {
-    "value": "La subida MQTT reenvía cada paquete LoRa en bruto que oye tu dispositivo (incluidos los bytes cifrados que tú no puedes leer) al broker que configures. Desactivado de forma predeterminada; lo activas por broker. Cada broker usa su propio par de claves generado, de modo que la identidad de mesh de tu dispositivo nunca sale del dispositivo.",
-    "_human": true
+    "value": "La subida MQTT reenvía cada paquete LoRa en bruto que oye tu dispositivo (incluidos los bytes cifrados que tú no puedes leer) al broker que configures. Desactivado de forma predeterminada; lo activas por broker. Todos los brokers ven la misma clave de observador pseudónima, derivada en este teléfono, de modo que la identidad de mesh de tu dispositivo nunca sale del dispositivo.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
   },
   "settings_community_privacy_dialog_title": {
     "value": "¿Reenviar todos los paquetes?",
@@ -13823,9 +13827,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_mode_wardriver_desc": {
-    "value": "Reenvía muestras de cobertura con tu posición mientras conduces o caminas.",
+    "value": "Reenvía muestras de cobertura con una celda de mapa aproximada de tu posición mientras conduces o caminas.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_this_phone": {
     "value": "Este teléfono",
@@ -13858,9 +13862,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_wardriver_confirm_message": {
-    "value": "Este teléfono reenviará a internet muestras de cobertura con tu posición mientras oye la malla. Están vinculadas a una identidad pseudónima de la app, no a tu nodo. Puedes volver atrás en cualquier momento.",
+    "value": "Este teléfono reenviará a internet muestras de cobertura mientras oye la malla. Están vinculadas a una identidad pseudónima de la app, no a tu nodo. Cada muestra incluye una celda de mapa aproximada de tu posición, nunca tu posición exacta. Puedes volver atrás en cualquier momento.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_wardriver_confirm_action": {
     "value": "Cambiar a Wardriver",

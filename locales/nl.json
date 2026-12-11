@@ -946,8 +946,9 @@
     "_human": true
   },
   "map_filter_hops_hint": {
-    "value": "0 = alleen nodes die het gekoppelde apparaat rechtstreeks hoort. Nodes met onbekend aantal hops worden altijd getoond.",
-    "_human": true
+    "value": "0 = alleen nodes die het gekoppelde apparaat rechtstreeks hoort. Nodes met onbekend aantal hops worden verborgen.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
   },
   "map_filter_limit_by_hop": {
     "value": "Beperken op aantal hops",
@@ -2817,8 +2818,9 @@
     "_human": true
   },
   "nodes_filter_hops_hint": {
-    "value": "0 = alleen nodes die het gekoppelde apparaat rechtstreeks hoort. Nodes met onbekend aantal hops worden altijd getoond.",
-    "_human": true
+    "value": "0 = alleen nodes die het gekoppelde apparaat rechtstreeks hoort. Nodes met onbekend aantal hops worden verborgen.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
   },
   "nodes_filter_include_online_directory": {
     "value": "Vermeldingen uit online directory meenemen",
@@ -4833,8 +4835,9 @@
     "_human": true
   },
   "settings_community_mqtt_footer": {
-    "value": "MQTT geeft alleen door zolang je via Bluetooth met je apparaat gekoppeld bent. De mesh-identiteit van je apparaat wordt nooit geüpload: elke broker gebruikt zijn eigen gegenereerde sleutelpaar. Observer-namen beginnen altijd met “KiekR_”.",
-    "_human": true
+    "value": "MQTT geeft alleen door zolang je via Bluetooth met je apparaat gekoppeld bent. De mesh-identiteit van je apparaat wordt nooit geüpload: elke broker ziet dezelfde pseudonieme observer-sleutel, die op deze telefoon wordt afgeleid. Observer-namen beginnen altijd met “KiekR_”.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
   },
   "settings_community_mqtt_header": {
     "value": "MQTT-upload",
@@ -4905,8 +4908,9 @@
     "_human": true
   },
   "settings_community_privacy_dialog_body": {
-    "value": "MQTT-upload stuurt elk ruw LoRa-pakket dat je apparaat hoort (inclusief versleutelde bytes die je zelf niet kunt lezen) naar de broker die je instelt. Standaard uit; je zet hem per broker aan. Elke broker gebruikt zijn eigen gegenereerde sleutelpaar zodat de mesh-identiteit van je apparaat het apparaat nooit verlaat.",
-    "_human": true
+    "value": "MQTT-upload stuurt elk ruw LoRa-pakket dat je apparaat hoort (inclusief versleutelde bytes die je zelf niet kunt lezen) naar de broker die je instelt. Standaard uit; je zet hem per broker aan. Elke broker ziet dezelfde pseudonieme observer-sleutel, die op deze telefoon wordt afgeleid, zodat de mesh-identiteit van je apparaat het apparaat nooit verlaat.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
   },
   "settings_community_privacy_dialog_title": {
     "value": "Elk pakket doorsturen?",
@@ -13819,9 +13823,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_mode_wardriver_desc": {
-    "value": "Stuurt dekkingsmetingen met je positie door terwijl je rijdt of loopt.",
+    "value": "Stuurt dekkingsmetingen met een grove kaartcel van je positie door terwijl je rijdt of loopt.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_this_phone": {
     "value": "Deze telefoon",
@@ -13854,9 +13858,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_wardriver_confirm_message": {
-    "value": "Deze telefoon stuurt dekkingsmetingen met je positie door naar internet terwijl hij het mesh hoort. Ze hangen aan een pseudonieme app-identiteit, niet aan je node. Je kunt altijd terugschakelen.",
+    "value": "Deze telefoon stuurt dekkingsmetingen naar internet door terwijl hij het mesh hoort. Ze hangen aan een pseudonieme app-identiteit, niet aan je node. Elke meting bevat alleen een grove kaartcel van je positie, nooit je exacte positie. Je kunt altijd terugschakelen.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_wardriver_confirm_action": {
     "value": "Overschakelen naar Wardriver",

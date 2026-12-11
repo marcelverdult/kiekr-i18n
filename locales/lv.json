@@ -1121,9 +1121,9 @@
     "_seeded": "2026-06-26"
   },
   "map_filter_hops_hint": {
-    "value": "0 = tikai tie mezgli, kurus pārī savienotā ierīce uztver tieši. Mezgli ar nezināmu lēcienu skaitu vienmēr tiek parādīti.",
+    "value": "0 = tikai tie mezgli, kurus pārī savienotā ierīce uztver tieši. Mezgli ar nezināmu lēcienu skaitu tiek paslēpti.",
     "_ai": true,
-    "_seeded": "2026-11-03"
+    "_seeded": "2026-12-11"
   },
   "map_filter_limit_by_hop": {
     "value": "Ierobežot pēc lēcienu skaita",
@@ -3365,9 +3365,9 @@
     "_seeded": "2026-06-26"
   },
   "nodes_filter_hops_hint": {
-    "value": "0 = tikai tie mezgli, kurus pārī savienotā ierīce uztver tieši. Mezgli ar nezināmu lēcienu skaitu vienmēr tiek parādīti.",
+    "value": "0 = tikai tie mezgli, kurus pārī savienotā ierīce uztver tieši. Mezgli ar nezināmu lēcienu skaitu tiek paslēpti.",
     "_ai": true,
-    "_seeded": "2026-11-03"
+    "_seeded": "2026-12-11"
   },
   "nodes_filter_include_online_directory": {
     "value": "Iekļaut ierakstus tiešsaistes katalogā",
@@ -5780,9 +5780,9 @@
     "_seeded": "2026-06-26"
   },
   "settings_community_mqtt_footer": {
-    "value": "MQTT pārraida datus tikai tad, kamēr esat savienoti pārī ar savu ierīci, izmantojot Bluetooth. Jūsu ierīces tīkla identitāte nekad netiek augšupielādēta: katrs starpnieks izmanto savu ģenerēto atslēgu pāri. Novērotāju nosaukumi vienmēr sākas ar „KiekR_”.",
+    "value": "MQTT pārraida datus tikai tad, kamēr esat savienoti pārī ar savu ierīci, izmantojot Bluetooth. Jūsu ierīces tīkla identitāte nekad netiek augšupielādēta: katrs starpnieks redz to pašu pseidonīmo novērotāja atslēgu, kas atvasināta šajā tālrunī. Novērotāju nosaukumi vienmēr sākas ar „KiekR_”.",
     "_ai": true,
-    "_seeded": "2026-11-03"
+    "_seeded": "2026-12-11"
   },
   "settings_community_mqtt_header": {
     "value": "MQTT augšupielāde",
@@ -5870,9 +5870,9 @@
     "_seeded": "2026-06-26"
   },
   "settings_community_privacy_dialog_body": {
-    "value": "MQTT augšupielāde nosūta katru neapstrādātu LoRa paketi, ko jūsu ierīce uztver (ieskaitot šifrētus baitus, kurus jūs pats nevarat izlasīt) uz jūsu konfigurēto starpniekserveri. Noklusējuma iestatījums ir „izslēgts”; to var ieslēgt katram starpniekserverim atsevišķi. Katrs starpniekserveris izmanto savu ģenerēto atslēgu pāri, tādējādi jūsu ierīces tīkla identitāte nekad neiziet ārpus ierīces.",
+    "value": "MQTT augšupielāde nosūta katru neapstrādātu LoRa paketi, ko jūsu ierīce uztver (ieskaitot šifrētus baitus, kurus jūs pats nevarat izlasīt) uz jūsu konfigurēto starpniekserveri. Noklusējuma iestatījums ir „izslēgts”; to var ieslēgt katram starpniekserverim atsevišķi. Katrs starpniekserveris redz to pašu pseidonīmo novērotāja atslēgu, kas atvasināta šajā tālrunī, tādējādi jūsu ierīces tīkla identitāte nekad neiziet ārpus ierīces.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "settings_community_privacy_dialog_title": {
     "value": "Nosūtīt katru paketi?",
@@ -15090,9 +15090,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_mode_wardriver_desc": {
-    "value": "Pārsūta pārklājuma paraugus ar tavu atrašanās vietu, kamēr brauc vai staigā.",
+    "value": "Pārsūta pārklājuma paraugus ar aptuvenu tavas atrašanās vietas kartes šūnu, kamēr brauc vai staigā.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_this_phone": {
     "value": "Šis tālrunis",
@@ -15125,9 +15125,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_wardriver_confirm_message": {
-    "value": "Šis tālrunis pārsūtīs uz internetu pārklājuma paraugus ar tavu atrašanās vietu, kamēr dzird mesh. Tie ir piesaistīti pseidonīmai lietotnes identitātei, nevis tavam mezglam. Vari atgriezties jebkurā laikā.",
+    "value": "Šis tālrunis pārsūtīs uz internetu pārklājuma paraugus, kamēr dzird mesh. Tie ir piesaistīti pseidonīmai lietotnes identitātei, nevis tavam mezglam. Katrs paraugs satur aptuvenu tavas atrašanās vietas kartes šūnu, nekad ne precīzu atrašanās vietu. Vari atgriezties jebkurā laikā.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_wardriver_confirm_action": {
     "value": "Pārslēgt uz Wardriver",

@@ -1121,9 +1121,9 @@
     "_seeded": "2026-05-23"
   },
   "map_filter_hops_hint": {
-    "value": "0 = apenas os nós detectados diretamente pelo dispositivo emparelhado. Os nós com contagem de saltos desconhecida são sempre exibidos.",
+    "value": "0 = apenas os nós detectados diretamente pelo dispositivo emparelhado. Os nós com contagem de saltos desconhecida ficam ocultos.",
     "_ai": true,
-    "_seeded": "2026-11-03"
+    "_seeded": "2026-12-11"
   },
   "map_filter_limit_by_hop": {
     "value": "Limitar por número de saltos",
@@ -3365,9 +3365,9 @@
     "_seeded": "2026-05-23"
   },
   "nodes_filter_hops_hint": {
-    "value": "0 = apenas os nós detectados diretamente pelo dispositivo emparelhado. Os nós com contagem de saltos desconhecida são sempre exibidos.",
+    "value": "0 = apenas os nós detectados diretamente pelo dispositivo emparelhado. Os nós com contagem de saltos desconhecida ficam ocultos.",
     "_ai": true,
-    "_seeded": "2026-05-23"
+    "_seeded": "2026-12-11"
   },
   "nodes_filter_include_online_directory": {
     "value": "Incluir listagens em diretórios online",
@@ -5780,9 +5780,9 @@
     "_seeded": "2026-05-23"
   },
   "settings_community_mqtt_footer": {
-    "value": "O MQTT só transmite enquanto você estiver emparelhado com o seu dispositivo via Bluetooth. A identidade de malha do seu dispositivo nunca é enviada: cada broker usa seu próprio par de chaves gerado. Os nomes dos observadores sempre começam com “KiekR_”.",
+    "value": "O MQTT só transmite enquanto você estiver emparelhado com o seu dispositivo via Bluetooth. A identidade de malha do seu dispositivo nunca é enviada: todos os brokers veem a mesma chave de observador pseudônima, derivada neste telefone. Os nomes dos observadores sempre começam com “KiekR_”.",
     "_ai": true,
-    "_seeded": "2026-05-23"
+    "_seeded": "2026-12-11"
   },
   "settings_community_mqtt_header": {
     "value": "Envio via MQTT",
@@ -5870,9 +5870,9 @@
     "_seeded": "2026-05-23"
   },
   "settings_community_privacy_dialog_body": {
-    "value": "O upload MQTT encaminha todos os pacotes LoRa brutos que seu dispositivo recebe (incluindo bytes criptografados que você não consegue ler) para o broker que você configurar. Padrão desativado; você o ativa por broker. Cada broker usa seu próprio par de chaves gerado, de modo que a identidade de malha do seu dispositivo nunca sai do dispositivo.",
+    "value": "O upload MQTT encaminha todos os pacotes LoRa brutos que seu dispositivo recebe (incluindo bytes criptografados que você não consegue ler) para o broker que você configurar. Padrão desativado; você o ativa por broker. Todos os brokers veem a mesma chave de observador pseudônima, derivada neste telefone, de modo que a identidade de malha do seu dispositivo nunca sai do dispositivo.",
     "_ai": true,
-    "_seeded": "2026-05-23"
+    "_seeded": "2026-12-11"
   },
   "settings_community_privacy_dialog_title": {
     "value": "Encaminhar todos os pacotes?",
@@ -15088,9 +15088,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_mode_wardriver_desc": {
-    "value": "Encaminha amostras de cobertura com a sua posição enquanto você dirige ou caminha.",
+    "value": "Encaminha amostras de cobertura com uma célula de mapa aproximada da sua posição enquanto você dirige ou caminha.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_this_phone": {
     "value": "Este telefone",
@@ -15123,9 +15123,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_wardriver_confirm_message": {
-    "value": "Este telefone vai encaminhar para a internet amostras de cobertura com a sua posição enquanto ouve a malha. Elas ficam ligadas a uma identidade pseudônima do app, não ao seu nó. Você pode voltar a qualquer momento.",
+    "value": "Este telefone vai encaminhar para a internet amostras de cobertura enquanto ouve a malha. Elas ficam ligadas a uma identidade pseudônima do app, não ao seu nó. Cada amostra leva uma célula de mapa aproximada da sua posição, nunca a sua posição exata. Você pode voltar a qualquer momento.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_wardriver_confirm_action": {
     "value": "Mudar para Wardriver",

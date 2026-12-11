@@ -1121,9 +1121,9 @@
     "_seeded": "2026-06-26"
   },
   "map_filter_hops_hint": {
-    "value": "0 = apenas os nós detetados diretamente pelo dispositivo emparelhado. Os nós com contagens de saltos desconhecidas são sempre apresentados.",
+    "value": "0 = apenas os nós detetados diretamente pelo dispositivo emparelhado. Os nós com contagem de saltos desconhecida estão ocultos.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "map_filter_limit_by_hop": {
     "value": "Limitar por número de saltos",
@@ -3364,9 +3364,9 @@
     "_seeded": "2026-06-26"
   },
   "nodes_filter_hops_hint": {
-    "value": "0 = apenas os nós detetados diretamente pelo dispositivo emparelhado. Os nós com contagens de saltos desconhecidas são sempre apresentados.",
+    "value": "0 = apenas os nós detetados diretamente pelo dispositivo emparelhado. Os nós com contagem de saltos desconhecida estão ocultos.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "nodes_filter_include_online_directory": {
     "value": "Incluir entradas em diretórios online",
@@ -5779,9 +5779,9 @@
     "_seeded": "2026-06-26"
   },
   "settings_community_mqtt_footer": {
-    "value": "O MQTT apenas transmite enquanto estiver emparelhado com o seu dispositivo através de Bluetooth. A identidade de malha do seu dispositivo nunca é enviada: cada broker utiliza o seu próprio par de chaves gerado. Os nomes dos observadores começam sempre por «KiekR_».",
+    "value": "O MQTT apenas transmite enquanto estiver emparelhado com o seu dispositivo através de Bluetooth. A identidade de malha do seu dispositivo nunca é enviada: todos os brokers veem a mesma chave de observador pseudónima, derivada neste telefone. Os nomes dos observadores começam sempre por «KiekR_».",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "settings_community_mqtt_header": {
     "value": "Carregamento via MQTT",
@@ -5869,9 +5869,9 @@
     "_seeded": "2026-06-26"
   },
   "settings_community_privacy_dialog_body": {
-    "value": "O upload MQTT reencaminha todos os pacotes LoRa em bruto que o seu dispositivo recebe (incluindo bytes encriptados que o próprio utilizador não consegue ler) para o broker que configurar. Por predefinição, esta funcionalidade está desativada; deve ativá-la individualmente para cada broker. Cada broker utiliza o seu próprio par de chaves gerado, pelo que a identidade de malha do seu dispositivo nunca sai do próprio dispositivo.",
+    "value": "O upload MQTT reencaminha todos os pacotes LoRa em bruto que o seu dispositivo recebe (incluindo bytes encriptados que o próprio utilizador não consegue ler) para o broker que configurar. Por predefinição, esta funcionalidade está desativada; deve ativá-la individualmente para cada broker. Todos os brokers veem a mesma chave de observador pseudónima, derivada neste telefone, pelo que a identidade de malha do seu dispositivo nunca sai do próprio dispositivo.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "settings_community_privacy_dialog_title": {
     "value": "Encaminhar todos os pacotes?",
@@ -15087,9 +15087,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_mode_wardriver_desc": {
-    "value": "Reencaminha amostras de cobertura com a tua posição enquanto conduzes ou caminhas.",
+    "value": "Reencaminha amostras de cobertura com uma célula de mapa aproximada da tua posição enquanto conduzes ou caminhas.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_this_phone": {
     "value": "Este telefone",
@@ -15122,9 +15122,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_wardriver_confirm_message": {
-    "value": "Este telefone vai reencaminhar para a internet amostras de cobertura com a tua posição enquanto ouve a malha. Ficam ligadas a uma identidade pseudónima da app, não ao teu nó. Podes voltar atrás a qualquer momento.",
+    "value": "Este telefone vai reencaminhar para a internet amostras de cobertura enquanto ouve a malha. Ficam ligadas a uma identidade pseudónima da app, não ao teu nó. Cada amostra leva uma célula de mapa aproximada da tua posição, nunca a tua posição exata. Podes voltar atrás a qualquer momento.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_wardriver_confirm_action": {
     "value": "Mudar para Wardriver",

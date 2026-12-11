@@ -1121,9 +1121,9 @@
     "_seeded": "2026-06-26"
   },
   "map_filter_hops_hint": {
-    "value": "0 = samo vozlišča, ki jih je povezana naprava neposredno zaznala. Vozlišča z neznanim številom posredovanj so vedno prikazana.",
+    "value": "0 = samo vozlišča, ki jih je povezana naprava neposredno zaznala. Vozlišča z neznanim številom posredovanj so skrita.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "map_filter_limit_by_hop": {
     "value": "Omejitev po številu skokov",
@@ -3366,9 +3366,9 @@
     "_seeded": "2026-06-26"
   },
   "nodes_filter_hops_hint": {
-    "value": "0 = samo vozlišča, ki jih je povezana naprava neposredno zaznala. Vozlišča z neznanim številom posredovanj so vedno prikazana.",
+    "value": "0 = samo vozlišča, ki jih je povezana naprava neposredno zaznala. Vozlišča z neznanim številom posredovanj so skrita.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "nodes_filter_include_online_directory": {
     "value": "Vključi vpise v spletni imenik",
@@ -5781,9 +5781,9 @@
     "_seeded": "2026-06-26"
   },
   "settings_community_mqtt_footer": {
-    "value": "MQTT posreduje podatke le, dokler ste povezani z napravo prek Bluetootha. Identiteta mreže vaše naprave se nikoli ne naloži: vsak posrednik uporablja svoj lastni, samogeneriran par ključev. Imena opazovalcev se vedno začnejo z »KiekR_«.",
+    "value": "MQTT posreduje podatke le, dokler ste povezani z napravo prek Bluetootha. Identiteta vaše naprave v omrežju se nikoli ne naloži: vsak posrednik vidi isti ključ psevdonimnega opazovalca, izpeljan na tem telefonu. Imena opazovalcev se vedno začnejo z »KiekR_«.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "settings_community_mqtt_header": {
     "value": "Prenos prek protokola MQTT",
@@ -5871,9 +5871,9 @@
     "_seeded": "2026-06-26"
   },
   "settings_community_privacy_dialog_body": {
-    "value": "Funkcija MQTT upload posreduje vsak neobdelan LoRa-paket, ki ga vaša naprava sprejme (vključno s šifriranimi bajti, ki jih sami ne morete prebrati) posredniku, ki ga nastavite. Privzeto je izklopljena; vklopite jo za vsakega posrednika posebej. Vsak posrednik uporablja svoj lastni, samogeneriran par ključev, tako da identiteta vaše naprave v omrežju nikoli ne zapusti naprave.",
+    "value": "Funkcija MQTT upload posreduje vsak neobdelan LoRa-paket, ki ga vaša naprava sprejme (vključno s šifriranimi bajti, ki jih sami ne morete prebrati) posredniku, ki ga nastavite. Privzeto je izklopljena; vklopite jo za vsakega posrednika posebej. Vsak posrednik vidi isti ključ psevdonimnega opazovalca, izpeljan na tem telefonu, tako da identiteta vaše naprave v omrežju nikoli ne zapusti naprave.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "settings_community_privacy_dialog_title": {
     "value": "Posredovati vsak paket?",
@@ -15094,9 +15094,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_mode_wardriver_desc": {
-    "value": "Posreduje vzorce pokritosti z vašim položajem, medtem ko vozite ali hodite.",
+    "value": "Posreduje vzorce pokritosti z grobo celico zemljevida vašega položaja, medtem ko vozite ali hodite.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_this_phone": {
     "value": "Ta telefon",
@@ -15129,9 +15129,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_wardriver_confirm_message": {
-    "value": "Ta telefon bo na splet posredoval vzorce pokritosti z vašim položajem, medtem ko sliši mesh. Vezani so na psevdonimno identiteto aplikacije, ne na vaše vozlišče. Kadar koli se lahko vrnete.",
+    "value": "Ta telefon bo na splet posredoval vzorce pokritosti, medtem ko sliši mesh. Vezani so na psevdonimno identiteto aplikacije, ne na vaše vozlišče. Vsak vzorec vsebuje grobo celico zemljevida vašega položaja, nikoli vašega natančnega položaja. Kadar koli se lahko vrnete.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_wardriver_confirm_action": {
     "value": "Preklopi na Wardriver",

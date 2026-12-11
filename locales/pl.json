@@ -1120,9 +1120,9 @@
     "_seeded": "2026-05-23"
   },
   "map_filter_hops_hint": {
-    "value": "0 = tylko węzły wykryte bezpośrednio przez sparowane urządzenie. Węzły o nieznanej liczbie skoków są zawsze wyświetlane.",
+    "value": "0 = tylko węzły wykryte bezpośrednio przez sparowane urządzenie. Węzły o nieznanej liczbie skoków są ukryte.",
     "_ai": true,
-    "_seeded": "2026-05-23"
+    "_seeded": "2026-12-11"
   },
   "map_filter_limit_by_hop": {
     "value": "Ograniczenie według liczby skoków",
@@ -3361,9 +3361,9 @@
     "_seeded": "2026-05-23"
   },
   "nodes_filter_hops_hint": {
-    "value": "0 = tylko węzły wykryte bezpośrednio przez sparowane urządzenie. Węzły o nieznanej liczbie skoków są zawsze wyświetlane.",
+    "value": "0 = tylko węzły wykryte bezpośrednio przez sparowane urządzenie. Węzły o nieznanej liczbie skoków są ukryte.",
     "_ai": true,
-    "_seeded": "2026-05-23"
+    "_seeded": "2026-12-11"
   },
   "nodes_filter_include_online_directory": {
     "value": "Dodaj wpisy do katalogów internetowych",
@@ -5773,9 +5773,9 @@
     "_seeded": "2026-05-23"
   },
   "settings_community_mqtt_footer": {
-    "value": "MQTT przekazuje dane tylko wtedy, gdy jesteś sparowany z urządzeniem przez Bluetooth. Tożsamość sieci siatki urządzenia nigdy nie jest przesyłana: każdy broker korzysta z własnej, wygenerowanej pary kluczy. Nazwy obserwatorów zawsze zaczynają się od „KiekR_”.",
+    "value": "MQTT przekazuje dane tylko wtedy, gdy jesteś sparowany z urządzeniem przez Bluetooth. Tożsamość sieciowa Twojego urządzenia nigdy nie jest przesyłana: każdy broker widzi ten sam pseudonimowy klucz obserwatora, wyprowadzony na tym telefonie. Nazwy obserwatorów zawsze zaczynają się od „KiekR_”.",
     "_ai": true,
-    "_seeded": "2026-11-03"
+    "_seeded": "2026-12-11"
   },
   "settings_community_mqtt_header": {
     "value": "Przesyłanie danych przez MQTT",
@@ -5863,9 +5863,9 @@
     "_seeded": "2026-05-23"
   },
   "settings_community_privacy_dialog_body": {
-    "value": "Funkcja przesyłania MQTT przekazuje każdy nieprzetworzony pakiet LoRa odebrany przez urządzenie (w tym zaszyfrowane bajty, których użytkownik nie jest w stanie odczytać) do skonfigurowanego brokera. Domyślnie funkcja jest wyłączona; można ją włączyć dla poszczególnych brokerów. Każdy broker korzysta z własnej, wygenerowanej pary kluczy, dzięki czemu tożsamość sieciowa urządzenia nigdy nie opuszcza samego urządzenia.",
+    "value": "Funkcja przesyłania MQTT przekazuje każdy nieprzetworzony pakiet LoRa odebrany przez urządzenie (w tym zaszyfrowane bajty, których użytkownik nie jest w stanie odczytać) do skonfigurowanego brokera. Domyślnie funkcja jest wyłączona; można ją włączyć dla poszczególnych brokerów. Każdy broker widzi ten sam pseudonimowy klucz obserwatora, wyprowadzony na tym telefonie, dzięki czemu tożsamość sieciowa Twojego urządzenia nigdy go nie opuszcza.",
     "_ai": true,
-    "_seeded": "2026-05-23"
+    "_seeded": "2026-12-11"
   },
   "settings_community_privacy_dialog_title": {
     "value": "Przesyłać każdy pakiet?",
@@ -15086,9 +15086,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_mode_wardriver_desc": {
-    "value": "Przekazuje próbki zasięgu z Twoją pozycją podczas jazdy lub spaceru.",
+    "value": "Przekazuje próbki zasięgu z przybliżoną komórką mapy Twojej pozycji podczas jazdy lub spaceru.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_this_phone": {
     "value": "Ten telefon",
@@ -15121,9 +15121,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_wardriver_confirm_message": {
-    "value": "Ten telefon będzie przekazywał do internetu próbki zasięgu z Twoją pozycją, gdy słyszy sieć mesh. Są powiązane z pseudonimową tożsamością aplikacji, a nie z Twoim węzłem. Możesz wrócić w dowolnej chwili.",
+    "value": "Ten telefon będzie przekazywał do internetu próbki zasięgu, gdy słyszy sieć mesh. Są powiązane z pseudonimową tożsamością aplikacji, a nie z Twoim węzłem. Każda próbka zawiera przybliżoną komórkę mapy Twojej pozycji, nigdy dokładną pozycję. Możesz wrócić w dowolnej chwili.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_wardriver_confirm_action": {
     "value": "Przełącz na Wardriver",

@@ -1121,9 +1121,9 @@
     "_seeded": "2026-06-26"
   },
   "map_filter_hops_hint": {
-    "value": "0 = endast noder som den parkopplade enheten har upptäckt direkt. Noder med okänt antal hopp visas alltid.",
+    "value": "0 = endast noder som den parkopplade enheten har upptäckt direkt. Noder med okänt antal hopp döljs.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "map_filter_limit_by_hop": {
     "value": "Begränsning efter antal hopp",
@@ -3364,9 +3364,9 @@
     "_seeded": "2026-06-26"
   },
   "nodes_filter_hops_hint": {
-    "value": "0 = endast noder som den parkopplade enheten har upptäckt direkt. Noder med okänt antal hopp visas alltid.",
+    "value": "0 = endast noder som den parkopplade enheten har upptäckt direkt. Noder med okänt antal hopp döljs.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "nodes_filter_include_online_directory": {
     "value": "Inkludera poster i onlinekataloger",
@@ -5779,9 +5779,9 @@
     "_seeded": "2026-06-26"
   },
   "settings_community_mqtt_footer": {
-    "value": "MQTT vidarebefordrar endast data så länge du är ansluten till din enhet via Bluetooth. Enhetens mesh-identitet laddas aldrig upp: varje mäklare använder sitt eget genererade nyckelpar. Observatörernas namn börjar alltid med ”KiekR_”.",
+    "value": "MQTT vidarebefordrar endast data så länge du är ansluten till din enhet via Bluetooth. Enhetens mesh-identitet laddas aldrig upp: varje mäklare ser samma pseudonyma observatörsnyckel, som härleds på den här telefonen. Observatörernas namn börjar alltid med ”KiekR_”.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "settings_community_mqtt_header": {
     "value": "MQTT-uppladdning",
@@ -5869,9 +5869,9 @@
     "_seeded": "2026-06-26"
   },
   "settings_community_privacy_dialog_body": {
-    "value": "MQTT-uppladdning vidarebefordrar alla obearbetade LoRa-paket som din enhet tar emot (inklusive krypterade byte som du inte själv kan läsa) till den mäklare du konfigurerar. Standardinställningen är avstängd; du aktiverar funktionen per mäklare. Varje mäklare använder ett eget genererat nyckelpar, vilket innebär att din enhets nätverksidentitet aldrig lämnar enheten.",
+    "value": "MQTT-uppladdning vidarebefordrar alla obearbetade LoRa-paket som din enhet tar emot (inklusive krypterade byte som du inte själv kan läsa) till den mäklare du konfigurerar. Standardinställningen är avstängd; du aktiverar funktionen per mäklare. Varje mäklare ser samma pseudonyma observatörsnyckel, som härleds på den här telefonen, vilket innebär att din enhets nätverksidentitet aldrig lämnar enheten.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "settings_community_privacy_dialog_title": {
     "value": "Vidarebefordra varje paket?",
@@ -15086,9 +15086,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_mode_wardriver_desc": {
-    "value": "Vidarebefordrar täckningsmätningar med din position medan du kör eller går.",
+    "value": "Vidarebefordrar täckningsmätningar med en grov kartcell för din position medan du kör eller går.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_this_phone": {
     "value": "Den här telefonen",
@@ -15121,9 +15121,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_wardriver_confirm_message": {
-    "value": "Den här telefonen vidarebefordrar täckningsmätningar med din position till internet medan den hör mesh. De är knutna till en pseudonym appidentitet, inte till din nod. Du kan byta tillbaka när som helst.",
+    "value": "Den här telefonen vidarebefordrar täckningsmätningar till internet medan den hör mesh. De är knutna till en pseudonym appidentitet, inte till din nod. Varje mätning innehåller en grov kartcell för din position, aldrig din exakta position. Du kan byta tillbaka när som helst.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_wardriver_confirm_action": {
     "value": "Byt till Wardriver",

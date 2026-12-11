@@ -1121,9 +1121,9 @@
     "_seeded": "2026-06-26"
   },
   "map_filter_hops_hint": {
-    "value": "0 = numai nodurile detectate direct de dispozitivul asociat. Nodurile cu număr necunoscut de salturi sunt afișate întotdeauna.",
+    "value": "0 = numai nodurile detectate direct de dispozitivul asociat. Nodurile cu număr necunoscut de salturi sunt ascunse.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "map_filter_limit_by_hop": {
     "value": "Limită în funcție de numărul de salturi",
@@ -3365,9 +3365,9 @@
     "_seeded": "2026-06-26"
   },
   "nodes_filter_hops_hint": {
-    "value": "0 = numai nodurile detectate direct de dispozitivul asociat. Nodurile cu număr necunoscut de salturi sunt afișate întotdeauna.",
+    "value": "0 = numai nodurile detectate direct de dispozitivul asociat. Nodurile cu număr necunoscut de salturi sunt ascunse.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "nodes_filter_include_online_directory": {
     "value": "Includeți înregistrări în directoarele online",
@@ -5780,9 +5780,9 @@
     "_seeded": "2026-06-26"
   },
   "settings_community_mqtt_footer": {
-    "value": "MQTT transmite date doar atât timp cât ești conectat la dispozitivul tău prin Bluetooth. Identitatea de rețea mesh a dispozitivului tău nu este încărcată niciodată: fiecare broker utilizează propria pereche de chei generată. Numele observatorilor încep întotdeauna cu „KiekR_”.",
+    "value": "MQTT transmite date doar atât timp cât ești conectat la dispozitivul tău prin Bluetooth. Identitatea de rețea mesh a dispozitivului tău nu este încărcată niciodată: fiecare broker vede aceeași cheie de observator pseudonimă, derivată pe acest telefon. Numele observatorilor încep întotdeauna cu „KiekR_”.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "settings_community_mqtt_header": {
     "value": "Încărcare MQTT",
@@ -5870,9 +5870,9 @@
     "_seeded": "2026-06-26"
   },
   "settings_community_privacy_dialog_body": {
-    "value": "Funcția de încărcare MQTT redirecționează fiecare pachet LoRa neprelucrat pe care îl recepționează dispozitivul tău (inclusiv octeții criptați pe care nu îi poți citi tu însuți) către brokerul pe care îl configurezi. Opțiunea este dezactivată implicit; o poți activa pentru fiecare broker în parte. Fiecare broker utilizează propria pereche de chei generată, astfel încât identitatea de rețea a dispozitivului tău nu părăsește niciodată dispozitivul.",
+    "value": "Funcția de încărcare MQTT redirecționează fiecare pachet LoRa neprelucrat pe care îl recepționează dispozitivul tău (inclusiv octeții criptați pe care nu îi poți citi tu însuți) către brokerul pe care îl configurezi. Opțiunea este dezactivată implicit; o poți activa pentru fiecare broker în parte. Fiecare broker vede aceeași cheie de observator pseudonimă, derivată pe acest telefon, astfel încât identitatea de rețea mesh a dispozitivului tău nu părăsește niciodată dispozitivul.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "settings_community_privacy_dialog_title": {
     "value": "Să redirecționez fiecare pachet?",
@@ -15091,9 +15091,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_mode_wardriver_desc": {
-    "value": "Trimite eșantioane de acoperire cu poziția ta cât timp conduci sau mergi pe jos.",
+    "value": "Trimite eșantioane de acoperire cu o celulă de hartă aproximativă a poziției tale cât timp conduci sau mergi pe jos.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_this_phone": {
     "value": "Acest telefon",
@@ -15126,9 +15126,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_wardriver_confirm_message": {
-    "value": "Acest telefon va trimite pe internet eșantioane de acoperire cu poziția ta cât timp aude rețeaua mesh. Ele sunt legate de o identitate pseudonimă a aplicației, nu de nodul tău. Poți reveni oricând.",
+    "value": "Acest telefon va trimite pe internet eșantioane de acoperire cât timp aude rețeaua mesh. Ele sunt legate de o identitate pseudonimă a aplicației, nu de nodul tău. Fiecare eșantion conține o celulă de hartă aproximativă a poziției tale, niciodată poziția ta exactă. Poți reveni oricând.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_wardriver_confirm_action": {
     "value": "Treci la Wardriver",

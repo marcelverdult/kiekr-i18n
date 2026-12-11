@@ -1121,9 +1121,9 @@
     "_seeded": "2026-06-26"
   },
   "map_filter_hops_hint": {
-    "value": "0 = kun noder, som den parrede enhed kan høre direkte. Noder med ukendt antal hop vises altid.",
+    "value": "0 = kun noder, som den parrede enhed kan høre direkte. Noder med ukendt antal hop skjules.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "map_filter_limit_by_hop": {
     "value": "Begrænsning efter antal hop",
@@ -3364,9 +3364,9 @@
     "_seeded": "2026-06-26"
   },
   "nodes_filter_hops_hint": {
-    "value": "0 = kun noder, som den parrede enhed kan høre direkte. Noder med ukendt antal hop vises altid.",
+    "value": "0 = kun noder, som den parrede enhed kan høre direkte. Noder med ukendt antal hop skjules.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "nodes_filter_include_online_directory": {
     "value": "Medtag poster i online-vejvisere",
@@ -5779,9 +5779,9 @@
     "_seeded": "2026-06-26"
   },
   "settings_community_mqtt_footer": {
-    "value": "MQTT videresender kun, mens du er parret med din enhed via Bluetooth. Din enheds mesh-identitet uploades aldrig: hver broker bruger sit eget genererede nøglepar. Observatørnavne starter altid med »KiekR_«.",
+    "value": "MQTT videresender kun, mens du er parret med din enhed via Bluetooth. Din enheds mesh-identitet uploades aldrig: hver broker ser den samme pseudonyme observatørnøgle, som er afledt på denne telefon. Observatørnavne starter altid med »KiekR_«.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "settings_community_mqtt_header": {
     "value": "MQTT-upload",
@@ -5869,9 +5869,9 @@
     "_seeded": "2026-06-26"
   },
   "settings_community_privacy_dialog_body": {
-    "value": "MQTT-upload videresender alle rå LoRa-pakker, som din enhed modtager (herunder krypterede bytes, som du ikke selv kan læse) til den broker, du har konfigureret. Standardindstillingen er slået fra; du skal aktivere funktionen for hver enkelt broker. Hver broker bruger sit eget genererede nøglepar, så din enheds mesh-identitet aldrig forlader enheden.",
+    "value": "MQTT-upload videresender alle rå LoRa-pakker, som din enhed modtager (herunder krypterede bytes, som du ikke selv kan læse) til den broker, du har konfigureret. Standardindstillingen er slået fra; du skal aktivere funktionen for hver enkelt broker. Hver broker ser den samme pseudonyme observatørnøgle, som er afledt på denne telefon, så din enheds mesh-identitet aldrig forlader enheden.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "settings_community_privacy_dialog_title": {
     "value": "Skal alle pakker videresendes?",
@@ -15086,9 +15086,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_mode_wardriver_desc": {
-    "value": "Videresender dækningsmålinger med din position, mens du kører eller går.",
+    "value": "Videresender dækningsmålinger med en grov kortcelle for din position, mens du kører eller går.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_this_phone": {
     "value": "Denne telefon",
@@ -15121,9 +15121,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_wardriver_confirm_message": {
-    "value": "Denne telefon videresender dækningsmålinger med din position til internettet, mens den hører mesh. De er knyttet til en pseudonym app-identitet, ikke til din node. Du kan skifte tilbage når som helst.",
+    "value": "Denne telefon videresender dækningsmålinger til internettet, mens den hører mesh. De er knyttet til en pseudonym app-identitet, ikke til din node. Hver måling indeholder en grov kortcelle for din position, aldrig din præcise position. Du kan skifte tilbage når som helst.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_wardriver_confirm_action": {
     "value": "Skift til Wardriver",

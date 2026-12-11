@@ -946,8 +946,9 @@
     "_human": true
   },
   "map_filter_hops_hint": {
-    "value": "0 = seulement les nœuds entendus directement par l'appareil appairé. Les nœuds dont le nombre de sauts est inconnu sont toujours affichés.",
-    "_human": true
+    "value": "0 = seulement les nœuds entendus directement par l'appareil appairé. Les nœuds dont le nombre de sauts est inconnu sont masqués.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
   },
   "map_filter_limit_by_hop": {
     "value": "Limiter par nombre de sauts",
@@ -2817,8 +2818,9 @@
     "_human": true
   },
   "nodes_filter_hops_hint": {
-    "value": "0 = seulement les nœuds entendus directement par l'appareil appairé. Les nœuds dont le nombre de sauts est inconnu sont toujours affichés.",
-    "_human": true
+    "value": "0 = seulement les nœuds entendus directement par l'appareil appairé. Les nœuds dont le nombre de sauts est inconnu sont masqués.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
   },
   "nodes_filter_include_online_directory": {
     "value": "Inclure les entrées du répertoire en ligne",
@@ -4834,8 +4836,9 @@
     "_human": true
   },
   "settings_community_mqtt_footer": {
-    "value": "MQTT ne relaie que lorsque vous êtes appairé à votre appareil en Bluetooth. L'identité mesh de votre appareil n'est jamais envoyée : chaque broker utilise sa propre paire de clés générée. Les noms d'observateur commencent toujours par « KiekR_ ».",
-    "_human": true
+    "value": "MQTT ne relaie que lorsque vous êtes appairé à votre appareil en Bluetooth. L'identité mesh de votre appareil n'est jamais envoyée : chaque broker voit la même clé d'observateur pseudonyme, dérivée sur ce téléphone. Les noms d'observateur commencent toujours par « KiekR_ ».",
+    "_ai": true,
+    "_seeded": "2026-12-11"
   },
   "settings_community_mqtt_header": {
     "value": "Envoi MQTT",
@@ -4906,8 +4909,9 @@
     "_human": true
   },
   "settings_community_privacy_dialog_body": {
-    "value": "L'envoi MQTT transmet chaque paquet LoRa brut entendu par votre appareil (y compris les octets chiffrés que vous ne pouvez pas lire vous-même) au broker que vous configurez. Désactivé par défaut ; vous l'activez par broker. Chaque broker utilise sa propre paire de clés générée pour que l'identité mesh de votre appareil ne quitte jamais l'appareil.",
-    "_human": true
+    "value": "L'envoi MQTT transmet chaque paquet LoRa brut entendu par votre appareil (y compris les octets chiffrés que vous ne pouvez pas lire vous-même) au broker que vous configurez. Désactivé par défaut ; vous l'activez par broker. Chaque broker voit la même clé d'observateur pseudonyme, dérivée sur ce téléphone, de sorte que l'identité mesh de votre appareil ne quitte jamais l'appareil.",
+    "_ai": true,
+    "_seeded": "2026-12-11"
   },
   "settings_community_privacy_dialog_title": {
     "value": "Transférer chaque paquet ?",
@@ -13821,9 +13825,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_mode_wardriver_desc": {
-    "value": "Transmet des mesures de couverture avec ta position pendant que tu roules ou marches.",
+    "value": "Transmet des mesures de couverture avec une cellule de carte approximative de ta position pendant que tu roules ou marches.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_this_phone": {
     "value": "Ce téléphone",
@@ -13856,9 +13860,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_wardriver_confirm_message": {
-    "value": "Ce téléphone transmettra à Internet des mesures de couverture avec ta position pendant qu'il entend le mesh. Elles sont liées à une identité d'appli pseudonyme, pas à ton nœud. Tu peux revenir en arrière à tout moment.",
+    "value": "Ce téléphone transmettra à Internet des mesures de couverture pendant qu'il entend le mesh. Elles sont liées à une identité d'appli pseudonyme, pas à ton nœud. Chaque mesure contient une cellule de carte approximative de ta position, jamais ta position exacte. Tu peux revenir en arrière à tout moment.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_wardriver_confirm_action": {
     "value": "Passer à Wardriver",

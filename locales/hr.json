@@ -1121,9 +1121,9 @@
     "_seeded": "2026-06-26"
   },
   "map_filter_hops_hint": {
-    "value": "0 = samo čvorovi koje je uparena jedinica izravno čula. Čvorovi s nepoznatim brojem preskoka uvijek su prikazani.",
+    "value": "0 = samo čvorovi koje je uparena jedinica izravno čula. Čvorovi s nepoznatim brojem preskoka skriveni su.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "map_filter_limit_by_hop": {
     "value": "Ograničenje po broju skokova",
@@ -3365,9 +3365,9 @@
     "_seeded": "2026-06-26"
   },
   "nodes_filter_hops_hint": {
-    "value": "0 = samo čvorovi koje je uparena jedinica izravno čula. Čvorovi s nepoznatim brojem preskoka uvijek su prikazani.",
+    "value": "0 = samo čvorovi koje je uparena jedinica izravno čula. Čvorovi s nepoznatim brojem preskoka skriveni su.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "nodes_filter_include_online_directory": {
     "value": "Uključite unose iz internetskih imenika",
@@ -5780,9 +5780,9 @@
     "_seeded": "2026-06-26"
   },
   "settings_community_mqtt_footer": {
-    "value": "MQTT samo prosljeđuje poruke dok ste povezani sa svojim uređajem putem Bluetootha. Identitet mreže vašeg uređaja nikada se ne prenosi: svaki broker koristi vlastiti generirani par ključeva. Imena promatrača uvijek počinju s \"KiekR_\".",
+    "value": "MQTT samo prosljeđuje poruke dok ste povezani sa svojim uređajem putem Bluetootha. Mrežni identitet vašeg uređaja nikada se ne prenosi: svaki broker vidi isti ključ pseudonimnog promatrača, izveden na ovom telefonu. Imena promatrača uvijek počinju s \"KiekR_\".",
     "_ai": true,
-    "_seeded": "2026-11-03"
+    "_seeded": "2026-12-11"
   },
   "settings_community_mqtt_header": {
     "value": "MQTT učitavanje",
@@ -5870,9 +5870,9 @@
     "_seeded": "2026-06-26"
   },
   "settings_community_privacy_dialog_body": {
-    "value": "MQTT upload prosljeđuje svaki sirovi LoRa paket koji vaš uređaj čuje (uključujući šifrirane bajtove koje sami ne možete pročitati) brokeru koji konfigurirate. Po zadanom je isključeno; uključujete ga za svakog brokera pojedinačno. Svaki broker koristi vlastiti generirani par ključeva, pa mrežni identitet vašeg uređaja nikada ne napušta uređaj.",
+    "value": "MQTT upload prosljeđuje svaki sirovi LoRa paket koji vaš uređaj čuje (uključujući šifrirane bajtove koje sami ne možete pročitati) brokeru koji konfigurirate. Po zadanom je isključeno; uključujete ga za svakog brokera pojedinačno. Svaki broker vidi isti ključ pseudonimnog promatrača, izveden na ovom telefonu, pa mrežni identitet vašeg uređaja nikada ne napušta uređaj.",
     "_ai": true,
-    "_seeded": "2026-06-26"
+    "_seeded": "2026-12-11"
   },
   "settings_community_privacy_dialog_title": {
     "value": "Proslijediti svaki paket?",
@@ -15090,9 +15090,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_mode_wardriver_desc": {
-    "value": "Prosljeđuje uzorke pokrivenosti s tvojim položajem dok voziš ili hodaš.",
+    "value": "Prosljeđuje uzorke pokrivenosti s grubom ćelijom karte tvog položaja dok voziš ili hodaš.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_this_phone": {
     "value": "Ovaj telefon",
@@ -15125,9 +15125,9 @@
     "_seeded": "2026-11-26"
   },
   "sharing_wardriver_confirm_message": {
-    "value": "Ovaj telefon će na internet prosljeđivati uzorke pokrivenosti s tvojim položajem dok čuje mesh. Vezani su uz pseudonimni identitet aplikacije, a ne uz tvoj čvor. Možeš se vratiti bilo kada.",
+    "value": "Ovaj telefon će na internet prosljeđivati uzorke pokrivenosti dok čuje mesh. Vezani su uz pseudonimni identitet aplikacije, a ne uz tvoj čvor. Svaki uzorak sadrži grubu ćeliju karte tvog položaja, nikada tvoj točan položaj. Možeš se vratiti bilo kada.",
     "_ai": true,
-    "_seeded": "2026-11-26"
+    "_seeded": "2026-12-11"
   },
   "sharing_wardriver_confirm_action": {
     "value": "Prebaci na Wardriver",
