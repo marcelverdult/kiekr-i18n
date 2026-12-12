@@ -3,7 +3,7 @@
     "language": "sl",
     "name": "Slovenščina",
     "managed_by": "community",
-    "updated": "2026-12-11"
+    "updated": "2026-12-13"
   },
   "add_channel_duplicate_key": {
     "value": "Ta ključ že pripada »%1$s«.",
@@ -13288,11 +13288,6 @@
     "_ai": true,
     "_seeded": "2026-10-06"
   },
-  "changelog_footer_english": {
-    "value": "Opombe ob izdaji so napisane v angleščini.",
-    "_ai": true,
-    "_seeded": "2026-10-06"
-  },
   "settings_chats_retention_never": {
     "value": "Nikoli ne izbriši",
     "_ai": true,
@@ -17150,5 +17145,1205 @@
     "value": "Način Wardriver ohrani vklopljen vsaj en cilj pokritosti. Če želiš ustaviti vsa nalaganja pokritosti, izberi drug način na strani Deljenje.",
     "_ai": true,
     "_seeded": "2026-12-11"
+  },
+  "changelog_entry_9983a0e38c": {
+    "value": "Način z osebo zaupanja: oseba zaupanja nastavi PIN ter potrjuje kanale in stike; aplikacija nato prikazuje samo te klepete, nove stike in kanale pa lahko dodaja samo oseba zaupanja. Osebe zaupanja lahko na radiu vklopijo GPS in dobijo eno opozorilo o bateriji, ko radio pade pod 20 odstotkov, skrbnik pozabljen PIN ponastavi prek radia, razdelek Omejitve pa pove, česa zaklep ne pokriva (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5c4cdebf7c": {
+    "value": "Moje vozlišče: stran Profil akumulatorja za vsako vozlišče iz meritev prepozna vrsto celice (LiPo 1S ali 2S, LiFePO4, brez baterije), vrsto lahko izbereš tudi sam, stran ponavljalnika ali sobnega strežnika pa prikaže odstotek baterije, ko tam izbereš vrsto celice (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_631cfc0b32": {
+    "value": "Baterija: izberi Varčen, Običajen ali Hiter za to, kako pogosto se baterija bere, sekunde najdeš pod Napredno (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0da2d16c28": {
+    "value": "Zemljevid: oznake vrst nad zemljevidom (Vse in štiri vrste vozlišč), žebljički in gruče v barvi svoje vrste, starost je prikazana z bolj bledimi žebljički, tapnjenje žebljička pa spodaj pokaže kartico z imenom, skoki, starostjo in razdaljo, ki odpre vozlišče (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_75f0985809": {
+    "value": "Vozlišča: vrstica vrst s številom vozlišč po vrsti (»Vse N«) nad seznamom, pasica samodejnega dodajanja pa se prikaže samo ob težavi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_2c9660ea4e": {
+    "value": "Promet v živo: preklapljaj med Paketi in Povzetkom, s fiksnimi časovnimi okni od 10 sekund do 1 ure in mirno osjo Y; povzetek pokriva isto okno kot paketi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_08ef9abd7c": {
+    "value": "Konzola ponavljalnika: ukazi imajo obrazec z obsegi in opozorilo o tveganju, za vsak ukaz lahko shraniš privzete vrednosti, skripte pa izvajajo en ukaz naenkrat, počakajo na vsak odgovor in jih je mogoče deliti kot datoteko ali kodo QR (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0e6a0219d6": {
+    "value": "Podrobnosti sporočila in pot adverta: skoke poti in poti adverta je mogoče tapniti, podrobnosti sporočila prikazujejo imena ponavljalnikov, pot adverta pa pokaže, kdaj je bil advert prejet (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4fc6e0f25": {
+    "value": "Radijske prednastavitve: nova prednastavitev »Germany (SF7)« z 869.618 MHz, 62.5 kHz, SF7, CR 4/8; seznam prednastavitev označi prednastavitev samo, če tvojemu vozlišču ustreza natanko ena vrstica, in si jo po potrditvi zapomni (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_63305fe126": {
+    "value": "Klepet: dolgo pritisni puščico za pošiljanje v kanalu in izberi regijo za to eno sporočilo (ali ga pošlji brez regije ali nazaj v regiji samega kanala); naslednje sporočilo spet odide v regiji kanala (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6e432387c5": {
+    "value": "Povezovanje vozlišča: list našteva tudi naprave Bluetooth, s katerimi je tvoj telefon seznanjen, in če se po 8 sekundah ne pojavi nobeno vozlišče, stikalo »Pokaži vse naprave Bluetooth« našteje naprave v bližini z imenom in močnim signalom (največ 10, najmočnejše prve), ki jih aplikacija ni mogla preveriti; to pomaga telefonom in tablicam, ki objave vozlišča nikoli ne vidijo. Če izbrana naprava ni vozlišče MeshCore ali je vozlišče v načinu posodobitve, to sporočilo pove, namesto da bi povezava preprosto ostala izklopljena (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b0881f0e7d": {
+    "value": "Tipkovnica: vsak zaslon z besedilnim poljem ima nad tipkovnico gumb Končano, vlečenje seznama navzdol pa tipkovnico prav tako zapre; tvoje besedilo ostane in Končano nikoli ne pošlje. V klepetu gumba Končano ni (zakrival bi števec znakov), zato tam povleci seznam sporočil navzdol. Preimenovanje tvojega vozlišča ali ponavljalnika, dodajanje regije in potrditev ponastavitve na tovarniške nastavitve so zdaj listi: Return samo zapre tipkovnico, dejanje pa se izvede samo z gumbom na vrhu (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4907e1169a": {
+    "value": "Traceroute: stran ponavljalnika ima poleg Ping vrstico »Traceroute po znani poti«, kadar ima ponavljalnik naučeno pot; odpre orodje Traceroute z že izpolnjeno potjo in potjo nazaj ter ne pošlje ničesar, dokler ne tapneš Zaženi traceroute (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_43499b7573": {
+    "value": "Zemljevid: šesterokotnike pokritosti hrani 7, 30 ali 90 dni (privzeto 7) pod Zgodovina zemljevida v nastavitvah pokritosti (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f47fd247f3": {
+    "value": "Obvestila: ko se aplikacija znova poveže in iz tvojega vozlišča pobere več čakajočih sporočil, dobiš eno obvestilo na klepet s številom novih sporočil, namesto enega na sporočilo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cddc11e1b7": {
+    "value": "Vozlišča: zavihek Vozlišča pokaže, ali je samodejno dodajanje vklopljeno, in vodi do njegovih nastavitev, tudi pri Odkrij bližnjo okolico (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0506746ff0": {
+    "value": "Regije: kanali in stiki lahko pošiljajo brez regije, tudi če ima tvoje vozlišče privzeto regijo: izberi »Brez regije« na seznamu regij (pri privzeti regiji vozlišča to zahteva vgrajeno programsko opremo v12 ali novejšo), vrstica klepeta to pove, prejeto sporočilo kanala pa ponudi »Odgovori brez regije« za en sam odgovor. Seznam kanalov zdaj kanal brez lastne regije imenuje »Privzeto vozlišča« kot seznam regij, ne več »unscoped« (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c975eba7e8": {
+    "value": "Traceroute: »Vnesi predpono« doda skok po njegovi šestnajstiški predponi (na primer A3) za ponavljalnik, ki ga aplikacija ne pozna; znani ponavljalniki s to predpono so navedeni pod skokom, kratka predpona pa povzroči, da celotna sled uporabi toliko bajtov na skok, kar seznam navede (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_383b561fa6": {
+    "value": "Lociranje v živo: zapiranje zemljevida ne konča več tekoče seje v živo. Medtem ko teče, zelena vrstica nad vrstico zavihkov na vsakem zaslonu prikazuje stik, preostali čas in gumb Ustavi, tapnjenje nanjo pa odpre zemljevid stika; seja se konča, ko tapneš Ustavi, poteče 15 minut ali se povezava konča (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_285fc6c7a9": {
+    "value": "Moje vozlišče: vrstica »Ura vozlišča« v Nastavitvah pokaže, ali se ura tvojega vozlišča ujema s telefonom, in kadar prehiteva (adverti so lahko prezrti), opozorilna vrstica na vrhu vodi do popravila ure; oznaka ure v glavi, pasica in tapnjenje »Sinhronizacija ure« so odstranjeni (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd496e69fa": {
+    "value": "Moje vozlišče: kadar se privzeta regija ali širina zgoščene vrednosti poti tvojega vozlišča razlikuje od aplikacije, vprašanji prideta eno za drugim, »Odloči se kasneje« velja, dokler se ne spremeni vrednost ali vozlišče, vrstica »Vozlišče se razlikuje od aplikacije« v Nastavitvah pa ti omogoča, da se odločiš pozneje (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ea7efee937": {
+    "value": "Regije: seznam regij v upravljanju regij vozlišča prikazuje znački »Privzeta« in »Domača« pri ustreznih regijah (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_de7975e6ae": {
+    "value": "Demo način: »Preizkusi demo brez naprave« na zaslonu povezave odpre KiekR s simuliranimi stiki; nič se ne pošlje, »Zapusti demo« pa vrne tvoje lastne podatke (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e02632c96a": {
+    "value": "Urejevalnik skript: izberi ukaz s seznama s kategorijami in iskalnim poljem (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3bcd4dfcc6": {
+    "value": "Nastavitve: vrstica »Zapri aplikacijo« se najprej vpraša, nato konča povezavo z vozliščem in ustavi storitve v ozadju ter deljenje, dokler aplikacije spet ne odpreš; tvoje nastavitve in sporočila v čakalni vrsti ostanejo (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9934da17c0": {
+    "value": "Deljenje: stran Pokritost ima stikalo za vsak cilj pokritosti in se prikaže samo v načinu Wardriver; preklop na Wardriver zahteva dovoljenje za lokacijo, za ustavitev vseh prenosov pokritosti pa na strani Deljenje izbereš drug način (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f2ea745ea7": {
+    "value": "Deljenje: potrditev načina Wardriver pove, kam gre tvoja pokritost (meshcore-analyzer.eu, mapme.sh) in pod katerim imenom kartografa, z opozorilom, da je ime kartografa lahko tvoje pravo ime; Opazovalec in Wardriver zahtevata tvojo kodo IATA (Opazovalec tudi ime opazovalca), preden pošiljata na LetsMesh ali lasten broker (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_912568c96f": {
+    "value": "Prenos v skupnost: paketi opazovalca in vzorci pokritosti nosijo radijske nastavitve, na katerih so bili slišani, paketi za analyzer.eu pa se po 24 urah brez prenosa zavržejo. Nove namestitve prenašajo tudi prek mobilnih podatkov (samo Wi-Fi je izklopljen); posodobitev tvoje izbire nikoli ne spremeni (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c109703ce9": {
+    "value": "Obvestila: opozorilo o šibki bateriji ima svojo kategorijo obvestil »Baterija je skoraj prazna«, zato ga lahko v sistemskih nastavitvah utišaš ali spremeniš, ne da bi vplival na obvestila o sporočilih (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_99b7c3f0c0": {
+    "value": "Barve: Nastavitve > Videz in jezik > Barve ti omogoča spremeniti barve aplikacije, ločeno za svetlo in temno, s prednastavitvijo Visok kontrast, ter izvoziti in uvoziti svoje barve kot datoteko (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_232a4ef7e0": {
+    "value": "Klepeti: avatarji na seznamu klepetov so obroči, obarvani po vrsti (neposredni zeleni, soba vijolična, kanal nevtralen); zelena zdaj pomeni samo osebo ali v živo, števec neprebranih in čas pa sta nevtralna (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6ddd3ac38d": {
+    "value": "Konzola: ukazna vrstica dolge ukaze prelomi v največ štiri vrstice in pošilja z majhnim okroglim gumbom s puščico, bolj oddaljenim od besedila, zato ga postavitev kazalca na konec ne zadene več; Enter na tipkovnici pošlje (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d373251cf1": {
+    "value": "Stran ponavljalnika in senzorja: medtem ko teče ena zahteva (statistika, telemetrija, trace, lastnik, regije, sosedi, vgrajena programska oprema, prijava), ostali gumbi za zahteve ostanejo uporabni; drugo tapnjenje počaka na vrsto in pokaže svoj položaj z gumbom za preklic. Ukazi, ping, preimenovanje in advert še vedno čakajo, dokler ne teče nič drugega (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_342bffe4dc": {
+    "value": "Klepeti: spletni naslovi in telefonske številke v sporočilu se zdaj najdejo enako na iPhonu in Androidu: telefonske številke so povezave tudi na Androidu (običajno preverjanje povezave, nato klicalnik), kiekr.app je povezava na iPhonu, imena datotek, kot sta config.json ali main.py, pa na Androidu niso več povezave (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3105d3757a": {
+    "value": "Varnostna kopija: JSON, združljiv z MeshCore, zdaj nosi regije kanalov in ključe regij v formatu uradne aplikacije MeshCore 1.50, v obe smeri; uvoz take datoteke doda njene regije in vsak kanal vrne v njegovo regijo, hramba, ki jo vsebuje, pa se v nastavitvah Klepetov prikaže kot čakajoča, dokler je ne potrdiš (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_160f38d836": {
+    "value": "Klepeti: »Deli mojo lokacijo« v meniju plus zdaj vstavi povezavo do zemljevida (https://maps.google.com/?q=lat,lon), ki se odpre v Google Maps, Apple Maps ali brskalniku, namesto golih koordinat; povezava je daljša, zato v sporočilu potrebuje več prostega prostora (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c0e3f3782b": {
+    "value": "Companion prek WiFi: aplikacija telefona ne drži več budnega ves čas, ko je povezan prek WiFi (Android), po izgubljeni povezavi WiFi pa poskuša vedno počasneje, po prvih 9 minutah vsakih 15 minut, namesto vsakih 30 sekund (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b3c4b30295": {
+    "value": "Konzola ponavljalnika: ukazi se ne zataknejo več z neskončnim vrtečim se kolescem, ko je odgovor na prejšnji ukaz izostal; čakajoči ukazi ohranijo vrstni red, v katerem si jih poslal, in najpozneje ob koncu povezave dobijo odgovor (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0f647b1366": {
+    "value": "Companion prek WiFi: kadar tvoj WiFi izpade in je telefon na mobilnih podatkih z VPN (na primer WireGuard) do tvojega domačega omrežja, se aplikacija zdaj sama znova poveže s companionom z zasebnim naslovom prek tunela (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_335501fd33": {
+    "value": "Klepeti: ponovno pošiljanje sporočila, ki je bilo poslano kot odgovor v regiji (na primer Odgovori v #de-mitte), ohrani to regijo, namesto da bi se vrnilo na obseg kanala (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_723e734aa2": {
+    "value": "Klepeti: lepljenje dolgega besedila ga ne odreže več na meji radia; polje z rdečo pokaže, koliko bajtov je preveč, pošiljanje počaka, dokler ga ne skrajšaš, osnutek pa ohrani celotno besedilo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e9b8b3e18c": {
+    "value": "Prijava v ponavljalnik: ponavljalnik, ki zaradi pokvarjene poti nikoli ni odgovoril, spet odgovarja. Stik ne more biti več skok lastne poti (tako vpisane poti se zavrnejo, shranjene ali naučene se počistijo), pot, ki vsebuje samo ponavljalnik sam, pa na tvojem vozlišču ne ostane več (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6d3f089612": {
+    "value": "Moje vozlišče: »Prekini povezovanje« zdaj konča poskus povezave z nedosegljivim vozliščem takoj, ne šele po 45 sekundah (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eedaa8ce83": {
+    "value": "Povezovanje: kadar prva povezava z vozliščem takoj po iskanju na nekaterih telefonih spodleti, se aplikacija sama znova poskusi povezati z njim, spodletela povezava z novim vozliščem pa v ozadju ne povezuje več prejšnjega (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f26d0bc02a": {
+    "value": "Povezovanje: vklop Bluetooth iz Mojega vozlišča ne sproži več skritega iskanja, list za povezovanje pa najde bližnja vozlišča takoj po odobritvi dovoljenja za lokacijo, ne šele po ponovnem zagonu aplikacije (Android 8 do 11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d996d31a0e": {
+    "value": "Companion prek WiFi: aplikacija se ne zamrzne več (»aplikacija se ne odziva«), ko na zasedenem telefonu poskuša doseči izgubljen companion prek WiFi (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eb6549bc6e": {
+    "value": "Traceroute in Ping: ponavljalnika ni treba več najprej dodati v tvoje vozlišče, zato sledenje do njega ne more več izriniti starejšega stika s polnega vozlišča (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d54e7066a2": {
+    "value": "Klepeti: tvoje lastno neposredno sporočilo se ne pojavi več drugič kot sporočilo od stika; že shranjene kopije se počistijo ob naslednjem zagonu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5b6d3686d2": {
+    "value": "Moje vozlišče: novo ime vozlišča se po shranjevanju prikaže takoj in se vrne na prejšnje ime, če ga vozlišče zavrne, ne potrdi ali povezava prej izpade (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4a4731514": {
+    "value": "Prenos v skupnost: izklop in ponovni vklop cilja prenosa ne prenese več zadnjih 72 ur paketov drugič; cilj dobi vsak paket enkrat, od trenutka, ko je bil vklopljen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b530ff39ab": {
+    "value": "Klepeti: sporočila kanala, ki prispejo ob veliki prometni obremenitvi, ohranijo skoke in pot, namesto da bi pokazala »iz naprave« (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_94ef5e9d02": {
+    "value": "Klepeti: neposredno sporočilo po radijskem odkrivanju ne ostane več na »pošiljam«; še naprej poskuša znova in konča pravočasno (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7bb0c46697": {
+    "value": "Povezava z vozliščem: paketi, ki jih je tvoje vozlišče slišalo tik preden je povezava izpadla, se ne zavržejo več; prikažejo se v klepetih in prometu v živo kot vsi drugi (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d0082385eb": {
+    "value": "Moje vozlišče: po »Popravi in znova zaženi« stran z uro ne čaka več v nedogled; po 2 minutah pove, kaj preveriti, če se vozlišče ne vrne (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ca23ea2630": {
+    "value": "Lociranje v živo: obvestilo »povezava izgubljena« na zemljevidu izgine, ko je vozlišče spet povezano (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f23337e7a1": {
+    "value": "Deljenje stika: »Moji kontaktni podatki«, koda QR in »Deli svoj ključ« vedno delijo ime in ključ istega vozlišča (povezanega ali zadnjega, ko si brez povezave) in ne mešajo več dveh vozlišč (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b79d4e34ae": {
+    "value": "Povezava z vozliščem: vozlišča ESP32 ne izgubljajo več tiho ukazov, ko jih odide veliko naenkrat, na primer med povezovanjem (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5a7e8402fc": {
+    "value": "Povezava z vozliščem: kadar tvoje vozlišče ne potrdi nastavitve ali stika, aplikacija to zdaj pove, namesto da bi tiho spodletela, neodgovorjena objava v kanalu pa po 20 sekundah pokaže Poskusi znova (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_921acb3dc1": {
+    "value": "Moje vozlišče: po preklopu na drug companion ime, baterija, krivulja baterije in ploščica senzorja ne prikazujejo več vrednosti prejšnje naprave (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_da2821e366": {
+    "value": "Prenos v skupnost: lastna instanca na istem strežniku kot druga (na primer z drugimi temami) se po posodobitvi aplikacije ne izbriše več (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fdde8f194f": {
+    "value": "Companion prek WiFi: tapnjenje drugega companiona prek WiFi, medtem ko je en povezan, se zdaj res preklopi nanj, »Prekini povezavo WiFi« pa popolnoma konča staro povezavo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b3650a69ad": {
+    "value": "Klepeti: Poskusi znova brez povezanega vozlišča to zdaj pove v pogovoru, namesto da bi ne naredil nič ali porabil poskusa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4c8f631ad5": {
+    "value": "Klepeti: sporočilo kanala, katerega potrditev iz tvojega vozlišča je bila ob koncu povezave še odprta, ne ostane več za vedno na »pošiljam«; pokaže »brez ACK« z možnostjo Poskusi znova (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ce495d660d": {
+    "value": "Moje vozlišče: konzola naprave ne ostane več na »Teče«, ko se odgovor izgubi; po 20 sekundah pove, da vozlišče ni odgovorilo, pozen odgovor pa ne pristane več pod naslednjim ukazom (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1e124a1b70": {
+    "value": "Vozlišča: kadar povezava z vozliščem izpade med zahtevo ponavljalnika, lociranjem v živo ali seznamom dostopa, aplikacija to pove, namesto da bi sporočila »ni odgovora« (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4f93e172e": {
+    "value": "Klepeti: tapnjenje Odgovori na sporočilu kanala ne izbriše več tega, kar si že napisal; omemba se doda tvojemu besedilu, prazno polje pa še vedno dobi »@[Ime]: « kot prej (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6520674f23": {
+    "value": "Moje vozlišče: čas delovanja šteje naprej, medtem ko je zaslon odprt, namesto da bi zamrznil (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5ba5db0304": {
+    "value": "Klepeti: zgoščeno vrednost in transportno kodo v podrobnostih paketa je mogoče izbrati in kopirati; iOS zdaj prikazuje tudi transportno kodo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a191d4ac3a": {
+    "value": "Klepeti: dve sporočili, poslani hitro drugo za drugim, odideta vsako v svoji regiji (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_751c568882": {
+    "value": "Veliko besedilo: oznake zavihkov, filter klepetov in pasice ostanejo berljive tudi z največjo sistemsko pisavo (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_16047a4af3": {
+    "value": "iOS: gumb + v vnosni vrstici klepeta ne ostane več skrit, potem ko se njegov meni zapre s tapnjenjem drugam, in se spet poravna z besedilnim poljem.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_743770c0f2": {
+    "value": "Zasukani zemljevidi: kompas ni več prekrit z gumbi zemljevida na zemljevidu pokritosti (iOS + Android) in na zavihku Zemljevid v Androidu.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_20ea809a24": {
+    "value": "Klepeti: sporočilo kanala, ki čaka na vozlišču, ko se aplikacija znova poveže, se ne izgubi več; to je večinoma prizadelo povezave prek TCP posrednika, ki sporočila predpomni (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3de3af7ddf": {
+    "value": "Klepeti: prejeta sporočila v drugem jeziku dobijo gumb Prevedi; prevajanje teče na tvoji napravi in Pokaži izvirnik preklopi nazaj; Nastavitve > Klepeti > Prevajanje (iOS 18 ali novejši z Apple Translation, Android z Google ML Kit po tvojem soglasju) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c1c7f95cc2": {
+    "value": "Klepeti: emoji odzivi na sporočila v kanalih in neposredna sporočila: dolgo pritisni prejeto sporočilo, Odzovi se, izberi emoji; odzivi se prikažejo kot značke pod sporočilom, tapni značko, da vidiš, kdo se je odzval; Nastavitve > Obvestila > Odzivi na moja sporočila (privzeto vklopljeno) sporoča odzive na tvoja sporočila. Združljivo z MeshCoreOne; odzivi iz meshcore-open se prejemajo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0c1170489e": {
+    "value": "Vozlišča: stran s podrobnostmi vozlišča pokaže pot, po kateri je do tebe prišel njegov zadnji advert, skok za skokom z imeni ponavljalnikov, kjer so znana (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8bace9e8ac": {
+    "value": "Klepeti: ko v sporočilo kanala vtipkaš @, se prikaže seznam znanih pošiljateljev kanala; tapnjenje imena vstavi @[Ime] in presledek (iOS dopolni na koncu besedila) (iOS + Android) (dm_c-05).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c7fb38d64e": {
+    "value": "Traceroute: skok, katerega predpono si delijo drugi znani ponavljalniki, dobi opozorilno vrstico z njihovimi imeni (iOS + Android) (path-14).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_caae07bcfc": {
+    "value": "Nastavitve, Kanali: javni kanal vedno ostane na vrhu seznama, označen z majhno ikono bucike, ne glede na vrstni red razvrščanja (iOS + Android) (chan-20).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0744373934": {
+    "value": "Nastavitve, Kanali: seznam je mogoče razvrstiti po imenu ali zadnji dejavnosti; kanali, nameščeni na tvojem vozlišču, ostanejo na vrhu, Android jih zdaj združuje kot iOS (iOS + Android) (chan-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_666d64744d": {
+    "value": "Stiki: gumb za deljenje stika zdaj ponuja »Deli kot zero-hop Advert«, ki vozlišče prosi, naj enkrat po radiu odda advert tega stika, ob kodi QR (iOS + Android) (impo-16).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_55241554e5": {
+    "value": "Nastavitve: izberi Celzij ali Fahrenheit za temperature senzorjev in vozlišč pod Videz (iOS + Android) (tele-10).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8ab73b30ab": {
+    "value": "Klepeti: neposlano besedilo se shrani za vsak pogovor in se vrne, ko ga znova odpreš; Nastavitve > Klepeti > Shrani osnutke to izklopi, Izbriši vse osnutke jih počisti (iOS + Android) (dm_c-06).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_50521e496e": {
+    "value": "Klepeti: pari koordinat, kot je 53.550556,9.993333, v sporočilu so povezave, ki odprejo aplikacijo zemljevida na tem kraju (iOS + Android) (dm_c-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9fffe431e8": {
+    "value": "Kanali: deljene povezave in kode QR kanalov nosijo regijo kanala (region_scope), uvoz take povezave pa nastavi regijo na novem kanalu (iOS + Android) (regi-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_01f082826d": {
+    "value": "Klepeti: e-poštni naslovi v sporočilu so povezave; po potrditvi se odpre aplikacija za pošto (iOS + Android) (dm_c-13).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9f7f7d0dc4": {
+    "value": "Podrobnosti ponavljalnika: ping ponavljalnika zdaj najprej opozori, kadar drugi znani ponavljalniki ali sobni strežniki delijo njegovo zgoščeno vrednost skoka, ker lahko odgovori kateri koli od njih; »Kljub temu pingaj« ping pošlje, Prekliči ne pošlje ničesar (iOS + Android) (path-32).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ee4c63aee7": {
+    "value": "Klepeti: iskalno polje zdaj najde tudi sporočila v tvojih klepetih in kanalih; zadetek odpre pogovor pri tem sporočilu (iOS + Android) (dm_c-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_572aff59ce": {
+    "value": "Klepeti: gumb za pošiljanje po vsakem pošiljanju počaka eno sekundo, zato dvojno tapnjenje sporočila ne objavi več dvakrat (iOS + Android) (dm_c-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5bb0c5c40": {
+    "value": "Klepeti: Nastavitve > Klepeti > Zaslon > »Med pogovorom naj zaslon ostane vklopljen« (privzeto izklopljeno) prepreči samodejni izklop zaslona, medtem ko je pogovor odprt in je aplikacija v ospredju; vključeno je v varnostne kopije (iOS + Android) (dm_c-10).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f21de6cd54": {
+    "value": "Klepeti: Nastavitve > Klepeti > Polje za sporočilo > »Ob odprtju aktiviraj polje za sporočilo« (privzeto izklopljeno) enkrat prikliče tipkovnico, ko odpreš pogovor, tudi če ima neprebrana sporočila, nikoli pa ne, ko prideš iz zadetka iskanja; vključeno je v varnostne kopije (iOS + Android) (dm_c-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b1a76a6031": {
+    "value": "Klepeti: naslovna vrstica neposrednega pogovora prikazuje avatar stika ob imenu (isti okrogli avatar kot na seznamu klepetov); tapnjenje nanj odpre podrobnosti stika (iOS + Android) (dm_c-24).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3b019f8c40": {
+    "value": "Klepeti: kanal z obvestili, nastavljenimi na »Izklopljeno«, na seznamu klepetov prikazuje ikono prečrtanega zvonca (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ebf0702d0f": {
+    "value": "Klepeti in Nastavitve > Kanali: kanal z lastnim ključem (ki ga ni mogoče izpeljati iz njegovega imena, torej ni niti kanal #hashtag niti Public) ob imenu prikazuje ikono ključavnice (iOS + Android) (chan-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3e7dd376de": {
+    "value": "Traceroute in sosedi ponavljalnika: stolpci signala ob vsaki vrednosti SNR po mejah in barvah iz Nastavitve > Prilagajanje (iOS + Android) (path-30).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4fb49de53f": {
+    "value": "Moje vozlišče: pri fiksnem deljenem položaju (GPS vozlišča izklopljen) nov gumb »Izbriši položaj« po potrditvi počisti shranjeni položaj (iOS + Android) (devi-18).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9d4ec4ff5c": {
+    "value": "Moje vozlišče: izbirnik položaja lahko iz odložišča prilepi koordinate, kot je 53.5511, 9.9937 (iOS + Android) (devi-27).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5b1db9dd07": {
+    "value": "Moje vozlišče: nova vrstica »Povezava« na dnu pokaže, ali je tvoj companion povezan prek Bluetooth ali WiFi (iOS + Android, conn-01).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_22c44ade39": {
+    "value": "Zemljevid traceroute: oznaka vsakega odseka zdaj prikazuje tudi razdaljo med njegovima skokoma, na primer 12.3 dB · 340 m, kadar imata oba znan položaj; skoki brez GPS obdržijo samo SNR (iOS + Android) (path-31).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f6db696e8f": {
+    "value": "Dodaj stik in Dodaj kanal lahko prebereta kodo QR meshcore:// s fotografije ali posnetka zaslona (iOS + Android) (impo-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eda41ba45e": {
+    "value": "Android: ponovno tapnjenje aktivnega zavihka vrne na njegov prvi zaslon, na prvem zaslonu pa seznam pomakne na vrh, kot na iOS (ui_m-03).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f857afaad2": {
+    "value": "Moje vozlišče: stikalo za izklop samodejnih ponovnih povezav s companionom prek WiFi (uporabno, kadar ga deli drug telefon) (iOS + Android, conn-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12a91eed0c": {
+    "value": "Nastavitve: nova stran »Novosti« našteva opombe ob izdaji vsake različice z datumom (iOS + Android) (ui_m-13).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd7f2feaac": {
+    "value": "Lociranje: vrstica položaja polja Lociranje zdaj prikazuje tudi nadmorsko višino v celih metrih, kadar jo vozlišče sporoča; višina 0 velja za »neznano« in se izpusti (iOS + Android) (tele-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3dbe222f77": {
+    "value": "Povezovanje vozlišča: list za iskanje pokaže, zakaj se ne pojavi nobeno vozlišče (Bluetooth izklopljen, manjka dovoljenje, Bluetooth ni na voljo ali spodletelo iskanje s kodo napake in gumbom Poskusi znova) (iOS + Android, conn-12).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d691a0f21e": {
+    "value": "Android 12 in starejši: Nastavitve > Jezik zdaj našteva jezike aplikacije in preklaplja samo KiekR, kot jezik posamezne aplikacije v Androidu 13+ in na iOS (ui_m-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_bb544ba6cc": {
+    "value": "Radijske prednastavitve sledijo uradnemu seznamu MeshCore: nove vnose Canada, Costa Rica, Hungary / Slovakia, Netherlands (Limburg) in USA - Southern California, Brazil se pridruži Australia: SA, WA, Australia (Narrow) uporablja coding rate 4/7, po uporabi prednastavitve, za katero uradni seznam predlaga drugačno širino zgoščene vrednosti poti, pa aplikacija ponudi posodobitev te nastavitve (iOS + Android) (devi-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5544f0f0dc": {
+    "value": "Android: obvestila istega kanala ali neposrednega pogovora so združena, kot na iOS (noti-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_23064af144": {
+    "value": "Klepeti: »+« ob polju za sporočilo vstavi položaj tvojega vozlišča, tvoj lastni stik ali shranjen stik kot besedilo v sporočilo, v formatu, ki ga bere uradna aplikacija MeshCore; nič se ne pošlje, dokler ne tapneš pošlji (iOS + Android) (dm_c-03).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e60ccf46f4": {
+    "value": "Nastavitve > Klepeti: po želji ob odprtju aplikacije samodejno izbriši sporočila kanalov, starejša od 7, 30, 90, 180 ali 365 dni (privzeto: nikoli; pogovorno okno najprej pokaže, koliko sporočil izgine; neposredna sporočila in sobe se nikoli ne dotaknejo) (iOS + Android) (chan-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_aa66f0959d": {
+    "value": "iOS: obvestila se zdaj prikažejo tudi, ko je KiekR odprt, na primer sporočilo iz drugega klepeta, medtem ko bereš enega, ali ko brskaš po seznamu klepetov; klepet, ki ga imaš odprtega, ostane tih, kot na Androidu.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6d7492900a": {
+    "value": "Aktivno preslikovanje mapme.sh: kraji se štejejo za obiskane samo, medtem ko je tvoje vozlišče povezano prek Bluetooth; brez vozlišča ali s companionom prek WiFi nekje drugje se položaj telefona ne sporoča več kot obiskan in GPS zanj ne teče več (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5fa3f1895": {
+    "value": "Android: koordinate v polju Lociranje so se v jezikih, kot sta nemščina in francoščina, prikazovale z decimalno vejico; zdaj uporabljajo decimalno piko kot na iOS (tele-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a113a6fa22": {
+    "value": "Sprememba radijske prednastavitve ali naprednih radijskih nastavitev ne izklopi več načina ponavljanja companiona, kadar je bil vklopljen drugje.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e0320c9d9d": {
+    "value": "Android: obvestili »Še vedno se sinhronizira z vozliščem« in dve napaki namestitve stika na vozlišču sta bili vedno v angleščini; zdaj sledita jeziku aplikacije kot na iOS.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9010a3cb66": {
+    "value": "Senzorska vozlišča dobijo svojo stran s podrobnostmi: stanje dostopa, preverjanje dostopa / skrbniška prijava, telemetrija ob tapnjenju, zgodovina 1 h / 6 h / 24 h in kartica opozoril; opozorila senzorja se hranijo na svojem seznamu, vsako sporoči enkrat in so vključena v varnostne kopije (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7cb154adb3": {
+    "value": "Skrbnik senzorja: ko si prijavljen kot skrbnik, stran senzorja ponuja advert (flood / zero-hop), branje in sinhronizacijo ure, način ponavljanja in skrbniško konzolo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ae3e41b0a2": {
+    "value": "Senzor: »Odjavi se« pozabi shranjeno prijavo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b73966019f": {
+    "value": "Skrbnik sobnega strežnika: zaslon sobe dobi skrbniška orodja ponavljalnika: advert, sinhronizacijo ure, »Objavi kot strežnik«, telemetrijo, način ponavljanja, »Gostje lahko berejo«, geslo sobe in skrbniško konzolo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cf705781aa": {
+    "value": "Stanje sobnega strežnika pokaže »Shranjene objave« in »Poslane objave« (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3abe770b0a": {
+    "value": "Podrobnosti ponavljalnika: značka Skrbnik / Gost zdaj pokaže tudi, kako dolgo nazaj si se nazadnje prijavil.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d3e272a55d": {
+    "value": "Ura companiona prehiteva: nov »Popravi uro« to popravi za vedno, namesto ponovnega zagona, ki nikoli ni pomagal (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_41c13daed9": {
+    "value": "Moje vozlišče: interval GPS, ki ga je tvoj companion potrdil, se zapomni in prikazuje za vsakega companiona posebej (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_255ee30a47": {
+    "value": "Skrbnik ponavljalnika: način ponavljanja vklop/izklop, radijske prednastavitve za »set radio«, ura ponavljalnika neposredno iz odgovora na prijavo, »Odkrij sosede«, odstranitev posameznega soseda z dolgim pritiskom in »Odstrani vse sosede« (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_59c9cfe0e6": {
+    "value": "Traceroute: »Dodaj pot nazaj« spremeni A, B, C v A, B, C, B, A za sledenje tja in nazaj (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b38a36bc23": {
+    "value": "Kanali brez lastne regije pokažejo, v kateri regiji dejansko odhajajo (»privzeto: <regija>« na seznamu, »Brez (privzeto: <regija>)« v podrobnostih), kadar ima tvoj companion privzeti obseg (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_24cf09abe0": {
+    "value": "Upravljanje regij: »Prepovej Flood« na nadomestni regiji (*) se najprej vpraša, ker ponavljalnik nato zavrže vsak paket flood brez regije (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd2aaa016b": {
+    "value": "Prenosi na meshcore-analyzer.eu gredo samo prek HTTPS; MQTT na iOS je bil prenovljen za zanesljivejše prenose v ozadju (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d7d7398511": {
+    "value": "Moje vozlišče: fiksni deljeni položaj in GPS vozlišča sta zdaj ali-ali; izbira fiksnega položaja se najprej vpraša in izklopi GPS vozlišča, tako da advert res nosi tvoj izbrani položaj, tudi po ponovnem zagonu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c3224998f6": {
+    "value": "Lastna sporočila so se po ponovnem zagonu aplikacije vrnila na »Pošiljam« in jih ni bilo mogoče nikoli znova poskusiti; prekinjena pošiljanja zdaj pokažejo »brez ACK« z možnostjo ponovnega poskusa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_630462c494": {
+    "value": "Ponoven poskus pošiljanja sporočila bi lahko zrušil seznam klepetov (Android) ali prikazal sporočilo dvakrat.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a6cf3f6996": {
+    "value": "Android: zrušitev, ko je sistem zavrnil zagon storitve povezave v ozadju.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_23f8ea1384": {
+    "value": "Android: pri companionu prek WiFi je prekinjena povezava ustavila storitev v ozadju, zato se je ponovno povezala šele, ko je bila aplikacija spet odprta.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fbe5c20574": {
+    "value": "Android: spodnji listi so po hitrem potegu še naprej poskakovali gor in dol.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_431bbeabcb": {
+    "value": "iOS: veliko obvestil toast, pasic, pogovornih oken in oznak (vključno z Upravljanjem regij) je bilo v vseh jezikih v angleščini.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b0ecd6da60": {
+    "value": "Gostu sobe samo za branje so bila prikazana skrbniška orodja (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dce1491a51": {
+    "value": "Prijava in telemetrija senzorja / sobe: napaka companiona se zdaj prikaže takoj namesto »ni odgovora« po 30 s; pasica na strani navaja pravo vrsto vozlišča (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_17d960d2ba": {
+    "value": "Moje vozlišče: vklop GPS na plošči brez modula GPS zdaj pove »V tej različici programske opreme ni podprto« namesto tihega preklopa nazaj (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7ded8fc837": {
+    "value": "Zemljevid pokritosti: »Odpri nastavitve« zdaj odpre Prenos pokritosti (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fb5c920be4": {
+    "value": "Prenos v skupnost: napake posrednika (zavrnjeno, ni na voljo, JWT) so prikazane v tvojem jeziku, na Androidu pa se posrednik s napačnim geslom zdaj po petih poskusih izklopi kot na iOS, namesto da bi poskušal v nedogled.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7d34901987": {
+    "value": "Pokritost: tvoji lastni oddaji, ponovitve, slišane dvakrat iz istega avtomobila, in ponavljalnik, ki potuje s tabo, ne rišejo več lažne pokritosti (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_32a7449976": {
+    "value": "Dolga imena vozlišč se na seznamu Vozlišča ne režejo več pri prvem presledku (Android); strani s podrobnostmi zdaj prikazujejo polno ime na kartici v glavi, ob pomiku mimo pa se premakne v zgornjo vrstico.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e8f147ced9": {
+    "value": "Lociranje stika: po potrebi zahtevaj njegov položaj GPS (napetost njegove baterije se prikaže, tudi kadar odgovor nima položaja), spremljaj ga na zemljevidu z razdaljo in smerjo do tvojega telefona (zemljevid zahteva dostop do lokacije in pove, kadar je izklopljen) ali zaženi omejeno 15-minutno sejo v živo (do 16 zahtev, samo prek znane poti ali neposrednega dosega, nikoli flood po omrežju) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b7e0404114": {
+    "value": "Skrbnik sobnega strežnika: seznam dostopa zdaj uporablja isti zaslon kot ponavljalnik: imena se razrešijo iz tvojih stikov in slišanih advertov, companion dodaš kot skrbnika z izbiro ali vnosom njegovega ključa, dostop pa prekličeš; opomba pojasnjuje, da sobni strežnik sporoča samo skrbnike (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_38a894b33d": {
+    "value": "Android: tapnjenje soseda na strani ponavljalnika odpre ta ponavljalnik, kot na iOS.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_83e58ada30": {
+    "value": "Moje vozlišče → Deljenje telemetrije: izberi, kdo lahko od tvojega vozlišča zahteva baterijo/stanje, lokacijo in podatke senzorjev (izklopljeno, izbrani stiki ali vsi); podrobnosti vsakega stika pokažejo, ali lahko trenutno sprašuje, s stikalom, kadar je nastavljeno na izbrane stike (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_bd9f85716e": {
+    "value": "Skrbnik ponavljalnika: upravljaj seznam dostopa ponavljalnika. Poglej, kateri companioni imajo dostop (imena se razrešijo iz tvojih stikov in slišanih advertov), dodaj companion z izbiro ali vnosom njegovega ključa, ga preklopi med Skrbnik in Branje ali prekliči dostop (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8d9e2f7c80": {
+    "value": "Tablice: nastavitev »Uveljavi postavitev telefona« na tablicah in iPadu prikaže postavitev telefona (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_856f02d21e": {
+    "value": "iOS: prenosi MQTT na meshcore-analyzer.eu se nadaljujejo prek HTTPS, medtem ko je aplikacija v ozadju.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fad1e97542": {
+    "value": "Skrbnik sobnega strežnika: zaslon sobe ne sprašuje več sobe po seznamu dostopa ob vsakem odprtju; seznam se naloži, ko ga odpreš (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_91f23f5979": {
+    "value": "Lociranje v živo vedno teče polnih 15 minut, razen če ga ustaviš; neodgovorjena zahteva pokaže samo namig. Ločen gumb »Išči po mreži« je odstranjen: počel je isto kot »Zahtevaj zdaj« (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_402985c0fd": {
+    "value": "Android: videz približan iOS: filtri in kazalnik zavihkov v obliki kapsul, okrogli barvni avatarji vozlišč, prostornejši seznami, okrogli gumbi zemljevida, temen zemljevid v temnem načinu, glava podrobnosti vozlišča na kartici.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_89921da745": {
+    "value": "»Neposredni sprejem«: neznani kratki ID-ji, ki pripadajo enemu ponavljalniku, se združijo v vrstico tega ponavljalnika (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f36f7fb029": {
+    "value": "Android 8 do 11: odpiranje »Neposrednega sprejema« (tapnjenje značke signala zgoraj levo v Klepetih) je zrušilo aplikacijo.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_921d630883": {
+    "value": "Dodajanje kanala, ki je v katalogu kanalov (večina kanalov #hashtag), je pustilo njegova obvestila izklopljena (brez opozorila in brez števca na znački aplikacije); zdaj obvešča o vsakem sporočilu kot vsak drug dodani kanal (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d5770b406c": {
+    "value": "iOS: dolgo pritiskanje najnovejšega sporočila z odprto tipkovnico je celoten klepet obarvalo črno namesto odprtja menija sporočila.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c0511ab40a": {
+    "value": "Zgodovina stanja ponavljalnika: napake sprejema so po ponovnem zagonu ponavljalnika kazale veliko negativno spremembo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0125da79a2": {
+    "value": "Moje vozlišče: GPS je kazal »Fix« pri 0.0000, 0.0000, medtem ko modul še ni imel položaja (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9f8fdabb5c": {
+    "value": "»Neposredni sprejem«: skoki se ponavljalniku pripišejo samo po predponi njegovega ključa, nikoli po ujemanju imena; »dvoumno« samo, če se ujemata dva ali več ponavljalnikov, sicer »neznani ponavljalnik« (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e314ec5cbe": {
+    "value": "Android: ko je bila aplikacija nastavljena na Svetlo, medtem ko je bil telefon v temnem načinu, so bile ikone v vrstici stanja nevidne.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9590293af8": {
+    "value": "Android: oznake zavihkov v dolgih jezikih (na primer v madžarščini) so se prelamljale sredi besede.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ab51d3338e": {
+    "value": "Dodajanje stika v tvoje vozlišče, ko pot do njega ni bila znana, ga je nastavilo na »samo neposredni sosedi« namesto na flood, zato sporočila in zahteve po lokaciji za stik zunaj neposrednega radijskega dosega nikoli niso prispeli; zdaj je dodan kot flood, ponovno dodajanje (npr. z zvezdico) pa ohrani pot, ki se jo je vozlišče naučilo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9c7ac62810": {
+    "value": "iOS: companion prek WiFi je ob vsaki vrnitvi aplikacije iz ozadja kazal »Brez povezave«: pošiljanje je bilo blokirano in tapnjenje vozlišča ni znova vzpostavilo povezave, čeprav so sporočila še vedno prihajala; povezava se zdaj še naprej prikazuje kot vzpostavljena (tudi po tapnjenju companiona prek Bluetooth, ko je Bluetooth izklopljen).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b19c9500df": {
+    "value": "Sobni strežnik: po odjavi ali po odstranitvi lastnega vnosa s seznama dostopa je zaslon sobe še naprej kazal »prijavljen kot skrbnik« in ni ponujal možnosti za ponovno prijavo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_74038dced4": {
+    "value": "Več jezikov je sobni strežnik imenovalo popolnoma drugače (na primer osebje sobne postrežbe, hotelska soba, spalnica); izraz je zdaj pravilen in enoten v 23 jezikih.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c26771b9b9": {
+    "value": "Dodajanje stika z zvezdico (ali njegovo ponovno dodajanje v vozlišče) ne izbriše več dovoljenj za telemetrijo/lokacijo, ki jih je temu stiku na vozlišču dodelila druga aplikacija (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d72d9c06c1": {
+    "value": "Seznami dostopa, prebrani prek radia companiona, so se pri večini števil vnosov vrnili kot »ni odgovora« (polnilo odgovora ni bilo odstranjeno); to je vplivalo tudi na seznam dostopa sobnega strežnika (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30cbe39a24": {
+    "value": "Klepeti: stikalo »Pripni priljubljene na vrh« v meniju ⋮. Privzeto izklopljeno: seznam Vse se spet razvršča samo po zadnjem sporočilu; vklopljeno najprej pripne priljubljene kot v 0.7.2/0.7.3. Je del varnostne kopije (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6e679b5776": {
+    "value": "List »Neposredni sprejem« prikazuje RSSI ob SNR, za vsak ponavljalnik in vsak paket (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_afff0dfad1": {
+    "value": "Tablice z Androidom: seznam klepetov v razdelitvi seznam | podrobnosti je mogoče skriti v zgornji vrstici pogovora, tako da klepet dobi polno širino (iPad ima sistemsko stikalo stranske vrstice).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3df103f3c1": {
+    "value": "Android: odpiranje klepeta z neprebranimi sporočili je pristalo nekje sredi zgodovine namesto na ločniku »Nova sporočila«: nalagalnik starejše strani se je sprožil, preden se je pomik ob odprtju končal.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7d9f4694a2": {
+    "value": "iOS: vrnitev v odprt klepet (npr. pri preklapljanju zavihkov) je seznam vrnila na stari ločnik »Nova sporočila«.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f1ab6b8cf6": {
+    "value": "List »Neposredni sprejem«: na majhnih telefonih ali z velikim besedilom se je »Paketi: N« prelomil po eno črko v vrstici; zdaj se premakne v lastno vrstico (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0e435599db": {
+    "value": "Tablice z Androidom: na seznamu klepetov je vrstica DM izgubila ime, značka »Ni na vozlišču« pa se je prelomila po črkah.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f521ffa6c3": {
+    "value": "iPad: razdeljene podrobnosti so po preklopu kanalov še naprej kazale sporočila prejšnjega kanala.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cc7c24b1c9": {
+    "value": "Konzola ponavljalnika: ravnokar poslani ukaz se takoj prikaže kot čakajoča vrstica z vrtečim se kolescem, dokler je ne zamenja odgovor (ali časovna omejitev) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ca8569aad9": {
+    "value": "Pasica navzkrižja kanalov zdaj poimenuje prizadeti kanal (»Navzkrižje kanala: X« / »N navzkrižij kanalov: X in drugi«) namesto golega števila; zaslon navzkrižja pri navzkrižju z enakim imenom pokaže prstni odtis ključa vsake strani; kanal, zataknjen v nerešenem navzkrižju z enakim imenom, na seznamu kanalov nosi značko »Konflikt odprt« (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_010519faec": {
+    "value": "Android, telefoni brez ponudnika lokacije prek omrežja (GrapheneOS, Google Location Accuracy izklopljen): Prenos pokritosti ponuja »Uporabi GPS na bateriji« (privzeto izklopljeno), da se lahko KiekR pozicionira, medtem ko sliši promet mreže, tudi ko se ne polni; na vseh drugih telefonih se nič ne spremeni.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e7dba25e08": {
+    "value": "Tablice z Androidom: Klepeti se odprejo kot seznam | podrobnosti: seznam klepetov ostane levo, pogovor pa zapolni desno stran (iPad to ima od 0.2.3).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7995ba255d": {
+    "value": "Tablice z Androidom (600 dp in širše): pet razdelkov se premakne v navigacijsko vrstico na levi, ki je vidna na vsakem zaslonu (tudi znotraj klepeta), namesto spodnje vrstice, ki se je na zaslonih podrobnosti skrila (iPad svojo vrstico zavihkov že ohranja).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_11b74abb22": {
+    "value": "Klepet: medtem ko se pomikaš nazaj po zgodovini, dan (Danes / Včeraj / dan v tednu / datum) ostane pripet na vrhu sporočil, tako da čas sporočila nikoli ni dvoumen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b2d55fadd0": {
+    "value": "Klepeti: »Označi vse kot prebrano« v novem meniju ⋮ ob ikoni iskanja: počisti vse značke naenkrat (s potrditvijo), uporabno po uvozu varnostne kopije ali dolgem premoru (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a1a247e78b": {
+    "value": "Izklopljen Bluetooth je poimenovan kot tak: Moje vozlišče in pasica povezave pravita »Bluetooth je izklopljen« namesto golega »Brez povezave«; na Androidu Poveži / Seznani / nova vrstica z namigom odprejo sistemsko pogovorno okno »vklopi Bluetooth« in povezovanje se nadaljuje, ko je dovoljeno (iOS prikaže namig: iOS ne more vklopiti Bluetooth namesto tebe).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3099fb3baa": {
+    "value": "Kodiranje poti: nova privzeta vrednost 3 bajti na skok za edinstvene poti (prej 1); besedilo nastavitve priporoča 3 (deluje tudi 2) namesto da bi večbajtno označevalo za eksperimentalno. Če širine nisi nikoli izbral sam, se aplikacija ob naslednji povezavi vpraša, ali naj uporabi vrednost aplikacije (3 bajti) ali vrednost vozlišča, ali pa naj se odločiš pozneje (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12436ff43e": {
+    "value": "Enkratno čiščenje zablodelih sporočil od stikov, ki niso osebe (prehod po migraciji ob prvem zagonu po posodobitvi), te ne moti več s snackbarom/opozorilom: še vedno teče in še vedno beleži, samo tiho (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7fb688b21d": {
+    "value": "Pravila skupnosti (vrata ob prvem zagonu in Nastavitve): stolpec besedila je omejen na berljivo širino in na tablicah / iPadu centriran, namesto da bi tekel čez cel zaslon (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0394e25547": {
+    "value": "Zgodovina klepeta v velikih kanalih se zdaj nalaga po straneh in ne samo najnovejša sporočila, starejša sporočila pa se po potrebi dobijo ob pomikanju navzgor (prej ni bilo mogoče priti do ničesar za tem nedavnim oknom). Ob prvem zagonu po tej posodobitvi steče enkratni indeks razvrščanja/migracija (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_07b891bdf4": {
+    "value": "iOS: pomikanje po velikem kanalu, medtem ko paketi še naprej prihajajo, ne ponovno izrisuje več odprtega pogovora za pakete iz drugih kanalov (števci odmevov/sprejema, stanje dostave in naslov se še vedno posodabljajo v živo).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8da91773eb": {
+    "value": "Zavihek Vozlišča se v ozadju ne preračunava več ob vsakem posameznem dohodnem paketu (poročilo o CPU iz TestFlight) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_38fc286a39": {
+    "value": "iOS: naslov nastavitev »Poti in iskanje« je preveden.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4affd88136": {
+    "value": "iOS: urejevalnik posrednika MQTT je zdaj v celoti preveden: »QoS«, »Nov posrednik«, Pokaži/Skrij za napredni razdelek, napaki »Ime je obvezno« / »Strežnik je obvezen«, pogovorno okno »Posredovati vsak paket?« in števec »N v čakalni vrsti« so bili še vedno v angleščini v vseh jezikih.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a9728fd20e": {
+    "value": "Prevodi: popravki, ki so že bili v katalogu prevodov, zdaj res pridejo v aplikacijo: brazilska portugalščina uporablja »Contatos« / »contato« / »arquivo« namesto evropskih portugalskih oblik, irščina daje število sinhronizacije sobe na pravo mesto, manjkajoči presledki okoli števil pa so popravljeni v češčini, danščini, hrvaščini, latvijščini, malteščini, norveščini, poljščini in portugalščini (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3f6fdecdfa": {
+    "value": "Android: konzola ponavljalnika. Po prvem ukazu se je zgodovina zdela zamrznjena: novi vnosi so bili dodani pod rob polja 280 dp, ki se ni nikoli pomaknilo. Polje se zdaj pomakne na najnovejši vnos ob odprtju in po vsakem ukazu (iOS je to že počel).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e2e065c63d": {
+    "value": "iOS: podrobnosti vozlišča. Tapnjenje kjer koli v vrstici »Advert · Osveži sejo« (tudi na »Advert«) je odprlo list prijave v ponavljalnik, ker vrstica seznama List tapnjenje posreduje gumbu vrstice; zdaj to stori samo gumb »Osveži sejo«.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5a4d2ec71": {
+    "value": "iOS: naslovi razdelkov in gumbi za izbiro na zaslonu navzkrižja kanalov so bili v vseh jezikih v angleščini; zdaj so prevedeni, dolge oznake pa se prelomijo namesto da bi bile odrezane.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e22496bf49": {
+    "value": "Zemljevid KiekR (map.kiekr.app): ponavljalnik, obiskan samo z gostujočo prijavo, se ne prenaša več, kot da bi bil njegov skrbnik. Samodejni prenosi prijave / pridobitve vgrajene programske opreme / pridobitve sosedov zdaj pošiljajo vlogo, ki jo tvoja prijava res ima, vključno s prijavami z geslom za goste (ki ga vgrajena programska oprema sporoča kot vlogo 0 in je prej do strežnika prišlo brez vloge, torej kot skrbnik) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_26fcdde87a": {
+    "value": "Konzola ponavljalnika: brisanje gesla za goste (`set guest.password ` z ničemer za presledkom) ni imelo učinka. Zaključni presledek je bil odrezan, preden je prišel do ponavljalnika, ki je odgovoril »unknown config«. Zdaj prispe nedotaknjen. Običajno, neprazno geslo za goste to ne prizadene (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_507924fb10": {
+    "value": "Pojavno okno neposrednega sprejema (tapnjenje značke signala v Klepetih) je bilo prenovljeno: informativna vrstica na vrhu, ena vrstica na ponavljalnik, ki ostane poravnana ne glede na dolžino identifikatorja, vsaka vrstica prikazuje čas zadnjega slišanja in število »Paketi: N«, razširljiva na zadnjih 5 paketov s kopirljivim ID-jem paketa; omejeno na 10 vrstic ponavljalnikov, ponavljalnik, znan samo po kratkem, dvoumnem identifikatorju, pa je kot tak označen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_2b6bf56b67": {
+    "value": "iOS: urejevalnik posrednika MQTT. Polje Port je lahko pri vtipkavanju navadne številke vrat povzročilo, da je iOS vstavil predlog, združen z vejico (npr. »8,883«); samodejno popravljanje je tam izklopljeno (in v sosednjem polju Keepalive, ki je imelo enako vrzel).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e739e26eac": {
+    "value": "iOS: pasica »prispevanje je izklopljeno« na zemljevidu pokritosti se je izrisala čez kartico statistike in legendo namesto da bi ju nadomestila, zaradi česar sta bili obe neberljivi; zdaj se naenkrat prikaže natanko eno od: pasica »izklopljeno«, sporočilo »nič še ni preslikano« ali kartica statistike + legenda.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_079106bdfd": {
+    "value": "iOS: zvok odkritja pokritosti je zmanjšal glasnost zvoka drugih aplikacij (glasba, podkasti), dokler je bil zaslon pokritosti odprt, namesto samo za 0.21 s tona. Zmanjšanje se zdaj sprosti približno sekundo po koncu zvoka, zato se predvajanje takoj nadaljuje in se ne vrne glasno več sekund pozneje.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e8c7e79621": {
+    "value": "Neposredni pogovor je lahko izgubil tvoja lastna POSLANA sporočila: če je bilo vozlišče druge strani znova oglaševano kot ne-oseba (npr. preklopljeno v način ponavljalnika), je občasno čiščenje zablodelih sporočil izbrisalo celoten pogovor z njim, vključno s tem, kar si poslal. Zdaj odstrani samo sporočila, ki si jih prejel, nikoli tistih, ki si jih poslal (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9cabe45907": {
+    "value": "Naprave, povezane prek companiona (BLE): redka napaka dekodiranja radia je lahko občasno vrnila popačeno sporočilo, ki je videti kot binarni podatki pri sinhronizaciji čakalne vrste sporočil brez povezave po ponovni povezavi. Zdaj se filtrira enako kot že prej za sporočila, prejeta v živo, ne da bi zaustavilo preostalo sinhronizacijo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c168dd69cf": {
+    "value": "iOS: odpiranje seznama sosedov ponavljalnika in nato tapnjenje v podrobnosti soseda je lahko glavno nit zaposlilo skoraj 100 % CPU in povečevalo pomnilnik 30+ sekund: dva odprta zaslona s podrobnostmi sta v zanki znova dekodirala predpomnjene podatke sosedov drug drugega.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a355426abe": {
+    "value": "Pokritost na telefonih brez ponudnika lokacije prek omrežja (GrapheneOS ali izklopljen Google Location Accuracy): od 0.7.2 je bil vsak fiks GPS zavrnjen in nič se ni zbiralo, medtem ko je aplikacija vsakih 15 s preverjala manjkajočega ponudnika. Fiksi GPS v živo (lastni ali iz drugih aplikacij) se spet štejejo, preverjanje živosti se umakne na enkrat na dve minuti, stanje Prenosa pokritosti pa imenuje manjkajočo lokacijo prek omrežja (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d2fc4be158": {
+    "value": "Android: odpiranje klepeta z neprebranimi sporočili spet pristane na ločniku »Nova sporočila« in tam ostane. Od popravka sledenja koncu je lahko skočilo naravnost na najnovejše sporočilo in skrilo ločnik (poročilo testerja 2026-09-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c86f2c4c27": {
+    "value": "map.kiekr.app: prijava v ponavljalnik ali osvežitev njegovega seznama sosedov ne prenese več znova niza različice vgrajene programske opreme, predpomnjenega iz prejšnjega obiska. Ta zastareli niz je lahko zemljevid vrnil na starejšo različico takoj, ko je operater sporočil posodobitev. Zdaj jo sporoči samo svež prenos »Različice vgrajene programske opreme«.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eb09e734c6": {
+    "value": "Zahteve ponavljalnika / sobnega strežnika za seznam dostopa ali podatke o lastniku zdaj spodletijo takoj, ko vozlišče zavrne pošiljanje, namesto da bi se vrtele do 25 do 60 s (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b5a4adb720": {
+    "value": "Android: po obnovitvi varnostne kopije se seznama Vozlišča/Klepeti zdaj posodobita takoj, namesto da bi do naslednjega dogodka v mreži kazala stike pred obnovitvijo.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cabcca3b04": {
+    "value": "Obnovitev varnostne kopije z vklopljenim prispevanjem mapme.sh / aktivnim preslikovanjem / meshcore-analyzer.eu zdaj zabeleži trenutek soglasja enako kot ročni vklop, zato se vzorci, zbrani pred tem soglasjem, ne prenesejo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b6fb7c3d34": {
+    "value": "Varnostna kopija: stikalo »Aktivno preslikovanje (dejanski H10)« je zdaj del varnostne kopije na obeh platformah in se obnovi takoj (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0cae415152": {
+    "value": "Varnostna kopija: soglasje za samodejno preverjanje kataloga je zdaj del varnostne kopije; na Androidu se je z ločene datoteke nastavitev preselilo v glavno shrambo nastavitev z enkratno migracijo, zato stikalo ohrani vrednost čez posodobitve in obnovitve (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5cb4a500ce": {
+    "value": "Varnostna kopija: obnovitev z zamenjavo ohrani vlogo/dovoljenja ponavljalnika stika, raven in različico vgrajene programske opreme, statistiko poti, podatke o lastniku in čas osvežitve. Prej so bili izbrisani in so se vrnili šele po naslednjem stiku v mreži (iOS + Android, starejši paketi se še vedno uvozijo).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_02efa41c55": {
+    "value": "Android: obnovitev varnostne kopije, v kateri so vklopljeni kiekr.app pokritost, mapme.sh ali meshcore-analyzer.eu, zdaj takoj začne zbirati. Prej je ostalo nedejavno do ponovnega zagona aplikacije (iOS je bil že v redu).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a934bd781d": {
+    "value": "Značka »Sinhroniziranje kanalov… / stikov… / sporočil…« po povezavi in oznake vloge ponavljalnika (gost / samo za branje / skrbnik, »pravkar«) so zdaj prevedene, namesto da bi vedno kazale angleščino (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c1013e4923": {
+    "value": "Podvojena sporočila, ki so ostala po združitvi varnostne kopije pred zgornjim popravkom (0.7.0/0.7.1 so jih lahko vsebovali), se ob tej posodobitvi enkrat počistijo, pri čemer se ohrani najstarejša kopija vsakega, števci neprebranih pa ostanejo nespremenjeni (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b705201feb": {
+    "value": "iPad: preklapljanje pogovorov v razdeljenem pogledu je spremenilo naslov, a še vedno kazalo sporočila prejšnjega pogovora; vsak pogovor se zdaj odpre v svojem pogledu (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30d27b118d": {
+    "value": "mapme.sh: slišani adverti ponavljalnikov in sob se zdaj sporočajo mapme.sh (ime in, kadar ga advert nosi, položaj), da se ponavljalniki umestijo in osvežujejo na skupnostnem zemljevidu. Adverti companionov/oseb se nikoli ne sporočajo; največ eno poročilo na vozlišče na uro (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1172a4da72": {
+    "value": "mapme.sh: prenosi zdaj nosijo radijsko prednastavitev (frekvenca, pasovna širina, SF, CR) povezanega vozlišča, zato se vzorci na zemljevidu prikažejo pod pravim filtrom prednastavitev (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ad3ef75593": {
+    "value": "Pravila skupnosti ob prvem zagonu: kratek niz pravil (brez nadlegovanja, sovraštva, groženj, nezakonitih vsebin ali neželene pošte), ki ga je treba sprejeti, preden je aplikacijo mogoče uporabljati; ponovno berljivo v Nastavitve → Pravila skupnosti (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6fd9e04bd7": {
+    "value": "Blokiraj stik neposrednih sporočil (po javnem ključu) poleg pošiljateljev kanalov; blokirani stiki izginejo s seznama klepetov, števcev neprebranih in obvestil, dokler jih ne odblokiraš. Nastavitve → Blokirani uporabniki zdaj našteva oboje (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3f7e8bc25b": {
+    "value": "Aplikacija zdaj prikaže obvestilo, ko je tabela stikov vozlišča polna in ne more samodejno dodati slišanega stika. Prej je to ostalo neopaženo.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_314d767a0e": {
+    "value": "iOS: Klepeti in Nastavitve na iPadu zdaj uporabljajo pravo dvostolpčno postavitev seznam/podrobnosti namesto raztegnjenega enega stolpca.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9898f9a978": {
+    "value": "Android: aplikacija ob vsakem zagonu ne zapisuje več diagnostične datoteke dnevnika (`kiekr-diagnose.txt`) v tvojo mapo Prenosi; tista, ki je ostala, se enkrat odstrani. Dnevniki so še vedno na voljo v Nastavitve → Pomoč in podpora → Deljenje dnevnikov.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_00c81de551": {
+    "value": "Seznam klepetov: priljubljeni kanali, stiki in sobe so spet pripeti na vrh (med njimi najnovejši prvi) in nosijo zvezdico. Oznaka priljubljenega je od avgustovske prenove seznama izgubila učinek na razvrščanje (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_71887d94b3": {
+    "value": "Prijava sporočila: po povratnih informacijah alfa testerjev spet odstranjeno. Blokiranje pošiljatelja ali stika neposrednih sporočil ostane, blokiranje pa blokiranega sporočila ne pošilja več ekipi KiekR (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fa5a430477": {
+    "value": "mapme.sh / meshcore-analyzer.eu: vklop samo enega od njiju (z izklopljenim zemljevidom pokritosti kiekr.app) zdaj res beleži vzorce. Prej se ni zbiralo nič, zato so strani prenosa ostale prazne in GPS v ozadju se ni nikoli vklopil, tudi z odobrenim dovoljenjem (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_18665e3618": {
+    "value": "Združitev varnostne kopije, ki vsebuje sporočila, ne podvoji več vsakega sporočila (združitev lastne varnostne kopije je prej podvojila zgodovino pogovorov in vse števce neprebranih) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d6c2187508": {
+    "value": "Združitev varnostne kopije ne podvaja več posrednikov MQTT (vsaka združitev je prej dodala še eno kopijo vsakega posrednika v paketu, vsaka kopija pa se je povezovala sama zase); obstoječi dvojniki se ob zagonu enkrat počistijo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7f72c8e36d": {
+    "value": "Obnovitev varnostne kopije ohrani tvojo identiteto za prenos v skupnost (kartograf mapme.sh, analyzer, opazovalec MQTT, meshcore.io): preklapljanje med APK iz Play in s spleta ali prehod na nov telefon ne ustvari več drugega kartografa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1ce244d4be": {
+    "value": "Android: aplikacija ne drži več CPU telefona budnega vso noč prek povezave Bluetooth. Od 0.7.1 je storitev povezave držala CPU wake lock ves svoj čas delovanja (tudi medtem ko je čakala na izklopljeno vozlišče), zato telefon ni nikoli vstopil v spanje (izmerjeno: 19 h 41 m na bateriji, nič spanja; uporabnik Pixel 10 Pro XL je čez noč izgubil 100 % → <10 %). Wake lock se zdaj drži samo, dokler je povezana povezava companiona prek WiFi/TCP, kar je edini primer, ki ga potrebuje (jedro prekine uspavan TCP vtič v nekaj sekundah); sprejem Bluetooth zbudi CPU prek krmilnika Bluetooth sam.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_36c2016083": {
+    "value": "Stik, ki si ga izbrisal, po obnovitvi varnostne kopije ostane izbrisan: oznake »ne obujaj« potujejo v varnostni kopiji, zato ga uvoz v načinu zamenjave (ali advert companiona, ki prispe pozneje) ne more več vrniti (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9072152ca5": {
+    "value": "Tvoje pravilo samodejnega dodajanja companiona (katere vrste advertov vozlišče samodejno doda in omejitev skokov) zdaj preživi varnostno kopijo in obnovitev namesto ponastavitve (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_285273c391": {
+    "value": "mapme.sh / meshcore-analyzer.eu: prejeti paketi, katerih skoki releja uporabljajo 1-bajtne zgoščene vrednosti (privzeta vrednost vgrajene programske opreme, torej skoraj ves promet), se zdaj prenesejo; prej so se tiho zavrgli, še preden so zapustili telefon (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8b125ad6fa": {
+    "value": "mapme.sh / meshcore-analyzer.eu: vsak vzorec se zdaj prenese natanko enkrat. Aplikacija si zapomni, kaj je že dostavila, namesto da bi ob vsakem intervalu prenosa znova pošiljala celotno 7-dnevno okno, vzorci, zbrani pred vklopom cilja, pa se mu nikoli ne pošljejo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8ba7a73ed7": {
+    "value": "meshcore-analyzer.eu: prenosi so strani (500 vzorcev na zahtevo); zaostanki nad strežnikovo mejo 2000 vzorcev so bili prej zavrnjeni z »too many samples« in nikoli niso bili dostavljeni (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d30ffbf08f": {
+    "value": "Android: žeton seje mapme.sh se ponovno uporablja ves svoj 24-urni čas veljavnosti namesto nove seje ob vsakem prenosu, standardni prenos (res-8) pa se ne ustavi več pri najnovejših 500 vzorcih.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d3a07fe06a": {
+    "value": "Zemljevid pokritosti: prejeti paket se zdaj uvrsti v šesterokotnik samo, dokler je položaj telefona dokazljivo svež (starost in gibanje omejena, seja živa). Ko telefon preneha dostavljati lokacijo (aplikacija v ozadju samo z »Med uporabo«, samodejni premor, cikel povezave Bluetooth), se paketi ne razvrščajo več v zadnjo znano celico, ki je lahko oddaljena mesto (ali državo) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f727ee3ddb": {
+    "value": "iOS: seja lokacije se ohranja pri prekinitvah povezave z vozliščem, dokler je vklopljeno prispevanje pokritosti ali aktivno preslikovanje; napake lokacije in samodejni premori zdaj razveljavijo položaj, namesto da bi bili prezrti; telefon v mirovanju potrdi svoj položaj vsaki dve minuti.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_81611c45de": {
+    "value": "iOS: vklop prispevanja pokritosti zdaj zahteva lokacijo v ozadju tako, kot iOS pričakuje (začasno »Vedno« z nadaljnjim pozivom, ki ga prikaže iOS), namesto da bi se ustavil pri »Med uporabo«.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
   }
 }

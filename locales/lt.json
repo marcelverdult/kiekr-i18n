@@ -3,7 +3,7 @@
     "language": "lt",
     "name": "Lietuvių",
     "managed_by": "community",
-    "updated": "2026-12-11"
+    "updated": "2026-12-13"
   },
   "add_channel_duplicate_key": {
     "value": "Šis raktas jau priklauso „%1$s“.",
@@ -13287,11 +13287,6 @@
     "_ai": true,
     "_seeded": "2026-10-06"
   },
-  "changelog_footer_english": {
-    "value": "Leidimo pastabos parašytos anglų kalba.",
-    "_ai": true,
-    "_seeded": "2026-10-06"
-  },
   "settings_chats_retention_never": {
     "value": "Niekada netrinti",
     "_ai": true,
@@ -17146,5 +17141,1205 @@
     "value": "Wardriver režimas palieka įjungtą bent vieną aprėpties tikslą. Kad sustabdytum visus aprėpties įkėlimus, pasirink kitą režimą puslapyje „Dalijimasis“.",
     "_ai": true,
     "_seeded": "2026-12-11"
+  },
+  "changelog_entry_9983a0e38c": {
+    "value": "Patikimo asmens režimas: patikimas asmuo nustato PIN kodą ir patvirtina kanalus bei kontaktus; programėlė tada rodo tik tuos pokalbius, o naujus kontaktus ir kanalus gali pridėti tik patikimas asmuo. Patikimi asmenys gali įjungti GPS radijuje ir gauti vieną įspėjimą apie bateriją, kai radijo įkrova nukrenta žemiau 20 procentų, administratorius per radiją atstato pamirštą PIN kodą, o skyrius „Apribojimai“ nurodo, ko užraktas neapima (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5c4cdebf7c": {
+    "value": "Mano mazgas: kiekvieno mazgo puslapis „Akumuliatoriaus profilis“ pagal rodmenis nustato baterijos elemento tipą (LiPo 1S arba 2S, LiFePO4, be baterijos), tu gali jį pasirinkti ir pats, o pakartotuvo ar kambario serverio puslapis rodo baterijos procentą, kai ten pasirenki elemento tipą (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_631cfc0b32": {
+    "value": "Baterija: pasirink „Taupus“, „Įprastas“ arba „Greitas“, kaip dažnai skaitoma baterija; sekundės nurodomos skiltyje „Išplėstinis“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0da2d16c28": {
+    "value": "Žemėlapis: tipų žymės virš žemėlapio („Visi“ ir keturi mazgų tipai), smeigtukai ir grupės savo tipo spalva, o amžius rodomas blyškesniais smeigtukais; palietus smeigtuką apačioje atsiranda kortelė su pavadinimu, šuoliais, amžiumi ir atstumu, kuri atidaro mazgą (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_75f0985809": {
+    "value": "Mazgai: virš sąrašo esanti tipų juosta su mazgų skaičiumi pagal tipą („Visi N“), o automatinio pridėjimo pranešimas rodomas tik tada, kai yra problema (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_2c9660ea4e": {
+    "value": "Tiesioginis srautas: perjunk tarp „Paketai“ ir „Santrauka“, su fiksuotais laiko langais nuo 10 sekundžių iki 1 valandos ir ramia Y skale; santrauka apima tą patį langą kaip ir paketai (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_08ef9abd7c": {
+    "value": "Pakartotuvo konsolė: komandoms rodoma forma su intervalais ir įspėjimu apie riziką, kiekvienai komandai gali išsaugoti numatytąsias reikšmes, o scenarijai vykdo po vieną komandą, laukia kiekvieno atsakymo ir gali būti dalijami failu arba QR kodu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0e6a0219d6": {
+    "value": "Žinutės informacija ir adverto kelias: kelio ir adverto kelio šuolius galima paliesti, žinutės informacijoje rodomi pakartotuvų pavadinimai, o adverto kelias rodo, kada advertas buvo gautas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4fc6e0f25": {
+    "value": "Radijo išankstiniai nustatymai: naujas nustatymas „Germany (SF7)“ su 869.618 MHz, 62.5 kHz, SF7, CR 4/8; nustatymų sąraše nustatymas pažymimas tik tada, kai tavo mazgą atitinka tiksliai viena eilutė, ir prisimenamas po to, kai patvirtini (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_63305fe126": {
+    "value": "Pokalbis: ilgai spausk siuntimo rodyklę kanale ir pasirink regioną šiai vienai žinutei (arba siųsk be regiono, arba vėl kanalo regionu); po jos einanti žinutė vėl išsiunčiama kanalo regionu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6e432387c5": {
+    "value": "Mazgo susiejimas: langas taip pat išvardija Bluetooth įrenginius, su kuriais tavo telefonas yra susietas, o kai po 8 sekundžių joks mazgas neatsiranda, jungiklis „Rodyti visus Bluetooth įrenginius“ parodo netoliese esančius įrenginius su pavadinimu ir stipriu signalu (daugiausia 10, stipriausi pirmi), kurių programėlė negalėjo patikrinti; tai padeda telefonams ir planšetėms, kurie niekada nemato mazgo skelbimo. Kai pasirinktas įrenginys nėra MeshCore mazgas arba mazgas yra atnaujinimo režimu, pranešimas tai nurodo, užuot ryšiui tiesiog likus išjungtam (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b0881f0e7d": {
+    "value": "Klaviatūra: kiekviename ekrane su teksto lauku virš klaviatūros yra mygtukas „Baigta“, o nuvilkus sąrašą žemyn klaviatūra taip pat užsidaro; tavo tekstas lieka, o „Baigta“ niekada nesiunčia. Pokalbyje mygtuko „Baigta“ nėra (jis uždengtų simbolių skaitiklį), todėl ten vilk žinučių sąrašą žemyn. Mazgo ar pakartotuvo pervadinimas, regiono pridėjimas ir gamyklinių nustatymų atkūrimo patvirtinimas dabar yra langai: klavišas Return tik uždaro klaviatūrą, o veiksmas vykdomas tik iš mygtuko viršuje (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4907e1169a": {
+    "value": "Traceroute: pakartotuvo puslapyje šalia „Ping“ yra eilutė „Traceroute žinomu keliu“, kai pakartotuvas turi išmoktą kelią; ji atidaro Traceroute įrankį su jau užpildytu keliu ir grįžimo keliu ir nieko nesiunčia, kol nepaliesi „Paleisti traceroute“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_43499b7573": {
+    "value": "Žemėlapis: aprėpties šešiakampius laikyk 7, 30 arba 90 dienų (numatyta 7) skiltyje „Žemėlapio istorija“ aprėpties nustatymuose (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f47fd247f3": {
+    "value": "Pranešimai: kai programėlė vėl prisijungia ir iš tavo mazgo paima kelias laukiančias žinutes, gauni vieną pranešimą per pokalbį, kuriame parodoma, kiek naujų žinučių atėjo, užuot gavęs po vieną pranešimą kiekvienai žinutei (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cddc11e1b7": {
+    "value": "Mazgai: skirtukas „Mazgai“ rodo, ar įjungtas automatinis pridėjimas, ir turi nuorodą į automatinio pridėjimo nustatymus, taip pat skiltyje „Atrask netoliese“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0506746ff0": {
+    "value": "Regionai: kanalai ir kontaktai gali siųsti be regiono, net kai tavo mazgas turi numatytąjį regioną: regionų sąraše pasirink „Be regiono“ (su mazgo numatytuoju regionu reikia programinės įrangos v12 ar naujesnės), pokalbio juosta tai nurodo, o gauta kanalo žinutė siūlo „Atsakyti be regiono“ vienam atsakymui. Kanalų sąraše kanalas be savo regiono dabar vadinamas „Mazgo numatytasis“ kaip ir regionų sąraše, o ne „unscoped“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c975eba7e8": {
+    "value": "Traceroute: „Įvesti prefiksą“ prideda šuolį pagal jo šešioliktainį prefiksą (pavyzdžiui, A3) pakartotuvui, kurio programėlė nepažįsta; žinomi pakartotuvai su tuo prefiksu išvardyti po šuoliu, o trumpas prefiksas priverčia visą sekimą naudoti tiek baitų vienam šuoliui, ką sąrašas nurodo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_383b561fa6": {
+    "value": "Tiesioginis vietos nustatymas: uždarius žemėlapį veikianti tiesioginė sesija nebesibaigia. Kol ji veikia, žalia juosta virš skirtukų juostos kiekviename ekrane rodo kontaktą, likusį laiką ir mygtuką „Stabdyti“, o ją paliesus atsidaro kontakto žemėlapis; sesija baigiasi, kai paliesi „Stabdyti“, pasibaigia 15 minučių arba nutrūksta ryšys (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_285fc6c7a9": {
+    "value": "Mano mazgas: eilutė „Mazgo laikrodis“ nustatymuose rodo, ar tavo mazgo laikrodis sutampa su telefono, o kai jis skuba (advertai gali būti ignoruojami), viršuje esanti įspėjimo eilutė veda į laikrodžio taisymą; laikrodžio žymos antraštėje, juostos ir „Laiko sinchronizavimas“ palietimo nebėra (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd496e69fa": {
+    "value": "Mano mazgas: kai tavo mazgo numatytasis regionas arba kelio maišos plotis skiriasi nuo programėlės, abu klausimai pateikiami vienas po kito, „Apsispręsiu vėliau“ galioja, kol pasikeičia reikšmė ar mazgas, o eilutė „Mazgas skiriasi nuo programėlės“ nustatymuose leidžia apsispręsti vėliau (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ea7efee937": {
+    "value": "Regionai: regionų sąraše mazgo regionų valdyme atitinkamiems regionams rodomi ženkliukai „Numatytasis“ ir „Namų“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_de7975e6ae": {
+    "value": "Demonstracinis režimas: „Išbandyk demonstraciją be įrenginio“ prisijungimo ekrane atidaro KiekR su imituotais kontaktais; niekas nesiunčiama, o „Išeiti iš demonstracijos“ grąžina tavo duomenis (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e02632c96a": {
+    "value": "Scenarijų redaktorius: komandą pasirink iš sąrašo su kategorijomis ir paieškos lauku (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3bcd4dfcc6": {
+    "value": "Nustatymai: eilutė „Uždaryti programą“ pirmiausia paklausia, tada nutraukia ryšį su tavo mazgu ir sustabdo fonines paslaugas bei dalijimąsi, kol vėl atidarysi programėlę; tavo nustatymai ir eilėje esančios žinutės lieka (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9934da17c0": {
+    "value": "Dalijimasis: puslapyje „Aprėptis“ kiekvienam aprėpties tikslui yra jungiklis, o jis rodomas tik Wardriver režimu; perjungiant į Wardriver paprašoma vietos leidimo, o norėdamas sustabdyti visus aprėpties įkėlimus, dalijimosi puslapyje pasirink kitą režimą (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f2ea745ea7": {
+    "value": "Dalijimasis: Wardriver patvirtinimas nurodo, kur keliauja tavo aprėptis (meshcore-analyzer.eu, mapme.sh) ir kokiu žemėlapio kūrėjo vardu, su užuomina, kad žemėlapio kūrėjo vardas gali būti tavo tikrasis vardas; Observer ir Wardriver prašo tavo IATA kodo (Observer taip pat observer vardo), prieš siųsdami į LetsMesh ar savo brokerį (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_912568c96f": {
+    "value": "Bendruomenės įkėlimas: observer paketai ir aprėpties mėginiai turi radijo nustatymus, kuriais buvo išgirsti, o analyzer.eu skirti paketai atmetami, jei per 24 valandas jų nepavyksta įkelti. Naujos įdiegtys įkelia ir per mobilųjį internetą (tik per WiFi išjungta); atnaujinimas niekada nepakeičia tavo pasirinkimo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c109703ce9": {
+    "value": "Pranešimai: įspėjimas apie senkančią bateriją turi savo pranešimų kategoriją „Baterija senka“, todėl gali jį nutildyti arba pakeisti sistemos nustatymuose, neliesdamas žinučių pranešimų (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_99b7c3f0c0": {
+    "value": "Spalvos: Nustatymai > Išvaizda ir kalba > Spalvos leidžia keisti programėlės spalvas atskirai šviesiam ir tamsiam režimui, su išankstiniu nustatymu „Didelis kontrastas“, ir eksportuoti bei importuoti spalvas kaip failą (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_232a4ef7e0": {
+    "value": "Pokalbiai: avatarai pokalbių sąraše yra žiedai, nuspalvinti pagal rūšį (tiesioginis žalias, kambarys violetinis, kanalas neutralus); žalia dabar reiškia tik asmenį arba tiesioginį režimą, o neskaitytų skaitiklis ir laikas yra neutralūs (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6ddd3ac38d": {
+    "value": "Konsolė: komandų eilutė ilgas komandas laužo iki keturių eilučių ir siunčia mažu apvaliu rodyklės mygtuku, esančiu toliau nuo teksto, todėl dedant žymeklį gale į jį nebepataikoma; Enter klaviatūroje siunčia (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d373251cf1": {
+    "value": "Pakartotuvo ir jutiklio puslapis: kol vykdoma viena užklausa (statistika, telemetrija, sekimas, savininkas, regionai, kaimynai, programinė įranga, prisijungimas), kiti užklausų mygtukai lieka veikiantys; antras palietimas laukia savo eilės ir rodo savo vietą su atšaukimo mygtuku. Komandos, ping, pervardijimas ir advertas vis dar laukia, kol nieko kito nevyksta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_342bffe4dc": {
+    "value": "Pokalbiai: žiniatinklio adresai ir telefono numeriai žinutėje dabar atpažįstami vienodai iPhone ir Android: telefono numeriai yra nuorodos ir Android (įprastas nuorodos patikrinimas, tada rinkiklis), kiekr.app yra nuoroda iPhone, o failų pavadinimai kaip config.json ar main.py Android sistemoje nebėra nuorodos (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3105d3757a": {
+    "value": "Atsarginė kopija: su MeshCore suderinamas JSON dabar perduoda kanalų regionus ir regionų raktus oficialios MeshCore programėlės 1.50 formatu, abiem kryptimis; importuojant tokį failą pridedami jo regionai ir kiekvienas kanalas grąžinamas į savo regioną, o jame esantis išsaugojimo laikotarpis pokalbių nustatymuose rodomas kaip laukiantis, kol patvirtini (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_160f38d836": {
+    "value": "Pokalbiai: „Bendrinti mano poziciją“ pliuso meniu dabar įterpia žemėlapio nuorodą (https://maps.google.com/?q=lat,lon), kuri atsidaro Google Maps, Apple Maps ar naršyklėje, užuot plikų koordinačių; nuoroda ilgesnė, todėl žinutėje reikia daugiau laisvos vietos (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c0e3f3782b": {
+    "value": "WiFi companion: programėlė nebelaiko telefono budinčio visą laiką, kol jis prijungtas per WiFi (Android), o nutrūkus WiFi ryšiui bando vis lėčiau, po pirmųjų 9 minučių kas 15 minučių, užuot kas 30 sekundžių (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b3c4b30295": {
+    "value": "Pakartotuvo konsolė: komandos nebekabo su begaliniu sukimosi indikatoriumi, kai atsakymas į ankstesnę komandą pražuvo; laukiančios komandos išlaiko tavo išsiuntimo tvarką ir atsakymą gauna ne vėliau, kaip pasibaigus ryšiui (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0f647b1366": {
+    "value": "WiFi companion: kai tavo WiFi nutrūksta, o telefonas veikia mobiliuoju internetu su VPN (pavyzdžiui, WireGuard) į namų tinklą, programėlė dabar pati vėl prisijungia prie companion su privačiu adresu per tunelį (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_335501fd33": {
+    "value": "Pokalbiai: iš naujo siunčiama žinutė, kuri buvo išsiųsta kaip atsakymas regione (pavyzdžiui, Atsakyti #de-mitte), išlaiko tą regioną, užuot grįžusi prie kanalo taikymo srities (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_723e734aa2": {
+    "value": "Pokalbiai: įklijavus ilgą tekstą jis nebenupjaunamas ties radijo riba; laukas raudonai parodo, kiek baitų per daug, siuntimas laukia, kol sutrumpinsi, o juodraštis išlaiko visą tekstą (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e9b8b3e18c": {
+    "value": "Pakartotuvo prisijungimas: pakartotuvas, kuris niekada neatsakė dėl sugedusio kelio, vėl atsako. Kontaktas nebegali būti savo paties kelio šuoliu (tokie įvesti keliai atmetami, išsaugoti ar išmokti išvalomi), o kelias, kuriame yra tik pats pakartotuvas, nebepaliekamas tavo mazge (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6d3f089612": {
+    "value": "Mano mazgas: „Nutraukti ryšį“ dabar iš karto nutraukia bandymą prisijungti prie nepasiekiamo mazgo, užuot tai darius po 45 sekundžių (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eedaa8ce83": {
+    "value": "Susiejimas: kai pirmas ryšys su mazgu iškart po nuskaitymo kai kuriuose telefonuose nepavyksta, programėlė pati bando tą mazgą dar kartą, o nepavykęs ryšys su nauju mazgu nebejungia ankstesnio fone (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f26d0bc02a": {
+    "value": "Susiejimas: įjungus Bluetooth iš „Mano mazgas“ nebepaleidžiamas paslėptas nuskaitymas, o susiejimo langas randa netoliese esančius mazgus iškart suteikus vietos leidimą, o ne tik iš naujo paleidus programėlę (Android 8-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d996d31a0e": {
+    "value": "WiFi companion: programėlė nebesustingsta („programa neatsako“) bandydama pasiekti dingusį WiFi companion apkrautame telefone (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eb6549bc6e": {
+    "value": "Traceroute ir Ping: pakartotuvo nebereikia pirmiausia pridėti į tavo mazgą, todėl jo sekimas nebegali išstumti senesnio kontakto iš pilno mazgo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d54e7066a2": {
+    "value": "Pokalbiai: tavo paties tiesioginė žinutė nebeatsiranda antrą kartą kaip kontakto žinutė; jau išsaugotos kopijos išvalomos kitą kartą paleidus (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5b6d3686d2": {
+    "value": "Mano mazgas: naujas mazgo vardas rodomas iškart po išsaugojimo ir grįžta į ankstesnį, kai mazgas jį atmeta, nepatvirtina arba ryšys nutrūksta anksčiau (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4a4731514": {
+    "value": "Bendruomenės įkėlimas: išjungus ir vėl įjungus įkėlimo tikslą paskutinių 72 valandų paketai nebeįkeliami antrą kartą; tikslas gauna kiekvieną paketą vieną kartą, nuo jo įjungimo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b530ff39ab": {
+    "value": "Pokalbiai: kanalo žinutės, atėjusios esant dideliam srautui, išlaiko savo šuolius ir kelią, užuot rodžiusios „iš įrenginio“ (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_94ef5e9d02": {
+    "value": "Pokalbiai: tiesioginė žinutė po radijo aptikimo nebelieka ties „Siuntimas“; ji toliau bando ir baigiasi laiku (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7bb0c46697": {
+    "value": "Mazgo ryšys: paketai, kuriuos tavo mazgas išgirdo prieš pat ryšio nutrūkimą, nebemetami; jie rodomi pokalbiuose ir tiesioginiame sraute kaip visi kiti (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d0082385eb": {
+    "value": "Mano mazgas: po „Taisyti ir paleisti iš naujo“ laikrodžio puslapis nebelaukia amžinai; po 2 minučių jis nurodo, ką patikrinti, kai mazgas negrįžta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ca23ea2630": {
+    "value": "Tiesioginis vietos nustatymas: pranešimas „ryšys prarastas“ žemėlapyje išnyksta, kai mazgas vėl prijungtas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f23337e7a1": {
+    "value": "Kontakto bendrinimas: „Mano kontaktiniai duomenys“, QR kodas ir „Bendrinti mano raktą“ visada bendrina to paties mazgo vardą ir raktą (prijungto arba paskutinio, kai neprisijungta) ir nebemaišo dviejų mazgų (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b79d4e34ae": {
+    "value": "Mazgo ryšys: ESP32 mazgai nebepameta komandų tyliai, kai daug jų išeina vienu metu, pavyzdžiui, jungiantis (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5a7e8402fc": {
+    "value": "Mazgo ryšys: kai tavo mazgas nepatvirtina nustatymo ar kontakto, programėlė dabar tai pasako, užuot tyliai nepavykusi, o neatsakytas kanalo įrašas po 20 sekundžių rodo „Bandyk dar kartą“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_921acb3dc1": {
+    "value": "Mano mazgas: persijungus į kitą companion, vardas, baterija, baterijos kreivė ir jutiklio plytelė nebeberodo ankstesnio įrenginio verčių (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_da2821e366": {
+    "value": "Bendruomenės įkėlimas: nuosavas egzempliorius tame pačiame serveryje kaip kitas (pavyzdžiui, su skirtingomis temomis) nebeištrinamas po programėlės atnaujinimo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fdde8f194f": {
+    "value": "WiFi companion: palietus kitą WiFi companion, kol vienas prijungtas, dabar tikrai perjungiama į jį, o „Atjungti WiFi“ visiškai nutraukia seną ryšį (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b3650a69ad": {
+    "value": "Pokalbiai: „Bandyk dar kartą“ be prijungto mazgo dabar tai pasako pokalbyje, užuot nieko nedarius ar išeikvojus bandymą (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4c8f631ad5": {
+    "value": "Pokalbiai: kanalo žinutė, kurios patvirtinimas iš tavo mazgo dar buvo neužbaigtas, kai ryšys nutrūko, nebelieka ties „Siuntimas“ amžinai; ji rodo „nėra ACK“ su „Bandyk dar kartą“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ce495d660d": {
+    "value": "Mano mazgas: įrenginio konsolė nebelieka ties „Vykdoma“, kai atsakymas pražūva; po 20 sekundžių ji pasako, kad mazgas neatsakė, o pavėlavęs atsakymas nebepatenka po kita komanda (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1e124a1b70": {
+    "value": "Mazgai: kai ryšys su tavo mazgu nutrūksta per pakartotuvo užklausą, tiesioginį vietos nustatymą ar prieigos sąrašą, programėlė tai pasako, užuot pranešusi „nėra atsakymo“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4f93e172e": {
+    "value": "Pokalbiai: palietus „Atsakyti“ kanalo žinutėje jau įvestas tekstas nebeištrinamas; paminėjimas pridedamas prie tavo teksto, o tuščiam laukui, kaip anksčiau, įrašoma „@[Name]: “ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6520674f23": {
+    "value": "Mano mazgas: veikimo laikas toliau skaičiuojamas, kol ekranas atidarytas, užuot sustingęs (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5ba5db0304": {
+    "value": "Pokalbiai: maišą ir transporto kodą paketo informacijoje galima pažymėti ir nukopijuoti; iOS dabar rodo ir transporto kodą (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a191d4ac3a": {
+    "value": "Pokalbiai: dvi greitai viena po kitos išsiųstos žinutės kiekviena išeina savo regione (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_751c568882": {
+    "value": "Didelis tekstas: skirtukų etiketės, pokalbių filtras ir juostos lieka įskaitomi su didžiausiu sistemos šriftu (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_16047a4af3": {
+    "value": "iOS: pokalbio rašymo juostos mygtukas + nebelieka paslėptas, kai jo meniu uždaromas palietus kitur, ir vėl sutampa su teksto lauku.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_743770c0f2": {
+    "value": "Pasukti žemėlapiai: kompasas nebėra uždengtas žemėlapio mygtukų aprėpties žemėlapyje (iOS + Android) ir Android žemėlapio skirtuke.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_20ea809a24": {
+    "value": "Pokalbiai: kanalo žinutė, laukianti mazge, kai programėlė vėl prisijungia, nebepraranda; tai dažniausiai paveikdavo ryšius per TCP tarpinį serverį, kuris talpina žinutes (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3de3af7ddf": {
+    "value": "Pokalbiai: gautos žinutės kita kalba turi mygtuką „Versti“; vertimas vyksta tavo įrenginyje, o „Rodyti originalą“ grąžina atgal; Nustatymai > Pokalbiai > Vertimas (iOS 18 ar naujesnė su Apple Translation, Android su Google ML Kit, kai sutinki) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c1c7f95cc2": {
+    "value": "Pokalbiai: emoji reakcijos į kanalo ir tiesiogines žinutes: ilgai spausk gautą žinutę, „Reaguoti“, pasirink emoji; reakcijos rodomos kaip žymės po žinute, palietus žymę matyti, kas reagavo; Nustatymai > Pranešimai > „Reakcijos į mano pranešimus“ (numatytai įjungta) praneša apie reakcijas į tavo žinutes. Suderinama su MeshCoreOne; meshcore-open reakcijos priimamos (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0c1170489e": {
+    "value": "Mazgai: mazgo informacijos puslapyje rodomas kelias, kuriuo jo paskutinis advertas pasiekė tave, šuolis po šuolio su pakartotuvų pavadinimais, kur jie žinomi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8bace9e8ac": {
+    "value": "Pokalbiai: įvedus @ kanalo žinutėje rodomas kanalo žinomų siuntėjų sąrašas; palietus vardą įterpiamas @[Name] ir tarpas (iOS užbaigia teksto gale) (iOS + Android) (dm_c-05).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c7fb38d64e": {
+    "value": "Traceroute: šuoliui, kurio prefiksą dalijasi kiti žinomi pakartotuvai, rodoma įspėjimo eilutė, juos įvardijanti (iOS + Android) (path-14).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_caae07bcfc": {
+    "value": "Nustatymai, Kanalai: viešas kanalas visada lieka sąrašo viršuje, pažymėtas maža smeigtuko piktograma, nesvarbu, kokia rūšiavimo tvarka (iOS + Android) (chan-20).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0744373934": {
+    "value": "Nustatymai, Kanalai: sąrašą galima rūšiuoti pagal pavadinimą arba paskutinį aktyvumą; tavo mazge įdiegti kanalai lieka viršuje, o Android juos dabar grupuoja kaip iOS (iOS + Android) (chan-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_666d64744d": {
+    "value": "Kontaktai: kontakto bendrinimo mygtukas dabar siūlo „Dalintis kaip zero-hop Advert“, kuris paprašo tavo mazgo vieną kartą išsiųsti to kontakto advertą per radiją, šalia QR kodo (iOS + Android) (impo-16).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_55241554e5": {
+    "value": "Nustatymai: pasirink Celsijaus arba Farenheito laipsnius jutiklių ir mazgų temperatūroms skiltyje Išvaizda (iOS + Android) (tele-10).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8ab73b30ab": {
+    "value": "Pokalbiai: neišsiųstas tekstas išsaugomas pagal pokalbį ir grįžta, kai jį vėl atidarai; Nustatymai > Pokalbiai > Išsaugoti juodraščius tai išjungia, „Ištrinti visus juodraščius“ juos išvalo (iOS + Android) (dm_c-06).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_50521e496e": {
+    "value": "Pokalbiai: koordinačių poros kaip 53.550556,9.993333 žinutėje yra nuorodos, atidarančios žemėlapių programėlę toje vietoje (iOS + Android) (dm_c-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9fffe431e8": {
+    "value": "Kanalai: bendrinamos kanalų nuorodos ir QR kodai perduoda kanalo regioną (region_scope), o tokią nuorodą importuojant naujam kanalui nustatomas regionas (iOS + Android) (regi-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_01f082826d": {
+    "value": "Pokalbiai: el. pašto adresai žinutėje yra nuorodos; po patvirtinimo atsidaro pašto programėlė (iOS + Android) (dm_c-13).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9f7f7d0dc4": {
+    "value": "Pakartotuvo informacija: pingas pakartotuvui dabar pirmiausia įspėja, kai kiti žinomi pakartotuvai ar kambario serveriai dalijasi jo šuolio maiša, nes bet kuris iš jų gali atsakyti; „Vis tiek pingoti“ išsiunčia pingą, „Atšaukti“ nesiunčia nieko (iOS + Android) (path-32).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ee4c63aee7": {
+    "value": "Pokalbiai: paieškos laukas dabar randa ir žinutes tavo pokalbiuose ir kanaluose; radinys atidaro pokalbį ties ta žinute (iOS + Android) (dm_c-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_572aff59ce": {
+    "value": "Pokalbiai: siuntimo mygtukas po kiekvieno išsiuntimo laukia vieną sekundę, todėl dvigubas palietimas nebeišsiunčia žinutės du kartus (iOS + Android) (dm_c-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5bb0c5c40": {
+    "value": "Pokalbiai: Nustatymai > Pokalbiai > Ekranas > „Laikyti ekraną įjungtą pokalbio metu“ (numatytai išjungta) neleidžia ekranui išsijungti pačiam, kol pokalbis atidarytas ir programėlė yra priekyje; jis įtraukiamas į atsargines kopijas (iOS + Android) (dm_c-10).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f21de6cd54": {
+    "value": "Pokalbiai: Nustatymai > Pokalbiai > Žinutės laukas > „Atidarius fokusuoti žinutės lauką“ (numatytai išjungta) vieną kartą iškelia klaviatūrą, kai atidarai pokalbį, taip pat kai jame yra neskaitytų žinučių, bet niekada, kai ateini iš paieškos radinio; jis įtraukiamas į atsargines kopijas (iOS + Android) (dm_c-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b1a76a6031": {
+    "value": "Pokalbiai: tiesioginio pokalbio antraštės juostoje šalia vardo rodomas kontakto avataras (tas pats apvalus avataras kaip pokalbių sąraše); jį palietus atidaromi kontakto duomenys (iOS + Android) (dm_c-24).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3b019f8c40": {
+    "value": "Pokalbiai: kanalas su pranešimais, nustatytais į „Išjungta“, pokalbių sąraše rodo išjungto varpelio piktogramą (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ebf0702d0f": {
+    "value": "Pokalbiai ir Nustatymai > Kanalai: kanalas su savo raktu (kuris neišvedamas iš pavadinimo, taigi nei #hashtag kanalas, nei Public) šalia pavadinimo rodo spynos piktogramą (iOS + Android) (chan-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3e7dd376de": {
+    "value": "Traceroute ir pakartotuvo kaimynai: signalo juostelės šalia kiekvienos SNR vertės pagal slenksčius ir spalvas iš Nustatymai > Pritaikymas (iOS + Android) (path-30).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4fb49de53f": {
+    "value": "Mano mazgas: su fiksuota bendrinama pozicija (mazgo GPS išjungtas) naujas mygtukas „Ištrinti poziciją“ po patvirtinimo išvalo išsaugotą poziciją (iOS + Android) (devi-18).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9d4ec4ff5c": {
+    "value": "Mano mazgas: pozicijos parinkiklis gali įklijuoti koordinates kaip 53.5511, 9.9937 iš iškarpinės (iOS + Android) (devi-27).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5b1db9dd07": {
+    "value": "Mano mazgas: nauja eilutė „Ryšys“ apačioje rodo, ar tavo companion prijungtas per Bluetooth ar WiFi (iOS + Android, conn-01).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_22c44ade39": {
+    "value": "Traceroute žemėlapis: kiekvienos atkarpos etiketė dabar rodo ir atstumą tarp dviejų jos šuolių, pavyzdžiui, 12.3 dB · 340 m, kai abu turi žinomą poziciją; šuoliai be GPS lieka tik su SNR (iOS + Android) (path-31).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f6db696e8f": {
+    "value": "Pridėti kontaktą ir Pridėti kanalą gali nuskaityti meshcore:// QR kodą iš nuotraukos ar ekrano nuotraukos (iOS + Android) (impo-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eda41ba45e": {
+    "value": "Android: palietus aktyvų skirtuką dar kartą grįžtama į jo pirmą ekraną, o pirmame ekrane sąrašas nuslenkamas į viršų, kaip iOS (ui_m-03).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f857afaad2": {
+    "value": "Mano mazgas: jungiklis automatiniams pakartotiniams prisijungimams prie WiFi companion išjungti (naudinga, kai jį dalijasi kitas telefonas) (iOS + Android, conn-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12a91eed0c": {
+    "value": "Nustatymai: naujas puslapis „Kas naujo“ išvardija kiekvienos versijos laidos pastabas su data (iOS + Android) (ui_m-13).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd7f2feaac": {
+    "value": "Vietos nustatymas: lauko „Vietos nustatymas“ pozicijos eilutė dabar rodo ir aukštį sveikais metrais, kai mazgas jį praneša; aukštis 0 laikomas „nežinomu“ ir praleidžiamas (iOS + Android) (tele-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3dbe222f77": {
+    "value": "Mazgo susiejimas: nuskaitymo langas parodo, kodėl nerodomas joks mazgas (Bluetooth išjungtas, trūksta leidimo, Bluetooth nepasiekiamas arba nepavykęs nuskaitymas su klaidos kodu ir mygtuku „Bandyk dar kartą“) (iOS + Android, conn-12).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d691a0f21e": {
+    "value": "Android 12 ir senesnė: Nustatymai > Kalba dabar išvardija programėlės kalbas ir perjungia tik KiekR, kaip kiekvienos programėlės kalba Android 13+ ir iOS (ui_m-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_bb544ba6cc": {
+    "value": "Radijo išankstiniai nustatymai seka oficialų MeshCore sąrašą: nauji įrašai Canada, Costa Rica, Hungary / Slovakia, Netherlands (Limburg) ir USA - Southern California, Brazil prisijungia prie Australia: SA, WA, Australia (Narrow) naudoja kodavimo spartą 4/7, o pritaikius nustatymą, kuriam oficialus sąrašas siūlo kitą kelio maišos plotį, programėlė siūlo atnaujinti tą nustatymą (iOS + Android) (devi-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5544f0f0dc": {
+    "value": "Android: to paties kanalo ar tiesioginio pokalbio pranešimai grupuojami kartu, kaip iOS (noti-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_23064af144": {
+    "value": "Pokalbiai: „+“ šalia žinutės lauko įterpia tavo mazgo poziciją, tavo kontaktą arba išsaugotą kontaktą kaip tekstą į žinutę oficialios MeshCore programėlės skaitomu formatu; nieko nesiunčiama, kol nepaliesi siuntimo (iOS + Android) (dm_c-03).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e60ccf46f4": {
+    "value": "Nustatymai > Pokalbiai: pasirinktinai automatiškai ištrinti už 7, 30, 90, 180 ar 365 dienų senesnes kanalo žinutes, kai programėlė atidaroma (numatyta: niekada; pirmiausia dialogas parodo, kiek žinučių bus pašalinta; tiesioginės žinutės ir kambariai niekada neliečiami) (iOS + Android) (chan-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_aa66f0959d": {
+    "value": "iOS: pranešimai dabar rodomi ir tada, kai KiekR atidaryta, pavyzdžiui, žinutė iš kito pokalbio, kol skaitai kitą ar naršai pokalbių sąrašą; atidarytas pokalbis lieka tylus, kaip Android.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6d7492900a": {
+    "value": "mapme.sh aktyvus žemėlapių kūrimas: vietos laikomos aplankytomis tik tol, kol tavo mazgas prijungtas per Bluetooth; be mazgo arba su WiFi companion kitur telefono pozicija nebepranešama kaip aplankyta, ir GPS jam nebeveikia (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5fa3f1895": {
+    "value": "Android: koordinatės lauke „Vietos nustatymas“ tokiomis kalbomis kaip vokiečių ir prancūzų rodė dešimtainį kablelį; dabar naudojamas dešimtainis taškas, kaip iOS (tele-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a113a6fa22": {
+    "value": "Pakeitus radijo išankstinį nustatymą ar išplėstinius radijo nustatymus companion kartojimo režimas nebeišsijungia, kai jis buvo įjungtas kitur.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e0320c9d9d": {
+    "value": "Android: pranešimai „Vis dar sinchronizuojama su mazgu“ ir dvi kontakto įdiegimo mazge klaidos visada buvo anglų kalba; dabar jie seka programėlės kalbą kaip iOS.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9010a3cb66": {
+    "value": "Jutiklių mazgai gauna savo informacijos puslapį: prieigos būsena, prieigos patikra / administratoriaus prisijungimas, telemetrija palietus, 1 val. / 6 val. / 24 val. istorija ir įspėjimų kortelė; jutiklių įspėjimai laikomi savo sąraše, kiekvienas praneša vieną kartą ir įtraukiami į atsargines kopijas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7cb154adb3": {
+    "value": "Jutiklio administravimas: prisijungus kaip administratorius, jutiklio puslapis siūlo advertą (flood / zero-hop), laikrodžio skaitymą ir sinchronizavimą, kartojimo režimą ir administratoriaus konsolę (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ae3e41b0a2": {
+    "value": "Jutiklis: „Atsijungti“ pamiršta išsaugotą prisijungimą (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b73966019f": {
+    "value": "Kambario serverio administravimas: kambario ekrane atsiranda pakartotuvo administravimo įrankiai: advertas, laiko sinchronizavimas, „Paskelbti kaip serveris“, telemetrija, kartojimo režimas, „Svečiai gali skaityti“, kambario slaptažodis ir administratoriaus konsolė (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cf705781aa": {
+    "value": "Kambario serverio būsena rodo „Išsaugoti įrašai“ ir „Persiųsti įrašai“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3abe770b0a": {
+    "value": "Pakartotuvo informacija: žymė Administratorius / Svečias dabar rodo ir tai, kiek laiko prieš tai prisijungei.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d3e272a55d": {
+    "value": "Companion laikrodis skuba: naujas „Taisyti laikrodį“ pataiso tai visam laikui, užuot perkrovus, kuri niekada nepadėjo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_41c13daed9": {
+    "value": "Mano mazgas: GPS intervalas, kurį tavo companion patvirtino, įsimenamas ir rodomas kiekvienam companion (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_255ee30a47": {
+    "value": "Pakartotuvo administravimas: kartojimo režimas įjungtas / išjungtas, radijo išankstiniai nustatymai komandai „set radio“, pakartotuvo laikrodis tiesiai iš prisijungimo atsakymo, „Aptikti kaimynus“, pavienio kaimyno pašalinimas ilgu paspaudimu ir „Pašalinti visus kaimynus“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_59c9cfe0e6": {
+    "value": "Traceroute: „Pridėti grįžtamąjį kelią“ paverčia A, B, C į A, B, C, B, A kelionei pirmyn ir atgal (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b38a36bc23": {
+    "value": "Kanalai be savo regiono rodo, kokiu regionu iš tikrųjų išeina („numatytasis: <region>“ sąraše, „Nėra (numatytasis: <region>)“ informacijoje), kai tavo companion turi numatytąją sritį (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_24cf09abe0": {
+    "value": "Regionų valdymas: „Drausti Flood“ pakaitos regionui (*) pirmiausia paklausia, nes tada pakartotuvas atmeta kiekvieną flood paketą be regiono (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd2aaa016b": {
+    "value": "Įkėlimai į meshcore-analyzer.eu vyksta tik per HTTPS; iOS MQTT perkurtas patikimesniems foniniams įkėlimams (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d7d7398511": {
+    "value": "Mano mazgas: fiksuota bendrinama pozicija ir mazgo GPS dabar yra arba-arba; pasirinkus fiksuotą poziciją pirmiausia paklausiama ir mazgo GPS išjungiamas, todėl advertas tikrai perduoda tavo pasirinktą poziciją, taip pat po paleidimo iš naujo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c3224998f6": {
+    "value": "Savos žinutės po programėlės paleidimo iš naujo grįždavo į „Siuntimas“ ir niekada negalėjo būti siunčiamos iš naujo; nutrūkę siuntimai dabar rodo „nėra ACK“ su bandymu iš naujo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_630462c494": {
+    "value": "Žinutės siuntimas iš naujo galėjo sugriauti pokalbių sąrašą (Android) arba parodyti žinutę du kartus.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a6cf3f6996": {
+    "value": "Android: strigtis, kai sistema atsisakė paleisti foninę ryšio paslaugą.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_23f8ea1384": {
+    "value": "Android: su WiFi companion nutrūkęs ryšys sustabdydavo foninę paslaugą, todėl ji vėl prisijungdavo tik atidarius programėlę.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fbe5c20574": {
+    "value": "Android: apatiniai langai toliau šokinėjo aukštyn ir žemyn po greito brūkštelėjimo.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_431bbeabcb": {
+    "value": "iOS: daug trumpų pranešimų, juostų, dialogų ir etikečių (įskaitant Regionų valdymą) buvo anglų kalba visomis kalbomis.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b0ecd6da60": {
+    "value": "Tik skaitantis kambario svečias matydavo administratoriaus įrankius (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dce1491a51": {
+    "value": "Jutiklio / kambario prisijungimas ir telemetrija: companion klaida dabar rodoma iškart, užuot po 30 s rodžius „nėra atsakymo“; puslapio juosta įvardija teisingą mazgo rūšį (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_17d960d2ba": {
+    "value": "Mano mazgas: įjungus GPS plokštėje be GPS modulio dabar rodoma „Šioje programinės įrangos versijoje nepalaikoma“, užuot tyliai grįžus atgal (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7ded8fc837": {
+    "value": "Aprėpties žemėlapis: „Atidaryti nustatymus“ dabar atidaro aprėpties įkėlimą (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fb5c920be4": {
+    "value": "Bendruomenės įkėlimas: brokerio klaidos (atmesta, nepasiekiama, JWT) rodomos tavo kalba, o Android brokeris su neteisingu slaptažodžiu dabar išjungiamas po penkių bandymų kaip iOS, užuot bandęs be galo.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7d34901987": {
+    "value": "Aprėptis: tavo paties perdavimai, tos pačios mašinos du kartus išgirsti kartojimai ir su tavimi keliaujantis pakartotuvas nebepiešia klaidingos aprėpties (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_32a7449976": {
+    "value": "Ilgi mazgų pavadinimai nebenupjaunami ties pirmuoju tarpu mazgų sąraše (Android); informacijos puslapiai dabar rodo pilną pavadinimą antraštės kortelėje, o jį nuslinkus jis persikelia į viršutinę juostą.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e8f147ced9": {
+    "value": "Kontakto vietos nustatymas: paprašyk jo GPS pozicijos pagal poreikį (jo baterijos įtampa rodoma net tada, kai atsakyme nėra pozicijos), sek jį žemėlapyje su atstumu ir azimutu iki tavo telefono (žemėlapis paprašo vietos prieigos ir pasako, kai ji išjungta) arba paleisk ribotą 15 minučių tiesioginę sesiją (iki 16 užklausų, tik per žinomą maršrutą ar tiesioginį radijo nuotolį, niekada per mesh flood) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b7e0404114": {
+    "value": "Kambario serverio administravimas: prieigos sąrašas dabar naudoja tą patį ekraną kaip pakartotuvas: vardai nustatomi iš tavo kontaktų ir išgirstų advertų, pridėk companion kaip administratorių jį pasirinkdamas arba įvesdamas jo raktą, atšauk prieigą; pastaba paaiškina, kad kambario serveris praneša tik administratorius (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_38a894b33d": {
+    "value": "Android: palietus kaimyną pakartotuvo puslapyje atidaromas tas pakartotuvas, kaip iOS.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_83e58ada30": {
+    "value": "Mano mazgas → Telemetrijos dalijimasis: pasirink, kas gali prašyti baterijos / būsenos, vietos ir jutiklių duomenų iš tavo mazgo (išjungta, pasirinkti kontaktai arba visi); kiekvieno kontakto informacijoje rodoma, ar jis šiuo metu gali prašyti, su jungikliu, kai nustatyta „pasirinkti kontaktai“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_bd9f85716e": {
+    "value": "Pakartotuvo administravimas: tvarkyk pakartotuvo prieigos sąrašą. Matyk, kurie companion turi prieigą (vardai nustatomi iš tavo kontaktų ir išgirstų advertų), pridėk companion jį pasirinkdamas arba įvesdamas jo raktą, perjunk jį tarp Administratorius ir Skaityti arba atšauk prieigą (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8d9e2f7c80": {
+    "value": "Planšetės: nustatymas „Priverstinai naudoti telefono išdėstymą“ rodo telefono išdėstymą planšetėse ir iPad (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_856f02d21e": {
+    "value": "iOS: MQTT įkėlimai į meshcore-analyzer.eu tęsiasi per HTTPS, kol programėlė yra fone.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fad1e97542": {
+    "value": "Kambario serverio administravimas: kambario ekranas nebeprašo iš kambario prieigos sąrašo kiekvieną kartą, kai atsidaro; sąrašas įkeliamas, kai jį atidarai (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_91f23f5979": {
+    "value": "Tiesioginis vietos nustatymas visada veikia pilnas 15 minučių, nebent jį sustabdai; neatsakyta užklausa rodo tik užuominą. Atskiro mygtuko „Ieškoti mesh“ nebėra: jis darė tą patį, ką „Prašyti dabar“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_402985c0fd": {
+    "value": "Android: išvaizda priartinta prie iOS: tabletės formos filtrai ir skirtukų indikatorius, apvalūs spalvoti mazgų avatarai, erdvesni sąrašai, apvalūs žemėlapio mygtukai, tamsus žemėlapis tamsiuoju režimu, mazgo informacijos antraštė kortelėje.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_89921da745": {
+    "value": "„Tiesioginis priėmimas“: nežinomi trumpi ID, priklausantys vienam pakartotuvui, sujungiami į to pakartotuvo eilutę (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f36f7fb029": {
+    "value": "Android 8-11: atidarius „Tiesioginis priėmimas“ (palietus signalo žymę viršuje kairėje Pokalbiuose) programėlė strigdavo.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_921d630883": {
+    "value": "Pridėjus kanalą, esantį kanalų kataloge (dauguma hashtag kanalų), jo pranešimai likdavo išjungti (jokio įspėjimo ir jokio programėlės ženkliuko skaičiaus); dabar jis praneša apie kiekvieną žinutę kaip bet kuris kitas pridėtas kanalas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d5770b406c": {
+    "value": "iOS: ilgai paspaudus naujausią žinutę su atidaryta klaviatūra visas pokalbis pajuodavo, užuot atidaręs žinutės meniu.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c0511ab40a": {
+    "value": "Pakartotuvo būsenos istorija: gavimo klaidos po pakartotuvo perkrovimo rodė didelį neigiamą pokytį (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0125da79a2": {
+    "value": "Mano mazgas: GPS rodė „Fix“ ties 0.0000, 0.0000, kol modulis dar neturėjo pozicijos (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9f8fdabb5c": {
+    "value": "„Tiesioginis priėmimas“: šuoliai priskiriami pakartotuvui tik pagal jo rakto prefiksą, niekada pagal vardo atitikimą; „dviprasmiškas“ tik tada, kai atitinka du ar daugiau pakartotuvų, kitaip „nežinomas pakartotuvas“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e314ec5cbe": {
+    "value": "Android: kai programėlė nustatyta į Šviesų, o telefonas tamsiuoju režimu, būsenos juostos piktogramos buvo nematomos.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9590293af8": {
+    "value": "Android: skirtukų etiketės ilgose kalbose (pavyzdžiui, vengrų) lūždavo viduryje žodžio.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ab51d3338e": {
+    "value": "Pridėjus kontaktą į tavo mazgą, kai jo maršrutas nebuvo žinomas, jis būdavo nustatomas „tik tiesioginiai kaimynai“, užuot flood, todėl žinutės ir vietos užklausos kontaktui, esančiam už tiesioginio radijo nuotolio, niekada nepasiekdavo; dabar jis pridedamas kaip flood, o pridėjus iš naujo (pavyzdžiui, pažymėjus žvaigždute) išlaikomas maršrutas, kurį mazgas išmoko (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9c7ac62810": {
+    "value": "iOS: WiFi companion rodė „Atsijungta“ kiekvieną kartą, kai programėlė grįždavo iš fono: siuntimas buvo užblokuotas, o palietus mazgą jis neprisijungdavo iš naujo, nors žinutės toliau ateidavo; dabar ryšys lieka rodomas kaip prijungtas (taip pat palietus Bluetooth companion, kai Bluetooth išjungtas).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b19c9500df": {
+    "value": "Kambario serveris: po atsijungimo arba po savo paties įrašo pašalinimo iš prieigos sąrašo kambario ekranas toliau rodė „prisijungta kaip administratorius“ ir nesiūlė būdo prisijungti iš naujo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_74038dced4": {
+    "value": "Kelios kalbos kambario serverį vadino visai kitaip (pavyzdžiui, kambarių tarnybos darbuotojai, viešbučio kambarys, miegamasis); terminas dabar teisingas ir nuoseklus 23 kalbomis.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c26771b9b9": {
+    "value": "Kontakto pažymėjimas žvaigždute (arba jo pridėjimas į mazgą iš naujo) nebeištrina telemetrijos / vietos leidimų, kuriuos kita programėlė buvo suteikusi tam kontaktui mazge (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d72d9c06c1": {
+    "value": "Prieigos sąrašai, nuskaityti per companion radiją, daugumai įrašų skaičių grįždavo kaip „nėra atsakymo“ (atsakymo užpildas nebuvo pašalintas); tai veikė ir kambario serverio prieigos sąrašą (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30cbe39a24": {
+    "value": "Pokalbiai: jungiklis „Prisegti mėgstamus viršuje“ ⋮ meniu. Numatytai išjungta: sąrašas „Visi“ vėl rūšiuojamas tik pagal naujausią žinutę; įjungus mėgstami prisegami pirmi, kaip 0.7.2/0.7.3. Įtraukiamas į atsargines kopijas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6e679b5776": {
+    "value": "Lape „Tiesioginis priėmimas“ rodomas RSSI šalia SNR, kiekvienam pakartotuvui ir kiekvienam paketui (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_afff0dfad1": {
+    "value": "Android planšetės: pokalbių sąrašą sąrašo | informacijos išdėstyme galima paslėpti iš pokalbio viršutinės juostos, kad pokalbis gautų visą plotį (iPad turi sistemos šoninės juostos jungiklį).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3df103f3c1": {
+    "value": "Android: atidarius pokalbį su neskaitytomis žinutėmis pokalbis atsidurdavo kažkur istorijos viduryje, o ne ties skiriamąja linija „Naujos žinutės“: senesnio puslapio įkėlimas suveikdavo anksčiau, nei nusileisdavo atidarymo metu atliekamas slinkimas.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7d9f4694a2": {
+    "value": "iOS: grįžus į atidarytą pokalbį (pavyzdžiui, perjungus skirtukus) sąrašas šokdavo atgal prie senos skiriamosios linijos „Naujos žinutės“.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f1ab6b8cf6": {
+    "value": "Lapas „Tiesioginis priėmimas“: mažuose telefonuose arba su dideliu tekstu „Paketai: N“ lūždavo po vieną raidę eilutėje; dabar jis perkeliamas į atskirą eilutę (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0e435599db": {
+    "value": "Android planšetės: pokalbių sąraše tiesioginio pokalbio eilutė prarasdavo vardą, o žymė „Nėra mazge“ lūždavo po raidę.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f521ffa6c3": {
+    "value": "iPad: padalyto vaizdo informacijos dalis toliau rodė ankstesnio kanalo žinutes perjungus kanalus.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cc7c24b1c9": {
+    "value": "Pakartotuvo konsolė: ką tik išsiųsta komanda iškart rodoma kaip laukianti eilutė su sukimosi indikatoriumi, kol atsakymas (arba laiko riba) ją pakeičia (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ca8569aad9": {
+    "value": "Kanalo konflikto juosta dabar įvardija paveiktą kanalą („Kanalo konfliktas: X“ / „N kanalų konfliktai: X ir kiti“), užuot rodžiusi tik skaičių; konflikto ekranas to paties pavadinimo konflikto atveju rodo kiekvienos pusės rakto kontrolinį kodą (fingerprint); kanalas, įstrigęs neišspręstame to paties pavadinimo konflikte, kanalų sąraše turi ženkliuką „Konfliktas atviras“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_010519faec": {
+    "value": "Android, telefonai be tinklo vietos teikėjo (GrapheneOS, išjungtas Google Location Accuracy): aprėpties įkėlimas siūlo „Naudoti GPS iš baterijos“ (numatytai išjungta), kad KiekR galėtų nustatyti savo poziciją girdėdama mesh srautą net kai neįkraunama; kituose telefonuose niekas nesikeičia.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e7dba25e08": {
+    "value": "Android planšetės: Pokalbiai atsidaro kaip sąrašas | informacija: pokalbių sąrašas lieka kairėje, o pokalbis užpildo dešinę (iPad tai turi nuo 0.2.3).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7995ba255d": {
+    "value": "Android planšetės (600 dp ir platesnės): penki skyriai persikelia į navigacijos juostą kairėje, kuri matoma kiekviename ekrane (įskaitant pokalbio viduje), užuot apatinės juostos, kuri išnykdavo giluminiuose ekranuose (iPad jau išlaiko savo skirtukų juostą).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_11b74abb22": {
+    "value": "Pokalbis: kol slenki atgal per istoriją, diena (Šiandien / Vakar / savaitės diena / data) lieka prisegta žinučių viršuje, todėl žinutės laikas niekada nėra dviprasmiškas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b2d55fadd0": {
+    "value": "Pokalbiai: „Pažymėti visus kaip skaitytus“ naujame ⋮ meniu šalia paieškos piktogramos: vienu veiksmu išvalo visus ženkliukus (po patvirtinimo), patogu po atsarginės kopijos importo ar ilgos pertraukos (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a1a247e78b": {
+    "value": "Išjungtas Bluetooth įvardijamas tiesiai: Mano mazgas ir ryšio juosta rodo „Bluetooth išjungtas“, užuot rodžiusios plikus „Atsijungta“; Android sistemoje Prisijungti / Susieti / naujoji užuominų eilutė atidaro sistemos dialogą „įjunk Bluetooth“, o prisijungimas tęsiasi, kai leidžiama (iOS rodo užuominą: iOS negali įjungti Bluetooth už tave).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3099fb3baa": {
+    "value": "Kelio kodavimas: naujas numatytasis 3 baitai vienam šuoliui unikaliems keliams (buvo 1); nustatymų tekstas rekomenduoja 3 (2 taip pat veikia), užuot daugiabaitį vadinęs eksperimentiniu. Jei niekada pats nepasirinkai pločio, kitas prisijungimas paklausia, ar naudoti programėlės reikšmę (3 baitai), ar mazgo reikšmę, ar apsispręsti vėliau (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12436ff43e": {
+    "value": "Vienkartinis paklydusių žinučių iš ne asmenų kontaktų išvalymas (migracijos pasekmių perėjimas pirmą kartą paleidus po atnaujinimo) nebetrukdo tau trumpu pranešimu ar įspėjimu: jis vis dar vyksta ir vis dar įrašomas į žurnalą, tik tyliai (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7fb688b21d": {
+    "value": "Bendruomenės taisyklės (pirmo paleidimo vartai ir Nustatymai): teksto stulpelis apribotas iki įskaitomo pločio ir planšetėse / iPad centruojamas, užuot driekęsis per visą ekraną (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0394e25547": {
+    "value": "Pokalbių istorija dideliuose kanaluose dabar įkeliama po puslapį, užuot rodžius tik naujausias žinutes, o senesnės žinutės paimamos pagal poreikį, kai slenki aukštyn (anksčiau nebuvo jokio būdo pasiekti nieko už to naujausio lango). Pirmą kartą paleidus po šio atnaujinimo vyksta vienkartinis rūšiavimo indekso kūrimas / migracija (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_07b891bdf4": {
+    "value": "iOS: slenkant didelį kanalą, kai paketai toliau ateina, atidarytas pokalbis nebeperpiešiamas dėl paketų iš kitų kanalų (aidų / priėmimo skaičiai, pristatymo būsena ir antraštė toliau atsinaujina tiesiogiai).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8da91773eb": {
+    "value": "Mazgų skirtukas nebeperskaičiuojamas fone su kiekvienu ateinančiu paketu (TestFlight CPU ataskaita) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_38fc286a39": {
+    "value": "iOS: nustatymų pavadinimas „Keliai ir paieška“ išverstas.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4affd88136": {
+    "value": "iOS: MQTT brokerio redaktorius dabar visiškai išverstas: „QoS“, „Naujas brokeris“, Rodyti / Slėpti išplėstinei skilčiai, klaidos „Reikalingas pavadinimas“ / „Reikalingas serveris“, dialogas „Perduoti kiekvieną paketą?“ ir skaitiklis „N eilėje“ visomis kalbomis dar buvo anglų kalba.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a9728fd20e": {
+    "value": "Vertimai: pataisymai, kurie jau buvo vertimų kataloge, dabar tikrai pateikiami: Brazilijos portugalų kalba naudoja „Contatos“ / „contato“ / „arquivo“ vietoj Europos portugalų formų, airių kalboje kambario sinchronizavimo skaičius pastatytas į tinkamą vietą, o trūkstami tarpai aplink skaičius ištaisyti čekų, danų, kroatų, latvių, maltiečių, norvegų, lenkų ir portugalų kalbose (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3f6fdecdfa": {
+    "value": "Android: pakartotuvo konsolė. Po pirmos komandos istorija atrodė sustingusi: nauji įrašai buvo pridedami žemiau 280 dp langelio ribos, kuris niekada neslinko. Dabar langelis nuslenka iki naujausio įrašo atidarant ir po kiekvienos komandos (iOS tai jau darė).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e2e065c63d": {
+    "value": "iOS: mazgo informacija. Palietus bet kur eilutėje „Advertas · Atnaujinti sesiją“ (įskaitant ant „Advertas“) atsidarydavo pakartotuvo prisijungimo langas, nes sąrašo eilutė perduoda palietimą eilutės mygtukui; dabar tai daro tik pats mygtukas „Atnaujinti sesiją“.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5a4d2ec71": {
+    "value": "iOS: kanalo konflikto ekrano skyrių pavadinimai ir pasirinkimo mygtukai visomis kalbomis buvo anglų kalba; dabar išversti, o ilgos etiketės laužomos, užuot nupjautos.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e22496bf49": {
+    "value": "KiekR žemėlapis (map.kiekr.app): pakartotuvas, aplankytas tik su svečio prisijungimu, nebeįkeliamas taip, tarsi būtum jo administratorius. Automatinio prisijungimo / programinės įrangos paėmimo / kaimynų paėmimo įkėlimai dabar siunčia vaidmenį, kurį tavo prisijungimas iš tikrųjų turi, įskaitant prisijungimus su svečio slaptažodžiu (kurį programinė įranga praneša kaip vaidmenį 0 ir kuris anksčiau pasiekdavo serverį be vaidmens, t. y. kaip administratorius) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_26fcdde87a": {
+    "value": "Pakartotuvo konsolė: svečio slaptažodžio išvalymas (`set guest.password ` su niekuo po tarpo) neturėjo jokio poveikio. Galutinis tarpas buvo nuimtas, kol pasiekė pakartotuvą, kuris atsakė „unknown config“. Dabar jis pasiekia nepakitęs. Įprastas, netuščias svečio slaptažodis nepaveiktas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_507924fb10": {
+    "value": "Tiesioginio priėmimo iškylantysis langas (palietus signalo žymę Pokalbiuose) pertvarkytas: informacijos eilutė viršuje, viena eilutė kiekvienam pakartotuvui, kuri lieka sulygiuota nepriklausomai nuo identifikatoriaus ilgio, kiekvienoje eilutėje rodomas paskutinio išgirdimo laikas ir skaitiklis „Paketai: N“, išskleidžiama iki paskutinių 5 paketų su nukopijuojamu paketo ID; apribota iki 10 pakartotuvų eilučių, o pakartotuvas, žinomas tik pagal trumpą, dviprasmišką identifikatorių, taip pažymimas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_2b6bf56b67": {
+    "value": "iOS: MQTT brokerio redaktorius. Prievado laukas galėjo priversti iOS įterpti kableliais grupuotą pasiūlymą (pvz., „8,883“), kol renki paprastą prievado numerį; ten išjungtas automatinis taisymas (ir gretimame Keepalive lauke, kuris turėjo tą pačią spragą).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e739e26eac": {
+    "value": "iOS: aprėpties žemėlapio juosta „indėlis išjungtas“ buvo piešiama virš statistikos kortelės ir legendos, užuot jas pakeitusi, ir abu tapdavo neįskaitomi; dabar vienu metu rodoma tiksliai viena iš: juosta „išjungta“, pranešimas „dar nieko nesužymėta“ arba statistikos kortelė su legenda.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_079106bdfd": {
+    "value": "iOS: aprėpties atradimo gongas slopindavo kitų programėlių garsą (muziką, tinklalaides) tol, kol aprėpties ekranas likdavo atidarytas, užuot slopinęs tik 0.21 s tonui. Slopinimas dabar nuimamas praėjus maždaug sekundei po gongo pabaigos, todėl atkūrimas tęsiasi iškart, užuot grįžęs garsiai po kelių sekundžių.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e8c7e79621": {
+    "value": "Tiesioginio pokalbio metu galėjo dingti tavo paties IŠSIŲSTOS žinutės: jei kito asmens mazgas buvo vėl paskelbtas kaip ne asmuo (pvz., perjungtas į pakartotuvo režimą), periodinis paklydusių žinučių išvalymas ištrindavo visą pokalbį su juo, įskaitant tai, ką buvai išsiuntęs. Dabar jis pašalina tik gautas žinutes, niekada išsiųstų (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9cabe45907": {
+    "value": "Companion prijungti įrenginiai (BLE): retas radijo dekodavimo sutrikimas retkarčiais galėjo grąžinti iškraipytą, dvejetainį primenančią žinutę, kai po pakartotinio prisijungimo sinchronizuojama neprisijungus sukaupta žinučių eilė. Dabar ji išfiltruojama taip pat, kaip jau buvo filtruojama tiesiogiai gautoms žinutėms, nestabdant likusio sinchronizavimo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c168dd69cf": {
+    "value": "iOS: atidarius pakartotuvo kaimynų sąrašą ir palietus kaimyno informacijos ekraną, pagrindinė gija galėjo užsikirsti ties maždaug 100 % CPU, o atmintis augti 30+ sekundžių: du atidaryti informacijos ekranai ciklu kartodavo vienas kito talpykloje laikomų kaimynų duomenų dekodavimą.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a355426abe": {
+    "value": "Aprėptis telefonuose be tinklo vietos teikėjo (GrapheneOS arba išjungtas Google Location Accuracy): nuo 0.7.2 kiekviena GPS pozicija buvo atmetama ir niekas nebuvo renkama, o programėlė kas 15 s tikrino nesamą teikėją. Tiesioginės GPS pozicijos (savos arba iš kitų programėlių) vėl skaičiuojamos, gyvumo patikra retinama iki vieno karto per dvi minutes, o aprėpties įkėlimo būsena įvardija trūkstamą tinklo vietą (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d2fc4be158": {
+    "value": "Android: atidarius pokalbį su neskaitytomis žinutėmis vėl nusileidžiama ties skiriamąja linija „Naujos žinutės“ ir lieka ten. Nuo pabaigos sekimo pataisymo jis galėjo šokti tiesiai prie naujausios žinutės ir paslėpti skiriamąją liniją (testuotojo pranešimas 2026-09-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c86f2c4c27": {
+    "value": "map.kiekr.app: prisijungiant prie pakartotuvo ar atnaujinant jo kaimynų sąrašą nebeįkeliama iš ankstesnio apsilankymo talpykloje išsaugota programinės įrangos versijos eilutė. Ta pasenusi eilutė galėjo grąžinti žemėlapį į senesnę versiją iškart po to, kai operatorius pranešė apie atnaujinimą. Dabar ją praneša tik šviežias „Programinės įrangos versija“ nuskaitymas.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eb09e734c6": {
+    "value": "Pakartotuvo / kambario serverio užklausos dėl prieigos sąrašo ar savininko informacijos dabar nepavyksta iškart, kai mazgas atmeta siuntimą, užuot sukusios iki 25-60 s (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b5a4adb720": {
+    "value": "Android: atkūrus atsarginę kopiją, Mazgų / Pokalbių sąrašai dabar atsinaujina iškart, užuot rodę kontaktus iki atkūrimo iki kito mesh įvykio.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cabcca3b04": {
+    "value": "Atkūrimas iš atsarginės kopijos, kurioje įjungtas mapme.sh / aktyvus žemėlapių kūrimas / meshcore-analyzer.eu indėlis, dabar užfiksuoja sutikimo momentą taip pat, kaip rankinis įjungimas, todėl prieš tą sutikimą surinkti mėginiai neįkeliami (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b6fb7c3d34": {
+    "value": "Atsarginė kopija: jungiklis „Aktyvus žemėlapių kūrimas (tikras H10)“ dabar įtraukiamas į atsarginę kopiją abiejose platformose ir atkuriamas iškart (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0cae415152": {
+    "value": "Atsarginė kopija: katalogo automatinės patikros sutikimas dabar įtraukiamas į atsarginę kopiją; Android sistemoje jis perkeltas iš atskiro nuostatų failo į pagrindinę nustatymų saugyklą su vienkartine migracija, todėl jungiklis išlaiko reikšmę per atnaujinimus ir atkūrimus (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5cb4a500ce": {
+    "value": "Atsarginė kopija: atkūrimas „Pakeisti“ išlaiko kontakto pakartotuvo vaidmenį / leidimus, programinės įrangos lygį ir versiją, kelio statistiką, savininko informaciją ir atnaujinimo laiką. Anksčiau jie būdavo ištrinami ir sugrįždavo tik po kito mesh kontakto (iOS + Android, senesni paketai vis dar importuojami).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_02efa41c55": {
+    "value": "Android: atkūrus atsarginę kopiją, kurioje įjungta kiekr.app aprėptis, mapme.sh ar meshcore-analyzer.eu, dabar iškart pradedama rinkti. Anksčiau jis likdavo neveiklus, kol programėlė būdavo paleista iš naujo (iOS jau buvo tvarkoje).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a934bd781d": {
+    "value": "Žymė „Sinchronizuojami kanalai… / kontaktai… / žinutės…“ po prisijungimo ir pakartotuvo vaidmenų etiketės (svečias / tik skaityti / administratorius, „tik ką“) dabar išverstos, užuot visada rodžiusios anglų kalbą (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c1013e4923": {
+    "value": "Pasikartojančios žinutės, likusios po atsarginės kopijos sujungimo prieš pirmiau minėtą pataisymą (0.7.0/0.7.1 galėjo jas turėti), šio atnaujinimo metu vieną kartą išvalomos, paliekant seniausią kiekvienos kopiją ir nepaveikiant neskaitytų skaičių (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b705201feb": {
+    "value": "iPad: perjungiant pokalbius padalytame vaizde pasikeisdavo antraštė, bet toliau rodomos ankstesnio pokalbio žinutės; kiekvienas pokalbis dabar atsidaro savo vaizde (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30d27b118d": {
+    "value": "mapme.sh: išgirsti pakartotuvų ir kambarių advertai dabar pranešami į mapme.sh (vardas ir, kai advertas jį turi, pozicija), kad pakartotuvai būtų išdėstyti ir atnaujinami bendruomenės žemėlapyje. Companion / asmenų advertai niekada nepranešami; daugiausia vienas pranešimas apie mazgą per valandą (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1172a4da72": {
+    "value": "mapme.sh: įkėlimai dabar perduoda prijungto mazgo radijo išankstinį nustatymą (dažnį, juostos plotį, SF, CR), todėl mėginiai žemėlapyje rodomi po tinkamu nustatymo filtru (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ad3ef75593": {
+    "value": "Bendruomenės taisyklės pirmą kartą paleidus: trumpas taisyklių rinkinys (jokio priekabiavimo, neapykantos, grasinimų, neteisėto turinio ar šlamšto), kurį reikia priimti, kad galėtum naudoti programėlę; vėl skaitomas Nustatymai → Bendruomenės taisyklės (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6fd9e04bd7": {
+    "value": "Be kanalo siuntėjų, dabar gali užblokuoti ir tiesioginių žinučių kontaktą (pagal viešąjį raktą); užblokuoti kontaktai išnyksta iš pokalbių sąrašo, neskaitytų skaičių ir pranešimų, kol atblokuojami. Nustatymai → Užblokuoti vartotojai dabar išvardija abu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3f7e8bc25b": {
+    "value": "Programėlė dabar parodo pranešimą, kai mazgo kontaktų lentelė pilna ir negali automatiškai pridėti išgirsto kontakto. Anksčiau tai likdavo nepastebėta.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_314d767a0e": {
+    "value": "iOS: Pokalbiai ir Nustatymai dabar iPad naudoja tikrą dviejų stulpelių sąrašo / informacijos išdėstymą, užuot ištempto vieno stulpelio.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9898f9a978": {
+    "value": "Android: programėlė nebeįrašo diagnostikos žurnalo failo (`kiekr-diagnose.txt`) į tavo aplanką Atsisiuntimai kiekvieną kartą paleidus; likęs failas pašalinamas vieną kartą. Žurnalai vis dar pasiekiami per Nustatymai → Pagalba ir palaikymas → Dalytis žurnalais.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_00c81de551": {
+    "value": "Pokalbių sąrašas: mėgstami kanalai, kontaktai ir kambariai vėl prisegami viršuje (tarp jų naujausi pirmi) ir turi žvaigždutę. Mėgstamo vėliavėlė nuo rugpjūčio sąrašo pertvarkymo buvo praradusi įtaką rūšiavimui (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_71887d94b3": {
+    "value": "Pranešti apie žinutę: vėl pašalinta po alfa testuotojų atsiliepimų. Siuntėjo ar tiesioginių žinučių kontakto blokavimas lieka, o blokavimas nebesiunčia užblokuotos žinutės KiekR komandai (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fa5a430477": {
+    "value": "mapme.sh / meshcore-analyzer.eu: įjungus tik vieną iš jų (su išjungtu kiekr.app aprėpties žemėlapiu) dabar tikrai įrašomi mėginiai. Anksčiau nebuvo renkama nieko, todėl įkėlimo puslapiai likdavo tušti, o foninis GPS niekada neįsijungdavo net su suteiktu leidimu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_18665e3618": {
+    "value": "Atsarginės kopijos su žinutėmis sujungimas nebedubliuoja kiekvienos žinutės (savo paties atsarginės kopijos sujungimas anksčiau padvigubindavo pokalbių istoriją ir visus neskaitytų skaičius) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d6c2187508": {
+    "value": "Atsarginės kopijos sujungimas nebedubliuoja MQTT brokerių (kiekvienas sujungimas anksčiau pridėdavo dar vieną kiekvieno rinkinyje esančio brokerio kopiją, ir kiekviena kopija jungdavosi savarankiškai); esami dublikatai vieną kartą išvalomi paleidžiant (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7f72c8e36d": {
+    "value": "Atkūrus atsarginę kopiją išsaugoma tavo bendruomenės įkėlimo tapatybė (mapme.sh žemėlapio kūrėjas, analyzer, MQTT observer, meshcore.io): perjungimas tarp Play ir svetainės APK ar perėjimas į naują telefoną nebesukuria antro žemėlapio kūrėjo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1ce244d4be": {
+    "value": "Android: programėlė nebelaiko telefono CPU budinčio visą naktį per Bluetooth ryšį. Nuo 0.7.1 ryšio paslauga laikė CPU wake lock visą savo gyvavimo laiką (net kai buvo pastatyta laukti išjungto mazgo), todėl telefonas niekada neįeidavo į miego režimą (išmatuota: 19 val. 41 min. ant baterijos, jokio miego režimo; Pixel 10 Pro XL naudotojas per naktį prarado 100 % → <10 %). Wake lock dabar laikomas tik tada, kai prijungtas WiFi / TCP companion ryšys, o tai yra vienintelis atvejis, kuriam to reikia (branduolys nutraukia sustabdytą TCP lizdą per sekundes); Bluetooth RX pažadina CPU pats per Bluetooth valdiklį.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_36c2016083": {
+    "value": "Ištrintas kontaktas lieka ištrintas po atsarginės kopijos atkūrimo: žymos „neprikelti iš naujo“ keliauja atsarginėje kopijoje, todėl importas Pakeitimo režimu (ar vėliau atėjęs companion advertas) nebegali jo grąžinti (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9072152ca5": {
+    "value": "Tavo companion automatinio pridėjimo politika (kokių tipų advertus mazgas prideda automatiškai ir šuolių riba) dabar išlieka po atsarginės kopijos ir atkūrimo, užuot nusinulinusi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_285273c391": {
+    "value": "mapme.sh / meshcore-analyzer.eu: gauti paketai, kurių perdavimo šuoliai naudoja 1 baito maišas (programinės įrangos numatytoji reikšmė, t. y. beveik visas srautas), dabar įkeliami; anksčiau jie būdavo tyliai atmetami dar nepaliekant telefono (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8b125ad6fa": {
+    "value": "mapme.sh / meshcore-analyzer.eu: kiekvienas mėginys dabar įkeliamas lygiai vieną kartą. Programėlė prisimena, ką jau pristatė, užuot per kiekvieną įkėlimo intervalą siuntusi visą 7 dienų langą, o prieš įjungiant tikslą surinkti mėginiai jam niekada nesiunčiami (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8ba7a73ed7": {
+    "value": "meshcore-analyzer.eu: įkėlimai skaidomi į puslapius (500 mėginių vienai užklausai); atsilikimai virš serverio 2000 mėginių ribos anksčiau būdavo atmetami su „too many samples“ ir niekada nebūdavo pristatomi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d30ffbf08f": {
+    "value": "Android: mapme.sh sesijos žetonas naudojamas pakartotinai visą savo 24 valandų galiojimo laiką, užuot kiekvienam įkėlimui kūrus naują sesiją, o standartinis (res-8) įkėlimas nebesustoja ties naujausiais 500 mėginių.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d3a07fe06a": {
+    "value": "Aprėpties žemėlapis: gautas paketas dabar patalpinamas į šešiakampį tik tada, kai telefono pozicija įrodomai šviežia (amžius ir judėjimas apriboti, sesija gyva). Kai telefonas nustoja teikti vietą (programėlė fone su „Naudojant programą“ leidimu, automatinė pauzė, Bluetooth ryšio ciklas), paketai nebededami į paskutinę žinomą ląstelę, kuri galėjo būti už miesto (ar šalies) nuo tikros vietos (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f727ee3ddb": {
+    "value": "iOS: vietos sesija išlaikoma gyva per mazgo ryšio nutrūkimus, kol įjungtas aprėpties indėlis ar aktyvus žemėlapių kūrimas; vietos klaidos ir automatinės pauzės dabar paverčia poziciją negaliojančia, užuot buvusios ignoruojamos; stovintis telefonas patvirtina savo poziciją iš naujo kas dvi minutes.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_81611c45de": {
+    "value": "iOS: įjungus aprėpties indėlį dabar prašoma foninės vietos taip, kaip tikisi iOS (laikinas „Visada“ su tolesniu iOS rodomu raginimu), užuot sustojus ties „Naudojant programą“.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
   }
 }

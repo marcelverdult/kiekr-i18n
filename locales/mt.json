@@ -3,7 +3,7 @@
     "language": "mt",
     "name": "Malti",
     "managed_by": "community",
-    "updated": "2026-12-11"
+    "updated": "2026-12-13"
   },
   "add_channel_duplicate_key": {
     "value": "Din iċ-ċavetta diġà tappartjeni lil \"%1$s\".",
@@ -13285,11 +13285,6 @@
     "_ai": true,
     "_seeded": "2026-10-06"
   },
-  "changelog_footer_english": {
-    "value": "In-noti tal-verżjoni huma miktuba bl-Ingliż.",
-    "_ai": true,
-    "_seeded": "2026-10-06"
-  },
   "settings_chats_retention_never": {
     "value": "Qatt ma tħassar",
     "_ai": true,
@@ -17150,5 +17145,1205 @@
     "value": "Il-modalità Wardriver iżżomm mill-inqas mira waħda tal-kopertura mixgħula. Biex twaqqaf l-upload kollu tal-kopertura, agħżel modalità oħra fil-paġna Qsim.",
     "_ai": true,
     "_seeded": "2026-12-11"
+  },
+  "changelog_entry_9983a0e38c": {
+    "value": "Modalità b'persuna ta' fiduċja: persuna ta' fiduċja tistabbilixxi PIN u tapprova kanali u kuntatti; l-app imbagħad turi biss dawk iċ-ċatti, u kuntatti u kanali ġodda jistgħu jiżdiedu biss minn persuna ta' fiduċja. Il-persuni ta' fiduċja jistgħu jixgħelu l-GPS fuq ir-radju u jirċievu twissija waħda dwar il-batterija meta r-radju jinżel taħt l-20 fil-mija, amministratur jirrisettja PIN minsi permezz tar-radju, u taqsima ta' Limiti tgħid x'ma tkoprix is-serratura (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5c4cdebf7c": {
+    "value": "In-nodu tiegħi: paġna ta' Profil tal-batterija għal kull nodu tidentifika t-tip taċ-ċellula (LiPo 1S jew 2S, LiFePO4, ebda batterija) mill-qrati, tista' tagħżlu int stess, u paġna ta' ripetitur jew server tal-kamra turi persentaġġ tal-batterija malli tagħżel tip taċ-ċellula hemmhekk (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_631cfc0b32": {
+    "value": "Batterija: agħżel Ekonomiku, Normali jew Mgħaġġel għal kemm-il darba tinqara l-batterija, bis-sekondi taħt Avvanzat (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0da2d16c28": {
+    "value": "Mappa: chips tat-tip fuq il-mappa (Kollha u l-erba' tipi ta' nodi), pins u clusters bil-kulur tat-tip tagħhom bl-età murija bħala pins aktar ċari, u tap fuq pin juri karta fil-qiegħ b'isem, hops, età u distanza li tiftaħ in-nodu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_75f0985809": {
+    "value": "Nodi: bar tat-tip bin-numru ta' nodi għal kull tip (\"Kollha N\") fuq il-lista, u l-banner taż-żieda awtomatika jidher biss meta jkun hemm problema (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_2c9660ea4e": {
+    "value": "Traffiku live: ibdel bejn Pakketti u Sommarju, b'twieqi tal-ħin fissi minn 10 sekondi sa 1 siegħa u skala Y kalma; is-sommarju jkopri l-istess tieqa tal-pakketti (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_08ef9abd7c": {
+    "value": "Konsola tar-ripetitur: il-kmandi jkollhom formola b'firxiet u twissija dwar ir-riskju, tista' tiffranka valuri default għal kull kmand, u l-iskripts jaħdmu kmand wieħed kull darba, jistennew kull tweġiba, u jistgħu jiġu kondiviżi bħala fajl jew kodiċi QR (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0e6a0219d6": {
+    "value": "Dettalji tal-messaġġ u t-triq tal-advert: tista' tagħfas il-hops ta' triq u ta' triq ta' advert, id-dettalji tal-messaġġ juru ismijiet ta' ripetituri, u t-triq tal-advert turi meta ntlaqa' l-advert (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4fc6e0f25": {
+    "value": "Presets tar-radju: preset ġdid \"Germany (SF7)\" b'869.618 MHz, 62.5 kHz, SF7, CR 4/8; il-lista tal-presets timmarka preset biss meta ringiela waħda eżatt taqbel man-nodu tiegħek, u tiftakru wara li tikkonferma (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_63305fe126": {
+    "value": "Ċat: żomm ippressat fuq vleġġa tal-bgħit f'kanal biex tagħżel ir-reġjun għal dan il-messaġġ wieħed (jew ibgħatu mingħajr reġjun, jew lura fuq ir-reġjun proprju tal-kanal); il-messaġġ ta' wara jinbagħat fuq ir-reġjun tal-kanal mill-ġdid (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6e432387c5": {
+    "value": "Agħaqqad nodu: il-paġna telenka wkoll l-apparati Bluetooth li t-telefon tiegħek diġà qabbad, u meta ma jidher l-ebda nodu wara 8 sekondi, swiċċ \"Uri l-apparati kollha tal-Bluetooth\" jelenka apparati fil-qrib b'isem u sinjal b'saħħtu (massimu ta' 10, l-aktar b'saħħithom l-ewwel) li l-app ma setgħetx tivverifika; dan jgħin telefowns u tablets li qatt ma jaraw l-avviż tan-nodu. Meta l-apparat li għażilt ma jkunx nodu MeshCore, jew in-nodu jkun f'modalità ta' aġġornament, messaġġ jgħid dan minflok ma l-konnessjoni sempliċement tibqa' mitfija (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b0881f0e7d": {
+    "value": "Tastiera: kull skrin b'qasam tat-test għandu buttuna Lest fuq it-tastiera, u jekk tiswajpja l-lista 'l isfel tagħlaq it-tastiera wkoll; it-test tiegħek jibqa' u Lest qatt ma jibgħat. F'ċat m'hemm l-ebda buttuna Lest (kienet tgħatti l-kontatur tal-karattri), allura hemmhekk iswajpja l-lista tal-messaġġi 'l isfel. Ir-rinomina tan-nodu tiegħek jew ta' ripetitur, iż-żieda ta' reġjun u l-konferma ta' reset tal-fabbrika issa huma sheets: Return jagħlaq biss it-tastiera, u l-azzjoni taħdem biss mill-buttuna fil-quċċata (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4907e1169a": {
+    "value": "Traceroute: il-paġna tar-ripetitur għandha ringiela \"Traceroute fuq il-passaġġ magħruf\" ħdejn Ping meta r-ripetitur ikollu triq mgħallma; tiftaħ l-għodda Traceroute b'dik it-triq u t-triq tar-ritorn diġà mimlija, u ma tibgħat xejn sakemm ma tagħfasx Ħaddem traceroute (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_43499b7573": {
+    "value": "Mappa: żomm il-heksagons tal-kopertura għal 7, 30 jew 90 jum (default 7) taħt Storja tal-mappa fl-issettjar tal-kopertura (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f47fd247f3": {
+    "value": "Notifiki: wara li l-app terġa' tikkonnettja u tiġbor bosta messaġġi li kienu qed jistennew min-nodu tiegħek, tirċievi notifika waħda għal kull ċat li turi kemm messaġġi ġodda waslu, minflok waħda għal kull messaġġ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cddc11e1b7": {
+    "value": "Nodi: it-tab Nodi turi jekk iż-żieda awtomatika hijiex mixgħula u twassal għall-issettjar taż-żieda awtomatika, ukoll f'Skopri x'hemm qrib (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0506746ff0": {
+    "value": "Reġjuni: il-kanali u l-kuntatti jistgħu jibagħtu mingħajr reġjun, anke meta n-nodu tiegħek ikollu reġjun default: agħżel \"Mingħajr reġjun\" fil-lista tar-reġjuni (b'reġjun default tan-nodu jeħtieġ firmware v12 jew aktar ġdid), il-bar taċ-ċat jgħid dan, u messaġġ ta' kanal li rċevejt joffri \"Wieġeb mingħajr reġjun\" għal tweġiba waħda. Il-lista tal-kanali issa tgħid \"Default tan-nodu\" għal kanal mingħajr reġjun proprju bħall-lista tar-reġjuni, mhux aktar \"unscoped\" (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c975eba7e8": {
+    "value": "Traceroute: \"Daħħal prefiss\" iżid hop bil-prefiss hex tiegħu (pereżempju A3) għal ripetitur li l-app ma tafx; ripetituri magħrufa b'dak il-prefiss jidhru taħt il-hop, u prefiss qasir jagħmel it-traċċa kollha tuża daqshekk bytes għal kull hop, li l-lista tgħid (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_383b561fa6": {
+    "value": "Lokalizzazzjoni live: l-għeluq tal-mappa m'għadux jtemm sessjoni live li qed taħdem. Sakemm taħdem, bar ħadra fuq il-bar tat-tabs fuq kull skrin turi l-kuntatt, il-ħin li fadal u buttuna Waqqaf, u meta tagħfasha tinfetaħ il-mappa tal-kuntatt; is-sessjoni tispiċċa meta tagħfas Waqqaf, jgħaddu l-15-il minuta jew tispiċċa l-konnessjoni (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_285fc6c7a9": {
+    "value": "In-nodu tiegħi: ringiela \"L-arloġġ tan-nodu\" fl-Issettjarijiet turi jekk l-arloġġ tan-nodu tiegħek jaqbilx mat-telefon, u meta jkun qed jaqbeż 'il quddiem (l-adverts jistgħu jiġu injorati) ringiela ta' twissija fil-quċċata twassal għat-tiswija tal-arloġġ; iċ-chip tal-arloġġ fl-header, il-banner u t-tap \"Sinċronizzazzjoni tal-arloġġ\" m'għadhomx hemm (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd496e69fa": {
+    "value": "In-nodu tiegħi: meta r-reġjun default jew il-wisa' tal-path hash tan-nodu tiegħek ikunu differenti mill-app, iż-żewġ mistoqsijiet jiġu wieħed wara l-ieħor, \"Iddeċiedi aktar tard\" iżomm sakemm tinbidel valur jew in-nodu, u ringiela \"In-nodu huwa differenti mill-app\" fl-Issettjarijiet tħallik tiddeċiedi aktar tard (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ea7efee937": {
+    "value": "Reġjuni: il-lista tar-reġjuni fil-ġestjoni tar-reġjuni tan-nodu turi badges \"Default\" u \"Dar\" fuq ir-reġjuni li jaqblu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_de7975e6ae": {
+    "value": "Modalità demo: \"Ipprova d-demo mingħajr apparat\" fl-iskrin tal-konnessjoni jiftaħ KiekR b'kuntatti simulati; xejn ma jintbagħat, u \"Ħroġ mid-demo\" iġib lura d-dejta tiegħek stess (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e02632c96a": {
+    "value": "Editur tal-iskripts: agħżel kmand minn lista b'kategoriji u qasam tat-tfittxija (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3bcd4dfcc6": {
+    "value": "Issettjarijiet: ringiela \"Ħalli l-app\" tistaqsi l-ewwel, imbagħad tispiċċa l-konnessjoni man-nodu tiegħek u twaqqaf is-servizzi fl-isfond u l-qsim sakemm terġa' tiftaħ l-app; l-issettjarijiet tiegħek u l-messaġġi fil-kju jibqgħu (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9934da17c0": {
+    "value": "Qsim: il-paġna Kopertura għandha swiċċ għal kull mira tal-kopertura u tidher biss fil-modalità Wardriver; meta taqleb għal Wardriver, tintalab il-permess tal-lokalizzazzjoni, u biex twaqqaf it-tlugħ kollu tal-kopertura tagħżel modalità oħra fil-paġna Qsim (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f2ea745ea7": {
+    "value": "Qsim: il-konferma tal-Wardriver tgħid fejn tmur il-kopertura tiegħek (meshcore-analyzer.eu, mapme.sh) u taħt liema isem ta' mapper, b'ħjiel li isem ta' mapper jista' jkun ismek veru; Osservatur u Wardriver jitolbu l-kodiċi IATA tiegħek (Osservatur ukoll għall-isem tal-osservatur) qabel ma jibagħtu lil LetsMesh jew lil broker personalizzat (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_912568c96f": {
+    "value": "Ttella' tal-komunità: il-pakketti tal-osservatur u l-kampjuni tal-kopertura jġorru l-issettjar tar-radju li bih instemgħu, u l-pakketti għal analyzer.eu jitwaddbu wara 24 siegħa mingħajr tlugħ. Installazzjonijiet ġodda jgħabbu wkoll permezz tad-dejta mobbli (WiFi biss mitfi); aġġornament qatt ma jbiddel l-għażla tiegħek (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c109703ce9": {
+    "value": "Notifiki: it-twissija tal-batterija baxxa għandha l-kategorija tagħha ta' notifiki \"Batterija baxxa\", biex tkun tista' tqegħedha fis-skiet jew tbiddilha fl-issettjar tas-sistema mingħajr ma tmiss in-notifiki tal-messaġġi (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_99b7c3f0c0": {
+    "value": "Kuluri: Issettjarijiet > Dehra u lingwa > Kuluri iħallik tibdel il-kuluri tal-app, separatament għal ċar u skur, b'preset Kuntrast għoli, u tesporta u timporta l-kuluri tiegħek bħala fajl (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_232a4ef7e0": {
+    "value": "Ċatti: l-avatars fil-lista taċ-ċatti huma ċrieki bil-kulur skont it-tip (dirett aħdar, kamra vjola, kanal newtrali); l-aħdar issa jfisser biss persuna jew live, u l-kontatur tal-mhux moqri u l-ħin huma newtrali (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6ddd3ac38d": {
+    "value": "Konsola: il-linja tal-kmand tinqasam fuq sa erba' linji għal kmandi twal u tibgħat b'buttuna tonda żgħira bil-vleġġa aktar 'il bogħod mit-test, biex it-tqegħid tal-kursur fl-aħħar ma jolqotx aktar; Enter fuq it-tastiera jibgħat (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d373251cf1": {
+    "value": "Paġna tar-ripetitur u tas-sensur: waqt li tkun qed taħdem talba waħda (statistiċi, telemetrija, trace, sid, reġjuni, ġirien, firmware, login), il-buttuni tal-bqija tat-talbiet jibqgħu użabbli; tap ieħor jistenna d-dawra tiegħu u juri l-pożizzjoni tiegħu b'buttuna ta' kanċellazzjoni. Il-kmandi, il-ping, ir-rinomina u l-advert għadhom jistennew sakemm ma jkun qed jaħdem xejn ieħor (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_342bffe4dc": {
+    "value": "Ċatti: indirizzi tal-web u numri tat-telefon f'messaġġ issa jinstabu bl-istess mod fuq iPhone u Android: in-numri tat-telefon huma links fuq Android ukoll (il-kontroll tas-soltu tal-link, imbagħad id-dialer), kiekr.app huwa link fuq iPhone, u ismijiet ta' fajls bħal config.json jew main.py m'għadhomx links fuq Android (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3105d3757a": {
+    "value": "Rkupru: il-JSON kompatibbli ma' MeshCore issa jġorr reġjuni tal-kanali u ċwievet tar-reġjuni fil-format tal-app uffiċjali MeshCore 1.50, fiż-żewġ direzzjonijiet; l-importazzjoni ta' fajl bħal dan iżżid ir-reġjuni tiegħu u terġa' tpoġġi kull kanal fir-reġjun tiegħu, u żamma li jkun fih turi biss bħala pendenti fl-issettjar taċ-Ċatti sakemm tikkonfermaha (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_160f38d836": {
+    "value": "Ċatti: \"Aqsam il-pożizzjoni tiegħi\" fil-menu tal-plus issa jdaħħal link tal-mappa (https://maps.google.com/?q=lat,lon) li jiftaħ f'Google Maps, Apple Maps jew fil-browser, minflok koordinati mikxufa; il-link huwa itwal, għalhekk jeħtieġ aktar spazju ħieles fil-messaġġ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c0e3f3782b": {
+    "value": "Companion WiFi: l-app m'għadhiex iżżomm it-telefon mqajjem il-ħin kollu li jkun konness permezz tal-WiFi (Android), u wara li tintilef ir-rabta WiFi terġa' tipprova dejjem aktar bil-mod, kull 15-il minuta wara l-ewwel 9 minuti, minflok kull 30 sekonda (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b3c4b30295": {
+    "value": "Konsola tar-ripetitur: il-kmandi m'għadhomx jibqgħu mwaħħlin b'spinner bla tmiem meta t-tweġiba għal kmand preċedenti tintilef; il-kmandi li jistennew iżommu l-ordni li bagħtthom fiha u jiksbu tweġiba l-aktar tard meta tispiċċa l-konnessjoni (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0f647b1366": {
+    "value": "Companion WiFi: meta l-WiFi tiegħek jaqa' u t-telefon ikun fuq dejta mobbli b'VPN (pereżempju WireGuard) lejn in-netwerk tad-dar tiegħek, l-app issa terġa' tikkonnettja waħedha ma' companion b'indirizz privat permezz tat-tunnel (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_335501fd33": {
+    "value": "Ċatti: meta terġa' tibgħat messaġġ li kien intbagħat bħala tweġiba f'reġjun (pereżempju Wieġeb f'#de-mitte) iżomm dak ir-reġjun minflok ma jerġa' lura għall-ambitu tal-kanal (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_723e734aa2": {
+    "value": "Ċatti: l-inkolla ta' test twil m'għadhiex taqtgħu fil-limitu tar-radju; il-qasam juri bl-aħmar kemm bytes huma żejda, il-bgħit jistenna sakemm tqassru, u l-abbozz iżomm it-test sħiħ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e9b8b3e18c": {
+    "value": "Login tar-ripetitur: ripetitur li qatt ma wieġeb minħabba triq ħażina jerġa' jwieġeb. Kuntatt m'għadux jista' jkun hop tat-triq tiegħu stess (triqat bħal dawn miktuba jiġu miċħuda, dawk maħżuna jew mgħallma jitnaddfu), u triq li fiha biss ir-ripetitur innifsu m'għadhiex titħalla fuq in-nodu tiegħek (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6d3f089612": {
+    "value": "In-nodu tiegħi: \"Waqqaf il-konnessjoni\" issa jtemm minnufih tentattiv ta' konnessjoni ma' nodu li ma jistax jintlaħaq, minflok wara 45 sekonda (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eedaa8ce83": {
+    "value": "Parjar: meta l-ewwel konnessjoni ma' nodu eżatt wara l-iskennjar tfalli fuq xi telefowns, l-app terġa' tipprova dak in-nodu waħedha, u konnessjoni falluta ma' nodu ġdid m'għadhiex terġa' tikkonnettja dak ta' qabel fl-isfond (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f26d0bc02a": {
+    "value": "Parjar: l-ixgħil tal-Bluetooth minn In-nodu tiegħi m'għadux jibda skennjar moħbi, u l-paġna tal-parjar issib nodi fil-qrib eżatt wara li tagħti l-permess tal-lokalizzazzjoni minflok biss wara li terġa' tibda l-app (Android 8 sa 11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d996d31a0e": {
+    "value": "Companion WiFi: l-app m'għadhiex tiġġammja (\"l-app ma tirrispondix\") waqt li tipprova tilħaq companion WiFi mitluf fuq telefon mgħobbi (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eb6549bc6e": {
+    "value": "Traceroute u Ping: ripetitur m'għadux irid jiżdied l-ewwel man-nodu tiegħek, allura t-traċċar tiegħu ma jistax aktar ineħħi kuntatt eqdem minn nodu mimli (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d54e7066a2": {
+    "value": "Ċatti: il-messaġġ dirett tiegħek stess m'għadux jidher darba oħra bħala messaġġ mill-kuntatt; il-kopji diġà maħżuna jitnaddfu fil-bidu li jmiss (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5b6d3686d2": {
+    "value": "In-nodu tiegħi: isem ġdid tan-nodu jidher minnufih wara l-ħażna u jerġa' lura għall-isem ta' qabel meta n-nodu jirrifjutah, ma jikkonfermahx jew tinqata' l-konnessjoni l-ewwel (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4a4731514": {
+    "value": "Ttella' tal-komunità: it-tifi u l-ixgħil mill-ġdid ta' mira tat-tlugħ m'għadux jgħabbi l-aħħar 72 siegħa ta' pakketti darba oħra; mira tikseb kull pakkett darba, minn meta ġiet mixgħula (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b530ff39ab": {
+    "value": "Ċatti: messaġġi tal-kanal li jaslu waqt traffiku qawwi jżommu l-hops u t-triq tagħhom minflok ma juru \"mill-apparat\" (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_94ef5e9d02": {
+    "value": "Ċatti: messaġġ dirett m'għadux jibqa' fuq \"Qed jibgħat\" wara skoperta bir-radju; jibqa' jerġa' jipprova u jispiċċa fil-ħin (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7bb0c46697": {
+    "value": "Rabta man-nodu: il-pakketti li sema' n-nodu tiegħek eżatt qabel ma nqatgħet il-konnessjoni m'għadhomx jitwaddbu; jidhru fiċ-ċatti u fit-traffiku live bħall-oħrajn kollha (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d0082385eb": {
+    "value": "In-nodu tiegħi: wara \"Sewwi u erġa' ibda\" il-paġna tal-arloġġ m'għadhiex tistenna għal dejjem; wara 2 minuti tgħid x'għandek tivverifika meta n-nodu ma jerġax lura (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ca23ea2630": {
+    "value": "Lokalizzazzjoni live: l-avviż \"il-konnessjoni ntilfet\" fuq il-mappa jisparixxi malli n-nodu jerġa' jkun konness (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f23337e7a1": {
+    "value": "Qsim tal-kuntatt tiegħek: \"Id-dettalji tal-kuntatt tiegħi\", il-kodiċi QR u \"Aqsam iċ-ċavetta tiegħi\" dejjem jaqsmu l-isem u ċ-ċavetta tal-istess nodu (dak konness, jew l-aħħar wieħed meta tkun offline) u m'għadhomx jgħaqqdu żewġ nodi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b79d4e34ae": {
+    "value": "Rabta man-nodu: in-nodi ESP32 m'għadhomx jitilfu kmandi bil-kwiet meta joħorġu ħafna f'daqqa, pereżempju waqt il-konnessjoni (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5a7e8402fc": {
+    "value": "Rabta man-nodu: meta n-nodu tiegħek ma jikkonfermax issettjar jew kuntatt, l-app issa tgħid dan minflok ma tfalli bil-kwiet, u post ta' kanal bla tweġiba juri Erġa' pprova wara 20 sekonda (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_921acb3dc1": {
+    "value": "In-nodu tiegħi: wara li tibdel għal companion ieħor, l-isem, il-batterija, il-kurva tal-batterija u t-tile tas-sensur m'għadhomx juru l-valuri tal-apparat ta' qabel (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_da2821e366": {
+    "value": "Ttella' tal-komunità: istanza personalizzata fuq l-istess server bħal oħra (pereżempju b'topics differenti) m'għadhiex titħassar wara aġġornament tal-app (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fdde8f194f": {
+    "value": "Companion WiFi: meta tagħfas companion WiFi ieħor waqt li wieħed ikun konness, issa verament taqleb għalih, u \"Qata' l-WiFi\" jtemm għalkollox il-konnessjoni l-qadima (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b3650a69ad": {
+    "value": "Ċatti: Erġa' pprova mingħajr nodu konness issa jgħid dan fil-konversazzjoni minflok ma jibqa' bla ma jagħmel xejn jew jonfoq tentattiv (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4c8f631ad5": {
+    "value": "Ċatti: messaġġ ta' kanal li l-konferma tiegħu min-nodu tiegħek kienet għadha miftuħa meta spiċċat il-konnessjoni m'għadux jibqa' fuq \"Qed jibgħat\" għal dejjem; juri \"l-ebda ACK\" b'Erġa' pprova (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ce495d660d": {
+    "value": "In-nodu tiegħi: il-konsola tal-apparat m'għadhiex tibqa' fuq \"Qed taħdem\" meta t-tweġiba tintilef; wara 20 sekonda tgħid li n-nodu ma weġibx, u tweġiba tardiva m'għadhiex tispiċċa taħt il-kmand li jmiss (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1e124a1b70": {
+    "value": "Nodi: meta l-konnessjoni man-nodu tiegħek tinqata' waqt talba ta' ripetitur, lokalizzazzjoni live jew lista tal-aċċess, l-app tgħid dan minflok ma tirrapporta \"l-ebda tweġiba\" (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4f93e172e": {
+    "value": "Ċatti: meta tagħfas Wieġeb fuq messaġġ ta' kanal ma jitneħħiex aktar dak li diġà ktibt; il-menzjoni tiżdied mat-test tiegħek, u qasam vojt xorta jirċievi \"@[Name]: \" bħal qabel (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6520674f23": {
+    "value": "In-nodu tiegħi: il-ħin ta' tħaddim ikompli jgħodd waqt li l-iskrin ikun miftuħ minflok ma jiġġammja (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5ba5db0304": {
+    "value": "Ċatti: il-hash u l-kodiċi tat-trasport fid-dettalji tal-pakkett jistgħu jintgħażlu u jiġu kkupjati; iOS issa juri wkoll il-kodiċi tat-trasport (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a191d4ac3a": {
+    "value": "Ċatti: żewġ messaġġi mibgħuta malajr wieħed wara l-ieħor joħorġu kull wieħed fir-reġjun tiegħu stess (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_751c568882": {
+    "value": "Test kbir: it-tikketti tat-tabs, il-filtru taċ-ċatti u l-banners jibqgħu leġibbli bl-akbar font tas-sistema (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_16047a4af3": {
+    "value": "iOS: il-buttuna + tal-kompożitur taċ-ċat m'għadhiex tibqa' moħbija wara li l-menu tagħha jingħalaq b'tap x'imkien ieħor, u terġa' tkun allinjata mal-qasam tat-test.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_743770c0f2": {
+    "value": "Mapep imdawrin: il-bużżola m'għadhiex mgħottija mill-buttuni tal-mappa fuq il-mappa tal-kopertura (iOS + Android) u fuq it-tab Mappa ta' Android.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_20ea809a24": {
+    "value": "Ċatti: messaġġ ta' kanal li jkun qed jistenna fuq in-nodu meta l-app terġa' tikkonnettja m'għadux jintilef; dan kien jolqot l-aktar konnessjonijiet permezz ta' proxy TCP li jaħżen messaġġi temporanjament (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3de3af7ddf": {
+    "value": "Ċatti: messaġġi riċevuti b'lingwa oħra jirċievu buttuna Ittraduċi; it-traduzzjoni taħdem fuq l-apparat tiegħek u Uri l-oriġinal jibdel lura; Issettjarijiet > Ċatti > Traduzzjoni (iOS 18 jew aktar ġdid b'Apple Translation, Android b'Google ML Kit wara li taqbel) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c1c7f95cc2": {
+    "value": "Ċatti: reazzjonijiet b'emoji fuq messaġġi tal-kanal u dirett: żomm ippressat messaġġ li rċevejt, Irreaġixxi, agħżel emoji; ir-reazzjonijiet jidhru bħala chips taħt il-messaġġ, agħfas chip biex tara min irreaġixxa; Issettjarijiet > Notifiki > Reazzjonijiet għall-messaġġi tiegħi (mixgħul b'mod default) jħabbar ir-reazzjonijiet għall-messaġġi tiegħek. Kompatibbli ma' MeshCoreOne; ir-reazzjonijiet ta' meshcore-open jiġu riċevuti (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0c1170489e": {
+    "value": "Nodi: il-paġna tad-dettalji ta' nodu turi t-triq li ħa l-aħħar advert tiegħu biex jaslilek, hop wara hop b'ismijiet tar-ripetituri fejn huma magħrufa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8bace9e8ac": {
+    "value": "Ċatti: meta tikteb @ f'messaġġ ta' kanal tidher lista tal-mittenti magħrufa tal-kanal; meta tagħfas isem jidħol @[Name] u spazju (iOS jikkompleta fl-aħħar tat-test) (iOS + Android) (dm_c-05).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c7fb38d64e": {
+    "value": "Traceroute: hop li l-prefiss tiegħu jaqsmuh ripetituri magħrufa oħra jirċievi linja ta' twissija li tisimhom (iOS + Android) (path-14).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_caae07bcfc": {
+    "value": "Issettjarijiet, Kanali: il-kanal pubbliku dejjem jibqa' fuq nett tal-lista, immarkat b'ikona żgħira ta' pin, kwalunkwe ordni tal-issortjar (iOS + Android) (chan-20).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0744373934": {
+    "value": "Issettjarijiet, Kanali: il-lista tista' tiġi ssortjata skont l-isem jew l-aħħar attività; il-kanali installati fuq in-nodu tiegħek jibqgħu fuq nett, u Android issa jigruppjahom bħal iOS (iOS + Android) (chan-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_666d64744d": {
+    "value": "Kuntatti: il-buttuna tal-qsim ta' kuntatt issa toffri \"Aqsam bħala advert żero-hop\", li titlob lin-nodu tiegħek jibgħat l-advert ta' dak il-kuntatt darba fuq ir-radju, ħdejn il-kodiċi QR (iOS + Android) (impo-16).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_55241554e5": {
+    "value": "Issettjarijiet: agħżel Celsius jew Fahrenheit għat-temperaturi tas-sensuri u tan-nodi fid-Dehra (iOS + Android) (tele-10).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8ab73b30ab": {
+    "value": "Ċatti: it-test li ma ntbagħatx jinħażen għal kull konversazzjoni u jerġa' jidher meta terġa' tiftaħha; Issettjarijiet > Ċatti > Aħżen l-abbozzi jitfih, Ħassar l-abbozzi kollha jnaddafhom (iOS + Android) (dm_c-06).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_50521e496e": {
+    "value": "Ċatti: pari ta' koordinati bħal 53.550556,9.993333 f'messaġġ huma links li jiftħu l-app tal-mappa f'dak il-punt (iOS + Android) (dm_c-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9fffe431e8": {
+    "value": "Kanali: links u kodiċi QR kondiviżi tal-kanal iġorru r-reġjun tal-kanal (region_scope), u l-importazzjoni ta' link bħal dan tistabbilixxi r-reġjun fuq il-kanal il-ġdid (iOS + Android) (regi-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_01f082826d": {
+    "value": "Ċatti: indirizzi e-mail f'messaġġ huma links; wara konferma tinfetaħ l-app tal-posta (iOS + Android) (dm_c-13).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9f7f7d0dc4": {
+    "value": "Dettalji tar-ripetitur: il-ping lil ripetitur issa jwissi l-ewwel meta ripetituri jew servers tal-kamra magħrufa oħra jaqsmu l-hop hash tiegħu, għax kwalunkwe wieħed minnhom jista' jwieġeb; \"Ping xorta waħda\" jibgħat il-ping, Ikkanċella ma jibgħat xejn (iOS + Android) (path-32).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ee4c63aee7": {
+    "value": "Ċatti: il-qasam tat-tfittxija issa jsib ukoll messaġġi fiċ-ċatti u fil-kanali tiegħek; riżultat jiftaħ il-konversazzjoni f'dak il-messaġġ (iOS + Android) (dm_c-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_572aff59ce": {
+    "value": "Ċatti: il-buttuna tal-bgħit tistenna sekonda waħda wara kull bgħit, biex tap doppju ma jippubblikax messaġġ darbtejn (iOS + Android) (dm_c-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5bb0c5c40": {
+    "value": "Ċatti: Issettjarijiet > Ċatti > Skrin > \"Żomm l-iskrin mixgħul waqt konversazzjoni\" (mitfi b'mod default) iwaqqaf l-iskrin milli jintefa waħdu waqt li konversazzjoni tkun miftuħa u l-app tkun quddiem; hija inkluża fil-backups (iOS + Android) (dm_c-10).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f21de6cd54": {
+    "value": "Ċatti: Issettjarijiet > Ċatti > Qasam tal-messaġġ > \"Iffoka fuq il-qasam tal-messaġġ meta tinfetaħ\" (mitfi b'mod default) iġib it-tastiera darba meta tiftaħ konversazzjoni, ukoll meta jkollha messaġġi mhux moqrija, qatt meta tasal minn riżultat ta' tfittxija; hija inkluża fil-backups (iOS + Android) (dm_c-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b1a76a6031": {
+    "value": "Ċatti: il-bar tat-titlu ta' konversazzjoni diretta turi l-avatar tal-kuntatt ħdejn l-isem (l-istess avatar tond bħal fil-lista taċ-ċatti); meta tagħfsu jinfetħu d-dettalji tal-kuntatt (iOS + Android) (dm_c-24).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3b019f8c40": {
+    "value": "Ċatti: kanal b'notifiki mqiegħda fuq \"Mitfi\" juri ikona ta' qanpiena mutata fil-lista taċ-ċatti (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ebf0702d0f": {
+    "value": "Ċatti u Issettjarijiet > Kanali: kanal biċ-ċavetta tiegħu stess (li ma jistax jiġi derivat mill-isem tiegħu, allura la kanal #hashtag u lanqas Public) juri ikona ta' lukkett ħdejn ismu (iOS + Android) (chan-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3e7dd376de": {
+    "value": "Traceroute u l-ġirien tar-ripetitur: bars tas-sinjal ħdejn kull valur SNR, skont il-limiti u l-kuluri minn Issettjarijiet > Personalizzazzjoni (iOS + Android) (path-30).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4fb49de53f": {
+    "value": "In-nodu tiegħi: b'pożizzjoni fissa kondiviża (GPS tan-nodu mitfi), buttuna ġdida \"Ħassar il-pożizzjoni\" tnaddaf il-pożizzjoni maħżuna wara konferma (iOS + Android) (devi-18).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9d4ec4ff5c": {
+    "value": "In-nodu tiegħi: l-għażla tal-pożizzjoni tista' tinkolla koordinati bħal 53.5511, 9.9937 mill-clipboard (iOS + Android) (devi-27).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5b1db9dd07": {
+    "value": "In-nodu tiegħi: ringiela ġdida \"Konnessjoni\" fil-qiegħ turi jekk il-companion tiegħek huwiex marbut permezz ta' Bluetooth jew WiFi (iOS + Android, conn-01).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_22c44ade39": {
+    "value": "Mappa tat-traceroute: it-tikketta ta' kull segment issa turi wkoll id-distanza bejn iż-żewġ hops tagħha, pereżempju 12.3 dB · 340 m, meta ż-żewġ naħat ikollhom pożizzjoni magħrufa; hops mingħajr GPS iżommu biss l-SNR (iOS + Android) (path-31).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f6db696e8f": {
+    "value": "Żid kuntatt u Żid kanal jistgħu jaqraw kodiċi QR meshcore:// minn ritratt jew screenshot (iOS + Android) (impo-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eda41ba45e": {
+    "value": "Android: meta terġa' tagħfas it-tab attiv terġa' lura għall-ewwel skrin tiegħu, u fuq l-ewwel skrin tiskrollja l-lista 'l fuq, bħal fuq iOS (ui_m-03).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f857afaad2": {
+    "value": "In-nodu tiegħi: swiċċ biex jintfew ir-rikonnessjonijiet awtomatiċi ma' companion WiFi (utli meta telefon ieħor jaqsamha) (iOS + Android, conn-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12a91eed0c": {
+    "value": "Issettjarijiet: paġna ġdida \"X'hemm ġdid\" telenka n-noti tar-rilaxx ta' kull verżjoni bid-data tagħha (iOS + Android) (ui_m-13).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd7f2feaac": {
+    "value": "Lokalizzazzjoni: il-linja tal-pożizzjoni tal-qasam Lokalizzazzjoni issa turi wkoll l-għoli f'metri sħaħ meta n-nodu jirrapporta wieħed; għoli ta' 0 jitqies bħala \"mhux magħruf\" u jitħalla barra (iOS + Android) (tele-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3dbe222f77": {
+    "value": "Agħaqqad nodu: il-paġna tal-iskennjar turi għaliex ma jidher l-ebda nodu (Bluetooth mitfi, permess nieqes, Bluetooth mhux disponibbli, jew skennjar falluta bil-kodiċi tal-iżball tagħha u buttuna Erġa' pprova) (iOS + Android, conn-12).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d691a0f21e": {
+    "value": "Android 12 u eqdem: Issettjarijiet > Lingwa issa telenka l-lingwi tal-app u tbiddel KiekR biss, bħall-lingwa għal kull app ta' Android 13+ u ta' iOS (ui_m-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_bb544ba6cc": {
+    "value": "Il-presets tar-radju jsegwu l-lista uffiċjali ta' MeshCore: entrati ġodda Canada, Costa Rica, Hungary / Slovakia, Netherlands (Limburg) u USA - Southern California, Brazil jingħaqad ma' Australia: SA, WA, Australia (Narrow) juża rata ta' kodifikazzjoni 4/7, u wara li tapplika preset li għalih il-lista uffiċjali tissuġġerixxi wisa' differenti tal-path-hash l-app toffri li taġġorna dak l-issettjar (iOS + Android) (devi-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5544f0f0dc": {
+    "value": "Android: in-notifiki tal-istess kanal jew konversazzjoni diretta jiġu miġbura flimkien, bħal fuq iOS (noti-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_23064af144": {
+    "value": "Ċatti: il-\"+\" ħdejn il-qasam tal-messaġġ idaħħal il-pożizzjoni tan-nodu tiegħek, il-kuntatt tiegħek stess jew kuntatt maħżun bħala test fil-messaġġ, fil-format li taqra l-app uffiċjali MeshCore; xejn ma jintbagħat sakemm tagħfas il-bgħit (iOS + Android) (dm_c-03).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e60ccf46f4": {
+    "value": "Issettjarijiet > Ċatti: b'mod fakultattiv ħassar awtomatikament il-messaġġi tal-kanali eqdem minn 7, 30, 90, 180 jew 365 jum meta tinfetaħ l-app (default: qatt; djalogu l-ewwel juri kemm messaġġi se jitilfu; il-messaġġi diretti u l-kmamar qatt ma jintmessu) (iOS + Android) (chan-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_aa66f0959d": {
+    "value": "iOS: in-notifiki issa jidhru wkoll waqt li KiekR ikun miftuħ, pereżempju messaġġ minn ċat ieħor waqt li taqra wieħed jew tkun qed tfittex fil-lista taċ-ċatti; iċ-ċat li jkollok miftuħ jibqa' kwiet, bħal fuq Android.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6d7492900a": {
+    "value": "Mmappjar attiv ta' mapme.sh: il-postijiet jingħaddu bħala żjarat biss waqt li n-nodu tiegħek ikun konness permezz ta' Bluetooth; mingħajr nodu, jew b'companion WiFi x'imkien ieħor, il-pożizzjoni tat-telefon m'għadhiex tiġi rrapportata bħala żjara u l-GPS m'għadux jaħdem għaliha (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5fa3f1895": {
+    "value": "Android: il-koordinati fil-qasam Lokalizzazzjoni kienu juru virgola deċimali f'lingwi bħall-Ġermaniż u l-Franċiż; issa jużaw punt deċimali bħal fuq iOS (tele-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a113a6fa22": {
+    "value": "Il-bdil tal-preset tar-radju jew tal-issettjar avvanzat tar-radju m'għadux itfi l-modalità tal-ripetizzjoni tal-companion meta kienet mixgħula x'imkien ieħor.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e0320c9d9d": {
+    "value": "Android: l-avviżi \"Għadu qed isinkronizza man-nodu\" u ż-żewġ żbalji tal-installazzjoni tal-kuntatt fuq in-nodu kienu dejjem bl-Ingliż; issa jsegwu l-lingwa tal-app bħal fuq iOS.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9010a3cb66": {
+    "value": "In-nodi tas-sensuri jirċievu l-paġna tad-dettalji tagħhom stess: status tal-aċċess, verifika tal-aċċess / login tal-amministratur, telemetrija b'tap, storja ta' 1 h / 6 h / 24 h u karta tal-allarmi; l-allarmi tas-sensuri jinżammu f'lista tagħhom, jinnotifikaw darba kull wieħed u huma inklużi fil-backups (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7cb154adb3": {
+    "value": "Amministrazzjoni tas-sensur: meta tkun dħalt bħala amministratur, il-paġna tas-sensur toffri advert (flood / żero-hop), qari u sinkronizzazzjoni tal-arloġġ, modalità tal-ripetizzjoni u l-konsola tal-amministratur (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ae3e41b0a2": {
+    "value": "Sensur: \"Togħlaq is-sessjoni\" jinsa l-login maħżun (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b73966019f": {
+    "value": "Amministrazzjoni tas-server tal-kamra: l-iskrin tal-kamra jirċievi l-għodod tal-amministratur tar-ripetitur: advert, sinkronizzazzjoni tal-arloġġ, \"Ippostja bħala server\", telemetrija, modalità tal-ripetizzjoni, \"Il-mistednin jistgħu jaqraw\", password tal-kamra u l-konsola tal-amministratur (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cf705781aa": {
+    "value": "L-istatus tas-server tal-kamra juri \"Posts maħżuna\" u \"Posts mibgħuta\" (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3abe770b0a": {
+    "value": "Dettalji tar-ripetitur: iċ-chip Amministratur / Ospit issa juri wkoll kemm ilek li dħalt l-aħħar darba.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d3e272a55d": {
+    "value": "Arloġġ tal-companion li jaqbeż 'il quddiem: \"Sewwi l-arloġġ\" ġdid jirranġah għalkollox minflok ir-reboot li qatt ma għen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_41c13daed9": {
+    "value": "In-nodu tiegħi: l-intervall tal-GPS li l-companion tiegħek ikkonferma jiġi mfakkar u muri għal kull companion (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_255ee30a47": {
+    "value": "Amministrazzjoni tar-ripetitur: modalità tal-ripetizzjoni mixgħula/mitfija, presets tar-radju għal \"set radio\", l-arloġġ tar-ripetitur direttament mit-tweġiba tal-login, \"Skopri l-ġirien\", tneħħija ta' ġar wieħed b'pressa twila u \"Neħħi l-ġirien kollha\" (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_59c9cfe0e6": {
+    "value": "Traceroute: \"Żid it-triq tar-ritorn\" iddawwar A, B, C f'A, B, C, B, A għal traċċa li tmur u terġa' lura (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b38a36bc23": {
+    "value": "Kanali mingħajr reġjun tagħhom stess juru liema reġjun fil-fatt joħorġu bih (\"default: <region>\" fil-lista, \"L-ebda (default: <region>)\" fid-dettall) meta l-companion tiegħek ikollu ambitu default (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_24cf09abe0": {
+    "value": "Immaniġġja reġjuni: \"Ċaħħad Flood\" fuq ir-reġjun wildcard (*) jistaqsi l-ewwel, għax ir-ripetitur imbagħad iwaddab kull pakkett flood mingħajr reġjun (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd2aaa016b": {
+    "value": "It-tlugħ lejn meshcore-analyzer.eu jgħaddi biss permezz ta' HTTPS; MQTT ta' iOS inbena mill-ġdid għal tlugħ aktar affidabbli fl-isfond (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d7d7398511": {
+    "value": "In-nodu tiegħi: pożizzjoni fissa kondiviża u GPS tan-nodu issa huma jew waħda jew l-oħra; l-għażla ta' pożizzjoni fissa tistaqsi l-ewwel u titfi l-GPS tan-nodu, biex l-advert verament iġorr il-pożizzjoni magħżula tiegħek, ukoll wara restart (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c3224998f6": {
+    "value": "Messaġġi proprji reġgħu lura għal \"Qed jibgħat\" wara restart tal-app u qatt ma setgħu jerġgħu jiġu pprovati; bgħitiet interrotti issa juru \"l-ebda ACK\" b'erġa' pprova (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_630462c494": {
+    "value": "Ir-riprova ta' messaġġ setgħet tikkraxxja l-lista taċ-ċatti (Android) jew turi l-messaġġ darbtejn.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a6cf3f6996": {
+    "value": "Android: kraxx meta s-sistema rrifjutat tibda s-servizz tal-konnessjoni fl-isfond.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_23f8ea1384": {
+    "value": "Android: b'companion WiFi rabta mitlufa waqqfet is-servizz fl-isfond, għalhekk reġa' kkonnettja biss meta l-app infetħet mill-ġdid.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fbe5c20574": {
+    "value": "Android: il-bottom sheets kienu jibqgħu jaqbżu 'l fuq u 'l isfel wara swipe mgħaġġel.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_431bbeabcb": {
+    "value": "iOS: ħafna toasts, banners, djalogi u tikketti (inkluż Immaniġġja reġjuni) kienu bl-Ingliż f'kull lingwa.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b0ecd6da60": {
+    "value": "Mistieden tal-kamra bil-qari biss kien jara l-għodod tal-amministratur (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dce1491a51": {
+    "value": "Login u telemetrija tas-sensur / tal-kamra: żball tal-companion issa jidher minnufih minflok \"l-ebda tweġiba\" wara 30 s; il-banner tal-paġna jsemmi t-tip t-tajjeb ta' nodu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_17d960d2ba": {
+    "value": "In-nodu tiegħi: l-ixgħil tal-GPS fuq bord mingħajr modulu GPS issa jgħid \"Mhux appoġġjat f'dan il-firmware\" minflok ma jerġa' lura bil-kwiet (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7ded8fc837": {
+    "value": "Mappa tal-kopertura: \"Ftaħ l-issettjar\" issa jiftaħ Tella' kopertura (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fb5c920be4": {
+    "value": "Ttella' tal-komunità: żbalji tal-broker (miċħud, mhux disponibbli, JWT) jidhru bil-lingwa tiegħek, u fuq Android broker b'password ħażina issa jintefa wara ħames tentattivi bħal fuq iOS minflok ma jipprova għal dejjem.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7d34901987": {
+    "value": "Kopertura: it-trasmissjonijiet tiegħek stess, ripetizzjonijiet instemgħu darbtejn mill-istess karozza u ripetitur li jivvjaġġa miegħek m'għadhomx jiżbgħu kopertura falza (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_32a7449976": {
+    "value": "Ismijiet twal tan-nodi m'għadhomx jinqatgħu fl-ewwel spazju fil-lista Nodi (Android); il-paġni tad-dettalji issa juru l-isem sħiħ fil-karta tal-header, u jmur fil-bar ta' fuq malli jiskrollja 'l barra.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e8f147ced9": {
+    "value": "Lokalizza kuntatt: itlob il-pożizzjoni GPS tiegħu fuq talba (il-vultaġġ tal-batterija tiegħu jidher anke meta t-tweġiba ma jkollhiex pożizzjoni), segwih fuq il-mappa b'distanza u direzzjoni lejn it-telefon tiegħek (il-mappa titlob aċċess għall-lokalizzazzjoni u tgħid meta jkun mitfi), jew mexxi sessjoni live ta' 15-il minuta b'limitu (sa 16-il talba, biss permezz ta' rotta magħrufa jew firxa diretta, qatt flood tal-mesh) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b7e0404114": {
+    "value": "Amministrazzjoni tas-server tal-kamra: il-lista tal-aċċess issa tuża l-istess skrin bħar-ripetitur: ismijiet solvuti mill-kuntatti tiegħek u mill-adverts instemgħu, żid companion bħala amministratur billi tagħżlu jew tidħol iċ-ċavetta tiegħu, irrevoka l-aċċess; nota tispjega li s-server tal-kamra jirrapporta biss amministraturi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_38a894b33d": {
+    "value": "Android: meta tagħfas ġar fuq il-paġna ta' ripetitur jinfetaħ dak ir-ripetitur, bħal fuq iOS.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_83e58ada30": {
+    "value": "In-nodu tiegħi → Qsim tat-telemetrija: agħżel min jista' jitlob data tal-batterija/status, tal-lokalizzazzjoni u tas-sensuri min-nodu tiegħek (mitfi, kuntatti magħżula, jew kulħadd); id-dettalji ta' kull kuntatt juru jekk bħalissa jistax jitlob, b'toggle meta jkun issettjat fuq kuntatti magħżula (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_bd9f85716e": {
+    "value": "Amministrazzjoni tar-ripetitur: immaniġġja l-lista tal-aċċess tar-ripetitur. Ara liema companions għandhom aċċess (ismijiet solvuti mill-kuntatti tiegħek u mill-adverts instemgħu), żid companion billi tagħżlu jew tidħol iċ-ċavetta tiegħu, ibdlu bejn Amministratur u Qari, jew irrevoka l-aċċess (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8d9e2f7c80": {
+    "value": "Tablets: issettjar \"Sforza t-tqassim tat-telefon\" juri t-tqassim tat-telefon fuq tablets u iPad (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_856f02d21e": {
+    "value": "iOS: it-tlugħ MQTT lejn meshcore-analyzer.eu jkompli permezz ta' HTTPS waqt li l-app tkun fl-isfond.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fad1e97542": {
+    "value": "Amministrazzjoni tas-server tal-kamra: l-iskrin tal-kamra m'għadux jitlob mill-kamra l-lista tal-aċċess tagħha kull darba li jinfetaħ; il-lista titgħabba meta tiftaħha (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_91f23f5979": {
+    "value": "Il-lokalizzazzjoni live dejjem taħdem il-15-il minuta kollha sakemm ma twaqqafhiex; talba bla tweġiba turi biss ħjiel. Il-buttuna separata \"Fittex fil-mesh\" ma għadhiex hemm: kienet tagħmel l-istess bħal \"Itlob issa\" (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_402985c0fd": {
+    "value": "Android: dehra eqreb lejn iOS: filtri u indikatur tat-tab bi stil ta' pillola, avatars tondi u kkuluriti tan-nodi, listi b'aktar spazju, buttuni tondi tal-mappa, mappa skura fil-modalità skura, header tad-dettalji tan-nodu fuq karta.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_89921da745": {
+    "value": "\"Ricezzjoni diretta\": IDs qosra mhux magħrufa li jappartjenu lil ripetitur wieħed jiġu magħquda fir-ringiela ta' dak ir-ripetitur (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f36f7fb029": {
+    "value": "Android 8 sa 11: il-ftuħ ta' \"Ricezzjoni diretta\" (tap fuq iċ-chip tas-sinjal fuq fuq xellug f'Ċatti) kien jikkraxxja l-app.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_921d630883": {
+    "value": "Iż-żieda ta' kanal li jinsab fil-katalgu tal-kanali (il-biċċa l-kbira tal-kanali hashtag) kienet tħalli n-notifiki tiegħu mitfija (l-ebda twissija u l-ebda għadd fuq il-badge tal-app); issa jinnotifika fuq kull messaġġ bħal kull kanal ieħor miżjud (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d5770b406c": {
+    "value": "iOS: żomm ippressat l-aħħar messaġġ bit-tastiera miftuħa kien iseww iċ-ċat kollu iswed minflok ma jiftaħ il-menu tal-messaġġ.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c0511ab40a": {
+    "value": "Storja tal-istatus tar-ripetitur: l-iżbalji tar-riċeviment urew bidla negattiva kbira wara li r-ripetitur reġa' beda (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0125da79a2": {
+    "value": "In-nodu tiegħi: il-GPS wera \"Fix\" f'0.0000, 0.0000 waqt li l-modulu kien għadu ma għandu l-ebda pożizzjoni (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9f8fdabb5c": {
+    "value": "\"Ricezzjoni diretta\": il-hops jiġu attribwiti lil ripetitur biss bil-prefiss taċ-ċavetta tiegħu, qatt b'taqbila ta' isem; \"ambigu\" biss meta jaqblu żewġ ripetituri jew aktar, inkella \"ripetitur mhux magħruf\" (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e314ec5cbe": {
+    "value": "Android: bl-app issettjata fuq Ċar waqt li t-telefon ikun fil-modalità skura, l-ikoni tal-bar tal-istatus ma kinux jidhru.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9590293af8": {
+    "value": "Android: it-tikketti tat-tabs f'lingwi twal (pereżempju l-Ungeriż) kienu jinqasmu f'nofs il-kelma.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ab51d3338e": {
+    "value": "Iż-żieda ta' kuntatt man-nodu tiegħek meta ma kienet magħrufa l-ebda rotta lejh kienet tissettjah fuq \"ġirien diretti biss\" minflok flood, għalhekk il-messaġġi u t-talbiet tal-pożizzjoni lil kuntatt barra mill-firxa diretta tar-radju qatt ma waslu; issa jiżdied bħala flood, u ż-żieda mill-ġdid (pereżempju bi stilla) iżżomm ir-rotta li n-nodu tgħallem (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9c7ac62810": {
+    "value": "iOS: companion WiFi wera \"Ma konness\" kull darba li l-app reġgħet lura mill-isfond: il-bgħit kien imblukkat u t-tap fuq in-nodu ma rrikonnettjax, għalkemm il-messaġġi baqgħu jaslu; ir-rabta issa tibqa' murija bħala konnessa (ukoll wara tap fuq companion Bluetooth waqt li l-Bluetooth ikun mitfi).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b19c9500df": {
+    "value": "Server tal-kamra: wara t-tmiem tas-sessjoni, jew wara li tneħħi l-inserzjoni tiegħek stess mil-lista tal-aċċess, l-iskrin tal-kamra baqa' juri \"dħalt bħala amministratur\" u ma offra l-ebda mod biex terġa' tidħol (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_74038dced4": {
+    "value": "Diversi lingwi sejħu s-server tal-kamra xi ħaġa kompletament differenti (pereżempju persunal tas-servizz tal-kamra, kamra tal-lukanda, kamra tas-sodda); it-terminu issa huwa korrett u konsistenti f'23 lingwa.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c26771b9b9": {
+    "value": "Iż-żieda ta' stilla ma' kuntatt (jew iż-żieda mill-ġdid tiegħu man-nodu) m'għadhiex tħassar il-permessi tat-telemetrija/tal-lokalizzazzjoni li app oħra kienet tat lil dak il-kuntatt fuq in-nodu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d72d9c06c1": {
+    "value": "Listi tal-aċċess li nqraw permezz ta' radju tal-companion reġgħu bħala \"l-ebda tweġiba\" għall-biċċa l-kbira tal-għadd ta' inserzjonijiet (il-padding tat-tweġiba ma tneħħiex); dan affettwa wkoll il-lista tal-aċċess tas-server tal-kamra (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30cbe39a24": {
+    "value": "Ċatti: toggle \"Waħħal il-favoriti fil-quċċata\" fil-menu ⋮. Mitfi b'mod default: il-lista Kollha tiġi ssortjata biss bl-aħħar messaġġ mill-ġdid; mixgħul iwaħħal il-favoriti l-ewwel bħal f'0.7.2/0.7.3. Jgħaddi mal-backup (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6e679b5776": {
+    "value": "Il-paġna \"Ricezzjoni diretta\" turi RSSI ħdejn l-SNR, għal kull ripetitur u għal kull pakkett (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_afff0dfad1": {
+    "value": "Tablets ta' Android: il-lista taċ-ċatti fid-diviżjoni lista | dettall tista' tinħeba mill-bar ta' fuq tal-konversazzjoni biex iċ-ċat jieħu l-wisa' sħiħa (l-iPad għandu t-toggle tas-sidebar tas-sistema).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3df103f3c1": {
+    "value": "Android: il-ftuħ ta' ċat b'messaġġi mhux moqrija spiċċa x'imkien f'nofs l-istorja minflok fuq id-divider \"Messaġġi ġodda\": il-loader tal-paġni eqdem beda qabel ma kien intemm l-iskroll tal-ftuħ.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7d9f4694a2": {
+    "value": "iOS: ir-ritorn għal ċat miftuħ (pereżempju meta tibdel tabs) kien jaqbeż il-lista lura għad-divider l-antik \"Messaġġi ġodda\".",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f1ab6b8cf6": {
+    "value": "Paġna \"Ricezzjoni diretta\": fuq telefowns żgħar jew b'test kbir, \"Pakketti: N\" kien jinqasam b'ittra waħda kull linja; issa jmur fuq linja tiegħu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0e435599db": {
+    "value": "Tablets ta' Android: fil-lista taċ-ċatti ringiela ta' DM tilfet ismha u ċ-chip \"Mhux fuq in-nodu\" kien jinqasam ittra ittra.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f521ffa6c3": {
+    "value": "iPad: id-dettall maqsum baqa' juri l-messaġġi tal-kanal ta' qabel wara li tbiddel il-kanali.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cc7c24b1c9": {
+    "value": "Konsola tar-ripetitur: il-kmand li għadek kemm bgħatt jidher minnufih bħala linja pendenti b'spinner sakemm it-tweġiba (jew it-timeout) tieħu postu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ca8569aad9": {
+    "value": "Il-banner tal-konflitt tal-kanal issa jsemmi l-kanal affettwat (\"Konflitt tal-kanal: X\" / \"N kunflitti tal-kanali: X u aktar\") minflok għadd sempliċi; l-iskrin tal-konflitt juri l-fingerprint taċ-ċavetta ta' kull naħa għal konflitt bl-istess isem; kanal li jibqa' mwaħħal f'konflitt mhux solut bl-istess isem għandu badge \"Konflitt miftuħ\" fil-lista tal-kanali (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_010519faec": {
+    "value": "Android, telefowns mingħajr fornitur tal-lokalizzazzjoni tan-netwerk (GrapheneOS, Google Location Accuracy mitfi): Tella' kopertura joffri \"Uża l-GPS bil-batterija\" (mitfi b'mod default) biex KiekR ikun jista' jiddetermina l-pożizzjoni tiegħu waqt li jinstema' traffiku mesh anke meta ma jkunx qed jitgħabba; fuq kull telefon ieħor xejn ma jinbidel.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e7dba25e08": {
+    "value": "Tablets ta' Android: iċ-Ċatti jiftħu bħala lista | dettall: il-lista taċ-ċatti tibqa' fuq ix-xellug filwaqt li l-konversazzjoni timla n-naħa tal-lemin (l-iPad kellu dan mill-0.2.3).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7995ba255d": {
+    "value": "Tablets ta' Android (600 dp u aktar wiesa'): il-ħames taqsimiet jmorru f'navigation rail fuq ix-xellug li tibqa' viżibbli fuq kull skrin (inkluż ġo ċat) minflok il-bar tal-qiegħ li kienet tinħeba fuq skrins ta' livell aktar fond (l-iPad diġà żamm il-bar tat-tabs tiegħu).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_11b74abb22": {
+    "value": "Ċat: waqt li tiskrollja lura mill-istorja, il-jum (Illum / Il-bieraħ / jum tal-ġimgħa / data) jibqa' mwaħħal fuq nett tal-messaġġi, biex il-ħin ta' messaġġ qatt ma jkun ambigwu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b2d55fadd0": {
+    "value": "Ċatti: \"Immarka kollox bħala moqri\" fil-menu ġdid ⋮ ħdejn l-ikona tat-tfittxija: inaddaf kull badge f'daqqa (b'konferma), utli wara importazzjoni ta' backup jew waqfa twila (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a1a247e78b": {
+    "value": "Bluetooth mitfi jissemma bħala tali: In-nodu tiegħi u l-banner tal-konnessjoni jgħidu \"Il-Bluetooth huwa mitfi\" minflok \"Ma konness\" sempliċi; fuq Android, Ikkonnettja / Agħaqqad / ir-ringiela l-ġdida tal-ħjiel jiftħu d-djalogu tas-sistema \"ixgħel il-Bluetooth\" u l-konnessjoni tkompli malli tippermetti (iOS juri l-ħjiel: iOS ma jistax jixgħel il-Bluetooth għalik).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3099fb3baa": {
+    "value": "Kodifikazzjoni tat-triq: default ġdid ta' 3 bytes għal kull hop għal triqat uniċi (kien 1); it-test tal-issettjar jirrakkomanda 3 (2 jaħdem ukoll) minflok ma jsejjaħ multi-byte sperimentali. Jekk qatt ma għażilt int stess wisa', il-konnessjoni li jmiss tistaqsi jekk tużax il-valur tal-app (3 bytes) jew il-valur tan-nodu, jew tiddeċiedix aktar tard (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12436ff43e": {
+    "value": "It-tindif ta' darba ta' messaġġi mitlufin minn kuntatti li mhumiex persuni (passata wara l-migrazzjoni fl-ewwel tnedija wara aġġornament) m'għadux jinterrompik b'snackbar/twissija: għadu jaħdem u għadu jirreġistra, biss bil-kwiet (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7fb688b21d": {
+    "value": "Regoli tal-komunità (gate tal-ewwel tnedija u Issettjarijiet): il-kolonna tat-test hija limitata għal wisa' leġibbli u ċċentrata fuq tablets / iPad minflok ma tinfirex mal-iskrin kollu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0394e25547": {
+    "value": "L-istorja taċ-ċatti f'kanali kbar issa titgħabba paġna f'ħin minflok biss l-aktar messaġġi reċenti, bil-messaġġi eqdem jinġiebu fuq talba waqt li tiskrollja 'l fuq (qabel ma kien hemm l-ebda mod biex tilħaq xi ħaġa lil hinn minn dik it-tieqa reċenti). Indiċi tal-issortjar/migrazzjoni ta' darba taħdem fl-ewwel tnedija wara dan l-aġġornament (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_07b891bdf4": {
+    "value": "iOS: l-iskroll ta' kanal kbir waqt li l-pakketti jibqgħu jaslu m'għadux jerġa' jirrendja l-konversazzjoni miftuħa għal pakketti minn kanali oħra (l-għadd tal-eki/riċeviment, l-istatus tal-kunsinna u t-titlu xorta jiġu aġġornati live).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8da91773eb": {
+    "value": "It-tab Nodi m'għadux jerġa' jikkalkula fl-isfond fuq kull pakkett li jidħol (rapport tas-CPU ta' TestFlight) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_38fc286a39": {
+    "value": "iOS: it-titlu tal-issettjar \"Triqiet u tfittxija\" huwa tradott.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4affd88136": {
+    "value": "iOS: l-editur tal-broker MQTT issa huwa mittradott kompletament: \"QoS\", \"Broker ġdid\", Uri/Aħbi għat-taqsima avvanzata, l-iżbalji \"L-isem huwa meħtieġ\" / \"Server meħtieġ\", id-djalogu \"Ibgħat kull pakkett?\" u l-kontatur \"N fil-kju\" kienu għadhom bl-Ingliż f'kull lingwa.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a9728fd20e": {
+    "value": "Traduzzjonijiet: korrezzjonijiet li kienu diġà fil-katalgu tat-traduzzjonijiet issa verament jitwasslu: il-Portugiż tal-Brażil juża \"Contatos\" / \"contato\" / \"arquivo\" minflok il-forom tal-Portugiż Ewropew, l-Irlandiż iqiegħed l-għadd tas-sinkronizzazzjoni tal-kamra fil-post it-tajjeb, u spazji nieqsa madwar in-numri ġew iffissati fiċ-Ċek, fid-Daniż, fil-Kroat, fil-Latvjan, fil-Malti, fin-Norveġiż, fil-Pollakk u fil-Portugiż (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3f6fdecdfa": {
+    "value": "Android: il-konsola tar-ripetitur. Wara l-ewwel kmand l-istorja dehret iffriżata: dħul ġdid kien jiżdied taħt il-parti viżibbli tal-kaxxa ta' 280 dp, li qatt ma kienet tiskrollja. Il-kaxxa issa tiskrollja għall-aħħar dħul meta tinfetaħ u wara kull kmand (iOS diġà kien jagħmel dan).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e2e065c63d": {
+    "value": "iOS: dettalji tan-nodu. Tap kullimkien fir-ringiela \"Advert · Aġġorna s-sessjoni\" (inkluż fuq \"Advert\") kien jiftaħ il-paġna tal-login tar-ripetitur, għax ringiela ta' List tgħaddi t-tap tagħha lill-buttuna tar-ringiela; issa tagħmel dan biss il-buttuna \"Aġġorna s-sessjoni\" nnifisha.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5a4d2ec71": {
+    "value": "iOS: it-titli tat-taqsimiet u l-buttuni tal-għażla tal-iskrin tal-konflitt tal-kanal kienu bl-Ingliż f'kull lingwa; issa huma mittradotti, u t-tikketti twal jinqasmu fuq linji oħra minflok ma jinqatgħu.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e22496bf49": {
+    "value": "Mappa ta' KiekR (map.kiekr.app): ripetitur li żort bi login ta' mistieden biss m'għadux jitla' daqslikieku kont l-amministratur tiegħu. It-tlugħ awtomatiku tal-login / tal-ġbir tal-firmware / tal-ġbir tal-ġirien issa jibgħat ir-rwol li fil-fatt għandu l-login tiegħek, inklużi logins bil-password tal-mistednin (li l-firmware jirrapporta bħala rwol 0 u li qabel kienu jaslu fis-server mingħajr rwol, jiġifieri bħala amministratur) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_26fcdde87a": {
+    "value": "Konsola tar-ripetitur: it-tneħħija tal-password tal-mistednin (`set guest.password ` bl-ebda xejn wara l-ispazju) ma kellha l-ebda effett. L-ispazju tal-aħħar kien jitneħħa qabel ma wasal fir-ripetitur, li wieġeb \"unknown config\". Issa jasal sħiħ. Password tal-mistednin normali u mhux vojta ma tiġix affettwata (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_507924fb10": {
+    "value": "Il-popup tar-riċeviment dirett (tap fuq iċ-chip tas-sinjal f'Ċatti) ġie ddisinjat mill-ġdid: linja ta' informazzjoni fuq nett, ringiela waħda għal kull ripetitur li tibqa' allinjata irrispettivament mit-tul tal-identifikatur, kull ringiela turi l-ħin tal-aħħar riċeviment u għadd \"Pakketti: N\", li tiftaħ sal-aħħar 5 pakketti b'ID tal-pakkett li jista' jiġi kkupjat; limitat għal 10 ringieli ta' ripetituri, u ripetitur magħruf biss minn identifikatur qasir u ambigwu jiġi mmarkat bħala tali (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_2b6bf56b67": {
+    "value": "iOS: l-editur tal-broker MQTT. Fil-qasam Port, iOS setgħa jdaħħal suġġeriment bil-virgola bħala separatur (eż. \"8,883\") waqt li tikteb numru ta' port sempliċi; l-awtokorrezzjoni ġiet diżattivata hemmhekk (u fuq il-qasam Keepalive ġar tiegħu, li kellu l-istess nuqqas).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e739e26eac": {
+    "value": "iOS: il-banner \"il-kontribuzzjoni mitfija\" tal-mappa tal-kopertura kien jidher fuq il-karta tal-istatistika u l-leġenda minflok ma jieħu postha, u l-ebda waħda ma kienet leġibbli; issa jidher eżattament wieħed minn dawn kull darba: il-banner \"mitfi\", il-messaġġ \"għadu xejn mappjat\", jew il-karta tal-istatistika + il-leġenda.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_079106bdfd": {
+    "value": "iOS: il-ħoss ta' skoperta tal-kopertura kien inaqqas l-awdjo ta' apps oħra (mużika, podcasts) sakemm l-iskrin tal-kopertura baqa' miftuħ minflok biss għall-ton ta' 0.21 s. It-tnaqqis issa jiġi rilaxxat madwar sekonda wara li jintemm il-ħoss, biex it-tħaddim jerġa' jibda immedjatament minflok ma jiġi lura b'ħoss għoli diversi sekondi tard.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e8c7e79621": {
+    "value": "Konversazzjoni ta' messaġġ dirett setgħet titlef il-messaġġi MIBGĦUTA tiegħek stess: jekk in-nodu tan-naħa l-oħra reġa' ġie mħabbar bħala mhux persuna (eż. mibdul f'modalità ripetitur), it-tindif perjodiku ta' messaġġi mitlufin kien iħassar il-konversazzjoni kollha magħhom, inkluż dak li kont bgħatt. Issa jneħħi biss messaġġi li rċevejt, qatt dawk li bgħatt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9cabe45907": {
+    "value": "Apparati konnessi mal-companion (BLE): glitch rari tad-dekodifikazzjoni tar-radju seta' xi drabi jagħti lura messaġġ imħawwad li jixbah binarju meta tissinkronizza l-kju tal-messaġġi offline wara r-rikonnessjoni. Issa jiġi ffiltrat bl-istess mod kif diġà kien għall-messaġġi riċevuti live, mingħajr ma jwaqqaf il-bqija tas-sinkronizzazzjoni (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c168dd69cf": {
+    "value": "iOS: il-ftuħ tal-lista tal-ġirien ta' ripetitur u mbagħad it-tap fuq l-iskrin tad-dettalji ta' ġar seta' jżomm il-main thread qrib 100% CPU u jkabbar il-memorja għal 30+ sekonda: iż-żewġ skrins tad-dettalji miftuħa kienu jibqgħu jiddekodifikaw mill-ġdid f'lupp id-data maħżuna tal-ġirien ta' xulxin.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a355426abe": {
+    "value": "Kopertura fuq telefowns mingħajr fornitur tal-lokalizzazzjoni tan-netwerk (GrapheneOS, jew Google Location Accuracy mitfi): minn 0.7.2 kull fix tal-GPS kien jiġi miċħud u ma nġabar xejn, waqt li l-app kienet tisondja l-fornitur nieqes kull 15 s. Il-fixes tal-GPS live (tiegħek jew minn apps oħra) jgħoddu mill-ġdid, is-sonda tal-ħajja tonqos għal darba kull żewġ minuti, u l-istatus ta' Tella' kopertura jsemmi l-lokalizzazzjoni tan-netwerk nieqsa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d2fc4be158": {
+    "value": "Android: il-ftuħ ta' ċat b'messaġġi mhux moqrija jwassal mill-ġdid fuq id-divider \"Messaġġi ġodda\" u jibqa' hemm. Mill-fix tat-tail-follow seta' jaqbeż dritt għall-aħħar messaġġ, u jaħbi d-divider (rapport tat-tester 2026-09-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c86f2c4c27": {
+    "value": "map.kiekr.app: il-login f'ripetitur jew it-tiġdid tal-lista tal-ġirien tiegħu m'għadux jerġa' jgħabbi string tal-verżjoni tal-firmware maħżuna minn żjara preċedenti. Dik l-istring qadima setgħet iddawwar il-mappa lura għal verżjoni eqdem eżatt wara li l-operatur kien irrapporta l-aġġornament. Biss ġbir ġdid ta' \"Verżjoni tal-firmware\" jirrapportaha issa.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eb09e734c6": {
+    "value": "It-talbiet tar-ripetitur / tas-server tal-kamra għall-lista tal-aċċess jew għall-informazzjoni tas-sid issa jfallu minnufih meta n-nodu jirrifjuta l-bgħit, minflok ma jdawru sa 25 sa 60 s (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b5a4adb720": {
+    "value": "Android: wara li terġa' tirrestawra backup, il-listi Nodi/Ċatti issa jiġu aġġornati minnufih minflok ma jibqgħu juru l-kuntatti ta' qabel ir-restawr sal-avveniment mesh li jmiss.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cabcca3b04": {
+    "value": "Ir-restawr ta' backup li għandu l-kontribuzzjoni ta' mapme.sh / mmappjar attiv / meshcore-analyzer.eu mixgħula issa jirreġistra l-mument tal-kunsens bl-istess mod bħal ixgħil manwali, biex il-kampjuni miġbura qabel dak il-kunsens ma jitgħabbewx (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b6fb7c3d34": {
+    "value": "Backup: l-iswiċċ \"Mmappjar attiv (H10 reali)\" issa jgħaddi mal-backup fuq iż-żewġ pjattaformi u jiġi rrestawrat minnufih (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0cae415152": {
+    "value": "Backup: il-kunsens tal-kontroll awtomatiku tal-katalgu issa jgħaddi mal-backup; fuq Android ċaqlaq mill-fajl separat tal-preferenzi tiegħu fl-istore ewlieni tal-issettjar b'migrazzjoni ta' darba, biex l-iswiċċ iżomm il-valur tiegħu fuq aġġornamenti u restawri (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5cb4a500ce": {
+    "value": "Backup: restawr ta' Sostituzzjoni iżomm ir-rwol/il-permessi tar-ripetitur ta' kuntatt, il-livell u l-verżjoni tal-firmware, l-istatistika tat-triq, l-informazzjoni tas-sid u l-ħin tat-tiġdid. Qabel kienu jitħassru u jerġgħu jiġu biss wara l-kuntatt mesh li jmiss (iOS + Android, bundles eqdem għadhom jiġu importati).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_02efa41c55": {
+    "value": "Android: ir-restawr ta' backup li għandu l-kopertura ta' kiekr.app, mapme.sh jew meshcore-analyzer.eu mixgħula issa jibda jiġbor minnufih. Qabel kien jibqa' mistrieħ sakemm terġa' tinbeda l-app (iOS kien diġà tajjeb).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a934bd781d": {
+    "value": "Iċ-chip \"Qed isinkronizza l-kanali… / il-kuntatti… / il-messaġġi…\" wara l-konnessjoni u t-tikketti tar-rwol tar-ripetitur (ospit / qari biss / amministratur, \"eżatt issa\") issa huma mittradotti minflok ma dejjem juru bl-Ingliż (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c1013e4923": {
+    "value": "Messaġġi duplikati li fadal mill-għaqda ta' backup qabel il-fix ta' hawn fuq (0.7.0/0.7.1 setgħu jġorruhom) jitnaddfu darba f'dan l-aġġornament, bil-kopja l-eqdem ta' kull wieħed miżmuma u l-għadd tal-mhux moqri bla bidla (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b705201feb": {
+    "value": "iPad: it-tibdil tal-konversazzjonijiet fil-vista maqsuma biddel it-titlu iżda baqa' juri l-messaġġi tal-konversazzjoni ta' qabel; kull konversazzjoni issa tiftaħ fil-vista tagħha stess (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30d27b118d": {
+    "value": "mapme.sh: l-adverts tar-ripetituri u tal-kmamar li jinstemgħu issa jiġu rrapportati lil mapme.sh (isem u, meta l-advert iġorr waħda, pożizzjoni) biex ir-ripetituri jitqiegħdu u jiġu aġġornati fuq il-mappa tal-komunità. L-adverts tal-companion/persuni qatt ma jiġu rrapportati; l-aktar rapport wieħed għal kull nodu fis-siegħa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1172a4da72": {
+    "value": "mapme.sh: it-tlugħ issa jġorr il-preset tar-radju (frekwenza, wisa' tal-medda, SF, CR) tan-nodu konness, biex il-kampjuni jidhru taħt il-filtru t-tajjeb tal-preset fuq il-mappa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ad3ef75593": {
+    "value": "Regoli tal-komunità fl-ewwel tnedija: sett qasir ta' regoli (l-ebda fastidju, mibegħda, theddid, kontenut illegali jew spam) li jrid jiġi aċċettat qabel ma tista' tintuża l-app; jistgħu jinqraw mill-ġdid taħt Issettjarijiet → Regoli tal-Komunità (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6fd9e04bd7": {
+    "value": "Imblokka kuntatt ta' messaġġ dirett (bil-ċavetta pubblika) minbarra l-mittenti tal-kanali; il-kuntatti mblukkati jisparixxu mill-lista taċ-ċatti, mill-għadd tal-mhux moqri u min-notifiki sakemm jinfetħu. Issettjarijiet → Utenti mblukkati issa jelenka lit-tnejn (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3f7e8bc25b": {
+    "value": "L-app issa turi avviż meta t-tabella tal-kuntatti tan-nodu tkun mimlija u ma tistax żżid awtomatikament kuntatt li semgħet. Dan kien jgħaddi mingħajr ma jidher.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_314d767a0e": {
+    "value": "iOS: Ċatti u Issettjarijiet issa jużaw tqassim veru ta' żewġ kolonni lista/dettall fuq iPad minflok kolonna waħda mtajra.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9898f9a978": {
+    "value": "Android: l-app m'għadhiex tikteb fajl tar-reġistru dijanjostiku (`kiekr-diagnose.txt`) fil-folder Downloads tiegħek f'kull tnedija; dak li ħalliet warajha jitneħħa darba. Ir-reġistri għadhom disponibbli taħt Issettjarijiet → Għajnuna u appoġġ → Iqassam il-logs.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_00c81de551": {
+    "value": "Lista taċ-ċatti: kanali, kuntatti u kmamar favoriti huma mwaħħlin fuq nett mill-ġdid (l-aktar reċenti l-ewwel fosthom) u jġorru stilla. Is-sinjal tal-favorit kien tilef l-effett tiegħu fuq l-issortjar mid-disinn mill-ġdid tal-lista ta' Awwissu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_71887d94b3": {
+    "value": "Rapporta messaġġ: tneħħa mill-ġdid wara feedback ta' alpha-testers. Il-blokk ta' mittenti jew ta' kuntatt ta' messaġġ dirett jibqa', u l-blokk m'għadux jibgħat il-messaġġ imblukkat lit-tim ta' KiekR (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fa5a430477": {
+    "value": "mapme.sh / meshcore-analyzer.eu: l-ixgħil ta' wieħed biss minn dawn (bil-mappa tal-kopertura ta' kiekr.app mitfija) issa verament jirreġistra kampjuni. Qabel ma kien jinġabar xejn, għalhekk il-paġni tat-tlugħ baqgħu vojta u l-GPS fl-isfond qatt ma beda, anke b'permess mogħti (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_18665e3618": {
+    "value": "L-għaqda ta' backup li jinkludi messaġġi m'għadhiex iddupplika kull messaġġ (għaqda tal-backup tiegħek stess kienet tidduppja l-istorja tal-konversazzjoni u l-għadd kollu tal-mhux moqri) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d6c2187508": {
+    "value": "L-għaqda ta' backup m'għadhiex iddupplika brokers MQTT (kull għaqda kienet iżżid kopja oħra ta' kull broker fil-bundle, kull kopja tikkonnettja waħedha); duplikati eżistenti jitnaddfu darba fil-bidu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7f72c8e36d": {
+    "value": "Ir-restawr ta' backup iżomm l-identità tiegħek tat-tlugħ tal-komunità (mapper ta' mapme.sh, analyzer, osservatur MQTT, meshcore.io): il-qlib bejn l-APK ta' Play u dak tas-sit, jew il-qlib għal telefon ġdid, m'għadux joħloq it-tieni mapper (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1ce244d4be": {
+    "value": "Android: l-app m'għadhiex iżżomm is-CPU tat-telefon mqajjem il-lejl kollu fuq rabta Bluetooth. Minn 0.7.1 is-servizz tal-konnessjoni żamm CPU wake lock għal ħajtu kollha (anke waqt li kien qed jistenna nodu mitfi), allura t-telefon qatt ma daħal fis-suspend (imkejjel: 19 h 41 m fuq il-batterija, żero suspend; utent ta' Pixel 10 Pro XL tilef 100 % → <10 % matul il-lejl). Il-wake lock issa jinżamm biss waqt li tkun konnessa rabta ta' companion WiFi/TCP, li huwa l-uniku każ li jeħtieġu (il-kernel jaqta' socket TCP sospiż fi ftit sekondi); l-RX tal-Bluetooth iqajjem is-CPU permezz tal-kontrollur tal-Bluetooth waħdu.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_36c2016083": {
+    "value": "Kuntatt li ħassart jibqa' mħassar wara restawr ta' backup: il-marki \"tqajjimx mill-ġdid\" jivvjaġġaw fil-backup, biex importazzjoni f'modalità ta' Sostituzzjoni (jew advert ta' companion li jasal wara) ma jibqax jista' jġibu lura (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9072152ca5": {
+    "value": "Il-politika tiegħek tal-żieda awtomatika tal-companion (liema tipi ta' advert iżid awtomatikament in-nodu, u l-limitu tal-hops) issa tgħix wara backup u restawr minflok ma terġa' tiġi rrisettjata (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_285273c391": {
+    "value": "mapme.sh / meshcore-analyzer.eu: pakketti riċevuti li l-hops tar-relay tagħhom jużaw hashes ta' 1 byte (id-default tal-firmware, jiġifieri kważi t-traffiku kollu) issa jitgħabbew; qabel kienu jitwaddbu bil-kwiet qabel ma kienu jħallu t-telefon (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8b125ad6fa": {
+    "value": "mapme.sh / meshcore-analyzer.eu: kull kampjun issa jitgħabba eżattament darba. L-app tiftakar dak li diġà kkunsinnat minflok ma terġa' tibgħat it-tieqa kollha ta' 7 ijiem f'kull intervall tat-tlugħ, u kampjuni miġbura qabel ma kienet mixgħula mira qatt ma jintbagħtu lilha (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8ba7a73ed7": {
+    "value": "meshcore-analyzer.eu: it-tlugħ jinqasam f'paġni (500 kampjun għal kull talba); backlogs 'l fuq mil-limitu tas-server ta' 2000 kampjun kienu jiġu miċħuda b'\"too many samples\" u qatt ma ġew ikkunsinnati (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d30ffbf08f": {
+    "value": "Android: it-token tas-sessjoni ta' mapme.sh jerġa' jintuża għall-ħajja tiegħu ta' 24 siegħa minflok sessjoni ġdida għal kull tlugħ, u t-tlugħ standard (res-8) m'għadux jieqaf fl-aħħar 500 kampjun.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d3a07fe06a": {
+    "value": "Mappa tal-kopertura: pakkett riċevut issa jitqiegħed f'heksagon biss waqt li l-pożizzjoni tat-telefon tkun ippruvata friska (età u moviment limitati, sessjoni ħajja). Meta t-telefon jieqaf jagħti l-lokalizzazzjoni (app fl-isfond b'\"Waqt li Tuża l-App\" biss, waqfa awtomatika, ċiklu tar-rabta Bluetooth), il-pakketti m'għadhomx jiddaħħlu fl-aħħar ċellola magħrufa, li setgħet tkun belt (jew pajjiż) 'il bogħod (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f727ee3ddb": {
+    "value": "iOS: is-sessjoni tal-lokalizzazzjoni tinżamm ħajja matul it-twaqqigħ tar-rabta man-nodu waqt li l-kontribuzzjoni tal-kopertura jew il-mmappjar attiv ikunu mixgħula; żbalji tal-lokalizzazzjoni u waqfiet awtomatiċi issa jinvalidaw il-pożizzjoni minflok ma jiġu injorati; telefon stazzjonarju jerġa' jikkonferma l-pożizzjoni tiegħu kull żewġ minuti.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_81611c45de": {
+    "value": "iOS: l-ixgħil tal-kontribuzzjoni tal-kopertura issa jitlob lokalizzazzjoni fl-isfond kif jistenna iOS (\"Dejjem\" provviżorju bit-talba ta' segwitu murija minn iOS) minflok ma jieqaf f'\"Waqt li Tuża l-App\".",
+    "_ai": true,
+    "_seeded": "2026-12-13"
   }
 }

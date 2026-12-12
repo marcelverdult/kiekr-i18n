@@ -3,7 +3,7 @@
     "language": "pl",
     "name": "Polski",
     "managed_by": "community",
-    "updated": "2026-12-11"
+    "updated": "2026-12-13"
   },
   "add_channel_duplicate_key": {
     "value": "Ten klucz należy już do „%1$s”.",
@@ -13279,11 +13279,6 @@
     "_ai": true,
     "_seeded": "2026-10-06"
   },
-  "changelog_footer_english": {
-    "value": "Informacje o wersji są napisane po angielsku.",
-    "_ai": true,
-    "_seeded": "2026-10-06"
-  },
   "settings_chats_retention_never": {
     "value": "Nigdy nie usuwaj",
     "_ai": true,
@@ -17141,5 +17136,1205 @@
     "value": "Tryb Wardriver pozostawia włączony co najmniej jeden cel zasięgu. Aby zatrzymać całe wysyłanie zasięgu, wybierz inny tryb na stronie Udostępnianie.",
     "_ai": true,
     "_seeded": "2026-12-11"
+  },
+  "changelog_entry_9983a0e38c": {
+    "value": "Tryb z opiekunem: opiekun ustawia PIN i zatwierdza kanały oraz kontakty; aplikacja pokazuje wtedy tylko te czaty, a nowe kontakty i kanały może dodawać wyłącznie opiekun. Opiekunowie mogą włączać GPS w radiu i dostają jedno ostrzeżenie o baterii, gdy poziom naładowania radia spadnie poniżej 20 procent, administrator resetuje zapomniany PIN przez radio, a sekcja „Ograniczenia” mówi, czego blokada nie obejmuje (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5c4cdebf7c": {
+    "value": "Mój węzeł: strona „Profil akumulatora” dla każdego węzła rozpoznaje na podstawie odczytów typ ogniwa (LiPo 1S lub 2S, LiFePO4, brak baterii), możesz też wybrać go sam, a strona przekaźnika lub serwera pokojowego pokazuje procent baterii, gdy wybierzesz tam typ ogniwa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_631cfc0b32": {
+    "value": "Bateria: wybierz Oszczędny, Normalny lub Szybki, aby ustalić, jak często odczytywany jest stan baterii, a liczbę sekund ustawisz w sekcji Zaawansowane (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0da2d16c28": {
+    "value": "Mapa: filtry typów nad mapą (Wszystkie i cztery typy węzłów), pinezki i klastry w kolorze swojego typu, przy czym wiek pokazują bledsze pinezki, a dotknięcie pinezki wyświetla na dole kartę z nazwą, skokami, wiekiem i odległością, która otwiera węzeł (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_75f0985809": {
+    "value": "Węzły: nad listą pasek typów z liczbą węzłów każdego typu („Wszystkie N”), a baner automatycznego dodawania pojawia się tylko wtedy, gdy jest problem (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_2c9660ea4e": {
+    "value": "Ruch na żywo: przełączaj między widokami Pakiety i Podsumowanie, ze stałymi oknami czasowymi od 10 sekund do 1 godziny i spokojną skalą Y; podsumowanie obejmuje to samo okno co pakiety (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_08ef9abd7c": {
+    "value": "Konsola przekaźnika: polecenia mają formularz z zakresami i ostrzeżeniem o ryzyku, możesz zapisać wartości domyślne dla każdego polecenia, a skrypty wykonują jedno polecenie naraz, czekają na każdą odpowiedź i można je udostępnić jako plik lub kod QR (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0e6a0219d6": {
+    "value": "Szczegóły wiadomości i ścieżka ogłoszenia: skoki ścieżki i ścieżki ogłoszenia można dotykać, szczegóły wiadomości pokazują nazwy przekaźników, a ścieżka ogłoszenia pokazuje, kiedy ogłoszenie zostało odebrane (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4fc6e0f25": {
+    "value": "Presety radia: nowy preset „Germany (SF7)” z 869.618 MHz, 62.5 kHz, SF7, CR 4/8; lista presetów zaznacza preset tylko wtedy, gdy dokładnie jeden wiersz pasuje do twojego węzła, i zapamiętuje go po potwierdzeniu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_63305fe126": {
+    "value": "Czat: naciśnij i przytrzymaj strzałkę wysyłania w kanale, aby wybrać region dla tej jednej wiadomości (albo wysłać ją bez regionu, albo znów w regionie samego kanału); następna wiadomość wychodzi ponownie w regionie kanału (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6e432387c5": {
+    "value": "Sparuj węzeł: arkusz wyświetla też urządzenia Bluetooth, z którymi sparowano twój telefon, a gdy po 8 sekundach nie pojawi się żaden węzeł, przełącznik „Pokaż wszystkie urządzenia Bluetooth” wyświetla pobliskie urządzenia z nazwą i silnym sygnałem (maksymalnie 10, od najsilniejszego), których aplikacja nie mogła sprawdzić; pomaga to telefonom i tabletom, które nigdy nie widzą ogłoszenia węzła. Gdy wybrane urządzenie nie jest węzłem MeshCore albo węzeł jest w trybie aktualizacji, komunikat o tym informuje, zamiast pozostawiać połączenie po prostu wyłączone (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b0881f0e7d": {
+    "value": "Klawiatura: każdy ekran z polem tekstowym ma przycisk Gotowe nad klawiaturą, a przeciągnięcie listy w dół również zamyka klawiaturę; twój tekst zostaje, a Gotowe nigdy nie wysyła. W czacie nie ma przycisku Gotowe (zasłaniałby licznik znaków), więc tam przeciągnij listę wiadomości w dół. Zmiana nazwy twojego węzła lub przekaźnika, dodawanie regionu i potwierdzanie przywrócenia ustawień fabrycznych to teraz arkusze: Return tylko zamyka klawiaturę, a akcja uruchamia się wyłącznie przyciskiem u góry (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4907e1169a": {
+    "value": "Traceroute: strona przekaźnika ma wiersz „Traceroute znaną ścieżką” obok Ping, gdy przekaźnik ma poznaną ścieżkę; otwiera on narzędzie Traceroute z już wypełnioną tą ścieżką i drogą powrotną i nic nie wysyła, dopóki nie dotkniesz „Uruchom polecenie traceroute” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_43499b7573": {
+    "value": "Mapa: zachowuj heksagony zasięgu przez 7, 30 lub 90 dni (domyślnie 7) w sekcji Historia mapy w ustawieniach zasięgu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f47fd247f3": {
+    "value": "Powiadomienia: gdy aplikacja ponownie się połączy i pobierze z twojego węzła kilka oczekujących wiadomości, dostajesz jedno powiadomienie na czat z liczbą nowych wiadomości, zamiast jednego na wiadomość (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cddc11e1b7": {
+    "value": "Węzły: zakładka Węzły pokazuje, czy automatyczne dodawanie jest włączone, i prowadzi do jego ustawień, także w widoku „Odkryj okolice” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0506746ff0": {
+    "value": "Regiony: kanały i kontakty mogą wysyłać bez regionu, nawet gdy twój węzeł ma region domyślny: wybierz „Bez regionu” na liście regionów (przy regionie domyślnym węzła wymaga to firmware w wersji v12 lub nowszej), pasek czatu o tym informuje, a odebrana wiadomość kanału oferuje „Odpowiedz bez regionu” dla pojedynczej odpowiedzi. Lista kanałów nazywa teraz kanał bez własnego regionu „Domyślne ustawienie węzła”, tak jak lista regionów, a nie już „unscoped” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c975eba7e8": {
+    "value": "Traceroute: „Wpisz prefiks” dodaje skok według jego prefiksu szesnastkowego (na przykład A3) dla przekaźnika, którego aplikacja nie zna; znane przekaźniki z tym prefiksem są wymienione pod skokiem, a krótki prefiks sprawia, że cały ślad używa tylu bajtów na skok, o czym informuje lista (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_383b561fa6": {
+    "value": "Namierzanie na żywo: zamknięcie mapy nie kończy już trwającej sesji na żywo. Gdy sesja trwa, zielony pasek nad paskiem kart na każdym ekranie pokazuje kontakt, pozostały czas i przycisk Zatrzymaj, a dotknięcie go otwiera mapę kontaktu; sesja kończy się, gdy dotkniesz Zatrzymaj, upłyną 15 minut albo zakończy się połączenie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_285fc6c7a9": {
+    "value": "Mój węzeł: wiersz „Zegar węzła” w Ustawieniach pokazuje, czy zegar twojego węzła zgadza się z telefonem, a gdy chodzi za szybko (ogłoszenia mogą być ignorowane), wiersz ostrzeżenia u góry prowadzi do naprawy zegara; chip zegara w nagłówku, baner i dotknięcie „Synchronizacja zegara” zniknęły (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd496e69fa": {
+    "value": "Mój węzeł: gdy domyślny region lub szerokość hasha ścieżki twojego węzła różni się od aplikacji, oba pytania pojawiają się jedno po drugim, „Zdecyduję później” obowiązuje do zmiany wartości lub węzła, a wiersz „Węzeł różni się od aplikacji” w Ustawieniach pozwala zdecydować później (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ea7efee937": {
+    "value": "Regiony: lista regionów w zarządzaniu regionami węzła pokazuje plakietki „Domyślny” i „Domowy” przy pasujących regionach (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_de7975e6ae": {
+    "value": "Tryb demo: „Wypróbuj demo bez urządzenia” na ekranie połączenia otwiera KiekR z symulowanymi kontaktami; nic nie jest wysyłane, a „Wyjdź z dema” przywraca twoje dane (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e02632c96a": {
+    "value": "Edytor skryptów: wybierz polecenie z listy z kategoriami i polem wyszukiwania (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3bcd4dfcc6": {
+    "value": "Ustawienia: wiersz „Zamknij aplikację” najpierw pyta o potwierdzenie, a potem kończy połączenie z twoim węzłem i zatrzymuje usługi w tle oraz udostępnianie, dopóki nie otworzysz aplikacji ponownie; twoje ustawienia i wiadomości w kolejce zostają (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9934da17c0": {
+    "value": "Udostępnianie: strona Zasięg ma przełącznik dla każdego celu zasięgu i pojawia się tylko w trybie Wardriver; przełączenie na Wardriver prosi o uprawnienie do lokalizacji, a aby zatrzymać wszystkie przesyłania zasięgu, wybierz inny tryb na stronie Udostępnianie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f2ea745ea7": {
+    "value": "Udostępnianie: potwierdzenie trybu Wardriver mówi, dokąd trafia twój zasięg (meshcore-analyzer.eu, mapme.sh) i pod jaką nazwą mapera, z podpowiedzią, że nazwa mapera może być twoim prawdziwym imieniem; Obserwator i Wardriver pytają o twój kod IATA (Obserwator także o nazwę obserwatora), zanim zaczną wysyłać do LetsMesh lub własnego brokera (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_912568c96f": {
+    "value": "Przesyłanie do społeczności: pakiety obserwatora i próbki zasięgu zawierają ustawienia radia, na których zostały usłyszane, a pakiety dla analyzer.eu są odrzucane po 24 godzinach bez przesłania. Nowe instalacje przesyłają też przez dane komórkowe (Tylko Wi-Fi jest wyłączone); aktualizacja nigdy nie zmienia twojego wyboru (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c109703ce9": {
+    "value": "Powiadomienia: ostrzeżenie o niskim poziomie baterii ma własną kategorię powiadomień „Niski poziom naładowania baterii”, więc możesz je wyciszyć lub zmienić w ustawieniach systemu, nie ruszając powiadomień o wiadomościach (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_99b7c3f0c0": {
+    "value": "Kolory: Ustawienia > Wygląd i język > Kolory pozwala zmienić kolory aplikacji osobno dla jasnego i ciemnego motywu, z presetem Wysoki kontrast, oraz wyeksportować i zaimportować kolory jako plik (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_232a4ef7e0": {
+    "value": "Czat: awatary na liście czatów to pierścienie w kolorze zależnym od rodzaju (wiadomość prywatna zielony, pokój fioletowy, kanał neutralny); zielony oznacza teraz tylko osobę lub tryb na żywo, a licznik nieprzeczytanych i czas są neutralne (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6ddd3ac38d": {
+    "value": "Konsola: wiersz poleceń zawija długie polecenia do czterech linii i wysyła małym okrągłym przyciskiem ze strzałką, umieszczonym dalej od tekstu, więc ustawienie kursora na końcu już w niego nie trafia; Enter na klawiaturze wysyła (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d373251cf1": {
+    "value": "Strona przekaźnika i czujnika: gdy trwa jedno żądanie (statystyki, telemetria, trace, właściciel, regiony, sąsiedzi, firmware, logowanie), pozostałe przyciski żądań pozostają aktywne; drugie dotknięcie czeka na swoją kolej i pokazuje swoją pozycję z przyciskiem anulowania. Polecenia, ping, zmiana nazwy i ogłoszenie nadal czekają, aż nic innego nie będzie działać (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_342bffe4dc": {
+    "value": "Czat: adresy internetowe i numery telefonów w wiadomości są teraz rozpoznawane tak samo na iPhonie i Androidzie: numery telefonów są linkami także na Androidzie (zwykłe sprawdzenie linku, potem aplikacja telefonu), kiekr.app jest linkiem na iPhonie, a nazwy plików takie jak config.json lub main.py nie są już linkami na Androidzie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3105d3757a": {
+    "value": "Kopia zapasowa: JSON zgodny z MeshCore zawiera teraz regiony kanałów i klucze regionów w formacie oficjalnej aplikacji MeshCore 1.50, w obu kierunkach; import takiego pliku dodaje zawarte w nim regiony i przywraca każdy kanał do jego regionu, a zawarta w nim retencja pokazuje się w ustawieniach Czat jako oczekująca, dopóki jej nie potwierdzisz (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_160f38d836": {
+    "value": "Czat: „Udostępnij moją pozycję” w menu plus wstawia teraz link do mapy (https://maps.google.com/?q=lat,lon), który otwiera się w Mapach Google, Mapach Apple lub przeglądarce, zamiast samych współrzędnych; link jest dłuższy, więc potrzebuje więcej wolnego miejsca w wiadomości (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c0e3f3782b": {
+    "value": "Companion Wi-Fi: aplikacja nie utrzymuje już telefonu w stanie czuwania przez cały czas połączenia przez Wi-Fi (Android), a po utracie łącza Wi-Fi ponawia próby coraz wolniej, co 15 minut po pierwszych 9 minutach, zamiast co 30 sekund (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b3c4b30295": {
+    "value": "Konsola przekaźnika: polecenia nie wiszą już z nieskończonym kółkiem ładowania, gdy odpowiedź na wcześniejsze polecenie zaginęła; oczekujące polecenia zachowują kolejność wysłania i dostają odpowiedź najpóźniej wtedy, gdy kończy się połączenie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0f647b1366": {
+    "value": "Companion Wi-Fi: gdy twoje Wi-Fi się rozłącza, a telefon korzysta z danych komórkowych i VPN (na przykład WireGuard) do twojej sieci domowej, aplikacja sama łączy się ponownie z companionem o adresie prywatnym przez tunel (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_335501fd33": {
+    "value": "Czat: ponowne wysłanie wiadomości, która została wysłana jako odpowiedź w regionie (na przykład Odpowiedz w #de-mitte), zachowuje ten region zamiast wracać do zakresu kanału (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_723e734aa2": {
+    "value": "Czat: wklejenie długiego tekstu nie jest już obcinane na limicie radia; pole na czerwono pokazuje, o ile bajtów jest za dużo, wysyłanie czeka, aż go skrócisz, a wersja robocza zachowuje cały tekst (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e9b8b3e18c": {
+    "value": "Logowanie do przekaźnika: przekaźnik, który nigdy nie odpowiadał z powodu uszkodzonej ścieżki, znów odpowiada. Kontakt nie może już być skokiem własnej ścieżki (wpisane ręcznie takie ścieżki są odrzucane, zapisane lub poznane są czyszczone), a ścieżka zawierająca tylko sam przekaźnik nie zostaje już na twoim węźle (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6d3f089612": {
+    "value": "Mój węzeł: „Przerwij połączenie” kończy teraz próbę połączenia z nieosiągalnym węzłem od razu, zamiast po 45 sekundach (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eedaa8ce83": {
+    "value": "Parowanie: gdy pierwsze połączenie z węzłem tuż po skanowaniu nie powiedzie się na niektórych telefonach, aplikacja sama próbuje ponownie połączyć się z tym węzłem, a nieudane połączenie z nowym węzłem nie łączy już w tle poprzedniego (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f26d0bc02a": {
+    "value": "Parowanie: włączenie Bluetooth z poziomu Mój węzeł nie uruchamia już ukrytego skanowania, a arkusz parowania znajduje pobliskie węzły zaraz po przyznaniu uprawnienia do lokalizacji, a nie dopiero po ponownym uruchomieniu aplikacji (Android 8 do 11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d996d31a0e": {
+    "value": "Companion Wi-Fi: aplikacja nie zawiesza się już („aplikacja nie odpowiada”), gdy na zajętym telefonie próbuje połączyć się z utraconym companionem Wi-Fi (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eb6549bc6e": {
+    "value": "Traceroute i Ping: przekaźnik nie musi już być najpierw dodany do twojego węzła, więc jego śledzenie nie może już wypchnąć starszego kontaktu z pełnego węzła (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d54e7066a2": {
+    "value": "Czat: twoja własna wiadomość prywatna nie pojawia się już drugi raz jako wiadomość od kontaktu; już zapisane kopie są czyszczone przy następnym uruchomieniu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5b6d3686d2": {
+    "value": "Mój węzeł: nowa nazwa węzła pojawia się od razu po zapisaniu i wraca do poprzedniej, gdy węzeł ją odrzuci, nie potwierdzi albo połączenie zostanie przerwane wcześniej (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4a4731514": {
+    "value": "Przesyłanie do społeczności: wyłączenie i ponowne włączenie celu przesyłania nie przesyła już drugi raz pakietów z ostatnich 72 godzin; cel dostaje każdy pakiet jeden raz, od chwili włączenia (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b530ff39ab": {
+    "value": "Czat: wiadomości kanału, które przychodzą przy dużym ruchu, zachowują swoje skoki i ścieżkę zamiast pokazywać „z urządzenia” (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_94ef5e9d02": {
+    "value": "Czat: wiadomość prywatna nie zostaje już na „wysyłanie” po wykryciu przez radio; ponawia próby i kończy się w terminie (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7bb0c46697": {
+    "value": "Łącze węzła: pakiety, które twój węzeł usłyszał tuż przed zerwaniem połączenia, nie są już wyrzucane; pojawiają się w czatach i ruchu na żywo jak wszystkie inne (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d0082385eb": {
+    "value": "Mój węzeł: po „Napraw i uruchom ponownie” strona zegara nie czeka już w nieskończoność; po 2 minutach mówi, co sprawdzić, gdy węzeł nie wraca (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ca23ea2630": {
+    "value": "Namierzanie na żywo: komunikat „utracono połączenie” na mapie znika, gdy węzeł jest znów połączony (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f23337e7a1": {
+    "value": "Udostępnianie kontaktu: „Moje dane kontaktowe”, kod QR i „Udostępnij mój klucz” zawsze udostępniają nazwę i klucz tego samego węzła (połączonego lub ostatniego, gdy jesteś offline) i nie mieszają już dwóch węzłów (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b79d4e34ae": {
+    "value": "Łącze węzła: węzły ESP32 nie gubią już po cichu poleceń, gdy wiele z nich wychodzi naraz, na przykład podczas łączenia (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5a7e8402fc": {
+    "value": "Łącze węzła: gdy twój węzeł nie potwierdza ustawienia lub kontaktu, aplikacja teraz o tym informuje zamiast po cichu zawieść, a post na kanale bez odpowiedzi pokazuje po 20 sekundach „Spróbuj ponownie” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_921acb3dc1": {
+    "value": "Mój węzeł: po przełączeniu na innego companiona nazwa, bateria, wykres rozładowania akumulatora i kafel czujnika nie pokazują już wartości poprzedniego urządzenia (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_da2821e366": {
+    "value": "Przesyłanie do społeczności: własna instancja na tym samym serwerze co inna (na przykład z innymi tematami) nie jest już usuwana po aktualizacji aplikacji (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fdde8f194f": {
+    "value": "Companion Wi-Fi: dotknięcie innego companiona Wi-Fi, gdy jeden jest połączony, naprawdę przełącza na niego, a „Odłącz się od sieci Wi-Fi” w pełni kończy stare połączenie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b3650a69ad": {
+    "value": "Czat: „Spróbuj ponownie” bez połączonego węzła informuje o tym teraz w rozmowie, zamiast nic nie robić lub zużywać ponowną próbę (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4c8f631ad5": {
+    "value": "Czat: wiadomość kanału, której potwierdzenie z twojego węzła było jeszcze otwarte, gdy skończyło się połączenie, nie zostaje już na „wysyłanie” na zawsze; pokazuje „brak potwierdzenia (ACK)” z przyciskiem Spróbuj ponownie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ce495d660d": {
+    "value": "Mój węzeł: konsola urządzenia nie zostaje już na „Trwa”, gdy odpowiedź zaginie; po 20 sekundach informuje, że węzeł nie odpowiedział, a spóźniona odpowiedź nie trafia już pod następne polecenie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1e124a1b70": {
+    "value": "Węzły: gdy połączenie z twoim węzłem zerwie się podczas żądania do przekaźnika, namierzania na żywo lub listy dostępu, aplikacja o tym informuje, zamiast zgłaszać „brak odpowiedzi” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4f93e172e": {
+    "value": "Czat: dotknięcie Odpowiedz przy wiadomości kanału nie kasuje już tego, co zostało wpisane; wzmianka jest dodawana do twojego tekstu, a puste pole nadal dostaje „@[Name]: ” jak dotąd (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6520674f23": {
+    "value": "Mój węzeł: czas działania liczy się dalej, gdy ekran jest otwarty, zamiast się zatrzymywać (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5ba5db0304": {
+    "value": "Czat: hash i kod transportowy w szczegółach pakietu można zaznaczyć i skopiować; iOS pokazuje teraz także kod transportowy (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a191d4ac3a": {
+    "value": "Czat: dwie wiadomości wysłane szybko jedna po drugiej wychodzą każda we własnym regionie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_751c568882": {
+    "value": "Duży tekst: etykiety kart, filtr czatów i banery pozostają czytelne przy największej czcionce systemowej (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_16047a4af3": {
+    "value": "iOS: przycisk + edytora wiadomości nie pozostaje już ukryty po zamknięciu jego menu przez dotknięcie gdzie indziej i znów jest wyrównany z polem tekstowym.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_743770c0f2": {
+    "value": "Obrócone mapy: kompas nie jest już zasłaniany przez przyciski mapy na mapie zasięgu (iOS + Android) i na karcie Mapa w Androidzie.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_20ea809a24": {
+    "value": "Czat: wiadomość kanału oczekująca na węźle w chwili ponownego połączenia aplikacji nie jest już tracona; dotyczyło to głównie połączeń przez proxy TCP, które buforuje wiadomości (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3de3af7ddf": {
+    "value": "Czat: odebrane wiadomości w innym języku dostają przycisk Przetłumacz; tłumaczenie działa na twoim urządzeniu, a Pokaż oryginał przełącza z powrotem; Ustawienia > Czat > Tłumaczenie (iOS 18 lub nowszy z Apple Translation, Android z Google ML Kit po twojej zgodzie) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c1c7f95cc2": {
+    "value": "Czat: reakcje emoji na wiadomości kanałów i wiadomości prywatne: przytrzymaj odebraną wiadomość, wybierz Zareaguj, wskaż emoji; reakcje pokazują się jako plakietki pod wiadomością, dotknij plakietki, aby zobaczyć, kto zareagował; Ustawienia > Powiadomienia > Reakcje na moje wiadomości (domyślnie włączone) powiadamia o reakcjach na twoje wiadomości. Zgodne z MeshCoreOne; reakcje z meshcore-open są odbierane (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0c1170489e": {
+    "value": "Węzły: strona szczegółów węzła pokazuje ścieżkę, którą jego ostatnie ogłoszenie dotarło do ciebie, skok po skoku, z nazwami przekaźników tam, gdzie są znane (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8bace9e8ac": {
+    "value": "Czat: wpisanie @ w wiadomości kanału pokazuje listę znanych nadawców kanału; dotknięcie nazwy wstawia @[Name] i spację (iOS dopełnia na końcu tekstu) (iOS + Android) (dm_c-05).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c7fb38d64e": {
+    "value": "Traceroute: skok, którego prefiks dzielą inne znane przekaźniki, dostaje wiersz ostrzeżenia z ich nazwami (iOS + Android) (path-14).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_caae07bcfc": {
+    "value": "Ustawienia, Kanały: kanał publiczny zawsze zostaje na górze listy, oznaczony małą ikoną pinezki, niezależnie od kolejności sortowania (iOS + Android) (chan-20).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0744373934": {
+    "value": "Ustawienia, Kanały: listę można sortować według nazwy lub ostatniej aktywności; kanały zainstalowane na twoim węźle zostają na górze, a Android grupuje je teraz tak jak iOS (iOS + Android) (chan-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_666d64744d": {
+    "value": "Kontakty: przycisk udostępniania kontaktu oferuje teraz „Udostępnij jako ogłoszenie zero-skok”, które prosi twój węzeł o jednorazowe wysłanie ogłoszenia tego kontaktu przez radio, obok kodu QR (iOS + Android) (impo-16).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_55241554e5": {
+    "value": "Ustawienia: wybierz stopnie Celsjusza lub Fahrenheita dla temperatur czujników i węzłów w sekcji Wygląd (iOS + Android) (tele-10).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8ab73b30ab": {
+    "value": "Czat: niewysłany tekst jest zapisywany osobno dla każdej rozmowy i wraca po jej ponownym otwarciu; Ustawienia > Czat > Zapisuj wersje robocze wyłącza to, a Usuń wszystkie wersje robocze je czyści (iOS + Android) (dm_c-06).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_50521e496e": {
+    "value": "Czat: pary współrzędnych takie jak 53.550556,9.993333 w wiadomości są linkami, które otwierają aplikację map w tym miejscu (iOS + Android) (dm_c-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9fffe431e8": {
+    "value": "Kanały: udostępniane linki i kody QR kanałów zawierają region kanału (region_scope), a import takiego linku ustawia region na nowym kanale (iOS + Android) (regi-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_01f082826d": {
+    "value": "Czat: adresy e-mail w wiadomości są linkami; po potwierdzeniu otwiera się aplikacja poczty (iOS + Android) (dm_c-13).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9f7f7d0dc4": {
+    "value": "Szczegóły przekaźnika: ping do przekaźnika ostrzega teraz najpierw, gdy inne znane przekaźniki lub serwery pokojowe mają ten sam hash skoku, ponieważ odpowiedzieć może każdy z nich; „Pinguj mimo to” wysyła ping, Anuluj nie wysyła nic (iOS + Android) (path-32).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ee4c63aee7": {
+    "value": "Czat: pole wyszukiwania znajduje teraz także wiadomości w twoich czatach i kanałach; trafienie otwiera rozmowę przy tej wiadomości (iOS + Android) (dm_c-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_572aff59ce": {
+    "value": "Czat: przycisk wysyłania czeka sekundę po każdym wysłaniu, więc podwójne dotknięcie nie publikuje już wiadomości dwa razy (iOS + Android) (dm_c-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5bb0c5c40": {
+    "value": "Czat: Ustawienia > Czat > Ekran > „Nie wygaszaj ekranu podczas rozmowy” (domyślnie wyłączone) zapobiega samoczynnemu wygaszaniu ekranu, gdy rozmowa jest otwarta, a aplikacja na wierzchu; jest uwzględnione w kopiach zapasowych (iOS + Android) (dm_c-10).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f21de6cd54": {
+    "value": "Czat: Ustawienia > Czat > Pole wiadomości > „Aktywuj pole wiadomości po otwarciu” (domyślnie wyłączone) jednorazowo wywołuje klawiaturę po otwarciu rozmowy, także gdy ma ona nieprzeczytane wiadomości, nigdy zaś gdy przychodzisz z trafienia wyszukiwania; jest uwzględnione w kopiach zapasowych (iOS + Android) (dm_c-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b1a76a6031": {
+    "value": "Czat: pasek tytułu rozmowy prywatnej pokazuje awatar kontaktu obok nazwy (ten sam okrągły awatar co na liście czatów); dotknięcie go otwiera szczegóły kontaktu (iOS + Android) (dm_c-24).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3b019f8c40": {
+    "value": "Czat: kanał z powiadomieniami ustawionymi na „Wyłączone” pokazuje na liście czatów ikonę wyciszonego dzwonka (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ebf0702d0f": {
+    "value": "Czat i Ustawienia > Kanały: kanał z własnym kluczem (niewyprowadzalnym z jego nazwy, więc ani kanał #hashtag, ani kanał publiczny) pokazuje ikonę kłódki obok nazwy (iOS + Android) (chan-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3e7dd376de": {
+    "value": "Traceroute i sąsiedzi przekaźnika: paski sygnału obok każdej wartości SNR, według progów i kolorów z Ustawienia > Dostosowanie (iOS + Android) (path-30).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4fb49de53f": {
+    "value": "Mój węzeł: przy stałej udostępnianej pozycji (GPS węzła wyłączony) nowy przycisk „Usuń pozycję” czyści zapisaną pozycję po potwierdzeniu (iOS + Android) (devi-18).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9d4ec4ff5c": {
+    "value": "Mój węzeł: wybór pozycji może wkleić ze schowka współrzędne takie jak 53.5511, 9.9937 (iOS + Android) (devi-27).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5b1db9dd07": {
+    "value": "Mój węzeł: nowy wiersz „Połączenie” na dole pokazuje, czy twój companion jest połączony przez Bluetooth czy Wi-Fi (iOS + Android, conn-01).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_22c44ade39": {
+    "value": "Mapa traceroute: etykieta każdego odcinka pokazuje teraz także odległość między jego dwoma skokami, na przykład 12.3 dB · 340 m, gdy oba mają znaną pozycję; skoki bez GPS zachowują tylko SNR (iOS + Android) (path-31).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f6db696e8f": {
+    "value": "Dodaj kontakt i Dodaj kanał potrafią odczytać kod QR meshcore:// ze zdjęcia lub zrzutu ekranu (iOS + Android) (impo-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eda41ba45e": {
+    "value": "Android: ponowne dotknięcie aktywnej karty wraca do jej pierwszego ekranu, a na pierwszym ekranie przewija listę na górę, tak jak w iOS (ui_m-03).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f857afaad2": {
+    "value": "Mój węzeł: przełącznik wyłączający automatyczne ponowne łączenie z companionem Wi-Fi (przydatny, gdy współdzieli go inny telefon) (iOS + Android, conn-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12a91eed0c": {
+    "value": "Ustawienia: nowa strona „Co nowego” wymienia informacje o wydaniu każdej wersji z datą (iOS + Android) (ui_m-13).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd7f2feaac": {
+    "value": "Namierzanie: wiersz pozycji w polu Namierzanie pokazuje teraz także wysokość w pełnych metrach, gdy węzeł ją zgłasza; wysokość 0 jest traktowana jako „nieznana” i pomijana (iOS + Android) (tele-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3dbe222f77": {
+    "value": "Sparuj węzeł: arkusz skanowania pokazuje, dlaczego nie pojawia się żaden węzeł (Bluetooth wyłączony, brak uprawnienia, Bluetooth niedostępny albo nieudane skanowanie z kodem błędu i przyciskiem Spróbuj ponownie) (iOS + Android, conn-12).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d691a0f21e": {
+    "value": "Android 12 i starszy: Ustawienia > Język wymienia teraz języki aplikacji i przełącza sam KiekR, tak jak język aplikacji w Androidzie 13+ i iOS (ui_m-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_bb544ba6cc": {
+    "value": "Presety radia podążają za oficjalną listą MeshCore: nowe wpisy Canada, Costa Rica, Hungary / Slovakia, Netherlands (Limburg) i USA - Southern California, Brazil dołącza do wpisu Australia: SA, WA, Australia (Narrow) używa współczynnika kodowania 4/7, a po zastosowaniu presetu, dla którego oficjalna lista sugeruje inną szerokość hasha ścieżki, aplikacja proponuje zaktualizowanie tego ustawienia (iOS + Android) (devi-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5544f0f0dc": {
+    "value": "Android: powiadomienia z tego samego kanału lub rozmowy prywatnej są grupowane razem, tak jak w iOS (noti-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_23064af144": {
+    "value": "Czat: „+” obok pola wiadomości wstawia do wiadomości jako tekst pozycję twojego węzła, twój własny kontakt lub zapisany kontakt, w formacie, który odczytuje oficjalna aplikacja MeshCore; nic nie jest wysyłane, dopóki nie dotkniesz przycisku wysyłania (iOS + Android) (dm_c-03).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e60ccf46f4": {
+    "value": "Ustawienia > Czat: opcjonalnie automatycznie usuwaj wiadomości kanałów starsze niż 7, 30, 90, 180 lub 365 dni przy otwarciu aplikacji (domyślnie: nigdy; okno najpierw pokazuje, ile wiadomości zniknie; wiadomości prywatne i pokoje nigdy nie są ruszane) (iOS + Android) (chan-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_aa66f0959d": {
+    "value": "iOS: powiadomienia pojawiają się teraz także wtedy, gdy KiekR jest otwarty, na przykład wiadomość z innego czatu, gdy czytasz jeden, lub podczas przeglądania listy czatów; otwarty czat pozostaje cichy, tak jak w Androidzie.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6d7492900a": {
+    "value": "Aktywne mapowanie mapme.sh: miejsca liczą się jako odwiedzone tylko wtedy, gdy twój węzeł jest połączony przez Bluetooth; bez węzła lub z companionem Wi-Fi w innym miejscu pozycja telefonu nie jest już zgłaszana jako odwiedzona, a GPS nie działa już w tym celu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5fa3f1895": {
+    "value": "Android: współrzędne w polu Namierzanie pokazywały przecinek dziesiętny w językach takich jak niemiecki i francuski; teraz używają kropki dziesiętnej jak w iOS (tele-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a113a6fa22": {
+    "value": "Zmiana presetu radia lub zaawansowanych ustawień radia nie wyłącza już trybu powtarzania companiona, gdy został włączony gdzie indziej.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e0320c9d9d": {
+    "value": "Android: komunikaty „Wciąż trwa synchronizacja z węzłem” i dwa błędy instalacji kontaktu na węźle były zawsze po angielsku; teraz podążają za językiem aplikacji jak w iOS.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9010a3cb66": {
+    "value": "Węzły czujników mają własną stronę szczegółów: stan dostępu, sprawdzenie dostępu / logowanie administratora, telemetria po dotknięciu, historia 1 h / 6 h / 24 h i karta alarmów; alarmy czujników są przechowywane na własnej liście, powiadamiają po jednym razie i są uwzględnione w kopiach zapasowych (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7cb154adb3": {
+    "value": "Administracja czujnika: po zalogowaniu jako administrator strona czujnika oferuje ogłoszenie (flood / zero-hop), odczyt i synchronizację zegara, tryb powtarzania oraz konsolę administratora (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ae3e41b0a2": {
+    "value": "Czujnik: „Wyloguj się” usuwa zapisane logowanie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b73966019f": {
+    "value": "Administracja serwera pokojowego: ekran pokoju dostaje narzędzia administratora przekaźnika: ogłoszenie, synchronizację zegara, „Publikuj jako serwer”, telemetrię, tryb powtarzania, „Goście mogą czytać”, hasło pokoju i konsolę administratora (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cf705781aa": {
+    "value": "Stan serwera pokojowego pokazuje „Zapisane posty” i „Wysłane posty” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3abe770b0a": {
+    "value": "Szczegóły przekaźnika: plakietka Administrator / Gość pokazuje teraz także, jak dawno odbyło się ostatnie logowanie.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d3e272a55d": {
+    "value": "Zegar companiona chodzący za szybko: nowe „Napraw zegar” naprawia to na stałe, zamiast restartu, który nigdy nie pomagał (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_41c13daed9": {
+    "value": "Mój węzeł: interwał GPS potwierdzony przez twojego companiona jest zapamiętywany i pokazywany dla każdego companiona (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_255ee30a47": {
+    "value": "Administracja przekaźnika: włączanie i wyłączanie trybu powtarzania, presety radia dla „set radio”, zegar przekaźnika prosto z odpowiedzi na logowanie, „Wykryj sąsiadów”, usunięcie pojedynczego sąsiada długim naciśnięciem oraz „Usuń wszystkich sąsiadów” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_59c9cfe0e6": {
+    "value": "Traceroute: „Dodaj ścieżkę powrotną” zamienia A, B, C w A, B, C, B, A dla śladu tam i z powrotem (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b38a36bc23": {
+    "value": "Kanały bez własnego regionu pokazują, z jakim regionem faktycznie wychodzą („domyślny: <region>” na liście, „Brak (domyślny: <region>)” w szczegółach), gdy twój companion ma domyślny zakres (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_24cf09abe0": {
+    "value": "Zarządzaj regionami: „Odrzuć flood” na regionie wildcard (*) najpierw pyta, ponieważ przekaźnik odrzuca wtedy każdy pakiet flood bez regionu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd2aaa016b": {
+    "value": "Przesyłanie do meshcore-analyzer.eu odbywa się tylko przez HTTPS; MQTT w iOS został przebudowany, aby przesyłanie w tle było bardziej niezawodne (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d7d7398511": {
+    "value": "Mój węzeł: stała udostępniana pozycja i GPS węzła wykluczają się teraz nawzajem; wybór stałej pozycji najpierw pyta i wyłącza GPS węzła, więc ogłoszenie naprawdę niesie wybraną przez ciebie pozycję, także po restarcie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c3224998f6": {
+    "value": "Własne wiadomości wracały do „Wysyłanie” po restarcie aplikacji i nie dało się ich ponowić; przerwane wysyłki pokazują teraz „brak potwierdzenia (ACK)” z opcją ponowienia (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_630462c494": {
+    "value": "Ponowienie wiadomości mogło powodować awarię listy czatów (Android) lub pokazywać wiadomość dwa razy.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a6cf3f6996": {
+    "value": "Android: awaria, gdy system odmówił uruchomienia usługi połączenia w tle.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_23f8ea1384": {
+    "value": "Android: przy companionie Wi-Fi zerwane łącze zatrzymywało usługę w tle, więc łączyła się ona ponownie dopiero po ponownym otwarciu aplikacji.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fbe5c20574": {
+    "value": "Android: arkusze dolne dalej podskakiwały w górę i w dół po szybkim przeciągnięciu.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_431bbeabcb": {
+    "value": "iOS: wiele toastów, banerów, okien dialogowych i etykiet (w tym Zarządzaj regionami) było po angielsku w każdym języku.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b0ecd6da60": {
+    "value": "Gość pokoju z dostępem tylko do odczytu widział narzędzia administratora (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dce1491a51": {
+    "value": "Logowanie i telemetria czujnika / pokoju: błąd companiona pokazuje się teraz od razu zamiast „brak odpowiedzi” po 30 s; baner strony podaje właściwy rodzaj węzła (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_17d960d2ba": {
+    "value": "Mój węzeł: włączenie GPS na płytce bez modułu GPS mówi teraz „Nieobsługiwane w tym firmware” zamiast po cichu wracać do poprzedniego stanu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7ded8fc837": {
+    "value": "Mapa zasięgu: „Otwórz ustawienia” otwiera teraz Przesyłanie danych o zasięgu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fb5c920be4": {
+    "value": "Przesyłanie do społeczności: błędy brokera (odrzucenie, niedostępność, JWT) są pokazywane w twoim języku, a na Androidzie broker z błędnym hasłem jest teraz wyłączany po pięciu próbach jak w iOS, zamiast ponawiać próby bez końca.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7d34901987": {
+    "value": "Zasięg: twoje własne transmisje, powtórki usłyszane dwa razy z tego samego samochodu i przekaźnik podróżujący razem z tobą nie rysują już fałszywego zasięgu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_32a7449976": {
+    "value": "Długie nazwy węzłów nie są już obcinane przy pierwszej spacji na liście Węzły (Android); strony szczegółów pokazują teraz pełną nazwę na karcie nagłówka, a po przewinięciu przenosi się ona na górny pasek.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e8f147ced9": {
+    "value": "Namierz kontakt: zażądaj jego pozycji GPS na żądanie (napięcie jego baterii pokazuje się nawet wtedy, gdy odpowiedź nie zawiera pozycji), śledź go na mapie z odległością i namiarem względem twojego telefonu (mapa prosi o dostęp do lokalizacji i mówi, gdy jest wyłączona) albo uruchom ograniczoną 15-minutową sesję na żywo (do 16 żądań, tylko przez znaną trasę lub bezpośredni zasięg radiowy, nigdy przez flood w całej siatce) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b7e0404114": {
+    "value": "Administracja serwera pokojowego: lista dostępu używa teraz tego samego ekranu co przekaźnik: nazwy są rozpoznawane z twoich kontaktów i usłyszanych ogłoszeń, możesz dodać companiona jako administratora, wybierając go lub wpisując jego klucz, oraz odebrać dostęp; uwaga wyjaśnia, że serwer pokojowy zgłasza tylko administratorów (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_38a894b33d": {
+    "value": "Android: dotknięcie sąsiada na stronie przekaźnika otwiera ten przekaźnik, tak jak w iOS.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_83e58ada30": {
+    "value": "Mój węzeł → Udostępnianie telemetrii: wybierz, kto może żądać od twojego węzła danych o baterii/stanie, lokalizacji i czujnikach (wyłączone, wybrane kontakty lub wszyscy); szczegóły każdego kontaktu pokazują, czy może on obecnie pytać, z przełącznikiem, gdy ustawiono wybrane kontakty (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_bd9f85716e": {
+    "value": "Administracja przekaźnika: zarządzaj listą dostępu przekaźnika. Zobacz, które companiony mają dostęp (nazwy rozpoznawane z twoich kontaktów i usłyszanych ogłoszeń), dodaj companiona, wybierając go lub wpisując jego klucz, przełączaj go między Administrator a Odczyt albo odbierz dostęp (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8d9e2f7c80": {
+    "value": "Tablety: ustawienie „Wymuś układ telefonu” pokazuje układ telefonu na tabletach i iPadzie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_856f02d21e": {
+    "value": "iOS: przesyłanie MQTT do meshcore-analyzer.eu trwa przez HTTPS, gdy aplikacja działa w tle.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fad1e97542": {
+    "value": "Administracja serwera pokojowego: ekran pokoju nie prosi już pokoju o jego listę dostępu przy każdym otwarciu; lista jest ładowana, gdy ją otworzysz (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_91f23f5979": {
+    "value": "Namierzanie na żywo zawsze trwa pełne 15 minut, dopóki go nie zatrzymasz; żądanie bez odpowiedzi pokazuje tylko podpowiedź. Osobny przycisk „Przeszukaj siatkę” zniknął: robił to samo co „Poproś teraz” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_402985c0fd": {
+    "value": "Android: wygląd zbliżony do iOS: filtry i wskaźnik kart w kształcie pigułki, okrągłe kolorowe awatary węzłów, luźniejsze listy, okrągłe przyciski mapy, ciemna mapa w trybie ciemnym, nagłówek szczegółów węzła na karcie.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_89921da745": {
+    "value": "„Odbiór bezpośredni”: nieznane krótkie identyfikatory należące do jednego przekaźnika są scalane w wiersz tego przekaźnika (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f36f7fb029": {
+    "value": "Android 8 do 11: otwarcie „Odbiór bezpośredni” (dotknięcie wskaźnika sygnału w lewym górnym rogu w Czacie) powodowało awarię aplikacji.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_921d630883": {
+    "value": "Dodanie kanału z katalogu kanałów (większość kanałów z hashtagiem) zostawiało jego powiadomienia wyłączone (brak alertu i licznika na ikonie aplikacji); teraz powiadamia o każdej wiadomości jak każdy inny dodany kanał (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d5770b406c": {
+    "value": "iOS: długie naciśnięcie najnowszej wiadomości przy otwartej klawiaturze zaczerniało cały czat zamiast otwierać menu wiadomości.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c0511ab40a": {
+    "value": "Historia stanu przekaźnika: błędy odbioru pokazywały dużą ujemną zmianę po restarcie przekaźnika (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0125da79a2": {
+    "value": "Mój węzeł: GPS pokazywał „Fix” przy 0.0000, 0.0000, gdy moduł nie miał jeszcze pozycji (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9f8fdabb5c": {
+    "value": "„Odbiór bezpośredni”: skoki są przypisywane do przekaźnika tylko według prefiksu jego klucza, nigdy według zgodności nazwy; „niejednoznaczny” tylko wtedy, gdy pasują co najmniej dwa przekaźniki, w przeciwnym razie „nieznany przekaźnik” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e314ec5cbe": {
+    "value": "Android: gdy aplikacja była ustawiona na Jasny, a telefon działał w trybie ciemnym, ikony paska stanu były niewidoczne.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9590293af8": {
+    "value": "Android: etykiety kart w długich językach (np. po węgiersku) zawijały się w środku słowa.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ab51d3338e": {
+    "value": "Dodanie kontaktu do twojego węzła, gdy nie znano trasy do niego, ustawiało go na „tylko bezpośredni sąsiedzi” zamiast flood, więc wiadomości i żądania lokalizacji do kontaktu poza bezpośrednim zasięgiem radiowym nigdy nie docierały; teraz jest dodawany jako flood, a ponowne dodanie (np. przez oznaczenie gwiazdką) zachowuje trasę poznaną przez węzeł (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9c7ac62810": {
+    "value": "iOS: companion Wi-Fi pokazywał „Odłączony” za każdym razem, gdy aplikacja wracała z tła: wysyłanie było zablokowane, a dotknięcie węzła nie łączyło ponownie, choć wiadomości dalej przychodziły; łącze pozostaje teraz pokazywane jako połączone (także po dotknięciu companiona Bluetooth przy wyłączonym Bluetooth).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b19c9500df": {
+    "value": "Serwer pokojowy: po wylogowaniu lub po usunięciu własnego wpisu z listy dostępu ekran pokoju dalej pokazywał „zalogowano jako administrator” i nie oferował możliwości ponownego zalogowania (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_74038dced4": {
+    "value": "Kilka języków nazywało serwer pokojowy zupełnie inaczej (np. obsługa hotelowa, pokój hotelowy, sypialnia); termin jest teraz poprawny i spójny w 23 językach.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c26771b9b9": {
+    "value": "Oznaczenie kontaktu gwiazdką (lub ponowne dodanie go do węzła) nie kasuje już uprawnień do telemetrii/lokalizacji, które inna aplikacja nadała temu kontaktowi na węźle (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d72d9c06c1": {
+    "value": "Listy dostępu odczytywane przez radio companiona wracały jako „brak odpowiedzi” przy większości liczb wpisów (nie usuwano dopełnienia odpowiedzi); dotyczyło to także listy dostępu serwera pokojowego (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30cbe39a24": {
+    "value": "Czat: przełącznik „Przypnij ulubione na górze” w menu ⋮. Domyślnie wyłączony: lista Wszystkie znów sortuje się wyłącznie według najnowszej wiadomości; po włączeniu przypina ulubione na początku jak w 0.7.2/0.7.3. Trafia do kopii zapasowej (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6e679b5776": {
+    "value": "Arkusz „Odbiór bezpośredni” pokazuje RSSI obok SNR, dla każdego przekaźnika i dla każdego pakietu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_afff0dfad1": {
+    "value": "Tablety z Androidem: listę czatów w podziale lista | szczegóły można ukryć na górnym pasku rozmowy, aby czat dostał pełną szerokość (iPad ma systemowy przełącznik paska bocznego).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3df103f3c1": {
+    "value": "Android: otwarcie czatu z nieprzeczytanymi wiadomościami lądowało gdzieś w środku historii zamiast na separatorze „Nowe wiadomości”: moduł ładujący starszą stronę uruchamiał się, zanim wylądowało przewinięcie przy otwarciu.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7d9f4694a2": {
+    "value": "iOS: powrót do otwartego czatu (np. po przełączeniu kart) cofał listę do starego separatora „Nowe wiadomości”.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f1ab6b8cf6": {
+    "value": "Arkusz „Odbiór bezpośredni”: na małych telefonach lub przy dużym tekście „Pakiety: N” zawijało się po jednej literze w wierszu; teraz przechodzi do własnego wiersza (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0e435599db": {
+    "value": "Tablety z Androidem: na liście czatów wiersz wiadomości prywatnej tracił nazwę, a plakietka „Nie na węźle” zawijała się litera po literze.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f521ffa6c3": {
+    "value": "iPad: widok szczegółów w podziale dalej pokazywał wiadomości poprzedniego kanału po przełączeniu kanałów.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cc7c24b1c9": {
+    "value": "Konsola przekaźnika: właśnie wysłane polecenie pojawia się od razu jako oczekujący wiersz ze wskaźnikiem ładowania, dopóki odpowiedź (lub przekroczenie czasu) go nie zastąpi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ca8569aad9": {
+    "value": "Baner konfliktu kanałów podaje teraz nazwę kanału, którego dotyczy („Konflikt kanałów: X” / „N konfliktów kanałów: X i inne”), zamiast samej liczby; ekran konfliktu pokazuje odcisk klucza każdej strony przy konflikcie o tę samą nazwę; kanał utknięty w nierozwiązanym konflikcie o tę samą nazwę ma na liście kanałów plakietkę „Otwarty konflikt” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_010519faec": {
+    "value": "Android, telefony bez dostawcy lokalizacji sieciowej (GrapheneOS, Google Location Accuracy wyłączone): Przesyłanie danych o zasięgu oferuje „Używaj GPS na baterii” (domyślnie wyłączone), aby KiekR mógł ustalać własną pozycję, gdy słychać ruch w siatce, także bez ładowania; na wszystkich innych telefonach nic się nie zmienia.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e7dba25e08": {
+    "value": "Tablety z Androidem: Czat otwiera się jako lista | szczegóły: lista czatów zostaje po lewej, a rozmowa wypełnia prawą stronę (iPad ma to od 0.2.3).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7995ba255d": {
+    "value": "Tablety z Androidem (600 dp i szerzej): pięć sekcji przenosi się do paska nawigacji po lewej, który pozostaje widoczny na każdym ekranie (także wewnątrz czatu), zamiast dolnego paska, który chował się na ekranach szczegółów (iPad nadal ma swój pasek kart).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_11b74abb22": {
+    "value": "Czat: podczas przewijania wstecz historii dzień (Dzisiaj / Wczoraj / dzień tygodnia / data) pozostaje przypięty na górze wiadomości, więc czas wiadomości nigdy nie jest niejednoznaczny (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b2d55fadd0": {
+    "value": "Czat: „Oznacz wszystko jako przeczytane” w nowym menu ⋮ obok ikony wyszukiwania: czyści wszystkie plakietki jednym ruchem (z potwierdzeniem), przydatne po imporcie kopii zapasowej lub po długiej przerwie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a1a247e78b": {
+    "value": "Wyłączony Bluetooth jest nazwany wprost: Mój węzeł i baner połączenia mówią „Bluetooth jest wyłączony” zamiast samego „Odłączony”; w Androidzie Połącz / Sparuj / nowy wiersz podpowiedzi otwierają systemowe okno „włącz Bluetooth”, a łączenie trwa dalej po zgodzie (iOS pokazuje podpowiedź: iOS nie może włączyć Bluetooth za ciebie).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3099fb3baa": {
+    "value": "Kodowanie ścieżki: nowa wartość domyślna to 3 bajty na skok dla unikalnych ścieżek (było 1); tekst w ustawieniach zaleca 3 (2 też działa) zamiast nazywać wielobajtowe eksperymentalnym. Jeśli szerokość nigdy nie została przez ciebie wybrana, następne połączenie pyta, czy użyć wartości aplikacji (3 bajty) czy wartości węzła, albo zdecydować później (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12436ff43e": {
+    "value": "Jednorazowe czyszczenie zbłąkanych wiadomości od kontaktów niebędących osobami (przebieg po migracji przy pierwszym uruchomieniu po aktualizacji) nie przerywa ci już snackbarem/alertem: nadal działa i nadal zapisuje do logu, tylko po cichu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7fb688b21d": {
+    "value": "Przepisy wspólnotowe (ekran przy pierwszym uruchomieniu i Ustawienia): kolumna tekstu ma ograniczoną, czytelną szerokość i jest wyśrodkowana na tabletach / iPadzie, zamiast biec przez cały ekran (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0394e25547": {
+    "value": "Historia czatu w dużych kanałach ładuje się teraz stronami, zamiast tylko najnowszych wiadomości, a starsze wiadomości są pobierane na żądanie podczas przewijania w górę (wcześniej nie dało się dotrzeć do niczego poza tym najnowszym oknem). Przy pierwszym uruchomieniu po tej aktualizacji działa jednorazowy indeks sortowania/migracja (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_07b891bdf4": {
+    "value": "iOS: przewijanie dużego kanału, gdy ciągle przychodzą pakiety, nie przerysowuje już otwartej rozmowy z powodu pakietów z innych kanałów (liczniki echa/odbioru, status dostarczenia i tytuł nadal aktualizują się na żywo).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8da91773eb": {
+    "value": "Karta Węzły nie przelicza się już w tle przy każdym nadchodzącym pakiecie (raport CPU z TestFlight) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_38fc286a39": {
+    "value": "iOS: tytuł ustawień „Ścieżki i wyszukiwanie” jest przetłumaczony.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4affd88136": {
+    "value": "iOS: edytor brokera MQTT jest teraz w pełni przetłumaczony: „QoS”, „Nowy broker”, Pokaż/Ukryj dla sekcji zaawansowanej, błędy „Nazwa jest wymagana” / „Serwer jest wymagany”, okno „Przekazywać każdy pakiet?” i licznik „N w kolejce” były wciąż po angielsku w każdym języku.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a9728fd20e": {
+    "value": "Tłumaczenia: poprawki, które były już w katalogu tłumaczeń, są teraz naprawdę dostarczane: brazylijski portugalski używa „Contatos” / „contato” / „arquivo” zamiast form europejskiego portugalskiego, irlandzki umieszcza liczbę synchronizacji pokoju we właściwym miejscu, a brakujące spacje wokół liczb są poprawione w czeskim, duńskim, chorwackim, łotewskim, maltańskim, norweskim, polskim i portugalskim (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3f6fdecdfa": {
+    "value": "Android: konsola przekaźnika. Po pierwszym poleceniu historia wyglądała na zamrożoną: nowe wpisy były dopisywane poniżej widocznej części pola 280 dp, które nigdy się nie przewijało. Pole przewija się teraz do najnowszego wpisu przy otwarciu i po każdym poleceniu (iOS już tak robił).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e2e065c63d": {
+    "value": "iOS: szczegóły węzła. Dotknięcie gdziekolwiek w wierszu „Ogłoszenie · Odśwież sesję” (także na „Ogłoszenie”) otwierało arkusz logowania do przekaźnika, ponieważ wiersz listy przekazuje dotknięcie do przycisku wiersza; teraz robi to tylko sam przycisk „Odśwież sesję”.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5a4d2ec71": {
+    "value": "iOS: tytuły sekcji i przyciski wyboru na ekranie konfliktu kanałów były po angielsku w każdym języku; są teraz przetłumaczone, a długie etykiety zawijają się zamiast być obcinane.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e22496bf49": {
+    "value": "Mapa KiekR (map.kiekr.app): przekaźnik odwiedzony z samym logowaniem gościa nie jest już przesyłany tak, jakbyś był jego administratorem. Automatyczne przesyłanie po logowaniu / pobraniu firmware / pobraniu sąsiadów wysyła teraz rolę, jaką naprawdę ma twoje logowanie, także logowania z hasłem gościa (które firmware zgłasza jako rolę 0 i które wcześniej docierały na serwer bez roli, czyli jako administrator) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_26fcdde87a": {
+    "value": "Konsola przekaźnika: czyszczenie hasła gościa (`set guest.password ` bez niczego po spacji) nie działało. Końcowa spacja była obcinana, zanim dotarła do przekaźnika, który odpowiadał „unknown config”. Teraz dociera nienaruszona. Zwykłe, niepuste hasło gościa nie jest dotknięte (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_507924fb10": {
+    "value": "Okno odbioru bezpośredniego (dotknij wskaźnika sygnału w Czacie) zostało przeprojektowane: wiersz informacji u góry, jeden wiersz na przekaźnik, który pozostaje wyrównany niezależnie od długości identyfikatora, w każdym wierszu czas ostatniego usłyszenia i licznik „Pakiety: N”, z możliwością rozwinięcia do ostatnich 5 pakietów z kopiowalnym ID pakietu; maksymalnie 10 wierszy przekaźników, a przekaźnik znany tylko po krótkim, niejednoznacznym identyfikatorze jest tak oznaczony (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_2b6bf56b67": {
+    "value": "iOS: edytor brokera MQTT. W polu Port iOS mógł wstawiać podpowiedź z separatorami (np. „8,883”) podczas wpisywania zwykłego numeru portu; wyłączono tam autokorektę (oraz w sąsiednim polu Keepalive, które miało tę samą lukę).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e739e26eac": {
+    "value": "iOS: baner „wkład jest wyłączony” na mapie zasięgu rysował się nad kartą statystyk i legendą zamiast je zastępować, przez co obie były nieczytelne; teraz pokazuje się dokładnie jedno z: baner „wyłączone”, komunikat „nic jeszcze nie zmapowano” albo karta statystyk z legendą.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_079106bdfd": {
+    "value": "iOS: sygnał dźwiękowy odkrycia zasięgu wyciszał dźwięk innych aplikacji (muzyki, podcastów) tak długo, jak ekran zasięgu był otwarty, zamiast tylko na czas 0.21 s tonu. Wyciszenie znika teraz około sekundy po zakończeniu sygnału, więc odtwarzanie wznawia się od razu, zamiast wracać głośno kilka sekund później.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e8c7e79621": {
+    "value": "Rozmowa prywatna mogła stracić twoje własne WYSŁANE wiadomości: jeśli węzeł drugiej strony został ponownie ogłoszony jako nie-osoba (np. przełączony w tryb przekaźnika), okresowe czyszczenie zbłąkanych wiadomości usuwało całą rozmowę z nią, łącznie z tym, co wysłano. Teraz usuwa wyłącznie wiadomości odebrane, nigdy wysłane (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9cabe45907": {
+    "value": "Urządzenia połączone z companionem (BLE): rzadki błąd dekodowania radia mógł czasem zwrócić zniekształconą, wyglądającą na binarną wiadomość podczas synchronizacji kolejki wiadomości offline po ponownym połączeniu. Jest teraz odfiltrowywany tak samo jak dla wiadomości odbieranych na żywo, bez wstrzymywania reszty synchronizacji (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c168dd69cf": {
+    "value": "iOS: otwarcie listy sąsiadów przekaźnika, a potem dotknięcie szczegółów sąsiada mogło przez ponad 30 sekund obciążać główny wątek niemal do 100% CPU i zwiększać pamięć: dwa otwarte ekrany szczegółów w pętli dekodowały na nowo nawzajem swoje zbuforowane dane sąsiadów.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a355426abe": {
+    "value": "Zasięg na telefonach bez dostawcy lokalizacji sieciowej (GrapheneOS lub wyłączone Google Location Accuracy): od 0.7.2 każdy odczyt GPS był odrzucany i nic nie było zbierane, a aplikacja co 15 s sondowała brakującego dostawcę. Odczyty GPS na żywo (własne lub z innych aplikacji) znów się liczą, sonda żywotności ogranicza się do raz na dwie minuty, a status Przesyłania danych o zasięgu wymienia brakującą lokalizację sieciową (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d2fc4be158": {
+    "value": "Android: otwarcie czatu z nieprzeczytanymi wiadomościami znów ląduje na separatorze „Nowe wiadomości” i tam zostaje. Od poprawki śledzenia końca mogło przeskoczyć prosto do najnowszej wiadomości i ukryć separator (zgłoszenie testera 2026-09-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c86f2c4c27": {
+    "value": "map.kiekr.app: logowanie do przekaźnika lub odświeżenie jego listy sąsiadów nie przesyła już ponownie ciągu wersji firmware zbuforowanego z wcześniejszej wizyty. Ten nieaktualny ciąg mógł cofnąć mapę do starszej wersji tuż po tym, jak operator zgłosił aktualizację. Zgłasza ją teraz tylko świeże pobranie „Wersji firmware”.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eb09e734c6": {
+    "value": "Żądania listy dostępu lub informacji o właścicielu do przekaźnika / serwera pokojowego kończą się teraz natychmiast błędem, gdy węzeł odrzuci wysłanie, zamiast kręcić się do 25 do 60 s (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b5a4adb720": {
+    "value": "Android: po przywróceniu kopii zapasowej listy Węzły/Czat odświeżają się teraz natychmiast, zamiast pokazywać kontakty sprzed przywrócenia do następnego zdarzenia siatki.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cabcca3b04": {
+    "value": "Przywrócenie kopii zapasowej z włączonym wkładem mapme.sh / aktywnego mapowania / meshcore-analyzer.eu zapisuje teraz moment zgody tak samo jak ręczne włączenie, więc próbki zebrane przed tą zgodą nie są przesyłane (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b6fb7c3d34": {
+    "value": "Kopia zapasowa: przełącznik „Aktywne mapowanie (prawdziwe H10)” trafia teraz do kopii zapasowej na obu platformach i jest przywracany natychmiast (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0cae415152": {
+    "value": "Kopia zapasowa: zgoda na automatyczne sprawdzanie katalogu trafia teraz do kopii zapasowej; na Androidzie przeniesiono ją z osobnego pliku preferencji do głównego magazynu ustawień z jednorazową migracją, więc przełącznik zachowuje wartość po aktualizacjach i przywróceniach (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5cb4a500ce": {
+    "value": "Kopia zapasowa: przywracanie w trybie Zastąp zachowuje rolę/uprawnienia przekaźnika kontaktu, poziom i wersję firmware, statystyki ścieżek, informacje o właścicielu i czas odświeżenia. Wcześniej były kasowane i wracały dopiero po następnym kontakcie z siatką (iOS + Android, starsze paczki nadal się importują).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_02efa41c55": {
+    "value": "Android: przywrócenie kopii zapasowej z włączonym zasięgiem kiekr.app, mapme.sh lub meshcore-analyzer.eu zaczyna teraz zbierać dane od razu. Wcześniej pozostawało bezczynne do ponownego uruchomienia aplikacji (iOS już działał prawidłowo).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a934bd781d": {
+    "value": "Etykieta „Synchronizacja kanałów… / kontaktów… / wiadomości…” po połączeniu i etykiety ról przekaźnika (gość / tylko do odczytu / administrator, „przed chwilą”) są teraz przetłumaczone zamiast zawsze po angielsku (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c1013e4923": {
+    "value": "Zduplikowane wiadomości pozostałe po scaleniu kopii zapasowej przed powyższą poprawką (0.7.0/0.7.1 mogły je zawierać) są raz czyszczone przy tej aktualizacji, z zachowaniem najstarszej kopii każdej i bez wpływu na liczniki nieprzeczytanych (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b705201feb": {
+    "value": "iPad: przełączanie rozmów w widoku podzielonym zmieniało tytuł, ale dalej pokazywało wiadomości poprzedniej rozmowy; każda rozmowa otwiera się teraz we własnym widoku (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30d27b118d": {
+    "value": "mapme.sh: usłyszane ogłoszenia przekaźników i pokojów są teraz zgłaszane do mapme.sh (nazwa i, gdy ogłoszenie ją zawiera, pozycja), aby przekaźniki były umieszczane i odświeżane na mapie społeczności. Ogłoszenia companionów/osób nie są nigdy zgłaszane; najwyżej jedno zgłoszenie na węzeł na godzinę (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1172a4da72": {
+    "value": "mapme.sh: przesyłane dane zawierają teraz preset radia (częstotliwość, szerokość pasma, SF, CR) połączonego węzła, więc próbki pojawiają się pod właściwym filtrem presetu na mapie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ad3ef75593": {
+    "value": "Przepisy wspólnotowe przy pierwszym uruchomieniu: krótki zestaw zasad (zakaz nękania, nienawiści, gróźb, nielegalnych treści i spamu), który trzeba zaakceptować, zanim można korzystać z aplikacji; można go znów przeczytać w Ustawienia → Przepisy wspólnotowe (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6fd9e04bd7": {
+    "value": "Zablokuj kontakt wiadomości prywatnych (według klucza publicznego) oprócz nadawców kanałów; zablokowane kontakty znikają z listy czatów, liczników nieprzeczytanych i powiadomień do czasu odblokowania. Ustawienia → Zablokowani użytkownicy wymienia teraz oba rodzaje (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3f7e8bc25b": {
+    "value": "Aplikacja pokazuje teraz komunikat, gdy tabela kontaktów węzła jest pełna i nie może automatycznie dodać usłyszanego kontaktu. Wcześniej pozostawało to niezauważone.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_314d767a0e": {
+    "value": "iOS: Czat i Ustawienia używają teraz prawdziwego dwukolumnowego układu lista/szczegóły na iPadzie zamiast rozciągniętej pojedynczej kolumny.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9898f9a978": {
+    "value": "Android: aplikacja nie zapisuje już przy każdym uruchomieniu pliku dziennika diagnostycznego (`kiekr-diagnose.txt`) w twoim folderze Pobrane; ten, który został, jest usuwany jednorazowo. Logi są nadal dostępne w Ustawienia → Pomoc i wsparcie → Udostępnij logi.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_00c81de551": {
+    "value": "Lista czatów: ulubione kanały, kontakty i pokoje są znów przypięte na górze (wśród nich najnowsze pierwsze) i mają gwiazdkę. Flaga ulubionych straciła wpływ na sortowanie od sierpniowego przeprojektowania listy (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_71887d94b3": {
+    "value": "Zgłaszanie wiadomości: wycofane po opiniach alfa-testerów. Blokowanie nadawcy lub kontaktu wiadomości prywatnych zostaje, a blokowanie nie wysyła już zablokowanej wiadomości do zespołu KiekR (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fa5a430477": {
+    "value": "mapme.sh / meshcore-analyzer.eu: włączenie tylko jednego z nich (przy wyłączonej mapie zasięgu kiekr.app) teraz naprawdę zapisuje próbki. Wcześniej nic nie zbierało, więc strony przesyłania pozostawały puste, a GPS w tle nigdy się nie włączał, nawet z przyznanym uprawnieniem (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_18665e3618": {
+    "value": "Scalanie kopii zapasowej zawierającej wiadomości nie dubluje już każdej wiadomości (scalenie własnej kopii podwajało wcześniej historię rozmów i wszystkie liczniki nieprzeczytanych) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d6c2187508": {
+    "value": "Scalanie kopii zapasowej nie dubluje już brokerów MQTT (każde scalenie dodawało wcześniej kolejną kopię każdego brokera z paczki, a każda kopia łączyła się osobno); istniejące duplikaty są czyszczone raz przy starcie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7f72c8e36d": {
+    "value": "Przywracanie kopii zapasowej zachowuje twoją tożsamość przesyłania do społeczności (maper mapme.sh, analyzer, obserwator MQTT, meshcore.io): przełączanie między APK z Play a APK ze strony albo przeprowadzka na nowy telefon nie tworzy już drugiego mapera (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1ce244d4be": {
+    "value": "Android: aplikacja nie utrzymuje już procesora telefonu w stanie czuwania przez całą noc przy łączu Bluetooth. Od 0.7.1 usługa połączenia trzymała wake lock CPU przez cały czas swojego działania (nawet gdy czekała na wyłączony węzeł), więc telefon nigdy nie wchodził w uśpienie (zmierzone: 19 h 41 m na baterii, zero uśpienia; użytkownik Pixela 10 Pro XL stracił w nocy 100 % → <10 %). Wake lock jest teraz trzymany tylko wtedy, gdy połączone jest łącze companiona Wi-Fi/TCP, czyli w jedynym przypadku, który tego wymaga (jądro odcina uśpione gniazdo TCP w ciągu sekund); odbiór Bluetooth budzi CPU sam przez kontroler Bluetooth.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_36c2016083": {
+    "value": "Usunięty kontakt pozostaje usunięty po przywróceniu kopii zapasowej: znaczniki „nie wskrzeszaj” podróżują w kopii zapasowej, więc import w trybie Zastąp (albo ogłoszenie companiona przychodzące później) nie może go już przywrócić (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9072152ca5": {
+    "value": "Polityka automatycznego dodawania companiona (jakie typy ogłoszeń węzeł dodaje automatycznie oraz limit skoków) przetrwa teraz kopię zapasową i przywrócenie, zamiast się resetować (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_285273c391": {
+    "value": "mapme.sh / meshcore-analyzer.eu: odebrane pakiety, których skoki przekaźnikowe używają 1-bajtowych hashy (domyślnie w firmware, czyli niemal cały ruch), są teraz przesyłane; wcześniej były po cichu odrzucane, zanim opuściły telefon (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8b125ad6fa": {
+    "value": "mapme.sh / meshcore-analyzer.eu: każda próbka jest teraz przesyłana dokładnie raz. Aplikacja pamięta, co już dostarczyła, zamiast wysyłać ponownie całe 7-dniowe okno przy każdym interwale przesyłania, a próbki zebrane przed włączeniem celu nigdy do niego nie trafiają (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8ba7a73ed7": {
+    "value": "meshcore-analyzer.eu: przesyłanie jest stronicowane (500 próbek na żądanie); zaległości powyżej limitu serwera wynoszącego 2000 próbek były wcześniej odrzucane z komunikatem „too many samples” i nigdy nie dochodziły (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d30ffbf08f": {
+    "value": "Android: token sesji mapme.sh jest używany ponownie przez 24 godziny swojego życia zamiast nowej sesji przy każdym przesyłaniu, a standardowe przesyłanie (res-8) nie zatrzymuje się już na najnowszych 500 próbkach.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d3a07fe06a": {
+    "value": "Mapa zasięgu: odebrany pakiet jest teraz umieszczany w heksagonie tylko wtedy, gdy pozycja telefonu jest udowodnialnie świeża (ograniczony wiek i ruch, żywa sesja). Gdy telefon przestaje dostarczać lokalizację (aplikacja w tle przy samym „Podczas używania aplikacji”, automatyczna pauza, cykl łącza Bluetooth), pakiety nie są już wrzucane do ostatniej znanej komórki, która mogła być o miasto (albo kraj) dalej (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f727ee3ddb": {
+    "value": "iOS: sesja lokalizacji jest utrzymywana przy zerwaniach łącza węzła, gdy włączony jest wkład w zasięg lub aktywne mapowanie; błędy lokalizacji i automatyczne pauzy unieważniają teraz pozycję zamiast być ignorowane; nieruchomy telefon potwierdza swoją pozycję co dwie minuty.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_81611c45de": {
+    "value": "iOS: włączenie wkładu w zasięg prosi teraz o lokalizację w tle tak, jak oczekuje tego iOS (tymczasowe „Zawsze” z kolejnym monitem pokazanym przez iOS), zamiast zatrzymywać się na „Podczas używania aplikacji”.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
   }
 }

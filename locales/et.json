@@ -3,7 +3,7 @@
     "language": "et",
     "name": "Eesti",
     "managed_by": "community",
-    "updated": "2026-12-11"
+    "updated": "2026-12-13"
   },
   "add_channel_duplicate_key": {
     "value": "See võti kuulub juba „%1$s“-le.",
@@ -13286,11 +13286,6 @@
     "_ai": true,
     "_seeded": "2026-10-06"
   },
-  "changelog_footer_english": {
-    "value": "Väljalaskemärkmed on kirjutatud inglise keeles.",
-    "_ai": true,
-    "_seeded": "2026-10-06"
-  },
   "settings_chats_retention_never": {
     "value": "Ära kunagi kustuta",
     "_ai": true,
@@ -17138,5 +17133,1205 @@
     "value": "Wardriveri režiim hoiab vähemalt ühe katvuse sihtkoha sisselülitatuna. Kõigi katvuse üleslaadimiste peatamiseks vali lehel Jagamine mõni muu režiim.",
     "_ai": true,
     "_seeded": "2026-12-11"
+  },
+  "changelog_entry_9983a0e38c": {
+    "value": "Usaldusisiku režiim: usaldusisik määrab PIN-koodi ning kinnitab kanalid ja kontaktid; rakendus näitab siis ainult neid vestlusi ning uusi kontakte ja kanaleid saab lisada ainult usaldusisik. Usaldusisikud saavad raadiol GPS-i sisse lülitada ja saavad ühe akuhoiatuse, kui raadio aku langeb alla 20 protsendi, administraator lähtestab unustatud PIN-koodi raadio kaudu ning jaotis „Piirangud“ ütleb, mida lukk ei kata (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5c4cdebf7c": {
+    "value": "Minu sõlm: igal sõlmel on akuprofiili leht, mis tuvastab elemendi tüübi (LiPo 1S või 2S, LiFePO4, aku puudub) näitude põhjal; saad selle ka ise valida, ning repiitri või toaserveri lehel kuvatakse akuprotsent, kui oled seal elemendi tüübi valinud (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_631cfc0b32": {
+    "value": "Aku: vali Säästlik, Tavaline või Kiire selle jaoks, kui sageli akut loetakse; sekundid on jaotises Täpsem (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0da2d16c28": {
+    "value": "Kaart: tüübiribad kaardi kohal (Kõik ja neli sõlmetüüpi), märgid ja klastrid oma tüübi värvis, vanus kuvatakse kahvatumate märkidena, ning märgi puudutamine näitab all kaarti nime, hüppete, vanuse ja kaugusega, mis avab sõlme (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_75f0985809": {
+    "value": "Sõlmed: loendi kohal on tüübiriba koos sõlmede arvuga tüübi kohta („Kõik N“) ning automaatse lisamise riba kuvatakse ainult probleemi korral (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_2c9660ea4e": {
+    "value": "Reaalajas liiklus: lülitu Pakettide ja Kokkuvõtte vahel, fikseeritud ajaaknad 10 sekundist 1 tunnini ja rahulik Y-skaala; kokkuvõte hõlmab sama akent kui paketid (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_08ef9abd7c": {
+    "value": "Repiitri konsool: käskudel on vorm vahemike ja riskihoiatusega, saad käskude vaikeväärtusi salvestada ning skriptid käivitavad ühe käsu korraga, ootavad iga vastust ja neid saab jagada failina või QR-koodina (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0e6a0219d6": {
+    "value": "Sõnumi üksikasjad ja adverti marsruut: tee ja adverti marsruudi hüppeid saab puudutada, sõnumi üksikasjad näitavad repiitrite nimesid ning adverti marsruut näitab, millal advert vastu võeti (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4fc6e0f25": {
+    "value": "Raadio eelseadistused: uus eelseadistus „Germany (SF7)“ väärtustega 869.618 MHz, 62.5 kHz, SF7, CR 4/8; eelseadistuste loend märgib eelseadistuse ainult siis, kui täpselt üks rida vastab sinu sõlmele, ning jätab selle meelde pärast kinnitamist (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_63305fe126": {
+    "value": "Vestlus: vajuta ja hoia kanalis saatmisnoolt, et valida selle ühe sõnumi piirkond (või saata see ilma piirkonnata või tagasi kanali enda piirkonnaga); sellele järgnev sõnum läheb taas kanali piirkonnas välja (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6e432387c5": {
+    "value": "Sõlme sidumine: leht loetleb ka Bluetooth-seadmed, millega sinu telefon on seotud, ning kui 8 sekundi pärast ei ilmu ühtegi sõlme, loetleb lüliti „Näita kõiki Bluetooth-seadmeid“ läheduses olevad seadmed, millel on nimi ja tugev signaal (kuni 10, tugevaimad eespool) ja mida rakendus ei saanud kontrollida; see aitab telefone ja tahvelarvuteid, mis ei näe kunagi sõlme väljakuulutust. Kui valitud seade ei ole MeshCore'i sõlm või sõlm on värskendusrežiimis, ütleb teade seda, selle asemel et ühendus lihtsalt välja jääks (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b0881f0e7d": {
+    "value": "Klaviatuur: igal ekraanil, kus on tekstiväli, on klaviatuuri kohal nupp Valmis ning loendi allapoole lohistamine sulgeb samuti klaviatuuri; sinu tekst jääb alles ja Valmis ei saada kunagi midagi. Vestluses nuppu Valmis ei ole (see kataks märgiloenduri), seal lohista sõnumiloendit allapoole. Sõlme või repiitri ümbernimetamine, piirkonna lisamine ja tehaseseadetele lähtestamise kinnitamine on nüüd paneelid: Return sulgeb ainult klaviatuuri ning toiming käivitub ainult ülaservas olevast nupust (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4907e1169a": {
+    "value": "Traceroute: repiitri lehel on Pingi kõrval rida „Traceroute tuntud teekonna kaudu“, kui repiitril on õpitud tee; see avab Traceroute'i tööriista, kus see tee ja tagasitee on juba täidetud, ega saada midagi enne, kui puudutad nuppu Käivita traceroute (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_43499b7573": {
+    "value": "Kaart: hoia katvuse kuusnurki 7, 30 või 90 päeva (vaikimisi 7) katvuse seadete jaotises Kaardi ajalugu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f47fd247f3": {
+    "value": "Teated: kui rakendus on uuesti ühenduse loonud ja võtab sinu sõlmest vastu mitu ootel sõnumit, saad vestluse kohta ühe teate, mis näitab, mitu uut sõnumit saabus, mitte ühte teadet sõnumi kohta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cddc11e1b7": {
+    "value": "Sõlmed: vahekaart Sõlmed näitab, kas automaatne lisamine on sees, ja viitab automaatse lisamise seadetele, ka lehel Avasta lähiümbrust (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0506746ff0": {
+    "value": "Piirkonnad: kanalid ja kontaktid saavad saata ilma piirkonnata ka siis, kui sinu sõlmel on vaikepiirkond: vali piirkondade loendis „Ilma regioonita“ (sõlme vaikepiirkonnaga on vaja püsivara v12 või uuemat), vestlusriba ütleb seda ning vastuvõetud kanalisõnum pakub ühekordseks vastuseks „Vasta ilma regioonita“. Kanalite loend nimetab nüüd kanalit, millel pole oma piirkonda, „Sõlme vaikeväärtuseks“, nagu piirkondade loend, mitte enam „unscoped“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c975eba7e8": {
+    "value": "Traceroute: „Sisesta prefiks“ lisab hüppe selle heksa-prefiksi järgi (näiteks A3) repiitri jaoks, mida rakendus ei tunne; selle prefiksiga tuntud repiitrid loetletakse hüppe all ning lühike prefiks paneb kogu jälitusel kasutama nii palju baite hüppe kohta, mida loend ütleb (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_383b561fa6": {
+    "value": "Reaalajas jälgimine: kaardi sulgemine ei lõpeta enam töötavat reaalajas seanssi. Kui see töötab, näitab roheline riba iga ekraani vahekaardiriba kohal kontakti, järelejäänud aega ja nuppu Peata ning sellele puudutamine avab kontakti kaardi; seanss lõpeb, kui puudutad nuppu Peata, 15 minutit saavad täis või ühendus katkeb (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_285fc6c7a9": {
+    "value": "Minu sõlm: seadete rida „Sõlme kell“ näitab, kas sinu sõlme kell ühtib telefoniga, ning kui see jookseb ette (adverte võidakse ignoreerida), viib ülaservas olev hoiatusrida kella parandamisele; päises olev kellamärk, bänner ja puudutus „Kella sünkroniseerimine“ on eemaldatud (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd496e69fa": {
+    "value": "Minu sõlm: kui sinu sõlme vaikepiirkond või tee hashi laius erineb rakenduse omast, tulevad kaks küsimust üksteise järel, „Otsustan hiljem“ kehtib seni, kuni väärtus või sõlm muutub, ning seadete rida „Sõlm erineb rakendusest“ võimaldab otsustada hiljem (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ea7efee937": {
+    "value": "Piirkonnad: sõlme piirkonnahalduse piirkondade loendis on vastavatel piirkondadel märgid „Vaikimisi“ ja „Kodu“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_de7975e6ae": {
+    "value": "Demorežiim: „Proovi demot ilma seadmeta“ ühendusekraanil avab KiekR-i simuleeritud kontaktidega; midagi ei saadeta ning „Välju demost“ toob sinu enda andmed tagasi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e02632c96a": {
+    "value": "Skriptiredaktor: vali käsk kategooriate ja otsinguväljaga loendist (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3bcd4dfcc6": {
+    "value": "Seaded: rida „Rakendus sulgeda“ küsib enne, lõpetab siis ühenduse sinu sõlmega ning peatab taustateenused ja jagamise, kuni rakenduse uuesti avad; sinu seaded ja järjekorras sõnumid jäävad alles (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9934da17c0": {
+    "value": "Jagamine: lehel Katvus on iga katvuse sihtkoha jaoks lüliti ja see kuvatakse ainult Wardriveri režiimis; Wardriverile lülitumine küsib asukohaluba ning kõigi katvuse üleslaadimiste peatamiseks vali jagamise lehel mõni teine režiim (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f2ea745ea7": {
+    "value": "Jagamine: Wardriveri kinnitus ütleb, kuhu sinu katvus läheb (meshcore-analyzer.eu, mapme.sh) ja millise kaardistaja nime all, koos vihjega, et kaardistaja nimi võib olla sinu päris nimi; Observer ja Wardriver küsivad sinu IATA-koodi (Observer ka vaatleja nime), enne kui nad saadavad andmeid LetsMeshi või kohandatud maaklerisse (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_912568c96f": {
+    "value": "Ühenduse üleslaadimine: vaatleja paketid ja katvuse proovid kannavad raadioseadeid, millega need kuuldi, ning analyzer.eu pakette visatakse ära, kui 24 tunni jooksul pole üleslaadimist olnud. Uued paigaldused laadivad üles ka mobiilse andmeside kaudu (Ainult WiFi on välja lülitatud); värskendus ei muuda kunagi sinu valikut (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c109703ce9": {
+    "value": "Teated: akuhoiatusel on oma teavituskategooria „Aku tase on madal“, nii et saad selle süsteemiseadetes vaigistada või muuta, ilma et sõnumiteateid puutuks (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_99b7c3f0c0": {
+    "value": "Värvid: Seaded > Välimus ja keel > Värvid võimaldab muuta rakenduse värve eraldi heleda ja tumeda teema jaoks, koos eelseadistusega Kõrge kontrast, ning eksportida ja importida oma värve failina (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_232a4ef7e0": {
+    "value": "Vestlused: vestluste loendi avatarid on tüübi järgi värvitud rõngad (otsene roheline, ruum violetne, kanal neutraalne); roheline tähendab nüüd ainult inimest või reaalajas, ning lugemata loendur ja kellaaeg on neutraalsed (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6ddd3ac38d": {
+    "value": "Konsool: käsurida murrab pikad käsud kuni neljale reale ja saadab väikese ümara noolenupuga, mis on tekstist kaugemal, nii et kursori asetamine lõppu seda enam ei puuduta; klaviatuuri Enter saadab (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d373251cf1": {
+    "value": "Repiitri ja anduri leht: kui üks päring töötab (statistika, telemeetria, jälitus, omanik, piirkonnad, naabrid, püsivara, sisselogimine), jäävad teised päringunupud kasutatavaks; teine puudutus ootab oma järjekorda ja näitab oma positsiooni tühistusnupuga. Käsud, ping, ümbernimetamine ja advert ootavad endiselt, kuni miski muu ei tööta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_342bffe4dc": {
+    "value": "Vestlused: veebiaadressid ja telefoninumbrid sõnumis tuvastatakse nüüd iPhone'is ja Androidis ühtmoodi: telefoninumbrid on lingid ka Androidis (tavaline lingikontroll, seejärel helistaja), kiekr.app on link iPhone'is ning failinimed nagu config.json või main.py ei ole Androidis enam lingid (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3105d3757a": {
+    "value": "Varukoopia: MeshCore'iga ühilduv JSON sisaldab nüüd kanalite piirkondi ja piirkonnavõtmeid ametliku MeshCore'i rakenduse 1.50 vormingus, mõlemas suunas; sellise faili importimine lisab selle piirkonnad ja paneb iga kanali tagasi tema piirkonda, ning selles sisalduv säilitamine kuvatakse Vestluste seadetes ootel, kuni kinnitad (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_160f38d836": {
+    "value": "Vestlused: plussmenüü „Jaga minu asukohta“ lisab nüüd paljaste koordinaatide asemel kaardilingi (https://maps.google.com/?q=lat,lon), mis avaneb Google Mapsis, Apple Mapsis või brauseris; link on pikem, nii et see vajab sõnumis rohkem vaba ruumi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c0e3f3782b": {
+    "value": "WiFi companion: rakendus ei hoia telefoni enam kogu aeg ärkvel, kui see on WiFi kaudu ühendatud (Android), ning pärast WiFi-ühenduse kadumist proovib see üha aeglasemalt uuesti, pärast esimest 9 minutit iga 15 minuti järel, mitte iga 30 sekundi järel (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b3c4b30295": {
+    "value": "Repiitri konsool: käsud ei jää enam lõputu keerleva ikooniga rippuma, kui varasema käsu vastus läks kaduma; ootel käsud säilitavad saatmisjärjekorra ja saavad vastuse hiljemalt siis, kui ühendus lõpeb (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0f647b1366": {
+    "value": "WiFi companion: kui sinu WiFi katkeb ja telefon on mobiilse andmeside peal VPN-iga (näiteks WireGuard) koduvõrku, loob rakendus nüüd tunneli kaudu privaataadressiga companioniga ise uuesti ühenduse (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_335501fd33": {
+    "value": "Vestlused: sõnumi uuesti saatmine, mis saadeti vastusena piirkonnas (näiteks Vasta piirkonnas #de-mitte), säilitab selle piirkonna, selle asemel et langeda tagasi kanali ulatusele (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_723e734aa2": {
+    "value": "Vestlused: pika teksti kleepimine ei lõika seda enam raadio piiri kohalt; väli näitab punasena, mitu baiti on liiga palju, saatmine ootab, kuni lühendad, ning mustand säilitab kogu teksti (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e9b8b3e18c": {
+    "value": "Repiitri sisselogimine: repiiter, mis katkise tee tõttu ei vastanud kunagi, vastab jälle. Kontakt ei saa enam olla oma tee hüpe (sellised sisestatud teed lükatakse tagasi, salvestatud või õpitud teed puhastatakse) ning tee, milles on ainult repiiter ise, ei jää enam sinu sõlme (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6d3f089612": {
+    "value": "Minu sõlm: „Ühenduse loomine katkestada“ lõpetab katse ühenduda kättesaamatu sõlmega kohe, mitte 45 sekundi pärast (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eedaa8ce83": {
+    "value": "Sidumine: kui esimene ühendus sõlmega vahetult pärast skannimist ebaõnnestub mõnel telefonil, proovib rakendus seda sõlme ise uuesti, ning uue sõlmega ebaõnnestunud ühendus ei loo enam taustal uuesti ühendust eelmisega (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f26d0bc02a": {
+    "value": "Sidumine: Bluetoothi sisselülitamine lehelt Minu sõlm ei käivita enam peidetud skannimist ning sidumisleht leiab lähedalolevad sõlmed kohe pärast asukohaloa andmist, mitte alles rakenduse taaskäivitamise järel (Android 8 kuni 11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d996d31a0e": {
+    "value": "WiFi companion: rakendus ei jäätu enam („rakendus ei reageeri“), kui ta proovib hõivatud telefonis kadunud WiFi companioniga ühendust saada (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eb6549bc6e": {
+    "value": "Traceroute ja Ping: repiiter ei pea enam esmalt sinu sõlme lisatud olema, nii et selle jälitamine ei suru enam vanemat kontakti täis sõlmelt välja (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d54e7066a2": {
+    "value": "Vestlused: sinu enda otsesõnum ei ilmu enam teist korda kontakti sõnumina; juba salvestatud koopiad puhastatakse järgmisel käivitamisel (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5b6d3686d2": {
+    "value": "Minu sõlm: uus sõlme nimi kuvatakse pärast salvestamist kohe ning läheb tagasi eelmisele nimele, kui sõlm keeldub, ei kinnita seda või ühendus katkeb enne (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4a4731514": {
+    "value": "Ühenduse üleslaadimine: üleslaadimise sihtkoha väljalülitamine ja uuesti sisselülitamine ei laadi enam viimase 72 tunni pakette teist korda üles; sihtkoht saab iga paketi ühe korra, alates sisselülitamise hetkest (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b530ff39ab": {
+    "value": "Vestlused: kanalisõnumid, mis saabuvad tugeva liikluse ajal, säilitavad oma hüpped ja tee, mitte ei näita „seadmest“ (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_94ef5e9d02": {
+    "value": "Vestlused: otsesõnum ei jää pärast raadioavastust enam olekusse „Saatmine“; see proovib edasi ja lõpeb õigel ajal (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7bb0c46697": {
+    "value": "Sõlmeühendus: paketid, mida sinu sõlm kuulis vahetult enne ühenduse katkemist, ei visata enam ära; need ilmuvad vestlustesse ja reaalajas liiklusse nagu kõik teised (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d0082385eb": {
+    "value": "Minu sõlm: pärast „Paranda ja taaskäivita“ ei oota kellaleht enam lõputult; 2 minuti pärast ütleb see, mida kontrollida, kui sõlm ei tule tagasi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ca23ea2630": {
+    "value": "Reaalajas jälgimine: kaardil olev teade „ühendus kadunud“ kaob, kui sõlm on uuesti ühendatud (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f23337e7a1": {
+    "value": "Kontakti jagamine: „Minu kontaktandmed“, QR-kood ja „Jaga oma võtit“ jagavad alati sama sõlme nime ja võtit (ühendatud sõlme või võrguühenduseta olles viimast) ega sega enam kahte sõlme (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b79d4e34ae": {
+    "value": "Sõlmeühendus: ESP32 sõlmed ei kaota enam vaikselt käske, kui neid läheb korraga palju välja, näiteks ühendamise ajal (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5a7e8402fc": {
+    "value": "Sõlmeühendus: kui sinu sõlm ei kinnita seadet või kontakti, ütleb rakendus seda nüüd, mitte ei ebaõnnestu vaikselt, ning vastuseta kanalipostitus näitab 20 sekundi pärast nuppu Proovi uuesti (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_921acb3dc1": {
+    "value": "Minu sõlm: pärast teisele companionile lülitumist ei näita nimi, aku, akukõver ja anduriplaat enam eelmise seadme väärtusi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_da2821e366": {
+    "value": "Ühenduse üleslaadimine: kohandatud instants samal serveril kui mõni teine (näiteks erinevate teemadega) ei kustutata enam rakenduse värskenduse järel (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fdde8f194f": {
+    "value": "WiFi companion: kui puudutad teist WiFi companionit, kui üks on ühendatud, lülitub rakendus nüüd tõesti sellele, ning „Katkesta WiFi ühendus“ lõpetab vana ühenduse täielikult (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b3650a69ad": {
+    "value": "Vestlused: Proovi uuesti ilma ühendatud sõlmeta ütleb seda nüüd vestluses, mitte ei tee midagi ega kuluta kordusekatset (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4c8f631ad5": {
+    "value": "Vestlused: kanalisõnum, mille kinnitus sinu sõlmelt oli ühenduse lõppemisel veel ootel, ei jää enam igaveseks olekusse „Saatmine“; see näitab „puudub ACK“ ja nuppu Proovi uuesti (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ce495d660d": {
+    "value": "Minu sõlm: seadme konsool ei jää enam olekusse „Töötab“, kui vastus kaob; 20 sekundi pärast ütleb see, et sõlm ei vastanud, ning hiline vastus ei satu enam järgmise käsu alla (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1e124a1b70": {
+    "value": "Sõlmed: kui ühendus sinu sõlmega katkeb repiitri päringu, reaalajas jälgimise või juurdepääsuloendi ajal, ütleb rakendus seda, mitte ei teata „vastust pole“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4f93e172e": {
+    "value": "Vestlused: Vasta puudutamine kanalisõnumil ei kustuta enam seda, mida oled juba kirjutanud; mainimine lisatakse sinu tekstile ning tühi väli saab endiselt „@[Name]: “ nagu varem (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6520674f23": {
+    "value": "Minu sõlm: tööaeg loeb edasi, kui ekraan on avatud, mitte ei jäätu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5ba5db0304": {
+    "value": "Vestlused: paketi üksikasjade hash ja transpordikood on valitavad ja kopeeritavad; iOS näitab nüüd ka transpordikoodi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a191d4ac3a": {
+    "value": "Vestlused: kaks üksteise järel kiiresti saadetud sõnumit lähevad kumbki oma piirkonnas välja (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_751c568882": {
+    "value": "Suur tekst: vahekaartide sildid, vestluste filter ja bännerid jäävad suurima süsteemifondiga loetavaks (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_16047a4af3": {
+    "value": "iOS: vestluse sisestusriba nupp + ei jää enam peidetuks, kui selle menüü suletakse mujale puudutades, ning see on taas tekstiväljaga joondatud.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_743770c0f2": {
+    "value": "Pööratud kaardid: kompass ei ole enam kaetud kaardinuppudega katvuse kaardil (iOS + Android) ja Androidi vahekaardil Kaart.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_20ea809a24": {
+    "value": "Vestlused: kanalisõnum, mis ootab sõlmel, kui rakendus uuesti ühenduse loob, ei lähe enam kaotsi; see tabas peamiselt ühendusi TCP-proksi kaudu, mis salvestab sõnumeid vahemällu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3de3af7ddf": {
+    "value": "Vestlused: teises keeles vastuvõetud sõnumitel on nupp Tõlgi; tõlge töötab sinu seadmes ja Näita originaali lülitab tagasi; Seaded > Vestlused > Tõlge (iOS 18 või uuem Apple Translationiga, Android Google ML Kitiga pärast sinu nõusolekut) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c1c7f95cc2": {
+    "value": "Vestlused: emoji-reaktsioonid kanali- ja otsesõnumitele: vajuta ja hoia saadud sõnumit, Reageeri, vali emoji; reaktsioonid kuvatakse sõnumi all väikeste märkidena, puuduta märki, et näha, kes reageeris; Seaded > Teated > Reaktsioonid minu sõnumitele (vaikimisi sees) teatab reaktsioonidest sinu sõnumitele. Ühilduv MeshCoreOne'iga; meshcore-open reaktsioonid võetakse vastu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0c1170489e": {
+    "value": "Sõlmed: sõlme üksikasjade leht näitab teed, mida mööda tema viimane advert sinuni jõudis, hüppehaaval ja repiitrite nimedega, kus need on teada (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8bace9e8ac": {
+    "value": "Vestlused: @ trükkimine kanalisõnumis näitab kanali tuntud saatjate loendit; nime puudutamine lisab @[Name] ja tühiku (iOS lõpetab teksti lõpus) (iOS + Android) (dm_c-05).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c7fb38d64e": {
+    "value": "Traceroute: hüppel, mille prefiksit jagavad teised tuntud repiitrid, on hoiatusrida, mis neid nimetab (iOS + Android) (path-14).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_caae07bcfc": {
+    "value": "Seaded, Kanalid: kanal „Public“ jääb alati loendi tippu, märgitud väikese nööpnõela ikooniga, olenemata sortimisest (iOS + Android) (chan-20).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0744373934": {
+    "value": "Seaded, Kanalid: loendit saab sortida nime või viimase tegevuse järgi; sinu sõlmesse installitud kanalid jäävad ülaossa ning Android rühmitab need nüüd nagu iOS (iOS + Android) (chan-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_666d64744d": {
+    "value": "Kontaktid: kontakti jagamisnupp pakub nüüd QR-koodi kõrval valikut „Jaga zero-hop Advertina“, mis palub sinu sõlmel selle kontakti adverti üks kord raadio kaudu saata (iOS + Android) (impo-16).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_55241554e5": {
+    "value": "Seaded: vali jaotises Välimus Celsiuse või Fahrenheiti kraadid andurite ja sõlmede temperatuuride jaoks (iOS + Android) (tele-10).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8ab73b30ab": {
+    "value": "Vestlused: saatmata tekst salvestatakse vestluse kaupa ja tuleb tagasi, kui vestluse uuesti avad; Seaded > Vestlused > Salvesta mustandid lülitab selle välja, Kustuta kõik mustandid tühjendab need (iOS + Android) (dm_c-06).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_50521e496e": {
+    "value": "Vestlused: koordinaadipaarid nagu 53.550556,9.993333 sõnumis on lingid, mis avavad kaardirakenduse selles kohas (iOS + Android) (dm_c-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9fffe431e8": {
+    "value": "Kanalid: jagatud kanalilingid ja QR-koodid kannavad kanali piirkonda (region_scope) ning sellise lingi importimine määrab uuele kanalile piirkonna (iOS + Android) (regi-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_01f082826d": {
+    "value": "Vestlused: e-posti aadressid sõnumis on lingid; pärast kinnitust avaneb meilirakendus (iOS + Android) (dm_c-13).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9f7f7d0dc4": {
+    "value": "Repiitri üksikasjad: repiitri pingimine hoiatab nüüd esmalt, kui teised tuntud repiitrid või toaserverid jagavad selle hüppe hashi, sest igaüks neist võib vastata; „Pingi ikkagi“ saadab pingi, Tühista ei saada midagi (iOS + Android) (path-32).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ee4c63aee7": {
+    "value": "Vestlused: otsinguväli leiab nüüd ka sõnumeid sinu vestlustest ja kanalitest; tabamus avab vestluse selle sõnumi kohal (iOS + Android) (dm_c-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_572aff59ce": {
+    "value": "Vestlused: saatmisnupp ootab pärast iga saatmist ühe sekundi, nii et topeltpuudutus ei postita sõnumit kaks korda (iOS + Android) (dm_c-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5bb0c5c40": {
+    "value": "Vestlused: Seaded > Vestlused > Ekraan > „Hoia ekraan vestluse ajal sees“ (vaikimisi väljas) takistab ekraani ise välja lülitumist, kui vestlus on avatud ja rakendus on esiplaanil; see sisaldub varukoopiates (iOS + Android) (dm_c-10).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f21de6cd54": {
+    "value": "Vestlused: Seaded > Vestlused > Sõnumiväli > „Fokuseeri sõnumiväli avamisel“ (vaikimisi väljas) toob klaviatuuri ühe korra esile, kui avad vestluse, ka siis, kui selles on lugemata sõnumeid, mitte kunagi otsingutabamusest tulles; see sisaldub varukoopiates (iOS + Android) (dm_c-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b1a76a6031": {
+    "value": "Vestlused: otsevestluse tiitliriba näitab nime kõrval kontakti avatari (sama ümmargune avatar nagu vestluste loendis); selle puudutamine avab kontakti üksikasjad (iOS + Android) (dm_c-24).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3b019f8c40": {
+    "value": "Vestlused: kanal, mille teated on seatud olekusse „Väljas“, näitab vestluste loendis vaigistatud kella ikooni (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ebf0702d0f": {
+    "value": "Vestlused ning Seaded > Kanalid: kanal oma võtmega (mida ei saa tuletada nimest, seega ei hashtag-kanal ega Public) näitab nime kõrval lukuikooni (iOS + Android) (chan-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3e7dd376de": {
+    "value": "Traceroute ja repiitri naabrid: signaaliribad iga SNR-väärtuse kõrval, mis järgivad künniseid ja värve jaotisest Seaded > Kohandamine (iOS + Android) (path-30).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4fb49de53f": {
+    "value": "Minu sõlm: kindla jagatud asukoha korral (sõlme GPS väljas) kustutab uus nupp „Kustuta asukoht“ pärast kinnitust salvestatud asukoha (iOS + Android) (devi-18).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9d4ec4ff5c": {
+    "value": "Minu sõlm: asukohavalija saab kleepida lõikelaualt koordinaate, näiteks 53.5511, 9.9937 (iOS + Android) (devi-27).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5b1db9dd07": {
+    "value": "Minu sõlm: uus rida „Ühendus“ allosas näitab, kas sinu companion on ühendatud Bluetoothi või WiFi kaudu (iOS + Android, conn-01).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_22c44ade39": {
+    "value": "Traceroute kaart: iga lõigu silt näitab nüüd ka kahe hüppe vahelist kaugust, näiteks 12.3 dB · 340 m, kui mõlema asukoht on teada; hüpped ilma GPS-ita näitavad ainult SNR-i (iOS + Android) (path-31).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f6db696e8f": {
+    "value": "Lisa kontakt ja Lisa kanal oskavad lugeda meshcore:// QR-koodi fotolt või ekraanipildilt (iOS + Android) (impo-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eda41ba45e": {
+    "value": "Android: aktiivse vahekaardi uuesti puudutamine viib tagasi selle esimesele ekraanile ning esimesel ekraanil kerib loendi üles, nagu iOS-is (ui_m-03).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f857afaad2": {
+    "value": "Minu sõlm: lüliti WiFi companioniga automaatsete taasühenduste väljalülitamiseks (kasulik, kui teine telefon seda jagab) (iOS + Android, conn-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12a91eed0c": {
+    "value": "Seaded: uus leht „Mis on uut“ loetleb iga versiooni väljalaskemärkmed kuupäevaga (iOS + Android) (ui_m-13).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd7f2feaac": {
+    "value": "Asukoha otsimine: välja Asukoha otsimine asukoharida näitab nüüd ka kõrgust täismeetrites, kui sõlm seda teatab; kõrgus 0 loetakse „teadmata“ ja jäetakse välja (iOS + Android) (tele-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3dbe222f77": {
+    "value": "Sõlme sidumine: skannimisleht näitab, miks ükski sõlm ei ilmu (Bluetooth väljas, luba puudub, Bluetooth pole saadaval või ebaõnnestunud skannimine veakoodi ja nupuga Proovi uuesti) (iOS + Android, conn-12).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d691a0f21e": {
+    "value": "Android 12 ja vanem: Seaded > Keel loetleb nüüd rakenduse keeled ja lülitab ainult KiekR-i, nagu Android 13+ ja iOS-i rakenduse keel (ui_m-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_bb544ba6cc": {
+    "value": "Raadio eelseadistused järgivad ametlikku MeshCore'i loendit: uued kirjed Canada, Costa Rica, Hungary / Slovakia, Netherlands (Limburg) ja USA - Southern California, Brazil liitub kirjega Australia: SA, WA, Australia (Narrow) kasutab kodeerimiskiirust 4/7 ning pärast eelseadistuse rakendamist, mille puhul ametlik loend soovitab teistsugust tee hashi laiust, pakub rakendus selle seade värskendamist (iOS + Android) (devi-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5544f0f0dc": {
+    "value": "Android: sama kanali või otsevestluse teated rühmitatakse kokku, nagu iOS-is (noti-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_23064af144": {
+    "value": "Vestlused: sõnumivälja kõrval olev „+“ lisab sinu sõlme asukoha, sinu enda kontakti või salvestatud kontakti tekstina sõnumisse, ametliku MeshCore'i rakenduse loetavas vormingus; midagi ei saadeta enne, kui puudutad saatmist (iOS + Android) (dm_c-03).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e60ccf46f4": {
+    "value": "Seaded > Vestlused: soovi korral kustuta kanalisõnumid, mis on vanemad kui 7, 30, 90, 180 või 365 päeva, automaatselt rakenduse avamisel (vaikimisi: mitte kunagi; dialoog näitab enne, mitu sõnumit kaob; otsesõnumeid ja ruume ei puututa kunagi) (iOS + Android) (chan-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_aa66f0959d": {
+    "value": "iOS: teated ilmuvad nüüd ka siis, kui KiekR on avatud, näiteks teise vestluse sõnum, kui loed ühte või sirvid vestluste loendit; avatud vestlus jääb vaikseks, nagu Androidis.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6d7492900a": {
+    "value": "mapme.sh aktiivne kaardistamine: kohad loetakse külastatuks ainult siis, kui sinu sõlm on Bluetoothi kaudu ühendatud; ilma sõlmeta või mujal asuva WiFi companioniga ei teata telefoni asukohta enam külastatuna ning GPS ei tööta selle jaoks enam (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5fa3f1895": {
+    "value": "Android: koordinaadid väljal Asukoha otsimine näitasid sellistes keeltes nagu saksa ja prantsuse kümnendkoma; nüüd kasutavad need kümnendpunkti nagu iOS-is (tele-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a113a6fa22": {
+    "value": "Raadio eelseadistuse või täpsemate raadioseadete muutmine ei lülita enam companioni edastusrežiimi välja, kui see oli mujal sisse lülitatud.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e0320c9d9d": {
+    "value": "Android: teated „Sõlmega veel sünkroonitakse“ ja kaks kontakti paigaldamise viga sõlmel olid alati inglise keeles; nüüd järgivad need rakenduse keelt nagu iOS-is.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9010a3cb66": {
+    "value": "Andurisõlmedel on oma üksikasjade leht: juurdepääsu olek, juurdepääsu kontroll / admini sisselogimine, telemeetria puudutusel, 1 h / 6 h / 24 h ajalugu ja häirekaart; anduri häired hoitakse oma loendis, teavitavad igaüks ühe korra ja sisalduvad varukoopiates (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7cb154adb3": {
+    "value": "Anduri admin: adminina sisselogituna pakub anduri leht adverti (flood / zero-hop), kella lugemist ja sünkroniseerimist, edastusrežiimi ja admini konsooli (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ae3e41b0a2": {
+    "value": "Andur: „Välju“ unustab salvestatud sisselogimise (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b73966019f": {
+    "value": "Toaserveri admin: ruumiekraan saab repiitri admini tööriistad: advert, kella sünkroniseerimine, „Postita serverina“, telemeetria, edastusrežiim, „Külalised saavad lugeda“, ruumi parool ja admini konsool (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cf705781aa": {
+    "value": "Toaserveri olek näitab „Salvestatud postitused“ ja „Edastatud postitused“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3abe770b0a": {
+    "value": "Repiitri üksikasjad: märk Admin / Külaline näitab nüüd ka, kui ammu viimati sisse logisid.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d3e272a55d": {
+    "value": "Companioni kell jookseb ette: uus „Paranda kell“ parandab selle jäädavalt, asendades taaskäivituse, mis kunagi ei aidanud (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_41c13daed9": {
+    "value": "Minu sõlm: GPS-i intervall, mille sinu companion kinnitas, jäetakse meelde ja kuvatakse companioni kaupa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_255ee30a47": {
+    "value": "Repiitri admin: edastusrežiim sees/väljas, raadio eelseadistused käsule „set radio“, repiitri kell otse sisselogimisvastusest, „Avasta naabrid“, ühe naabri eemaldamine pikalt vajutades ja „Eemalda kõik naabrid“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_59c9cfe0e6": {
+    "value": "Traceroute: „Lisa tagasitee“ muudab A, B, C väärtuseks A, B, C, B, A edasi-tagasi jälituse jaoks (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b38a36bc23": {
+    "value": "Kanalid ilma oma piirkonnata näitavad, millise piirkonnaga need tegelikult välja lähevad („vaikimisi: <piirkond>“ loendis, „Puudub (vaikimisi: <piirkond>)“ üksikasjades), kui sinu companionil on vaikeulatus (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_24cf09abe0": {
+    "value": "Piirkondade haldamine: „Keela Flood“ wildcard-piirkonnal (*) küsib enne, sest repiiter jätab siis kõik flood-paketid ilma piirkonnata ära (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd2aaa016b": {
+    "value": "Üleslaadimised teenusesse meshcore-analyzer.eu käivad ainult HTTPS-i kaudu; iOS MQTT on usaldusväärsemate taustaüleslaadimiste jaoks uuesti ehitatud (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d7d7398511": {
+    "value": "Minu sõlm: kindel jagatud asukoht ja sõlme GPS on nüüd kas-või: kindla asukoha valimine küsib enne ja lülitab sõlme GPS-i välja, nii et advert kannab tõesti sinu valitud asukohta, ka pärast taaskäivitust (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c3224998f6": {
+    "value": "Omad sõnumid langesid pärast rakenduse taaskäivitust tagasi olekusse „Saatmine“ ega saanud kunagi uuesti proovida; katkestatud saatmised näitavad nüüd „puudub ACK“ koos uuesti proovimisega (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_630462c494": {
+    "value": "Sõnumi uuesti proovimine võis vestluste loendi kokku jooksutada (Android) või kuvada sõnumi kaks korda.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a6cf3f6996": {
+    "value": "Android: kokkujooksmine, kui süsteem keeldus taustaühenduse teenust käivitamast.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_23f8ea1384": {
+    "value": "Android: WiFi companioni korral peatas katkenud ühendus taustateenuse, nii et see lõi ühenduse uuesti alles pärast rakenduse uuesti avamist.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fbe5c20574": {
+    "value": "Android: alumised paneelid hüplesid pärast kiiret pühkimist üles-alla.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_431bbeabcb": {
+    "value": "iOS: paljud teated, bännerid, dialoogid ja sildid (sh Piirkondade haldamine) olid igas keeles inglise keeles.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b0ecd6da60": {
+    "value": "Ainult lugemisõigusega ruumi külalisele näidati admini tööriistu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dce1491a51": {
+    "value": "Anduri / ruumi sisselogimine ja telemeetria: companioni viga kuvatakse nüüd kohe, mitte 30 s pärast „vastust pole“; lehe bänner nimetab õiget sõlmetüüpi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_17d960d2ba": {
+    "value": "Minu sõlm: GPS-i sisselülitamine plaadil, millel pole GPS-moodulit, ütleb nüüd „Seda funktsiooni ei toeta käesolev püsivara“, mitte ei lülitu vaikselt tagasi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7ded8fc837": {
+    "value": "Katvuse kaart: „Ava seaded“ avab nüüd Andmekatte üleslaadimise (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fb5c920be4": {
+    "value": "Ühenduse üleslaadimine: maakleri vead (tagasi lükatud, pole saadaval, JWT) kuvatakse sinu keeles ning Androidis lülitatakse vale parooliga maakler pärast viit katset välja nagu iOS-is, mitte ei proovita lõputult uuesti.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7d34901987": {
+    "value": "Katvus: sinu enda saatmised, korduvad edastused, mida sama auto kuulis kaks korda, ja sinuga kaasa liikuv repiiter ei maalo enam valekatvust (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_32a7449976": {
+    "value": "Pikad sõlmenimed ei lõigata enam sõlmede loendis esimesel tühikul ära (Android); üksikasjade lehed näitavad nüüd täisnime päisekaardil ning see liigub üles tööriistaribale, kui see kerides ära kaob.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e8f147ced9": {
+    "value": "Kontakti asukoha otsimine: nõua selle GPS-asukohta nõudmisel (selle aku pinge kuvatakse ka siis, kui vastuses pole asukohta), jälgi seda kaardil kauguse ja suunaga sinu telefonini (kaart küsib asukohaluba ja ütleb, kui see on välja lülitatud) või käivita piiratud 15-minutiline reaalajas seanss (kuni 16 päringut, ainult tuntud marsruudi või otsese leviala kaudu, mitte kunagi mesh-flood) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b7e0404114": {
+    "value": "Toaserveri admin: juurdepääsuloend kasutab sama ekraani nagu repiiter: nimed lahendatakse sinu kontaktidest ja kuuldud advertidest, lisa companion adminina, valides selle või sisestades selle võtme, tühista juurdepääs; märkus selgitab, et toaserver teatab ainult admineid (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_38a894b33d": {
+    "value": "Android: naabri puudutamine repiitri lehel avab selle repiitri, nagu iOS-is.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_83e58ada30": {
+    "value": "Minu sõlm → Telemeetria jagamine: vali, kes võib sinu sõlmelt küsida aku/oleku, asukoha ja anduriandmeid (väljas, valitud kontaktid või kõik); iga kontakti üksikasjad näitavad, kas ta tohib praegu küsida, ning valitud kontaktide korral on lüliti (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_bd9f85716e": {
+    "value": "Repiitri admin: halda repiitri juurdepääsuloendit. Vaata, millistel companionitel on juurdepääs (nimed lahendatakse sinu kontaktidest ja kuuldud advertidest), lisa companion, valides selle või sisestades selle võtme, vaheta see Admini ja Lugemise vahel või tühista juurdepääs (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8d9e2f7c80": {
+    "value": "Tahvelarvutid: seade „Sundi telefonipaigutust“ näitab telefonipaigutust tahvelarvutites ja iPadis (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_856f02d21e": {
+    "value": "iOS: MQTT üleslaadimised teenusesse meshcore-analyzer.eu jätkuvad HTTPS-i kaudu, kui rakendus on taustal.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fad1e97542": {
+    "value": "Toaserveri admin: ruumiekraan ei küsi enam iga avamisel ruumilt juurdepääsuloendit; loend laaditakse, kui selle avad (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_91f23f5979": {
+    "value": "Reaalajas jälgimine töötab alati täis 15 minutit, kui sa seda ei peata; vastuseta päring näitab ainult vihjet. Eraldi nupp „Otsi meshist“ on kadunud: see tegi sama mis „Küsi kohe“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_402985c0fd": {
+    "value": "Android: välimus on iOS-ile lähemal: kapslikujulised filtrid ja vahekaardi indikaator, ümmargused värvilised sõlmeavatarid, ruumikamad loendid, ümmargused kaardinupud, tume kaart tumedas režiimis, sõlme üksikasjade päis kaardil.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_89921da745": {
+    "value": "„Otsene vastuvõtt“: tundmatud lühikesed ID-d, mis kuuluvad ühele repiitrile, liidetakse selle repiitri reaga (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f36f7fb029": {
+    "value": "Android 8 kuni 11: „Otsene vastuvõtt“ avamine (signaalimärgi puudutamine vasakul üleval Vestlustes) jooksis rakenduse kokku.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_921d630883": {
+    "value": "Kanalikataloogis oleva kanali lisamine (enamik hashtag-kanaleid) jättis selle teated välja (ei hoiatust ega rakenduse ikooni loendurit); nüüd teavitab see igast sõnumist nagu iga teine lisatud kanal (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d5770b406c": {
+    "value": "iOS: uusima sõnumi pikalt vajutamine avatud klaviatuuriga muutis kogu vestluse mustaks, selle asemel et avada sõnumimenüü.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c0511ab40a": {
+    "value": "Repiitri oleku ajalugu: vastuvõtuvead näitasid pärast repiitri taaskäivitust suurt negatiivset muutust (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0125da79a2": {
+    "value": "Minu sõlm: GPS näitas „Fix“ asukohas 0.0000, 0.0000, kui moodulil polnud veel asukohta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9f8fdabb5c": {
+    "value": "„Otsene vastuvõtt“: hüpped omistatakse repiitrile ainult tema võtme prefiksi järgi, mitte kunagi nime vaste põhjal; „mitmetähenduslik“ ainult siis, kui kaks või enam repiitrit sobivad, muidu „tundmatu repiiter“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e314ec5cbe": {
+    "value": "Android: kui rakendus oli seatud Heledaks, kuid telefon on tumedas režiimis, olid olekuriba ikoonid nähtamatud.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9590293af8": {
+    "value": "Android: pikkades keeltes (nt ungari keeles) murdusid vahekaartide sildid sõna keskelt.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ab51d3338e": {
+    "value": "Kontakti lisamine sinu sõlme, kui marsruuti selleni ei teatud, seadis selle „ainult otsesed naabrid“, mitte flood, nii et sõnumid ja asukohapäringud kontaktile, kes on otsese raadioleviala taga, ei jõudnud kunagi kohale; nüüd lisatakse see flood-na ning uuesti lisamine (nt lemmikuks märkimine) säilitab marsruudi, mille sõlm on õppinud (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9c7ac62810": {
+    "value": "iOS: WiFi companion näitas iga kord, kui rakendus taustalt tagasi tuli, „Ühendus katkestatud“: saatmine oli blokeeritud ja sõlme puudutamine ei loonud uuesti ühendust, kuigi sõnumid jõudsid edasi; nüüd jääb ühendus ühendatuks kuvatuks (ka pärast Bluetooth-companioni puudutamist, kui Bluetooth on väljas).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b19c9500df": {
+    "value": "Toaserver: pärast väljalogimist või pärast oma kirje eemaldamist juurdepääsuloendist näitas ruumiekraan edasi „sisse logitud adminina“ ega pakkunud uuesti sisselogimist (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_74038dced4": {
+    "value": "Mitmes keeles nimetati toaserverit hoopis millekski muuks (nt toateenindus, hotellituba, magamistuba); termin on nüüd õige ja ühtne 23 keeles.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c26771b9b9": {
+    "value": "Kontakti lemmikuks märkimine (või sõlme uuesti lisamine) ei kustuta enam telemeetria- ja asukohaõigusi, mille mõni teine rakendus sõlmel sellele kontaktile oli andnud (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d72d9c06c1": {
+    "value": "Companioni raadio kaudu loetud juurdepääsuloendid tulid enamiku kirjete arvude korral tagasi kui „vastust pole“ (vastuse täidet ei eemaldatud); see mõjutas ka toaserveri juurdepääsuloendit (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30cbe39a24": {
+    "value": "Vestlused: lüliti „Kinnita lemmikud üles“ menüüs ⋮. Vaikimisi väljas: loend Kõik sorteerib jälle puhtalt viimase sõnumi järgi; sees kinnitab lemmikud esimeseks nagu 0.7.2/0.7.3. Kuulub varukoopiasse (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6e679b5776": {
+    "value": "Aken „Otsene vastuvõtt“ näitab SNR-i kõrval RSSI-d, repiitri ja paketi kaupa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_afff0dfad1": {
+    "value": "Androidi tahvelarvutid: loendi | üksikasjade jaotuses saab vestluste loendi vestluse ülariba kaudu peita, nii et vestlus saab täislaiuse (iPadil on süsteemi külgriba lüliti).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3df103f3c1": {
+    "value": "Android: lugemata sõnumitega vestluse avamine maandus kuhugi ajaloo keskele, mitte „Uued sõnumid“ eraldajale: vanemate lehtede laadija käivitus enne, kui avamisaegne kerimine oli maandunud.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7d9f4694a2": {
+    "value": "iOS: avatud vestlusse naasmine (nt vahekaarte vahetades) viskas loendi tagasi vana „Uued sõnumid“ eraldaja juurde.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f1ab6b8cf6": {
+    "value": "Aken „Otsene vastuvõtt“: väikestel telefonidel või suure tekstiga murdus „Paketid: N“ ühe tähe kaupa reale; nüüd liigub see oma reale (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0e435599db": {
+    "value": "Androidi tahvelarvutid: vestluste loendis kaotas otsesõnumi rida oma nime ning märk „Ei ole sõlmel“ murdus täht-tähe haaval.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f521ffa6c3": {
+    "value": "iPad: poolitatud üksikasjade vaade näitas pärast kanali vahetamist edasi eelmise kanali sõnumeid.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cc7c24b1c9": {
+    "value": "Repiitri konsool: just saadetud käsk ilmub kohe ootel reana pöörleva ikooniga, kuni vastus (või ajalõpp) selle asendab (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ca8569aad9": {
+    "value": "Kanali konflikti bänner nimetab nüüd mõjutatud kanalit („Kanali konflikt: X“ / „N kanalikonflikti: X ja veel“), mitte paljast arvu; konfliktiekraan näitab sama nimega konflikti korral kummagi poole võtme sõrmejälge; lahendamata sama nimega konflikti kinni jäänud kanalil on kanalite loendis märk „Konflikt on avatud“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_010519faec": {
+    "value": "Android, telefonid ilma võrgu asukohapakkujata (GrapheneOS, Google Location Accuracy väljas): Andmekatte üleslaadimine pakub „Kasuta GPS-i akutoitel“ (vaikimisi väljas), nii et KiekR saab ennast positsioneerida, kui mesh-liiklust kuuldakse, ka siis, kui ta ei lae; kõigil teistel telefonidel midagi ei muutu.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e7dba25e08": {
+    "value": "Androidi tahvelarvutid: Vestlused avanevad loendina | üksikasjadena: vestluste loend jääb vasakule, vestlus täidab parema poole (iPadil on see olnud alates 0.2.3).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7995ba255d": {
+    "value": "Androidi tahvelarvutid (600 dp ja laiemad): viis jaotist liiguvad vasakule navigatsiooniribale, mis jääb nähtavale igal ekraanil (ka vestluse sees), alumise riba asemel, mis peitus alamekraanidel (iPad hoiab oma vahekaardiriba juba).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_11b74abb22": {
+    "value": "Vestlus: kui keerad ajaloos tagasi, jääb päev (Täna / Eile / nädalapäev / kuupäev) sõnumite ülaossa kinni, nii et sõnumi kellaaeg pole kunagi mitmetähenduslik (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b2d55fadd0": {
+    "value": "Vestlused: „Märgi kõik loetuks“ uues menüüs ⋮ otsinguikooni kõrval: tühjendab kõik märgid ühe korraga (kinnitusega), mugav pärast varukoopia importi või pikka pausi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a1a247e78b": {
+    "value": "Bluetooth väljas nimetatakse nii: Minu sõlm ja ühenduse bänner ütlevad „Bluetooth on välja lülitatud“, mitte paljast „Ühendus katkestatud“; Androidis avavad Ühenda / Seo / uus vihjerida süsteemi dialoogi Bluetoothi sisselülitamiseks ning ühendamine jätkub, kui luba on antud (iOS näitab vihjet: iOS ei saa Bluetoothi sinu eest sisse lülitada).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3099fb3baa": {
+    "value": "Tee kodeerimine: uus vaikeväärtus 3 baiti hüppe kohta unikaalsete teede jaoks (varem 1); seadete tekst soovitab 3 (2 töötab samuti), mitte ei nimeta mitmebaidist eksperimentaalseks. Kui sa pole ise laiust valinud, küsib järgmine ühendamine, kas kasutada rakenduse väärtust (3 baiti) või sõlme väärtust või otsustada hiljem (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12436ff43e": {
+    "value": "Ühekordne puhastus, mis eemaldab mitteinimeste kontaktide eksinud sõnumid (migratsioonijärgne läbimine esimesel käivitamisel pärast värskendust), ei katkesta sind enam snackbari/hoiatusega: see töötab ja logib endiselt, lihtsalt vaikselt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7fb688b21d": {
+    "value": "Kogukonna reeglid (esmakäivituse värav ja Seaded): tekstiveerg on piiratud loetava laiusega ja tahvelarvutis / iPadis tsentreeritud, mitte ei jookse üle kogu ekraani (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0394e25547": {
+    "value": "Vestluse ajalugu suurtes kanalites laaditakse nüüd lehekaupa, mitte ainult viimased sõnumid, ning vanemad sõnumid tuuakse nõudmisel üles kerides (varem polnud mingit võimalust sellest värskest aknast kaugemale jõuda). Esimesel käivitamisel pärast seda värskendust töötab ühekordne sortimisindeksi migratsioon (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_07b891bdf4": {
+    "value": "iOS: suure kanali kerimine, kui pakette tuleb edasi, ei renderda avatud vestlust enam uuesti teiste kanalite pakettide pärast (kaja-/vastuvõtuarvud, kohaletoimetamise olek ja pealkiri uuenevad endiselt reaalajas).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8da91773eb": {
+    "value": "Vahekaart Sõlmed ei arvuta enam taustal iga sissetuleva paketi peale uuesti (TestFlighti CPU aruanne) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_38fc286a39": {
+    "value": "iOS: seadete pealkiri „Paths & lookup“ on nüüd tõlgitud.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4affd88136": {
+    "value": "iOS: MQTT maakleri redaktor on nüüd täielikult tõlgitud: „QoS“, „Uus maakler“, Näita/Peida täpsema jaotise jaoks, vead „Nimi on kohustuslik“ / „Server on kohustuslik“, dialoog „Edasta iga pakett?“ ja loendur „N järjekorras“ olid igas keeles veel inglise keeles.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a9728fd20e": {
+    "value": "Tõlked: tõlkekataloogis juba olnud parandused jõuavad nüüd tegelikult kasutajani: Brasiilia portugali keel kasutab „Contatos“ / „contato“ / „arquivo“ Euroopa portugali vormide asemel, iiri keeles on ruumi sünkroonimise arv õiges kohas ning puuduvad tühikud numbrite ümber on parandatud tšehhi, taani, horvaadi, läti, malta, norra, poola ja portugali keeles (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3f6fdecdfa": {
+    "value": "Android: repiitri konsool. Pärast esimest käsku nägi ajalugu välja külmunud: uued kirjed lisati 280 dp kasti allservast allapoole, mis ei kerinud kunagi. Kast kerib nüüd avamisel ja pärast iga käsku uusima kirjeni (iOS tegi seda juba).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e2e065c63d": {
+    "value": "iOS: sõlme üksikasjad. Puudutus kuskil reas „Advert · Värskenda seanssi“ (ka sõnal „Advert“) avas repiitri sisselogimise paneeli, sest List-rida edastab puudutuse rea nupule; nüüd teeb seda ainult nupp „Värskenda seanssi“ ise.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5a4d2ec71": {
+    "value": "iOS: kanalikonflikti ekraani jaotiste pealkirjad ja valikunupud olid igas keeles inglise keeles; need on nüüd tõlgitud ning pikad sildid murduvad, mitte ei lõigata ära.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e22496bf49": {
+    "value": "KiekR-i kaart (map.kiekr.app): repiiter, mida külastati ainult külalise sisselogimisega, ei laadi end enam üles nii, nagu oleksid sa selle admin. Automaatse sisselogimise / püsivara toomise / naabrite toomise üleslaadimised saadavad nüüd rolli, mis sinu sisselogimisel tegelikult on, ka külalisparooliga sisselogimised (mida püsivara teatab rollina 0 ja mis varem jõudsid serverisse ilma rollita, st adminina) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_26fcdde87a": {
+    "value": "Repiitri konsool: külalisparooli tühjendamine (`set guest.password ` ilma millegita pärast tühikut) ei mõjunud. Lõpu tühik lõigati enne repiitrisse jõudmist ära, mis vastas „unknown config“. Nüüd jõuab see muutmata kujul kohale. Tavaline, mittetühi külalisparool ei muutu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_507924fb10": {
+    "value": "Otsese vastuvõtu hüpikaken (puuduta vestlustes signaalimärki) on ümber kujundatud: teaberida üleval, üks rida repiitri kohta, mis jääb joondatuks sõltumata identifikaatori pikkusest, iga rida näitab viimase kuulmise aega ja arvu „Paketid: N“, laiendatav viimase 5 paketini kopeeritava paketi ID-ga; piiratud 10 repiitrireaga ning ainult lühikese, mitmetähendusliku identifikaatoriga tuntud repiiter on selliseks märgitud (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_2b6bf56b67": {
+    "value": "iOS: MQTT maakleri redaktor. Pordi väli lubas iOS-il lisada komadega grupeeritud soovituse (nt „8,883“), kui trükkisid tavalist pordinumbrit; automaatparandus on seal välja lülitatud (ja naabruses olevas väljas Keepalive, kus oli sama lünk).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e739e26eac": {
+    "value": "iOS: katvuse kaardi bänner „panus on väljas“ renderdati statistikakaardi ja legendi peale, mitte nende asemele, muutes mõlemad loetamatuks; nüüd kuvatakse korraga täpselt üks: bänner „väljas“, teade „midagi pole veel kaardistatud“ või statistikakaart + legend.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_079106bdfd": {
+    "value": "iOS: katvuse avastamise helin summutas teiste rakenduste heli (muusika, taskuhäälingud) nii kauaks, kuni katvuseekraan oli avatud, mitte ainult 0.21 s tooni ajaks. Summutus lõpeb nüüd umbes sekund pärast helina lõppu, nii et taasesitus jätkub kohe, mitte ei tule tagasi valjult mitme sekundi hilinemisega.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e8c7e79621": {
+    "value": "Otsevestlus võis kaotada sinu enda SAADETUD sõnumid: kui teise poole sõlm sai uuesti adverditud mitteinimesena (nt lülitus repiitri režiimi), kustutas perioodiline eksinud sõnumite puhastus kogu vestluse temaga, sealhulgas selle, mida olid saatnud. Nüüd eemaldab see ainult sõnumeid, mille oled saanud, mitte kunagi saadetuid (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9cabe45907": {
+    "value": "Companioniga ühendatud seadmed (BLE): harv raadiodekodeerimise tõrge võis pärast uuesti ühendamist võrguühenduseta sõnumijärjekorra sünkroonimisel aeg-ajalt tagastada moonutatud, binaarse välimusega sõnumi. Nüüd filtreeritakse see välja samamoodi nagu reaalajas vastuvõetud sõnumitel, ilma et ülejäänud sünkroonimine seiskuks (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c168dd69cf": {
+    "value": "iOS: repiitri naabriloendi avamine ja seejärel naabri enda üksikasjade ekraanile puudutamine võis kinnitada põhilõime ligi 100% CPU peale ja kasvatada mälu enam kui 30 sekundit: kaks avatud üksikasjade ekraani dekodeerisid pidevalt üksteise vahemällu salvestatud naabriandmeid uuesti tsüklis.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a355426abe": {
+    "value": "Katvus telefonides ilma võrgu asukohapakkujata (GrapheneOS või Google Location Accuracy välja lülitatud): alates versioonist 0.7.2 lükati iga GPS-fiks tagasi ja midagi ei kogutud, samal ajal kui rakendus katsetas puuduvat pakkujat iga 15 s tagant. Reaalajas GPS-fiksid (omad või teistest rakendustest) lähevad jälle arvesse, elususe kontroll harveneb kord kahe minuti peale ja Andmekatte üleslaadimise olek nimetab puuduvat võrgu asukohta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d2fc4be158": {
+    "value": "Android: lugemata sõnumitega vestluse avamine maandub taas „Uued sõnumid“ eraldajal ja jääb sinna. Pärast tail-follow parandust võis see hüpata otse uusima sõnumi juurde, peites eraldaja (testija aruanne 2026-09-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c86f2c4c27": {
+    "value": "map.kiekr.app: repiitrisse sisselogimine või selle naabriloendi värskendamine ei lae enam uuesti üles varasemast külastusest vahemällu jäänud püsivara versiooni stringi. See aegunud string võis kaardi tagasi vanemale versioonile viskada kohe pärast seda, kui operaator oli värskenduse teatanud. Nüüd teatab seda ainult värske püsivara versiooni päring.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eb09e734c6": {
+    "value": "Repiitri / toaserveri päringud juurdepääsuloendi või omaniku andmete kohta ebaõnnestuvad nüüd kohe, kui sõlm saatmise tagasi lükkab, mitte ei keerle kuni 25 kuni 60 s (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b5a4adb720": {
+    "value": "Android: pärast varukoopia taastamist uuenevad loendid Sõlmed/Vestlused kohe, mitte ei näita taastamiseelseid kontakte kuni järgmise mesh-sündmuseni.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cabcca3b04": {
+    "value": "Varukoopia taastamine, kus mapme.sh / aktiivne kaardistamine / meshcore-analyzer.eu panus on sisse lülitatud, salvestab nõusoleku hetke samamoodi nagu käsitsi sisselülitamine, nii et enne seda nõusolekut kogutud proove ei laadita üles (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b6fb7c3d34": {
+    "value": "Varukoopia: lüliti „Aktiivne kaardistamine (tegelik H10)“ kuulub nüüd varukoopiasse mõlemal platvormil ja taastatakse kohe (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0cae415152": {
+    "value": "Varukoopia: kataloogi automaatkontrolli nõusolek kuulub nüüd varukoopiasse; Androidis kolis see oma eraldi eelistuste failist peamisse seadete salve ühekordse migratsiooniga, nii et lüliti säilitab väärtuse värskenduste ja taastamiste vahel (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5cb4a500ce": {
+    "value": "Varukoopia: asendav taastamine (Replace) säilitab kontakti repiitri rolli/õigused, püsivara taseme ja versiooni, teestatistika, omaniku andmed ja värskendusaja. Need kustutati varem ning tulid tagasi alles pärast järgmist mesh-kontakti (iOS + Android, vanemad komplektid imporditakse endiselt).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_02efa41c55": {
+    "value": "Android: varukoopia taastamine, kus kiekr.app katvus, mapme.sh või meshcore-analyzer.eu on lubatud, alustab kogumist kohe. Varem jäi see jõude kuni rakenduse taaskäivitamiseni (iOS oli juba korras).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a934bd781d": {
+    "value": "Märk „Kanalite sünkroonimine… / Kontaktide sünkroonimine… / Sõnumite sünkroonimine…“ pärast ühendamist ja repiitri rollisildid (külaline / ainult lugemine / admin, „just praegu“) on nüüd tõlgitud, mitte alati ingliskeelsed (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c1013e4923": {
+    "value": "Dubleerivad sõnumid, mis jäid varukoopia ühendamisest enne ülaltoodud parandust (0.7.0/0.7.1 võisid neid kanda), puhastatakse selle värskenduse ajal ühe korra, säilitades iga sõnumi vanima koopia ja jättes lugemata arvud mõjutamata (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b705201feb": {
+    "value": "iPad: vestluste vahetamine poolitatud vaates muutis pealkirja, kuid näitas edasi eelmise vestluse sõnumeid; nüüd avaneb iga vestlus oma vaates (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30d27b118d": {
+    "value": "mapme.sh: kuuldud repiitri ja ruumi advertid teatatakse nüüd mapme.sh-le (nimi ja, kui advert seda kannab, asukoht), et repiitrid saaksid kogukonna kaardil paigutatud ja värskendatud. Companioni/inimese adverte ei teatata kunagi; kuni üks teade sõlme kohta tunnis (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1172a4da72": {
+    "value": "mapme.sh: üleslaadimised kannavad nüüd ühendatud sõlme raadio eelseadistust (sagedus, ribalaius, SF, CR), nii et proovid ilmuvad kaardil õige eelseadistuse filtri all (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ad3ef75593": {
+    "value": "Kogukonna reeglid esmakäivitusel: lühike reeglistik (ei ahistamist, vihkamist, ähvardusi, ebaseaduslikku sisu ega rämpsu), mis tuleb enne rakenduse kasutamist kinnitada; uuesti loetav jaotises Seaded → Kogukonna reeglid (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6fd9e04bd7": {
+    "value": "Blokeeri otsesõnumi kontakt (avaliku võtme järgi) lisaks kanali saatjatele; blokeeritud kontaktid kaovad vestluste loendist, lugemata arvudest ja teadetest kuni blokeeringu tühistamiseni. Seaded → Blokeeritud kasutajad loetleb nüüd mõlemad (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3f7e8bc25b": {
+    "value": "Rakendus näitab nüüd teadet, kui sõlme kontaktitabel on täis ja kuuldud kontakti ei saa automaatselt lisada. See jäi varem märkamatuks.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_314d767a0e": {
+    "value": "iOS: Vestlused ja Seaded kasutavad nüüd iPadis päris kahe veeruga loend/üksikasjad paigutust, mitte väljavenitatud ühte veergu.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9898f9a978": {
+    "value": "Android: rakendus ei kirjuta enam igal käivitamisel diagnostikalogi faili (`kiekr-diagnose.txt`) sinu kausta Allalaadimised; mahajäetud fail eemaldatakse ühe korra. Logid on endiselt saadaval jaotises Seaded → Abi ja tugi → Logide jagamine.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_00c81de551": {
+    "value": "Vestluste loend: lemmikkanalid, kontaktid ja ruumid on jälle üles kinnitatud (nende seas uusimad esimesena) ja neil on täht. Lemmiku lipp oli augustikuu loendi ümberkujundamisest saadik kaotanud sortimisel mõju (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_71887d94b3": {
+    "value": "Sõnumist teatamine: võetud pärast alfa-testijate tagasisidet uuesti ära. Saatja või otsesõnumi kontakti blokeerimine jääb ning blokeerimine ei saada enam blokeeritud sõnumit KiekR-i meeskonnale (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fa5a430477": {
+    "value": "mapme.sh / meshcore-analyzer.eu: ainult ühe neist sisselülitamine (kiekr.app katvuse kaart välja jäetud) salvestab nüüd tõesti proove. Varem ei kogutud midagi, nii et üleslaadimislehed jäid tühjaks ja taustal GPS ei käivitunud, ka siis, kui luba oli antud (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_18665e3618": {
+    "value": "Sõnumeid sisaldava varukoopia ühendamine ei dubleeri enam iga sõnumit (oma varukoopia ühendamine kahekordistas varem vestluse ajaloo ja kõik lugemata arvud) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d6c2187508": {
+    "value": "Varukoopia ühendamine ei dubleeri enam MQTT maaklereid (iga ühendamine lisas komplektis iga maakleri veel ühe koopia, kusjuures iga koopia lõi ühenduse eraldi); olemasolevad duplikaadid puhastatakse käivitamisel ühe korra (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7f72c8e36d": {
+    "value": "Varukoopia taastamine säilitab sinu kogukonna üleslaadimise identiteedi (mapme.sh kaardistaja, analyzer, MQTT vaatleja, meshcore.io): Play ja veebilehe APK vahel lülitumine või uuele telefonile kolimine ei loo enam teist kaardistajat (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1ce244d4be": {
+    "value": "Android: rakendus ei hoia enam telefoni protsessorit terve öö Bluetooth-ühenduse tõttu ärkvel. Alates versioonist 0.7.1 hoidis ühendusteenus kogu eluea jooksul protsessori ärkvelhoidmise lukku (isegi siis, kui ta ootas väljalülitatud sõlme), nii et telefon ei läinud kunagi uinumisrežiimi (mõõdetud: 19 h 41 m akutoitel, null uinumist; Pixel 10 Pro XL kasutaja kaotas üleöö 100 % → <10 %). Ärkvelhoidmise lukku hoitakse nüüd ainult siis, kui WiFi/TCP companioni ühendus on ühendatud, mis on ainus juhtum, mis seda vajab (tuum katkestab uinunud TCP-sokli mõne sekundiga); Bluetooth RX äratab protsessori Bluetooth-kontrolleri kaudu ise.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_36c2016083": {
+    "value": "Kustutatud kontakt jääb pärast varukoopia taastamist kustutatuks: „ära taaselusta“ märked liiguvad varukoopiaga kaasa, nii et asendusrežiimis import (või hilisem companioni advert) ei saa seda enam tagasi tuua (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9072152ca5": {
+    "value": "Sinu companioni automaatse lisamise poliitika (milliseid adverditüüpe sõlm automaatselt lisab ja hüppepiirang) säilib nüüd varukoopia ja taastamise järel, mitte ei lähtestu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_285273c391": {
+    "value": "mapme.sh / meshcore-analyzer.eu: vastuvõetud paketid, mille relee hüpped kasutavad 1-baidiseid hashe (püsivara vaikeväärtus, st peaaegu kogu liiklus), laaditakse nüüd üles; need jäeti varem vaikselt kõrvale, enne kui telefonist lahkusid (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8b125ad6fa": {
+    "value": "mapme.sh / meshcore-analyzer.eu: iga proov laaditakse nüüd üles täpselt ühe korra. Rakendus jätab meelde, mis on juba kohale toimetatud, mitte ei saada igal üleslaadimisintervallil kogu 7-päevast akent uuesti, ning enne sihtkoha sisselülitamist kogutud proove sinna kunagi ei saadeta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8ba7a73ed7": {
+    "value": "meshcore-analyzer.eu: üleslaadimised on lehekaupa (500 proovi päringu kohta); varundused, mis ületasid serveri 2000 proovi piiri, lükati varem tagasi teatega „too many samples“ ega jõudnud kunagi kohale (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d30ffbf08f": {
+    "value": "Android: mapme.sh seansitõendit kasutatakse uuesti selle 24-tunnise eluea jooksul, mitte ei looda iga üleslaadimise jaoks uut seanssi, ning tavaline (res-8) üleslaadimine ei peatu enam uusima 500 proovi juures.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d3a07fe06a": {
+    "value": "Katvuse kaart: vastuvõetud pakett paigutatakse nüüd kuusnurka ainult siis, kui telefoni asukoht on tõendatavalt värske (vanus ja liikumine piiratud, seanss elus). Kui telefon lõpetab asukoha edastamise (rakendus taustal ainult „Rakenduse kasutamise ajal“ õigusega, automaatne paus, Bluetooth-lingi tsükkel), ei sorteerita pakette enam viimase teadaoleva lahtrisse, mis võis olla linna (või riigi) kaugusel (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f727ee3ddb": {
+    "value": "iOS: asukohaseanssi hoitakse elus sõlmeühenduse katkemiste ajal, kui katvuse panus või aktiivne kaardistamine on sisse lülitatud; asukohavead ja automaatsed pausid muudavad nüüd asukoha kehtetuks, mitte ei jäeta neid tähelepanuta; paigalseisev telefon kinnitab oma asukoha iga kahe minuti järel uuesti.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_81611c45de": {
+    "value": "iOS: katvuse panuse sisselülitamine küsib nüüd taustaasukohta nii, nagu iOS seda ootab (esialgne „Alati“ koos iOS-i näidatava järelküsimisega), mitte ei peatu pealkirjal „Rakenduse kasutamise ajal“.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
   }
 }

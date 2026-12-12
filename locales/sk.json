@@ -3,7 +3,7 @@
     "language": "sk",
     "name": "Slovenčina",
     "managed_by": "community",
-    "updated": "2026-12-11"
+    "updated": "2026-12-13"
   },
   "add_channel_duplicate_key": {
     "value": "Tento kľúč už patrí k „%1$s“.",
@@ -13287,11 +13287,6 @@
     "_ai": true,
     "_seeded": "2026-10-06"
   },
-  "changelog_footer_english": {
-    "value": "Poznámky k vydaniu sú napísané po anglicky.",
-    "_ai": true,
-    "_seeded": "2026-10-06"
-  },
   "settings_chats_retention_never": {
     "value": "Nikdy neodstraňovať",
     "_ai": true,
@@ -17148,5 +17143,1205 @@
     "value": "Režim Wardriver necháva zapnutý aspoň jeden cieľ pokrytia. Ak chceš zastaviť všetky odosielania pokrytia, vyber na stránke Zdieľanie iný režim.",
     "_ai": true,
     "_seeded": "2026-12-11"
+  },
+  "changelog_entry_9983a0e38c": {
+    "value": "Režim s dôvernou osobou: dôverná osoba nastaví PIN a schvaľuje kanály a kontakty; aplikácia potom zobrazuje iba tieto chaty a nové kontakty a kanály môže pridávať iba dôverná osoba. Dôverné osoby môžu zapnúť GPS na rádiu a dostanú jedno varovanie o batérii, keď rádio klesne pod 20 percent, správca zabudnutý PIN resetuje cez rádio a sekcia Limity hovorí, čo zámok nepokrýva (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5c4cdebf7c": {
+    "value": "Môj uzol: stránka Profil batérie pre každý uzol rozpozná typ článku (LiPo 1S alebo 2S, LiFePO4, bez batérie) z nameraných hodnôt, môžeš si ho zvoliť aj sám, a stránka opakovača alebo izbového servera zobrazí percentá batérie, keď tam zvolíš typ článku (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_631cfc0b32": {
+    "value": "Batéria: vyber Úsporný, Normálny alebo Rýchly podľa toho, ako často sa batéria číta, sekundy nájdeš v časti Pokročilé (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0da2d16c28": {
+    "value": "Mapa: štítky typov nad mapou (Všetky a štyri typy uzlov), piny a zhluky vo farbe svojho typu, vek zobrazený blednúcimi pinmi, a ťuknutie na pin zobrazí dole kartu s názvom, skokmi, vekom a vzdialenosťou, ktorá otvorí uzol (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_75f0985809": {
+    "value": "Uzly: lišta typov s počtom uzlov podľa typu („Všetky N“) nad zoznamom a banner automatického pridávania sa zobrazí iba pri probléme (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_2c9660ea4e": {
+    "value": "Živá prevádzka: prepínaj medzi Paketmi a Súhrnom, s pevnými časovými oknami od 10 sekúnd do 1 hodiny a pokojnou osou Y; súhrn pokrýva rovnaké okno ako pakety (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_08ef9abd7c": {
+    "value": "Konzola opakovača: príkazy majú formulár s rozsahmi a varovanie pred rizikom, pre každý príkaz môžeš uložiť predvolené hodnoty a skripty spúšťajú jeden príkaz po druhom, čakajú na každú odpoveď a dajú sa zdieľať ako súbor alebo QR kód (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0e6a0219d6": {
+    "value": "Detaily správy a cesta advertu: skoky cesty a cesty advertu sa dajú ťuknúť, detaily správy zobrazujú názvy opakovačov a cesta advertu ukazuje, kedy bol advert prijatý (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4fc6e0f25": {
+    "value": "Rádiové predvoľby: nová predvoľba „Germany (SF7)“ s 869.618 MHz, 62.5 kHz, SF7, CR 4/8; zoznam predvolieb označí predvoľbu iba vtedy, keď tvojmu uzlu zodpovedá presne jeden riadok, a po potvrdení si ju zapamätá (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_63305fe126": {
+    "value": "Chat: stlač a podrž šípku odoslania v kanáli a vyber región pre túto jednu správu (alebo ju pošli bez regiónu, alebo späť v regióne samotného kanála); nasledujúca správa už odíde znova v regióne kanála (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6e432387c5": {
+    "value": "Spárovanie uzla: hárok uvádza aj zariadenia Bluetooth, s ktorými je tvoj telefón spárovaný, a ak sa po 8 sekundách nezobrazí žiadny uzol, prepínač „Zobraziť všetky zariadenia Bluetooth“ vypíše zariadenia v okolí s názvom a silným signálom (najviac 10, najsilnejšie prvé), ktoré aplikácia nemohla skontrolovať; pomáha to telefónom a tabletom, ktoré oznámenie uzla nikdy nevidia. Keď zvolené zariadenie nie je uzol MeshCore alebo je uzol v režime aktualizácie, správa to povie, namiesto toho, aby pripojenie jednoducho zostalo vypnuté (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b0881f0e7d": {
+    "value": "Klávesnica: každá obrazovka s textovým poľom má nad klávesnicou tlačidlo Hotovo a potiahnutie zoznamu nadol tiež zavrie klávesnicu; tvoj text zostane a Hotovo nikdy neodosiela. V chate tlačidlo Hotovo nie je (zakrývalo by počítadlo znakov), takže tam potiahni zoznam správ nadol. Premenovanie tvojho uzla alebo opakovača, pridanie regiónu a potvrdenie obnovenia továrenských nastavení sú teraz hárky: Return iba zavrie klávesnicu a akcia sa spustí iba tlačidlom hore (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4907e1169a": {
+    "value": "Traceroute: stránka opakovača má vedľa Ping riadok „Traceroute cez známu cestu“, keď opakovač má naučenú cestu; otvorí nástroj Traceroute s touto cestou a spiatočnou cestou už vyplnenými a nič neodošle, kým neťukneš na Spustiť traceroute (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_43499b7573": {
+    "value": "Mapa: pokrytie hexagónov si ponechaj 7, 30 alebo 90 dní (predvolene 7) v časti História mapy v nastaveniach pokrytia (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f47fd247f3": {
+    "value": "Oznámenia: keď sa aplikácia znova pripojí a vyzdvihne z tvojho uzla viac čakajúcich správ, dostaneš jedno oznámenie na chat s počtom nových správ, namiesto jedného na každú správu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cddc11e1b7": {
+    "value": "Uzly: karta Uzly ukazuje, či je automatické pridávanie zapnuté, a odkazuje na jeho nastavenia, aj v časti Objav okolie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0506746ff0": {
+    "value": "Regióny: kanály a kontakty môžu odosielať bez regiónu, aj keď má tvoj uzol predvolený región: vyber „Bez regiónu“ v zozname regiónov (pri predvolenom regióne uzla to vyžaduje firmvér v12 alebo novší), chatový panel to oznámi a prijatá správa kanála ponúka „Odpovedať bez regiónu“ pre jednu odpoveď. Zoznam kanálov teraz nazýva kanál bez vlastného regiónu „Predvolené nastavenie uzla“ ako zoznam regiónov, už nie „unscoped“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c975eba7e8": {
+    "value": "Traceroute: „Zadať prefix“ pridá skok podľa jeho hex prefixu (napríklad A3) pre opakovač, ktorý aplikácia nepozná; známe opakovače s týmto prefixom sú uvedené pod skokom a krátky prefix spôsobí, že celá trasa použije toľko bajtov na skok, čo zoznam uvádza (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_383b561fa6": {
+    "value": "Živá lokalizácia: zatvorenie mapy už neukončí bežiacu živú reláciu. Kým beží, zelený pruh nad lištou kariet na každej obrazovke zobrazuje kontakt, zostávajúci čas a tlačidlo Zastaviť a ťuknutie naň otvorí mapu kontaktu; relácia skončí, keď ťukneš na Zastaviť, uplynie 15 minút alebo sa skončí spojenie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_285fc6c7a9": {
+    "value": "Môj uzol: riadok „Hodiny uzla“ v Nastaveniach ukazuje, či sa hodiny tvojho uzla zhodujú s telefónom, a keď idú dopredu (adverty sa môžu ignorovať), varovný riadok hore vedie k oprave hodín; čip hodín v hlavičke, banner a ťuknutie na „Synchronizácia hodín“ sú preč (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd496e69fa": {
+    "value": "Môj uzol: keď sa predvolený región alebo šírka hashu cesty tvojho uzla líši od aplikácie, obe otázky prídu jedna po druhej, „Rozhodnem sa neskôr“ platí, kým sa nezmení hodnota alebo uzol, a riadok „Uzol sa líši od aplikácie“ v Nastaveniach ti umožní rozhodnúť sa neskôr (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ea7efee937": {
+    "value": "Regióny: zoznam regiónov v správe regiónov uzla ukazuje odznaky „Predvolený“ a „Domovský“ pri zodpovedajúcich regiónoch (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_de7975e6ae": {
+    "value": "Demo režim: „Vyskúšať demo bez zariadenia“ na obrazovke pripojenia otvorí KiekR so simulovanými kontaktmi; nič sa neodosiela a „Ukončiť demo“ vráti tvoje vlastné dáta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e02632c96a": {
+    "value": "Editor skriptov: vyber príkaz zo zoznamu s kategóriami a vyhľadávacím poľom (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3bcd4dfcc6": {
+    "value": "Nastavenia: riadok „Ukončiť aplikáciu“ sa najprv opýta, potom ukončí spojenie s tvojím uzlom a zastaví služby na pozadí a zdieľanie, kým aplikáciu znova neotvoríš; tvoje nastavenia a správy vo fronte zostanú (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9934da17c0": {
+    "value": "Zdieľanie: stránka Pokrytie má prepínač pre každý cieľ pokrytia a zobrazuje sa iba v režime Wardriver; prepnutie na Wardriver požiada o povolenie polohy a na zastavenie všetkých nahrávaní pokrytia vyberieš iný režim na stránke Zdieľanie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f2ea745ea7": {
+    "value": "Zdieľanie: potvrdenie režimu Wardriver hovorí, kam tvoje pokrytie ide (meshcore-analyzer.eu, mapme.sh) a pod akým názvom mapovača, s upozornením, že názov mapovača môže byť tvoje skutočné meno; Pozorovateľ a Wardriver sa pýtajú na tvoj kód IATA (Pozorovateľ aj na názov pozorovateľa) skôr, než začnú odosielať na LetsMesh alebo vlastný broker (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_912568c96f": {
+    "value": "Nahrávanie komunite: pakety pozorovateľa a vzorky pokrytia nesú rádiové nastavenia, na ktorých boli zachytené, a pakety pre analyzer.eu sa po 24 hodinách bez nahratia zahodia. Nové inštalácie nahrávajú aj cez mobilné dáta (iba Wi-Fi je vypnuté); aktualizácia tvoju voľbu nikdy nezmení (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c109703ce9": {
+    "value": "Oznámenia: varovanie o slabej batérii má vlastnú kategóriu oznámení „Slabá batéria“, takže ho môžeš v systémových nastaveniach stíšiť alebo zmeniť bez zásahu do oznámení o správach (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_99b7c3f0c0": {
+    "value": "Farby: Nastavenia > Vzhľad a jazyk > Farby ti umožňuje zmeniť farby aplikácie, zvlášť pre svetlý a tmavý režim, s predvoľbou Vysoký kontrast, a exportovať a importovať tvoje farby ako súbor (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_232a4ef7e0": {
+    "value": "Chaty: avatary v zozname chatov sú prstence zafarbené podľa druhu (priamy zelený, miestnosť fialová, kanál neutrálny); zelená teraz znamená iba osobu alebo naživo a počítadlo neprečítaných a čas sú neutrálne (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6ddd3ac38d": {
+    "value": "Konzola: príkazový riadok zalamuje dlhé príkazy najviac do štyroch riadkov a odosiela malým okrúhlym tlačidlom so šípkou ďalej od textu, takže umiestnenie kurzora na koniec naň už nezasiahne; Enter na klávesnici odosiela (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d373251cf1": {
+    "value": "Stránka opakovača a senzora: kým beží jedna požiadavka (štatistiky, telemetria, trace, vlastník, regióny, susedia, firmvér, prihlásenie), ostatné tlačidlá požiadaviek zostávajú použiteľné; druhé ťuknutie počká na svoj rad a zobrazí svoje poradie s tlačidlom zrušenia. Príkazy, ping, premenovanie a advert stále čakajú, kým nič iné nebeží (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_342bffe4dc": {
+    "value": "Chaty: webové adresy a telefónne čísla v správe sa teraz nachádzajú rovnako na iPhone aj Androide: telefónne čísla sú odkazy aj na Androide (obvyklá kontrola odkazu, potom vytáčač), kiekr.app je odkaz na iPhone a názvy súborov ako config.json alebo main.py už nie sú odkazy na Androide (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3105d3757a": {
+    "value": "Záloha: JSON kompatibilný s MeshCore teraz nesie regióny kanálov a kľúče regiónov vo formáte oficiálnej aplikácie MeshCore 1.50, oboma smermi; import takého súboru pridá jeho regióny a vráti každý kanál do jeho regiónu a uchovávanie, ktoré obsahuje, sa v nastaveniach Chatov zobrazí ako čakajúce, kým ho nepotvrdíš (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_160f38d836": {
+    "value": "Chaty: „Zdieľať moju polohu“ v ponuke plus teraz vloží odkaz na mapu (https://maps.google.com/?q=lat,lon), ktorý sa otvorí v Mapách Google, Apple Maps alebo v prehliadači, namiesto holých súradníc; odkaz je dlhší, takže v správe potrebuje viac voľného miesta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c0e3f3782b": {
+    "value": "Companion cez WiFi: aplikácia už nedrží telefón bdelý po celý čas, kým je pripojený cez WiFi (Android), a po strate spojenia WiFi sa pokúša o pripojenie čoraz pomalšie, po prvých 9 minútach každých 15 minút, namiesto každých 30 sekúnd (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b3c4b30295": {
+    "value": "Konzola opakovača: príkazy už nevisia s nekonečným točiacim sa kolieskom, keď odpoveď na skorší príkaz chýbala; čakajúce príkazy zachovávajú poradie, v akom si ich odoslal, a najneskôr po skončení spojenia dostanú odpoveď (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0f647b1366": {
+    "value": "Companion cez WiFi: keď tvoje WiFi vypadne a telefón je na mobilných dátach s VPN (napríklad WireGuard) do tvojej domácej siete, aplikácia sa teraz sama znova pripojí k companionu so súkromnou adresou cez tunel (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_335501fd33": {
+    "value": "Chaty: opätovné odoslanie správy, ktorá bola odoslaná ako odpoveď v regióne (napríklad Odpovedať v #de-mitte), zachová tento región namiesto návratu k rozsahu kanála (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_723e734aa2": {
+    "value": "Chaty: vloženie dlhého textu ho už nerozreže na limite rádia; pole červenou ukazuje, o koľko bajtov je text dlhší, odosielanie čaká, kým ho neskrátiš, a koncept si ponechá celý text (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e9b8b3e18c": {
+    "value": "Prihlásenie k opakovaču: opakovač, ktorý nikdy neodpovedal pre pokazenú cestu, už odpovedá. Kontakt už nemôže byť skokom vlastnej cesty (takto napísané cesty sa odmietnu, uložené alebo naučené sa vyčistia) a cesta, ktorá obsahuje iba samotný opakovač, už na tvojom uzle nezostane (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6d3f089612": {
+    "value": "Môj uzol: „Ukončiť pripájanie“ teraz ukončí pokus o pripojenie k nedostupnému uzlu hneď, nie až po 45 sekundách (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eedaa8ce83": {
+    "value": "Spárovanie: keď prvé pripojenie k uzlu hneď po vyhľadávaní na niektorých telefónoch zlyhá, aplikácia sa k nemu pokúsi znova sama a zlyhané pripojenie k novému uzlu už na pozadí znova nepripája predchádzajúci (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f26d0bc02a": {
+    "value": "Spárovanie: zapnutie Bluetooth z Môjho uzla už nespúšťa skryté vyhľadávanie a hárok spárovania nájde uzly v okolí hneď po udelení povolenia polohy, nie až po reštarte aplikácie (Android 8 až 11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d996d31a0e": {
+    "value": "Companion cez WiFi: aplikácia sa už nezasekne („aplikácia neodpovedá“), kým sa na vyťaženom telefóne snaží dosiahnuť stratený companion cez WiFi (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eb6549bc6e": {
+    "value": "Traceroute a Ping: opakovač už nemusí byť najprv pridaný do tvojho uzla, takže jeho trasovanie už nemôže vytlačiť starší kontakt z plného uzla (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d54e7066a2": {
+    "value": "Chaty: tvoja vlastná priama správa sa už nezobrazuje druhýkrát ako správa od kontaktu; už uložené kópie sa vyčistia pri ďalšom štarte (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5b6d3686d2": {
+    "value": "Môj uzol: nový názov uzla sa po uložení zobrazí hneď a vráti sa na predchádzajúci názov, keď ho uzol odmietne, nepotvrdí ho alebo spojenie vypadne skôr (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4a4731514": {
+    "value": "Nahrávanie komunite: vypnutie a opätovné zapnutie cieľa nahrávania už nenahrá posledných 72 hodín paketov druhýkrát; cieľ dostane každý paket raz, od chvíle, keď bol zapnutý (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b530ff39ab": {
+    "value": "Chaty: správy kanála, ktoré prídu pri veľkej prevádzke, si zachovajú skoky a cestu namiesto zobrazenia „zo zariadenia“ (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_94ef5e9d02": {
+    "value": "Chaty: priama správa už nezostane na „odosiela sa“ po rádiovom vyhľadávaní; stále sa opakuje a skončí včas (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7bb0c46697": {
+    "value": "Spojenie s uzlom: pakety, ktoré tvoj uzol zachytil tesne pred prerušením spojenia, sa už nezahadzujú; zobrazia sa v chatoch a živej prevádzke ako všetky ostatné (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d0082385eb": {
+    "value": "Môj uzol: po „Opraviť a reštartovať“ stránka hodín už nečaká donekonečna; po 2 minútach povie, čo skontrolovať, keď sa uzol nevráti (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ca23ea2630": {
+    "value": "Živá lokalizácia: oznam „spojenie stratené“ na mape zmizne, keď je uzol znova pripojený (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f23337e7a1": {
+    "value": "Zdieľanie kontaktu: „Moje kontaktné údaje“, QR kód a „Zdieľať môj kľúč“ vždy zdieľajú meno a kľúč toho istého uzla (pripojeného alebo posledného, keď si offline) a už nemiešajú dva uzly (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b79d4e34ae": {
+    "value": "Spojenie s uzlom: uzly ESP32 už potichu nestrácajú príkazy, keď ich odchádza veľa naraz, napríklad pri pripájaní (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5a7e8402fc": {
+    "value": "Spojenie s uzlom: keď tvoj uzol nepotvrdí nastavenie alebo kontakt, aplikácia to teraz povie namiesto tichého zlyhania a neodpovedaný príspevok do kanála zobrazí po 20 sekundách Skúsiť znova (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_921acb3dc1": {
+    "value": "Môj uzol: po prepnutí na iný companion už názov, batéria, krivka batérie a dlaždica senzora nezobrazujú hodnoty predchádzajúceho zariadenia (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_da2821e366": {
+    "value": "Nahrávanie komunite: vlastná inštancia na rovnakom serveri ako iná (napríklad s inými témami) sa po aktualizácii aplikácie už nevymaže (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fdde8f194f": {
+    "value": "Companion cez WiFi: ťuknutie na iný companion cez WiFi, kým je jeden pripojený, sa naň teraz naozaj prepne a „Odpojiť WiFi“ úplne ukončí staré spojenie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b3650a69ad": {
+    "value": "Chaty: Skúsiť znova bez pripojeného uzla to teraz povie v konverzácii, namiesto toho, aby nerobilo nič alebo spotrebovalo pokus (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4c8f631ad5": {
+    "value": "Chaty: správa kanála, ktorej potvrdenie z tvojho uzla bolo pri skončení spojenia ešte otvorené, už nezostane navždy na „odosiela sa“; zobrazí „bez ACK“ s Skúsiť znova (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ce495d660d": {
+    "value": "Môj uzol: konzola zariadenia už nezostane na „Beží“, keď sa odpoveď stratí; po 20 sekundách povie, že uzol neodpovedal, a neskoro prišla odpoveď už nepristane pod ďalším príkazom (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1e124a1b70": {
+    "value": "Uzly: keď spojenie s tvojím uzlom vypadne počas požiadavky na opakovač, živej lokalizácie alebo zoznamu prístupu, aplikácia to povie namiesto hlásenia „bez odpovede“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4f93e172e": {
+    "value": "Chaty: ťuknutie na Odpovedať na správe kanála už nevymaže, čo si už napísal; zmienka sa pridá k tvojmu textu a prázdne pole stále dostane „@[Meno]: “ ako predtým (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6520674f23": {
+    "value": "Môj uzol: doba chodu sa počíta ďalej, kým je obrazovka otvorená, namiesto zamrznutia (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5ba5db0304": {
+    "value": "Chaty: hash a transportný kód v detailoch paketu sa dajú označiť a skopírovať; iOS teraz zobrazuje aj transportný kód (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a191d4ac3a": {
+    "value": "Chaty: dve správy odoslané rýchlo za sebou odchádzajú každá vo svojom vlastnom regióne (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_751c568882": {
+    "value": "Veľký text: názvy kariet, filter chatov a bannery zostávajú čitateľné aj s najväčším systémovým písmom (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_16047a4af3": {
+    "value": "iOS: tlačidlo + v poli pre písanie chatu už nezostane skryté po zavretí jeho ponuky ťuknutím inam a znova lícuje s textovým poľom.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_743770c0f2": {
+    "value": "Otočené mapy: kompas už nie je zakrytý tlačidlami mapy na mape pokrytia (iOS + Android) a na karte Mapa v Androide.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_20ea809a24": {
+    "value": "Chaty: správa kanála čakajúca na uzle, keď sa aplikácia znova pripojí, sa už nestratí; týkalo sa to najmä pripojení cez TCP proxy, ktorá ukladá správy do cache (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3de3af7ddf": {
+    "value": "Chaty: prijaté správy v inom jazyku dostanú tlačidlo Preložiť; preklad beží na tvojom zariadení a Zobraziť originál prepne späť; Nastavenia > Chaty > Preklad (iOS 18 alebo novší s Apple Translation, Android s Google ML Kit po tvojom súhlase) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c1c7f95cc2": {
+    "value": "Chaty: emoji reakcie na správy v kanáloch a priame správy: dlho stlač prijatú správu, Reagovať, vyber emoji; reakcie sa zobrazujú ako štítky pod správou, ťuknutím na štítok uvidíš, kto reagoval; Nastavenia > Oznámenia > Reakcie na moje správy (predvolene zapnuté) oznamuje reakcie na tvoje správy. Kompatibilné s MeshCoreOne; reakcie z meshcore-open sa prijímajú (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0c1170489e": {
+    "value": "Uzly: stránka detailu uzla ukazuje cestu, ktorou sa k tebe dostal jeho posledný advert, skok po skoku s názvami opakovačov, kde sú známe (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8bace9e8ac": {
+    "value": "Chaty: keď napíšeš @ do správy kanála, zobrazí sa zoznam známych odosielateľov kanála; ťuknutím na meno sa vloží @[Meno] a medzera (iOS dopĺňa na konci textu) (iOS + Android) (dm_c-05).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c7fb38d64e": {
+    "value": "Traceroute: skok, ktorého prefix zdieľajú ďalšie známe opakovače, dostane varovný riadok s ich menami (iOS + Android) (path-14).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_caae07bcfc": {
+    "value": "Nastavenia, Kanály: verejný kanál vždy zostáva na vrchu zoznamu, označený malou ikonou špendlíka, bez ohľadu na poradie triedenia (iOS + Android) (chan-20).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0744373934": {
+    "value": "Nastavenia, Kanály: zoznam sa dá triediť podľa názvu alebo poslednej aktivity; kanály nainštalované na tvojom uzle zostávajú navrchu a Android ich teraz zoskupuje ako iOS (iOS + Android) (chan-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_666d64744d": {
+    "value": "Kontakty: tlačidlo zdieľania kontaktu teraz ponúka „Zdieľať ako zero-hop Advert“, ktoré požiada tvoj uzol, aby raz odvysielal advert tohto kontaktu cez rádio, vedľa QR kódu (iOS + Android) (impo-16).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_55241554e5": {
+    "value": "Nastavenia: vyber Celzius alebo Fahrenheit pre teploty senzorov a uzlov vo Vzhľade (iOS + Android) (tele-10).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8ab73b30ab": {
+    "value": "Chaty: neodoslaný text sa ukladá pre každú konverzáciu a vráti sa, keď ju znova otvoríš; Nastavenia > Chaty > Ukladať koncepty to vypne, Odstrániť všetky koncepty ich vymaže (iOS + Android) (dm_c-06).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_50521e496e": {
+    "value": "Chaty: dvojice súradníc ako 53.550556,9.993333 v správe sú odkazy, ktoré otvoria aplikáciu mapy na danom mieste (iOS + Android) (dm_c-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9fffe431e8": {
+    "value": "Kanály: zdieľané odkazy a QR kódy kanálov nesú región kanála (region_scope) a import takého odkazu nastaví región na novom kanáli (iOS + Android) (regi-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_01f082826d": {
+    "value": "Chaty: e-mailové adresy v správe sú odkazy; po potvrdení sa otvorí aplikácia pošty (iOS + Android) (dm_c-13).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9f7f7d0dc4": {
+    "value": "Detaily opakovača: ping opakovača teraz najprv varuje, keď iné známe opakovače alebo izbové servery zdieľajú jeho hash skoku, pretože odpovedať môže ktorýkoľvek z nich; „Napriek tomu pingnúť“ ping odošle, Zrušiť neodošle nič (iOS + Android) (path-32).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ee4c63aee7": {
+    "value": "Chaty: vyhľadávacie pole teraz nájde aj správy v tvojich chatoch a kanáloch; nájdený výsledok otvorí konverzáciu pri tejto správe (iOS + Android) (dm_c-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_572aff59ce": {
+    "value": "Chaty: tlačidlo odoslania po každom odoslaní čaká jednu sekundu, takže dvojité ťuknutie už správu neodošle dvakrát (iOS + Android) (dm_c-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5bb0c5c40": {
+    "value": "Chaty: Nastavenia > Chaty > Obrazovka > „Nechať obrazovku zapnutú počas konverzácie“ (predvolene vypnuté) zabráni vypnutiu obrazovky, kým je konverzácia otvorená a aplikácia je v popredí; je súčasťou záloh (iOS + Android) (dm_c-10).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f21de6cd54": {
+    "value": "Chaty: Nastavenia > Chaty > Pole správy > „Pri otvorení aktivovať pole správy“ (predvolene vypnuté) raz vyvolá klávesnicu, keď otvoríš konverzáciu, aj keď má neprečítané správy, nikdy však nie, keď prichádzaš z výsledku vyhľadávania; je súčasťou záloh (iOS + Android) (dm_c-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b1a76a6031": {
+    "value": "Chaty: záhlavie priamej konverzácie zobrazuje avatar kontaktu vedľa mena (rovnaký okrúhly avatar ako v zozname chatov); ťuknutím naň sa otvoria detaily kontaktu (iOS + Android) (dm_c-24).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3b019f8c40": {
+    "value": "Chaty: kanál s oznámeniami nastavenými na „Vypnuté“ zobrazuje v zozname chatov ikonu prečiarknutého zvončeka (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ebf0702d0f": {
+    "value": "Chaty a Nastavenia > Kanály: kanál s vlastným kľúčom (ktorý sa nedá odvodiť z jeho názvu, takže nie je ani hashtagový kanál, ani Public) zobrazuje vedľa názvu ikonu zámku (iOS + Android) (chan-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3e7dd376de": {
+    "value": "Traceroute a susedia opakovača: pruhy signálu vedľa každej hodnoty SNR podľa prahov a farieb z Nastavenia > Prispôsobenie (iOS + Android) (path-30).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4fb49de53f": {
+    "value": "Môj uzol: pri pevnej zdieľanej polohe (GPS uzla vypnuté) nové tlačidlo „Odstrániť polohu“ po potvrdení vymaže uloženú polohu (iOS + Android) (devi-18).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9d4ec4ff5c": {
+    "value": "Môj uzol: výber polohy dokáže vložiť súradnice ako 53.5511, 9.9937 zo schránky (iOS + Android) (devi-27).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5b1db9dd07": {
+    "value": "Môj uzol: nový riadok „Pripojenie“ dole ukazuje, či je tvoj companion pripojený cez Bluetooth alebo WiFi (iOS + Android, conn-01).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_22c44ade39": {
+    "value": "Mapa traceroute: každý štítok úseku teraz ukazuje aj vzdialenosť medzi jeho dvoma skokmi, napríklad 12.3 dB · 340 m, keď majú oba známu polohu; skoky bez GPS ponechávajú iba SNR (iOS + Android) (path-31).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f6db696e8f": {
+    "value": "Pridať kontakt a Pridať kanál dokážu prečítať QR kód meshcore:// z fotky alebo snímky obrazovky (iOS + Android) (impo-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eda41ba45e": {
+    "value": "Android: ťuknutie na aktívnu kartu znova vráti na jej prvú obrazovku a na prvej obrazovke posunie zoznam navrch, ako na iOS (ui_m-03).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f857afaad2": {
+    "value": "Môj uzol: prepínač na vypnutie automatického opätovného pripájania ku companionu cez WiFi (užitočné, keď ho zdieľa iný telefón) (iOS + Android, conn-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12a91eed0c": {
+    "value": "Nastavenia: nová stránka „Čo je nové“ uvádza poznámky k vydaniu každej verzie s jej dátumom (iOS + Android) (ui_m-13).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd7f2feaac": {
+    "value": "Lokalizácia: riadok polohy poľa Lokalizácia teraz ukazuje aj nadmorskú výšku v celých metroch, keď ju uzol hlási; výška 0 sa považuje za „neznáma“ a vynechá sa (iOS + Android) (tele-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3dbe222f77": {
+    "value": "Spárovanie uzla: hárok vyhľadávania ukazuje, prečo sa nezobrazuje žiadny uzol (Bluetooth vypnuté, chýba povolenie, Bluetooth nedostupné alebo zlyhané vyhľadávanie s kódom chyby a tlačidlom Skúsiť znova) (iOS + Android, conn-12).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d691a0f21e": {
+    "value": "Android 12 a starší: Nastavenia > Jazyk teraz uvádza jazyky aplikácie a prepína samotný KiekR, ako jazyk pre jednotlivé aplikácie v Androide 13+ a na iOS (ui_m-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_bb544ba6cc": {
+    "value": "Rádiové predvoľby sledujú oficiálny zoznam MeshCore: nové položky Canada, Costa Rica, Hungary / Slovakia, Netherlands (Limburg) a USA - Southern California, Brazil sa pripája k Australia: SA, WA, Australia (Narrow) používa coding rate 4/7 a po použití predvoľby, pri ktorej oficiálny zoznam navrhuje inú šírku hashu cesty, aplikácia ponúkne aktualizáciu tohto nastavenia (iOS + Android) (devi-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5544f0f0dc": {
+    "value": "Android: oznámenia z rovnakého kanála alebo priamej konverzácie sa zoskupujú, ako na iOS (noti-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_23064af144": {
+    "value": "Chaty: „+“ vedľa poľa správy vloží do správy ako text polohu tvojho uzla, tvoj vlastný kontakt alebo uložený kontakt vo formáte, ktorý číta oficiálna aplikácia MeshCore; nič sa neodošle, kým neťukneš na odoslať (iOS + Android) (dm_c-03).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e60ccf46f4": {
+    "value": "Nastavenia > Chaty: voliteľne automaticky vymaž správy kanála staršie ako 7, 30, 90, 180 alebo 365 dní pri otvorení aplikácie (predvolene: nikdy; dialóg najprv ukáže, koľko správ zmizne; priame správy a miestnosti sa nikdy nedotknú) (iOS + Android) (chan-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_aa66f0959d": {
+    "value": "iOS: oznámenia sa teraz zobrazujú aj počas otvoreného KiekR, napríklad správa z iného chatu, kým čítaš jeden, alebo pri prechádzaní zoznamu chatov; chat, ktorý máš otvorený, zostáva tichý, ako na Androide.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6d7492900a": {
+    "value": "Aktívne mapovanie mapme.sh: miesta sa počítajú ako navštívené iba kým je tvoj uzol pripojený cez Bluetooth; bez uzla alebo s companionom cez WiFi niekde inde sa poloha telefónu už nehlási ako navštívená a GPS pre ňu už nebeží (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5fa3f1895": {
+    "value": "Android: súradnice v poli Lokalizácia sa v jazykoch ako nemčina a francúzština zobrazovali s desatinnou čiarkou; teraz používajú desatinnú bodku ako na iOS (tele-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a113a6fa22": {
+    "value": "Zmena rádiovej predvoľby alebo pokročilých rádiových nastavení už nevypne režim opakovania companionu, keď bol zapnutý inde.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e0320c9d9d": {
+    "value": "Android: oznamy „Stále sa synchronizuje s uzlom“ a dve chyby inštalácie kontaktu na uzle boli vždy po anglicky; teraz sledujú jazyk aplikácie ako na iOS.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9010a3cb66": {
+    "value": "Senzorové uzly majú vlastnú stránku detailu: stav prístupu, kontrola prístupu / prihlásenie správcu, telemetria po ťuknutí, história 1 h / 6 h / 24 h a karta upozornení; upozornenia senzora sa vedú vo vlastnom zozname, oznámia sa raz a sú súčasťou záloh (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7cb154adb3": {
+    "value": "Správca senzora: po prihlásení ako správca ponúka stránka senzora advert (flood / zero-hop), čítanie a synchronizáciu hodín, režim opakovania a konzolu správcu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ae3e41b0a2": {
+    "value": "Senzor: „Odhlásiť sa“ zabudne uložené prihlásenie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b73966019f": {
+    "value": "Správca izbového servera: obrazovka miestnosti dostane nástroje správcu opakovača: advert, synchronizáciu hodín, „Uverejniť ako server“, telemetriu, režim opakovania, „Hostia môžu čítať“, heslo miestnosti a konzolu správcu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cf705781aa": {
+    "value": "Stav izbového servera ukazuje „Uložené príspevky“ a „Odoslané príspevky“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3abe770b0a": {
+    "value": "Detail opakovača: čip Správca / Hosť teraz ukazuje aj to, ako dávno si sa naposledy prihlásil.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d3e272a55d": {
+    "value": "Hodiny companionu idú dopredu: nová „Opraviť hodiny“ to opraví natrvalo, namiesto reštartu, ktorý nikdy nepomohol (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_41c13daed9": {
+    "value": "Môj uzol: interval GPS, ktorý tvoj companion potvrdil, sa zapamätá a zobrazuje pre každý companion zvlášť (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_255ee30a47": {
+    "value": "Správca opakovača: režim opakovania zap./vyp., rádiové predvoľby pre „set radio“, hodiny opakovača priamo z odpovede na prihlásenie, „Objaviť susedov“, odstránenie jedného suseda dlhým stlačením a „Odstrániť všetkých susedov“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_59c9cfe0e6": {
+    "value": "Traceroute: „Pridať spiatočnú cestu“ zmení A, B, C na A, B, C, B, A pre trasovanie tam a späť (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b38a36bc23": {
+    "value": "Kanály bez vlastného regiónu ukazujú, s akým regiónom naozaj odchádzajú („predvolené: <región>“ v zozname, „Žiadny (predvolené: <región>)“ v detaile), keď má tvoj companion predvolený rozsah (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_24cf09abe0": {
+    "value": "Správa regiónov: „Zakázať flood“ na zástupnom regióne (*) sa najprv opýta, pretože opakovač potom zahodí každý paket flood bez regiónu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd2aaa016b": {
+    "value": "Nahrávanie na meshcore-analyzer.eu ide iba cez HTTPS; MQTT na iOS bolo prebudované pre spoľahlivejšie nahrávanie na pozadí (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d7d7398511": {
+    "value": "Môj uzol: zdieľaná pevná poloha a GPS uzla sa už nezapínajú naraz, ale buď alebo; výber pevnej polohy sa najprv opýta a vypne GPS uzla, takže advert naozaj nesie tebou zvolenú polohu, aj po reštarte (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c3224998f6": {
+    "value": "Vlastné správy sa po reštarte aplikácie vrátili na „Odosiela sa“ a nikdy sa nedali zopakovať; prerušené odosielania teraz ukazujú „bez ACK“ s možnosťou Skúsiť znova (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_630462c494": {
+    "value": "Opakované odoslanie správy mohlo zhodiť zoznam chatov (Android) alebo zobraziť správu dvakrát.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a6cf3f6996": {
+    "value": "Android: pád, keď systém odmietol spustiť službu pripojenia na pozadí.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_23f8ea1384": {
+    "value": "Android: pri companione cez WiFi prerušené spojenie zastavilo službu na pozadí, takže sa znova pripojila až po otvorení aplikácie.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fbe5c20574": {
+    "value": "Android: spodné hárky sa po rýchlom potiahnutí stále poskakovali hore a dole.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_431bbeabcb": {
+    "value": "iOS: veľa toastov, bannerov, dialógov a popiskov (vrátane Správy regiónov) bolo vo všetkých jazykoch po anglicky.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b0ecd6da60": {
+    "value": "Hosť izby len na čítanie videl nástroje správcu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dce1491a51": {
+    "value": "Prihlásenie a telemetria senzora / izby: chyba companionu sa teraz zobrazí hneď namiesto „bez odpovede“ po 30 s; banner stránky uvádza správny druh uzla (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_17d960d2ba": {
+    "value": "Môj uzol: zapnutie GPS na doske bez modulu GPS teraz povie „Táto funkcia nie je v tomto firmvéri podporovaná“ namiesto tichého prepnutia späť (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7ded8fc837": {
+    "value": "Mapa pokrytia: „Otvoriť nastavenia“ teraz otvára Nahrávanie pokrytia (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fb5c920be4": {
+    "value": "Nahrávanie komunite: chyby brokera (odmietnuté, nedostupné, JWT) sa zobrazujú v tvojom jazyku a na Androide sa broker s nesprávnym heslom teraz po piatich pokusoch vypne ako na iOS, namiesto večného opakovania.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7d34901987": {
+    "value": "Pokrytie: tvoje vlastné vysielanie, opakovania počuté dvakrát z toho istého auta a opakovač, ktorý cestuje s tebou, už nekreslia falošné pokrytie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_32a7449976": {
+    "value": "Dlhé názvy uzlov sa už v zozname Uzly nezrezávajú pri prvej medzere (Android); stránky detailu teraz ukazujú celý názov na karte v hlavičke a po odrolovaní sa presunie do hornej lišty.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e8f147ced9": {
+    "value": "Lokalizácia kontaktu: vyžiadaj jeho polohu GPS na požiadanie (napätie jeho batérie sa zobrazí, aj keď odpoveď nemá polohu), sleduj ho na mape so vzdialenosťou a smerom k tvojmu telefónu (mapa požiada o prístup k polohe a povie, keď je vypnutý), alebo spusti ohraničenú 15-minútovú živú reláciu (až 16 požiadaviek, iba cez známu trasu alebo priamy dosah, nikdy nie flood v sieti) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b7e0404114": {
+    "value": "Správca izbového servera: zoznam prístupu teraz používa rovnakú obrazovku ako opakovač: mená sa preložia z tvojich kontaktov a počutých advertov, companion pridáš ako správcu výberom alebo zadaním jeho kľúča, prístup zrušíš; poznámka vysvetľuje, že izbový server hlási iba správcov (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_38a894b33d": {
+    "value": "Android: ťuknutie na suseda na stránke opakovača otvorí tento opakovač, ako na iOS.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_83e58ada30": {
+    "value": "Môj uzol → Zdieľanie telemetrie: vyber, kto môže z tvojho uzla žiadať batériu/stav, polohu a údaje senzorov (nikto, vybrané kontakty alebo všetci); detaily každého kontaktu ukazujú, či sa môže práve pýtať, s prepínačom pri nastavení na vybrané kontakty (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_bd9f85716e": {
+    "value": "Správca opakovača: spravuj zoznam prístupu opakovača. Pozri, ktoré companiony majú prístup (mená sa preložia z tvojich kontaktov a počutých advertov), pridaj companion výberom alebo zadaním jeho kľúča, prepni ho medzi Správca a Čítanie alebo prístup zruš (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8d9e2f7c80": {
+    "value": "Tablety: nastavenie „Vynútiť telefónne rozloženie“ zobrazí na tabletoch a iPade rozloženie pre telefón (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_856f02d21e": {
+    "value": "iOS: nahrávanie MQTT na meshcore-analyzer.eu pokračuje cez HTTPS, kým je aplikácia na pozadí.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fad1e97542": {
+    "value": "Správca izbového servera: obrazovka miestnosti sa už pri každom otvorení nepýta miestnosti na zoznam prístupu; zoznam sa načíta, keď ho otvoríš (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_91f23f5979": {
+    "value": "Živá lokalizácia vždy beží celých 15 minút, kým ju nezastavíš; nezodpovedaná požiadavka ukáže iba tip. Samostatné tlačidlo „Hľadať v sieti“ je preč: robilo to isté ako „Vyžiadať teraz“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_402985c0fd": {
+    "value": "Android: vzhľad priblížený k iOS: filtre a indikátor kariet v štýle piluliek, okrúhle farebné avatary uzlov, priestrannejšie zoznamy, okrúhle tlačidlá mapy, tmavá mapa v tmavom režime, hlavička detailu uzla na karte.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_89921da745": {
+    "value": "„Priamy príjem“: neznáme krátke ID, ktoré patria jednému opakovaču, sa zlúčia do riadku tohto opakovača (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f36f7fb029": {
+    "value": "Android 8 až 11: otvorenie „Priameho príjmu“ (ťuknutie na čip signálu vľavo hore v Chatoch) zhodilo aplikáciu.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_921d630883": {
+    "value": "Pridanie kanála, ktorý je v katalógu kanálov (väčšina hashtagových kanálov), ponechalo jeho oznámenia vypnuté (bez upozornenia a bez počtu na odznaku aplikácie); teraz upozorňuje na každú správu ako každý iný pridaný kanál (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d5770b406c": {
+    "value": "iOS: dlhé stlačenie najnovšej správy s otvorenou klávesnicou zmenilo celý chat na čierny namiesto otvorenia ponuky správy.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c0511ab40a": {
+    "value": "História stavu opakovača: chyby príjmu ukazovali po reštarte opakovača veľkú zápornú zmenu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0125da79a2": {
+    "value": "Môj uzol: GPS ukazovalo „Fix“ pri 0.0000, 0.0000, kým modul ešte nemal polohu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9f8fdabb5c": {
+    "value": "„Priamy príjem“: skoky sa pripisujú opakovaču iba podľa jeho prefixu kľúča, nikdy podľa zhody mena; „nejednoznačné“ iba keď sa zhodujú dva alebo viac opakovačov, inak „neznámy opakovač“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e314ec5cbe": {
+    "value": "Android: keď bola aplikácia nastavená na Svetlý režim, kým telefón bol v tmavom režime, ikony stavového riadka boli neviditeľné.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9590293af8": {
+    "value": "Android: názvy kariet v dlhých jazykoch (napríklad v maďarčine) sa zalamovali uprostred slova.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ab51d3338e": {
+    "value": "Pridanie kontaktu do tvojho uzla, keď nebola známa žiadna cesta k nemu, ho nastavilo na „iba priami susedia“ namiesto flood, takže správy a žiadosti o polohu pre kontakt mimo priameho rádiového dosahu nikdy nedorazili; teraz sa pridá ako flood a opätovné pridanie (napríklad označením hviezdičkou) zachová cestu, ktorú sa uzol naučil (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9c7ac62810": {
+    "value": "iOS: companion cez WiFi ukazoval „Odpojené“ zakaždým, keď sa aplikácia vrátila z pozadia: odosielanie bolo zablokované a ťuknutie na uzol nepripojilo znova, hoci správy stále prichádzali; spojenie sa teraz stále zobrazuje ako pripojené (aj po ťuknutí na companion cez Bluetooth pri vypnutom Bluetooth).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b19c9500df": {
+    "value": "Izbový server: po odhlásení alebo po odstránení vlastného záznamu zo zoznamu prístupu obrazovka miestnosti stále ukazovala „prihlásený ako správca“ a neponúkala možnosť prihlásiť sa znova (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_74038dced4": {
+    "value": "Niekoľko jazykov nazývalo izbový server úplne inak (napríklad personál hotelovej služby, hotelová izba, spálňa); termín je teraz správny a jednotný v 23 jazykoch.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c26771b9b9": {
+    "value": "Označenie kontaktu hviezdičkou (alebo jeho opätovné pridanie do uzla) už nevymaže povolenia telemetrie a polohy, ktoré tomuto kontaktu na uzle udelila iná aplikácia (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d72d9c06c1": {
+    "value": "Zoznamy prístupu čítané cez rádio companionu sa pri väčšine počtov záznamov vrátili ako „bez odpovede“ (výplň odpovede sa neodstránila); týkalo sa to aj zoznamu prístupu izbového servera (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30cbe39a24": {
+    "value": "Chaty: prepínač „Pripnúť obľúbené nahor“ v ponuke ⋮. Predvolene vypnuté: zoznam Všetky sa opäť triedi čisto podľa poslednej správy; zapnutý pripne najprv obľúbené ako v 0.7.2/0.7.3. Je súčasťou zálohy (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6e679b5776": {
+    "value": "Hárok „Priamy príjem“ ukazuje RSSI vedľa SNR, pre každý opakovač a každý paket (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_afff0dfad1": {
+    "value": "Tablety s Androidom: zoznam chatov v rozdelení zoznam | detail sa dá skryť z hornej lišty konverzácie, takže chat dostane celú šírku (iPad má systémový prepínač bočného panela).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3df103f3c1": {
+    "value": "Android: otvorenie chatu s neprečítanými správami pristálo niekde uprostred histórie namiesto na oddeľovači „Nové správy“: načítanie staršej stránky sa spustilo skôr, než sa dokončilo posunutie pri otvorení.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7d9f4694a2": {
+    "value": "iOS: návrat do otvoreného chatu (napríklad pri prepínaní kariet) vrátil zoznam na starý oddeľovač „Nové správy“.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f1ab6b8cf6": {
+    "value": "Hárok „Priamy príjem“: na malých telefónoch alebo s veľkým textom sa „Pakety: N“ zalamovalo po jednom písmene na riadok; teraz sa presunie na vlastný riadok (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0e435599db": {
+    "value": "Tablety s Androidom: v zozname chatov riadok DM stratil svoje meno a čip „Nie je na uzle“ sa zalamoval po písmenách.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f521ffa6c3": {
+    "value": "iPad: rozdelený detail stále ukazoval správy predchádzajúceho kanála po prepnutí kanálov.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cc7c24b1c9": {
+    "value": "Konzola opakovača: práve odoslaný príkaz sa hneď zobrazí ako čakajúci riadok s točiacim sa kolieskom, kým ho nenahradí odpoveď (alebo vypršanie času) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ca8569aad9": {
+    "value": "Banner konfliktu kanála teraz pomenúva dotknutý kanál („Konflikt kanála: X“ / „N konfliktov kanálov: X a ďalšie“) namiesto holého počtu; obrazovka konfliktu ukazuje odtlačok kľúča každej strany pri konflikte rovnakého názvu; kanál uviaznutý v nevyriešenom konflikte rovnakého názvu nesie v zozname kanálov odznak „Konflikt otvorený“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_010519faec": {
+    "value": "Android, telefóny bez poskytovateľa polohy zo siete (GrapheneOS, Google Location Accuracy vypnuté): Nahrávanie pokrytia ponúka „Používať GPS na batérii“ (predvolene vypnuté), aby sa KiekR mohol určiť polohu, kým počuje prevádzku siete, aj keď sa nenabíja; na každom inom telefóne sa nič nemení.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e7dba25e08": {
+    "value": "Tablety s Androidom: Chaty sa otvárajú ako zoznam | detail: zoznam chatov zostáva vľavo, kým konverzácia vypĺňa pravú stranu (iPad to mal od 0.2.3).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7995ba255d": {
+    "value": "Tablety s Androidom (600 dp a širšie): päť sekcií sa presunie do navigačnej lišty vľavo, ktorá je viditeľná na každej obrazovke (aj vnútri chatu), namiesto spodnej lišty, ktorá sa na podrobných obrazovkách skrývala (iPad si už ponecháva svoju lištu kariet).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_11b74abb22": {
+    "value": "Chat: kým sa posúvaš späť v histórii, deň (Dnes / Včera / deň v týždni / dátum) zostáva pripnutý navrchu správ, takže čas správy nie je nikdy nejednoznačný (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b2d55fadd0": {
+    "value": "Chaty: „Označiť všetko ako prečítané“ v novej ponuke ⋮ vedľa ikony vyhľadávania: vymaže všetky odznaky naraz (s potvrdením), užitočné po importe zálohy alebo dlhej pauze (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a1a247e78b": {
+    "value": "Vypnuté Bluetooth sa pomenuje ako také: Môj uzol a banner pripojenia hovoria „Bluetooth je vypnuté“ namiesto holého „Odpojené“; na Androide Pripojiť / Spárovať / nový riadok s tipom otvoria systémový dialóg „zapnúť Bluetooth“ a pripájanie pokračuje po povolení (iOS zobrazí tip: iOS za teba Bluetooth zapnúť nedokáže).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3099fb3baa": {
+    "value": "Kódovanie ciest: nová predvolená hodnota 3 bajty na skok pre jedinečné cesty (predtým 1); text nastavenia odporúča 3 (funguje aj 2) namiesto toho, aby označoval viacbajtové za experimentálne. Ak si šírku nikdy sám nezvolil, pri ďalšom pripojení sa aplikácia opýta, či použiť hodnotu aplikácie (3 bajty) alebo hodnotu uzla, alebo sa rozhodnúť neskôr (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12436ff43e": {
+    "value": "Jednorazové vyčistenie zatúlaných správ od kontaktov, ktoré nie sú osoby (prechod po migrácii pri prvom spustení po aktualizácii), ťa už neruší snackbarom/výstrahou: stále beží a stále zapisuje do protokolu, len potichu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7fb688b21d": {
+    "value": "Pravidlá komunity (brána pri prvom spustení a Nastavenia): stĺpec textu je obmedzený na čitateľnú šírku a na tabletoch / iPade vycentrovaný, namiesto toho, aby bežal cez celú obrazovku (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0394e25547": {
+    "value": "História chatu vo veľkých kanáloch sa teraz načítava po stránkach, nie iba najnovšie správy, a staršie správy sa dotiahnu na požiadanie pri posúvaní nahor (predtým nebolo možné dostať sa za toto nedávne okno). Pri prvom spustení po tejto aktualizácii prebehne jednorazový triediaci index/migrácia (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_07b891bdf4": {
+    "value": "iOS: posúvanie vo veľkom kanáli, kým stále prichádzajú pakety, už neprekresľuje otvorenú konverzáciu pre pakety z iných kanálov (počty ozvien/príjmu, stav doručenia a názov sa stále aktualizujú naživo).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8da91773eb": {
+    "value": "Karta Uzly sa už nepreráta na pozadí pri každom jednom prichádzajúcom pakete (správa o CPU z TestFlight) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_38fc286a39": {
+    "value": "iOS: názov nastavení „Cesty a vyhľadávanie“ je preložený.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4affd88136": {
+    "value": "iOS: editor brokera MQTT je teraz plne preložený: „QoS“, „Nový broker“, Zobraziť/Skryť pre pokročilú sekciu, chyby „Názov je povinný“ / „Server je povinný“, dialóg „Prenášať každý paket?“ a počítadlo „N vo fronte“ boli stále po anglicky vo všetkých jazykoch.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a9728fd20e": {
+    "value": "Preklady: opravy, ktoré už boli v katalógu prekladov, sa teraz naozaj dostanú do aplikácie: brazílska portugalčina používa „Contatos“ / „contato“ / „arquivo“ namiesto európskych portugalských tvarov, írčina dáva počet synchronizácie izby na správne miesto a chýbajúce medzery okolo čísel sú opravené v češtine, dánčine, chorvátčine, lotyštine, maltčine, nórčine, poľštine a portugalčine (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3f6fdecdfa": {
+    "value": "Android: konzola opakovača. Po prvom príkaze história vyzerala zamrznutá: nové záznamy sa pridávali pod okraj 280 dp poľa, ktoré sa nikdy neposúvalo. Pole sa teraz posúva na najnovší záznam pri otvorení a po každom príkaze (iOS to už robilo).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e2e065c63d": {
+    "value": "iOS: detail uzla. Ťuknutie kdekoľvek v riadku „Advert · Obnoviť reláciu“ (aj na „Advert“) otvorilo hárok prihlásenia k opakovaču, pretože riadok zoznamu List posiela ťuknutie tlačidlu riadku; teraz to robí iba samotné tlačidlo „Obnoviť reláciu“.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5a4d2ec71": {
+    "value": "iOS: nadpisy sekcií a tlačidlá výberu na obrazovke konfliktu kanála boli vo všetkých jazykoch po anglicky; sú preložené a dlhé popisky sa zalamujú namiesto orezania.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e22496bf49": {
+    "value": "Mapa KiekR (map.kiekr.app): opakovač navštívený iba s prihlásením hosťa sa už nenahráva, ako keby si bol jeho správcom. Automatické nahrávanie prihlásenia / načítania firmvéru / načítania susedov teraz posiela rolu, ktorú tvoje prihlásenie naozaj má, vrátane prihlásení s heslom hosťa (ktoré firmvér hlási ako rolu 0 a ktoré predtým došli na server bez roly, teda ako správca) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_26fcdde87a": {
+    "value": "Konzola opakovača: vymazanie hesla hosťa (`set guest.password ` s ničím za medzerou) nemalo účinok. Koncová medzera sa odstránila skôr, než sa dostala k opakovaču, ktorý odpovedal „unknown config“. Teraz dorazí neporušená. Bežné, neprázdne heslo hosťa to neovplyvní (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_507924fb10": {
+    "value": "Vyskakovacie okno priameho príjmu (ťuknutie na čip signálu v Chatoch) bolo prepracované: informačný riadok navrchu, jeden riadok na opakovač, ktorý zostáva zarovnaný bez ohľadu na dĺžku identifikátora, každý riadok ukazuje čas posledného počutia a počet „Pakety: N“, rozbaliteľný na posledných 5 paketov s kopírovateľným ID paketu; obmedzené na 10 riadkov opakovačov a opakovač známy iba podľa krátkeho, nejednoznačného identifikátora je tak označený (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_2b6bf56b67": {
+    "value": "iOS: editor brokera MQTT. Pole Port mohlo pri písaní obyčajného čísla portu nechať iOS vložiť návrh zoskupený čiarkou (napr. „8,883“); automatické opravy sú tam vypnuté (aj v susednom poli Keepalive, ktoré malo rovnakú medzeru).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e739e26eac": {
+    "value": "iOS: banner „príspevok je vypnutý“ na mape pokrytia sa vykresľoval cez kartu štatistík a legendu namiesto toho, aby ich nahradil, takže oboje bolo nečitateľné; teraz sa naraz zobrazí práve jedno z: banner „vypnuté“, správa „zatiaľ nič nezmapované“, alebo karta štatistík + legenda.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_079106bdfd": {
+    "value": "iOS: zvuk objavenia pokrytia tlmil zvuk iných aplikácií (hudba, podcasty) po celý čas, kým bola obrazovka pokrytia otvorená, namiesto iba 0.21 s tónu. Tlmenie sa teraz uvoľní asi sekundu po dozvukení tónu, takže prehrávanie pokračuje hneď a nevráti sa nahlas o niekoľko sekúnd neskôr.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e8c7e79621": {
+    "value": "Priama konverzácia mohla stratiť tvoje vlastné ODOSLANÉ správy: ak bol uzol protistrany znova advertovaný ako nie osoba (napr. prepnutý do režimu opakovača), pravidelné čistenie zatúlaných správ vymazalo celú konverzáciu s ním, vrátane toho, čo si odoslal. Teraz odstraňuje iba správy, ktoré si dostal, nikdy nie tie, ktoré si odoslal (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9cabe45907": {
+    "value": "Zariadenia pripojené cez companion (BLE): zriedkavá chyba dekódovania rádia mohla pri synchronizácii offline fronty správ po opätovnom pripojení občas vrátiť skomolenú správu podobnú binárnym dátam. Teraz sa odfiltruje rovnako ako pri správach prijatých naživo, bez zasekávania zvyšku synchronizácie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c168dd69cf": {
+    "value": "iOS: otvorenie zoznamu susedov opakovača a ťuknutie na vlastný detail suseda mohlo zaťažiť hlavné vlákno takmer na 100 % CPU a zväčšovať pamäť 30+ sekúnd: dve otvorené obrazovky detailu v slučke znova dekódovali vzájomne uložené údaje o susedoch.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a355426abe": {
+    "value": "Pokrytie na telefónoch bez poskytovateľa polohy zo siete (GrapheneOS alebo vypnuté Google Location Accuracy): od 0.7.2 sa každý fix GPS zamietol a nič sa nezbieralo, kým aplikácia každých 15 s testovala chýbajúceho poskytovateľa. Živé fixy GPS (vlastné alebo z iných aplikácií) sa počítajú znova, kontrola živosti sa zredukuje na raz za dve minúty a stav Nahrávania pokrytia pomenúva chýbajúcu polohu zo siete (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d2fc4be158": {
+    "value": "Android: otvorenie chatu s neprečítanými správami opäť pristane na oddeľovači „Nové správy“ a zostane tam. Od opravy sledovania konca mohol skočiť rovno na najnovšiu správu a skryť oddeľovač (hlásenie testera 2026-09-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c86f2c4c27": {
+    "value": "map.kiekr.app: prihlásenie k opakovaču alebo obnovenie jeho zoznamu susedov už znova nenahráva reťazec verzie firmvéru z predchádzajúcej návštevy. Tento zastaraný reťazec mohol prepnúť mapu späť na staršiu verziu hneď potom, ako operátor ohlásil aktualizáciu. Hlási ju iba čerstvé načítanie „Verzie firmvéru“.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eb09e734c6": {
+    "value": "Požiadavky opakovača / izbového servera na zoznam prístupu alebo údaje o vlastníkovi teraz zlyhajú hneď, keď uzol odmietne odoslanie, namiesto točenia až 25 až 60 s (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b5a4adb720": {
+    "value": "Android: po obnovení zálohy sa zoznamy Uzly/Chaty teraz aktualizujú hneď, namiesto zobrazovania kontaktov spred obnovenia až do ďalšej udalosti v sieti.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cabcca3b04": {
+    "value": "Obnovenie zálohy so zapnutým prispievaním mapme.sh / aktívne mapovanie / meshcore-analyzer.eu teraz zaznamená okamih súhlasu rovnako ako ručné zapnutie, takže vzorky zozbierané pred týmto súhlasom sa nenahrávajú (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b6fb7c3d34": {
+    "value": "Záloha: prepínač „Aktívne mapovanie (skutočné H10)“ je teraz súčasťou zálohy na oboch platformách a obnoví sa hneď (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0cae415152": {
+    "value": "Záloha: súhlas s automatickou kontrolou katalógu je teraz súčasťou zálohy; na Androide sa presunul zo samostatného súboru nastavení do hlavného úložiska nastavení s jednorazovou migráciou, takže prepínač zachová svoju hodnotu cez aktualizácie a obnovenia (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5cb4a500ce": {
+    "value": "Záloha: obnovenie režimom Nahradiť zachová rolu/oprávnenia opakovača kontaktu, úroveň a verziu firmvéru, štatistiky ciest, údaje o vlastníkovi a čas obnovenia. Predtým sa vymazali a vrátili sa až po ďalšom kontakte v sieti (iOS + Android, staršie balíky sa stále importujú).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_02efa41c55": {
+    "value": "Android: obnovenie zálohy so zapnutým pokrytím kiekr.app, mapme.sh alebo meshcore-analyzer.eu teraz hneď začne zbierať. Predtým zostávalo nečinné do reštartu aplikácie (iOS bolo už v poriadku).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a934bd781d": {
+    "value": "Čip „Synchronizujú sa kanály… / kontakty… / správy…“ po pripojení a popisky roly opakovača (hosť / len na čítanie / správca, „práve teraz“) sú teraz preložené namiesto toho, aby vždy ukazovali angličtinu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c1013e4923": {
+    "value": "Duplicitné správy po zlúčení zálohy pred vyššie uvedenou opravou (0.7.0/0.7.1 ich mohli niesť) sa pri tejto aktualizácii raz vyčistia, z každej sa ponechá najstaršia kópia a počty neprečítaných sa nezmenia (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b705201feb": {
+    "value": "iPad: prepínanie konverzácií v rozdelenom zobrazení zmenilo názov, ale ukazovalo stále správy predchádzajúcej konverzácie; každá konverzácia sa teraz otvára vo vlastnom zobrazení (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30d27b118d": {
+    "value": "mapme.sh: počuté adverty opakovačov a izieb sa teraz hlásia na mapme.sh (názov a, keď ho advert nesie, poloha), aby sa opakovače umiestnili a obnovovali na komunitnej mape. Adverty companionov/osôb sa nikdy nehlásia; najviac jedno hlásenie na uzol za hodinu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1172a4da72": {
+    "value": "mapme.sh: nahrávania teraz nesú rádiovú predvoľbu (frekvencia, šírka pásma, SF, CR) pripojeného uzla, takže vzorky sa zobrazia pod správnym filtrom predvolieb na mape (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ad3ef75593": {
+    "value": "Pravidlá komunity pri prvom spustení: krátka sada pravidiel (žiadne obťažovanie, nenávisť, hrozby, nezákonný obsah ani spam), ktorú treba prijať pred použitím aplikácie; znova čitateľné v Nastavenia → Pravidlá komunity (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6fd9e04bd7": {
+    "value": "Zablokuj kontakt priamych správ (podľa verejného kľúča) popri odosielateľoch kanálov; zablokované kontakty zmiznú zo zoznamu chatov, počtov neprečítaných a oznámení, kým ich neodblokuješ. Nastavenia → Zablokovaní používatelia teraz uvádza oboje (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3f7e8bc25b": {
+    "value": "Aplikácia teraz zobrazí oznam, keď je tabuľka kontaktov uzla plná a nemôže automaticky pridať počutý kontakt. Predtým to zostalo bez povšimnutia.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_314d767a0e": {
+    "value": "iOS: Chaty a Nastavenia teraz na iPade používajú skutočné dvojstĺpcové rozloženie zoznam/detail namiesto roztiahnutého jedného stĺpca.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9898f9a978": {
+    "value": "Android: aplikácia už pri každom spustení nezapisuje do tvojho priečinka Stiahnuté diagnostický súbor protokolu (`kiekr-diagnose.txt`); ten, ktorý tam zostal, sa raz odstráni. Protokoly sú stále dostupné v Nastavenia → Pomoc a podpora → Zdieľať protokoly.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_00c81de551": {
+    "value": "Zoznam chatov: obľúbené kanály, kontakty a izby sú opäť pripnuté navrchu (medzi nimi najnovšie prvé) a nesú hviezdičku. Príznak obľúbeného stratil od augustového prepracovania zoznamu účinok na triedenie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_71887d94b3": {
+    "value": "Nahlásiť správu: po spätnej väzbe alfa testerov opäť odstránené. Blokovanie odosielateľa alebo kontaktu priamych správ zostáva a blokovanie už neposiela zablokovanú správu tímu KiekR (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fa5a430477": {
+    "value": "mapme.sh / meshcore-analyzer.eu: zapnutie iba jedného z nich (s vypnutou mapou pokrytia kiekr.app) teraz naozaj zaznamenáva vzorky. Predtým sa nezbieralo nič, takže stránky nahrávania zostali prázdne a GPS na pozadí sa nikdy nezapla, ani s udeleným povolením (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_18665e3618": {
+    "value": "Zlúčenie zálohy, ktorá obsahuje správy, už neduplikuje každú správu (zlúčenie vlastnej zálohy predtým zdvojilo históriu konverzácií a všetky počty neprečítaných) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d6c2187508": {
+    "value": "Zlúčenie zálohy už neduplikuje brokery MQTT (každé zlúčenie predtým pridalo ďalšiu kópiu každého brokera v balíku, pričom každá kópia sa pripájala samostatne); existujúce duplikáty sa raz vyčistia pri štarte (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7f72c8e36d": {
+    "value": "Obnovenie zálohy zachová tvoju identitu pre nahrávanie komunite (mapper mapme.sh, analyzer, pozorovateľ MQTT, meshcore.io): prepnutie medzi APK z Play a z webu alebo prechod na nový telefón už nevytvorí druhého mappera (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1ce244d4be": {
+    "value": "Android: aplikácia už cez noc nedrží CPU telefónu bdelý cez spojenie Bluetooth. Od 0.7.1 služba pripojenia držala CPU wake lock po celý svoj život (aj kým čakala na vypnutý uzol), takže telefón nikdy nevstúpil do spánku (nameraných 19 h 41 m na batérii, nula spánku; používateľ Pixel 10 Pro XL cez noc stratil 100 % → <10 %). Wake lock sa teraz drží iba počas pripojeného spojenia companionu cez WiFi/TCP, čo je jediný prípad, ktorý ho potrebuje (jadro preruší uspatý TCP socket v priebehu sekúnd); príjem Bluetooth prebúdza CPU cez riadiacu jednotku Bluetooth sám.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_36c2016083": {
+    "value": "Kontakt, ktorý si odstránil, po obnovení zálohy zostane odstránený: značky „neoživovať“ cestujú v zálohe, takže import v režime Nahradiť (alebo advert companionu, ktorý príde potom) ho už nemôže vrátiť (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9072152ca5": {
+    "value": "Tvoje pravidlo automatického pridávania companionu (ktoré typy advertov uzol pridáva automaticky a limit skokov) teraz prežije zálohu a obnovenie namiesto resetu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_285273c391": {
+    "value": "mapme.sh / meshcore-analyzer.eu: prijaté pakety, ktorých skoky relé používajú 1-bajtové hashe (predvolené nastavenie firmvéru, teda takmer všetka prevádzka), sa teraz nahrávajú; predtým sa potichu zahadzovali, ešte než opustili telefón (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8b125ad6fa": {
+    "value": "mapme.sh / meshcore-analyzer.eu: každá vzorka sa teraz nahráva presne raz. Aplikácia si pamätá, čo už doručila, namiesto opätovného odosielania celého 7-dňového okna pri každom intervale nahrávania, a vzorky zozbierané pred zapnutím cieľa sa mu nikdy neposielajú (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8ba7a73ed7": {
+    "value": "meshcore-analyzer.eu: nahrávania sú stránkované (500 vzoriek na požiadavku); nahromadené dáta nad limitom servera 2000 vzoriek sa predtým odmietali s „too many samples“ a nikdy sa nedoručili (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d30ffbf08f": {
+    "value": "Android: token relácie mapme.sh sa používa opakovane počas svojej 24-hodinovej životnosti namiesto novej relácie na každé nahrávanie a štandardné nahrávanie (res-8) sa už nezastaví na najnovších 500 vzorkách.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d3a07fe06a": {
+    "value": "Mapa pokrytia: prijatý paket sa teraz umiestni do hexagónu iba kým je poloha telefónu preukázateľne čerstvá (obmedzený vek a pohyb, relácia nažive). Keď telefón prestane dodávať polohu (aplikácia na pozadí iba s „Počas používania“, automatická pauza, cyklus spojenia Bluetooth), pakety sa už nezaraďujú do poslednej známej bunky, ktorá mohla byť o mesto (alebo o krajinu) ďalej (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f727ee3ddb": {
+    "value": "iOS: relácia polohy sa udržiava nažive cez prerušenia spojenia s uzlom, kým je zapnuté prispievanie pokrytia alebo aktívne mapovanie; chyby polohy a automatické pauzy teraz zneplatnia polohu namiesto toho, aby sa ignorovali; stojaci telefón potvrdzuje svoju polohu každé dve minúty.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_81611c45de": {
+    "value": "iOS: zapnutie prispievania pokrytia teraz žiada o polohu na pozadí tak, ako to iOS očakáva (predbežné „Vždy“ s následnou výzvou, ktorú zobrazí iOS), namiesto zastavenia na „Počas používania“.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
   }
 }

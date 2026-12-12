@@ -3,7 +3,7 @@
     "language": "hu",
     "name": "Magyar",
     "managed_by": "community",
-    "updated": "2026-12-11"
+    "updated": "2026-12-13"
   },
   "add_channel_duplicate_key": {
     "value": "Ez a kulcs már a „%1$s” tulajdonát képezi.",
@@ -13285,11 +13285,6 @@
     "_ai": true,
     "_seeded": "2026-10-06"
   },
-  "changelog_footer_english": {
-    "value": "A kiadási megjegyzések angol nyelven íródtak.",
-    "_ai": true,
-    "_seeded": "2026-10-06"
-  },
   "settings_chats_retention_never": {
     "value": "Soha ne törölj",
     "_ai": true,
@@ -17137,5 +17132,1205 @@
     "value": "A Wardriver mód legalább egy lefedettségi célt bekapcsolva tart. Ha le akarod állítani az összes lefedettségi feltöltést, válassz másik módot a Megosztás oldalon.",
     "_ai": true,
     "_seeded": "2026-12-11"
+  },
+  "changelog_entry_9983a0e38c": {
+    "value": "Mód megbízható személlyel: a megbízható személy PIN-kódot állít be, és jóváhagyja a csatornákat és kontaktokat; az alkalmazás ezután csak ezeket a csevegéseket mutatja, új kontaktot és csatornát pedig csak megbízható személy adhat hozzá. A megbízható személyek be tudják kapcsolni a GPS-t a rádión, és egyetlen akkumulátorfigyelmeztetést kapnak, ha a rádió töltöttsége 20 százalék alá esik, egy admin a rádión keresztül alaphelyzetbe állítja az elfelejtett PIN-kódot, a Korlátok szakasz pedig leírja, mit nem fed le a zár (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5c4cdebf7c": {
+    "value": "Az én csomópontom: csomópontonként egy Akkumulátorprofil oldal az értékekből felismeri a cella típusát (LiPo 1S vagy 2S, LiFePO4, nincs akkumulátor), te magad is kiválaszthatod, az átjátszó vagy szobai szerver oldala pedig akkumulátorszázalékot mutat, ha ott kiválasztottad a cella típusát (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_631cfc0b32": {
+    "value": "Akkumulátor: válaszd a Takarékos, Normál vagy Gyors lehetőséget az akkumulátor lekérdezési gyakoriságához, a másodperceket a Haladó részben találod (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0da2d16c28": {
+    "value": "Térkép: típusszűrők a térkép felett (Összes és a négy csomóponttípus), jelölők és csoportok a típusuk színében, az életkort halványabb jelölők mutatják, a jelölőre koppintva alul egy kártya jelenik meg névvel, ugrásokkal, életkorral és távolsággal, amely megnyitja a csomópontot (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_75f0985809": {
+    "value": "Csomópontok: a lista felett típussáv az egyes típusok csomópontszámával („Összes N”), az automatikus hozzáadás sávja pedig csak probléma esetén jelenik meg (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_2c9660ea4e": {
+    "value": "Élő forgalom: váltás a Csomagok és az Összegzés között, rögzített időablakok 10 másodperctől 1 óráig és nyugodt Y-skála; az összegzés ugyanazt az ablakot fedi le, mint a csomagok (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_08ef9abd7c": {
+    "value": "Átjátszó konzol: a parancsokhoz űrlap tartozik tartományokkal és kockázati figyelmeztetéssel, parancsonként elmentheted az alapértékeket, a szkriptek egyszerre egy parancsot futtatnak, megvárják minden válaszát, és fájlként vagy QR-kódként megoszthatók (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0e6a0219d6": {
+    "value": "Üzenet részletei és az advert útvonala: az útvonal és az advert útvonalának ugrásaira lehet koppintani, az üzenet részletei az átjátszók nevét mutatják, az advert útvonala pedig azt, mikor érkezett az advert (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4fc6e0f25": {
+    "value": "Rádió előbeállítások: új „Germany (SF7)” előbeállítás 869.618 MHz, 62.5 kHz, SF7, CR 4/8 értékekkel; az előbeállítási lista csak akkor jelöl meg egy előbeállítást, ha pontosan egy sor egyezik a csomópontoddal, és megerősítés után megjegyzi azt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_63305fe126": {
+    "value": "Csevegés: nyomd hosszan a küldés nyilat egy csatornában, hogy kiválaszd a régiót erre az egy üzenetre (vagy küldd régió nélkül, illetve a csatorna saját régiójával); az utána következő üzenet ismét a csatorna régiójában megy ki (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6e432387c5": {
+    "value": "Csomópont párosítása: a lap a telefonoddal párosított Bluetooth-eszközöket is felsorolja, és ha 8 másodperc után sem jelenik meg csomópont, az „Az összes Bluetooth-eszköz megjelenítése” kapcsoló felsorolja a közelben lévő, névvel és erős jellel rendelkező eszközöket (legfeljebb 10, a legerősebb elöl), amelyeket az alkalmazás nem tudott ellenőrizni; ez segít azokon a telefonokon és táblagépeken, amelyek soha nem látják a csomópont hirdetését. Ha a kiválasztott eszköz nem MeshCore csomópont, vagy a csomópont frissítési módban van, egy üzenet ezt közli ahelyett, hogy a kapcsolat egyszerűen kikapcsolva maradna (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b0881f0e7d": {
+    "value": "Billentyűzet: minden szövegmezős képernyőn van Kész gomb a billentyűzet felett, és a lista lehúzása is bezárja a billentyűzetet; a szöveged megmarad, a Kész pedig soha nem küld semmit. Csevegésben nincs Kész gomb (eltakarná a karakterszámlálót), ott az üzenetlistát húzd le. A csomópont vagy egy átjátszó átnevezése, régió hozzáadása és a gyári visszaállítás megerősítése mostantól lapok: a Return csak a billentyűzetet zárja be, a művelet pedig csak a felső gombról indul (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4907e1169a": {
+    "value": "Traceroute: az átjátszó oldalán a Ping mellett van egy „Traceroute az ismert útvonalon” sor, ha az átjátszónak van megtanult útvonala; megnyitja a Traceroute eszközt az útvonallal és a visszaúttal már kitöltve, és nem küld semmit, amíg meg nem koppintod a Traceroute indítása gombot (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_43499b7573": {
+    "value": "Térkép: a lefedettségi hatszögeket 7, 30 vagy 90 napig őrizheted meg (alapértelmezés: 7) a lefedettségi beállítások Térképelőzmények részében (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f47fd247f3": {
+    "value": "Értesítések: ha az alkalmazás újracsatlakozik, és több várakozó üzenetet vesz fel a csomópontodról, csevegésenként egyetlen értesítést kapsz, amely megmutatja, hány új üzenet érkezett, üzenetenként egy helyett (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cddc11e1b7": {
+    "value": "Csomópontok: a Csomópontok fül megmutatja, be van-e kapcsolva az automatikus hozzáadás, és az automatikus hozzáadás beállításaira vezet, a Fedezd fel a környéket oldalon is (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0506746ff0": {
+    "value": "Régiók: a csatornák és kontaktok régió nélkül is küldhetnek, akkor is, ha a csomópontodnak van alapértelmezett régiója: válaszd a „Régió nélkül” lehetőséget a régiólistában (csomópont-alapértelmezett régióval ehhez v12 vagy újabb firmware kell), a csevegősáv ezt jelzi, a kapott csatornaüzenet pedig egyetlen válaszhoz felkínálja a „Válasz régió nélkül” lehetőséget. A csatornalista a saját régió nélküli csatornát mostantól „Csomópont alapértéke” néven nevezi, mint a régiólista, és már nem „unscoped” néven (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c975eba7e8": {
+    "value": "Traceroute: az „Előtag megadása” egy ugrást ad hozzá hexadecimális előtagja alapján (például A3) egy olyan átjátszóhoz, amelyet az alkalmazás nem ismer; az ilyen előtagú ismert átjátszók az ugrás alatt jelennek meg, a rövid előtag pedig azt eredményezi, hogy az egész nyomvonal ennyi bájtot használ ugrásonként, amit a lista jelez (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_383b561fa6": {
+    "value": "Élő helymeghatározás: a térkép bezárása már nem fejezi be a futó élő munkamenetet. Amíg fut, minden képernyőn egy zöld sáv a fülsor felett mutatja a kontaktot, a hátralévő időt és egy Leállítás gombot, és a rákoppintás megnyitja a kontakt térképét; a munkamenet akkor ér véget, ha a Leállítás gombra koppintasz, letelik a 15 perc vagy megszakad a kapcsolat (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_285fc6c7a9": {
+    "value": "Az én csomópontom: a Beállításokban egy „Csomópont órája” sor megmutatja, hogy a csomópontod órája egyezik-e a telefonéval, és ha előre jár (az adverteket figyelmen kívül hagyhatják), egy figyelmeztető sor felül az óra javításához vezet; a fejlécben lévő óra-címke, a szalagcím és az „Óraszinkronizálás” koppintás megszűnt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd496e69fa": {
+    "value": "Az én csomópontom: ha a csomópontod alapértelmezett régiója vagy útvonal-hash szélessége eltér az alkalmazásétól, a két kérdés egymás után érkezik, a „Később döntök” addig érvényes, amíg egy érték vagy a csomópont meg nem változik, a Beállítások egyik „A csomópont eltér az alkalmazástól” sora pedig lehetővé teszi, hogy később dönts (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ea7efee937": {
+    "value": "Régiók: a csomópont régiókezelésében a régiólista „Alapértelmezett” és „Otthoni” jelvényeket mutat a megfelelő régiókon (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_de7975e6ae": {
+    "value": "Demó mód: a csatlakozási képernyőn a „Demó kipróbálása eszköz nélkül” megnyitja a KiekR-t szimulált kontaktokkal; semmi nem kerül elküldésre, a „Kilépés a demóból” pedig visszahozza a saját adataidat (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e02632c96a": {
+    "value": "Szkriptszerkesztő: válassz parancsot egy kategóriákkal és keresőmezővel ellátott listából (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3bcd4dfcc6": {
+    "value": "Beállítások: az „Az alkalmazás bezárása” sor először rákérdez, majd megszakítja a kapcsolatot a csomópontoddal, és leállítja a háttérszolgáltatásokat és a megosztást, amíg újra meg nem nyitod az alkalmazást; a beállításaid és a sorban álló üzenetek megmaradnak (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9934da17c0": {
+    "value": "Megosztás: a Lefedettség oldalon minden lefedettségi célhoz van egy kapcsoló, és csak Wardriver módban jelenik meg; a Wardriverre váltás rákérdez a helymeghatározási engedélyre, az összes lefedettségi feltöltés leállításához pedig válassz másik módot a Megosztás oldalon (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f2ea745ea7": {
+    "value": "Megosztás: a Wardriver megerősítése megmondja, hová kerül a lefedettséged (meshcore-analyzer.eu, mapme.sh) és milyen térképésznév alatt, azzal a megjegyzéssel, hogy a térképésznév lehet a valódi neved; az Observer és a Wardriver elkéri az IATA-kódodat (az Observer a megfigyelő nevét is), mielőtt a LetsMesh vagy egy egyéni bróker felé küldene (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_912568c96f": {
+    "value": "Közösségi feltöltés: a megfigyelő csomagjai és a lefedettségi minták magukkal viszik a rádióbeállításokat, amelyekkel hallották őket, az analyzer.eu felé szánt csomagok pedig eldobásra kerülnek, ha 24 óra telik el feltöltés nélkül. Az új telepítések mobiladaton is feltöltenek (a Csak WiFi ki van kapcsolva); a frissítés soha nem változtatja meg a választásodat (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c109703ce9": {
+    "value": "Értesítések: az alacsony akkumulátorszint figyelmeztetésének saját „Az akkumulátor töltöttségi szintje alacsony” értesítési kategóriája van, így a rendszerbeállításokban elnémíthatod vagy módosíthatod, anélkül hogy az üzenetértesítésekhez nyúlnál (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_99b7c3f0c0": {
+    "value": "Színek: a Beállítások > Megjelenés és nyelv > Színek lehetővé teszi az alkalmazás színeinek módosítását külön világos és sötét módhoz, Magas kontraszt előbeállítással, a színeidet pedig fájlként exportálhatod és importálhatod (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_232a4ef7e0": {
+    "value": "Csevegések: a csevegéslista avatarjai fajta szerint színezett gyűrűk (közvetlen zöld, szoba lila, csatorna semleges); a zöld mostantól csak személyt vagy élő állapotot jelent, az olvasatlan számláló és az idő pedig semleges (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6ddd3ac38d": {
+    "value": "Konzol: a parancssor a hosszú parancsokat legfeljebb négy sorba tördeli, és egy kis kerek nyílgombbal küld, amely távolabb van a szövegtől, így a kurzor a végére helyezése már nem találja el; a billentyűzet Entere küld (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d373251cf1": {
+    "value": "Átjátszó- és érzékelőoldal: amíg egy kérés fut (statisztika, telemetria, nyomvonal, tulajdonos, régiók, szomszédok, firmware, bejelentkezés), a többi kérés gombja használható marad; a második koppintás megvárja a sorát, és megmutatja a helyét egy megszakítás gombbal. A parancsok, a ping, az átnevezés és az advert továbbra is megvárják, amíg semmi más nem fut (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_342bffe4dc": {
+    "value": "Csevegések: az üzenetben lévő webcímeket és telefonszámokat mostantól iPhone-on és Androidon ugyanúgy ismeri fel az alkalmazás: a telefonszámok Androidon is linkek (a szokásos linkellenőrzés, majd a tárcsázó), a kiekr.app iPhone-on link, az olyan fájlnevek, mint a config.json vagy a main.py, pedig Androidon már nem linkek (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3105d3757a": {
+    "value": "Biztonsági mentés: a MeshCore-kompatibilis JSON mostantól a hivatalos MeshCore alkalmazás 1.50-es formátumában tartalmazza a csatornák régióit és a régiókulcsokat, mindkét irányban; egy ilyen fájl importálása hozzáadja a régióit, és minden csatornát visszahelyez a régiójába, a benne lévő megőrzés pedig a Csevegések beállításaiban függőben jelenik meg, amíg meg nem erősíted (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_160f38d836": {
+    "value": "Csevegések: a plusz menü „Saját pozíció megosztása” pontja mostantól térképlinket szúr be (https://maps.google.com/?q=lat,lon), amely Google Mapsben, Apple Mapsben vagy a böngészőben nyílik meg, puszta koordináták helyett; a link hosszabb, ezért több szabad helyre van szüksége az üzenetben (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c0e3f3782b": {
+    "value": "WiFi companion: az alkalmazás már nem tartja folyamatosan ébren a telefont, amíg WiFi-n csatlakozik (Android), és elveszett WiFi-kapcsolat után egyre lassabban próbálkozik újra, az első 9 perc után 15 percenként, 30 másodpercenként helyett (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b3c4b30295": {
+    "value": "Átjátszó konzol: a parancsok már nem ragadnak végtelen pörgő jelzésen, ha egy korábbi parancs válasza elveszett; a várakozó parancsok megtartják az elküldésük sorrendjét, és legkésőbb a kapcsolat megszűnésekor választ kapnak (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0f647b1366": {
+    "value": "WiFi companion: ha a WiFi-d megszakad, és a telefon mobiladaton van, VPN-nel (például WireGuard) az otthoni hálózatodhoz, az alkalmazás mostantól magától újracsatlakozik egy privát címmel rendelkező companionhoz az alagúton keresztül (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_335501fd33": {
+    "value": "Csevegések: egy régióban válaszként küldött üzenet újraküldése (például Válasz ebben: #de-mitte) megtartja ezt a régiót, ahelyett hogy a csatorna hatókörére esne vissza (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_723e734aa2": {
+    "value": "Csevegések: hosszú szöveg beillesztése már nem vágja le a rádiós korlátnál; a mező pirossal mutatja, hány bájt a sok, a küldés megvárja, amíg lerövidíted, a piszkozat pedig megtartja a teljes szöveget (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e9b8b3e18c": {
+    "value": "Átjátszó bejelentkezés: az az átjátszó, amely egy hibás útvonal miatt soha nem válaszolt, újra válaszol. Egy kontakt már nem lehet a saját útvonalának ugrása (az ilyen begépelt útvonalakat elutasítja, a mentetteket vagy megtanultakat kitisztítja), és az olyan útvonal, amely csak magát az átjátszót tartalmazza, már nem marad a csomópontodon (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6d3f089612": {
+    "value": "Az én csomópontom: a „Kapcsolat megszakítása” azonnal véget vet egy elérhetetlen csomóponthoz való csatlakozási kísérletnek, 45 másodperc helyett (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eedaa8ce83": {
+    "value": "Párosítás: ha az első kapcsolat egy csomóponttal közvetlenül a keresés után egyes telefonokon meghiúsul, az alkalmazás magától újra megpróbálja ezt a csomópontot, és egy új csomóponthoz való sikertelen csatlakozás már nem csatlakoztatja újra a háttérben az előzőt (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f26d0bc02a": {
+    "value": "Párosítás: a Bluetooth bekapcsolása az „Az én csomópontom” oldalról már nem indít rejtett keresést, a párosítási lap pedig a helymeghatározási engedély megadása után azonnal megtalálja a közeli csomópontokat, nem csak az alkalmazás újraindítása után (Android 8-tól 11-ig).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d996d31a0e": {
+    "value": "WiFi companion: az alkalmazás már nem fagy le („az alkalmazás nem válaszol”), miközben egy elveszett WiFi companiont próbál elérni egy leterhelt telefonon (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eb6549bc6e": {
+    "value": "Traceroute és Ping: egy átjátszót már nem kell előbb hozzáadni a csomópontodhoz, így a nyomon követése már nem szoríthat ki egy régebbi kontaktot egy megtelt csomópontról (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d54e7066a2": {
+    "value": "Csevegések: a saját közvetlen üzeneted már nem jelenik meg másodszor a kontakt üzenetéként; a már eltárolt másolatok a következő indításkor kitisztulnak (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5b6d3686d2": {
+    "value": "Az én csomópontom: az új csomópontnév mentés után azonnal megjelenik, és visszaáll az előző névre, ha a csomópont elutasítja, nem erősíti meg, vagy előbb megszakad a kapcsolat (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4a4731514": {
+    "value": "Közösségi feltöltés: egy feltöltési cél ki- majd visszakapcsolása már nem tölti fel másodszor az elmúlt 72 óra csomagjait; egy cél minden csomagot egyszer kap meg, a bekapcsolás pillanatától (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b530ff39ab": {
+    "value": "Csevegések: a nagy forgalom alatt érkező csatornaüzenetek megtartják az ugrásaikat és az útvonalukat ahelyett, hogy az „eszközről” szöveget mutatnák (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_94ef5e9d02": {
+    "value": "Csevegések: egy közvetlen üzenet már nem marad „Küldés” állapotban egy rádiós felderítés után; tovább próbálkozik, és időben véget ér (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7bb0c46697": {
+    "value": "Csomópont-kapcsolat: azok a csomagok, amelyeket a csomópontod közvetlenül a kapcsolat megszakadása előtt hallott, már nem vesznek el; megjelennek a csevegésekben és az élő forgalomban, mint az összes többi (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d0082385eb": {
+    "value": "Az én csomópontom: a „Javítás és újraindítás” után az óra oldala már nem vár örökké; 2 perc után megmondja, mit kell ellenőrizni, ha a csomópont nem tér vissza (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ca23ea2630": {
+    "value": "Élő helymeghatározás: a térképen a „kapcsolat megszakadt” figyelmeztetés eltűnik, amint a csomópont újra csatlakozik (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f23337e7a1": {
+    "value": "Kontakt megosztása: a „Saját elérhetőségeim”, a QR-kód és a „Saját kulcs megosztása” mindig ugyanannak a csomópontnak a nevét és kulcsát osztja meg (a csatlakoztatottét, offline állapotban az utolsót), és már nem keveri két csomópont adatait (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b79d4e34ae": {
+    "value": "Csomópont-kapcsolat: az ESP32 csomópontok már nem veszítenek csendben parancsokat, ha sok megy ki egyszerre, például csatlakozás közben (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5a7e8402fc": {
+    "value": "Csomópont-kapcsolat: ha a csomópontod nem erősít meg egy beállítást vagy egy kontaktot, az alkalmazás ezt most közli, ahelyett hogy csendben elbukna, a megválaszolatlan csatornabejegyzésnél pedig 20 másodperc után az Újrapróbálás gomb jelenik meg (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_921acb3dc1": {
+    "value": "Az én csomópontom: egy másik companionra váltás után a név, az akkumulátor, az akkumulátorgörbe és az érzékelőcsempe már nem mutatja az előző eszköz értékeit (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_da2821e366": {
+    "value": "Közösségi feltöltés: egy másikkal azonos szerveren lévő egyéni példányt (például más témákkal) már nem töröl az alkalmazásfrissítés (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fdde8f194f": {
+    "value": "WiFi companion: egy másik WiFi companionra koppintva, amíg egy csatlakoztatva van, az alkalmazás most valóban átvált arra, a „WiFi-kapcsolat bontása” pedig teljesen megszünteti a régi kapcsolatot (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b3650a69ad": {
+    "value": "Csevegések: az Újrapróbálás csatlakoztatott csomópont nélkül mostantól ezt közli a beszélgetésben, ahelyett hogy nem csinálna semmit vagy elhasználna egy újrapróbálkozást (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4c8f631ad5": {
+    "value": "Csevegések: egy csatornaüzenet, amelynek a csomópontodtól érkező visszaigazolása még függőben volt, amikor a kapcsolat megszűnt, már nem marad örökre „Küldés” állapotban; „nincs ACK” jelenik meg Újrapróbálás gombbal (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ce495d660d": {
+    "value": "Az én csomópontom: az eszközkonzol már nem marad „Fut” állapotban, ha a válasz elvész; 20 másodperc után közli, hogy a csomópont nem válaszolt, és egy késői válasz már nem a következő parancs alatt jelenik meg (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1e124a1b70": {
+    "value": "Csomópontok: ha a csomópontoddal megszakad a kapcsolat egy átjátszókérés, élő helymeghatározás vagy hozzáférési lista közben, az alkalmazás ezt közli ahelyett, hogy „nincs válasz” üzenetet jelezne (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4f93e172e": {
+    "value": "Csevegések: a Válasz megérintése egy csatornaüzenetnél már nem törli azt, amit már beírtál; a megemlítés a szövegedhez kerül, az üres mező pedig továbbra is „@[Name]: ” szöveget kap, mint korábban (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6520674f23": {
+    "value": "Az én csomópontom: az üzemidő tovább számol, amíg a képernyő nyitva van, ahelyett hogy megfagyna (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5ba5db0304": {
+    "value": "Csevegések: a csomag részleteiben a hash és a transport kód kijelölhető és másolható; az iOS mostantól a transport kódot is megmutatja (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a191d4ac3a": {
+    "value": "Csevegések: két gyorsan egymás után küldött üzenet mindegyike a saját régiójában megy ki (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_751c568882": {
+    "value": "Nagy szöveg: a fülek feliratai, a csevegésszűrő és a szalagcímek a legnagyobb rendszerbetűtípussal is olvashatók maradnak (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_16047a4af3": {
+    "value": "iOS: a csevegés szerkesztőjének + gombja már nem marad rejtve, miután a menüjét máshová koppintva bezárták, és ismét a szövegmezőhöz igazodik.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_743770c0f2": {
+    "value": "Elforgatott térképek: az iránytűt a lefedettségi térképen már nem takarják el a térképgombok (iOS + Android), valamint az Android Térkép fülén.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_20ea809a24": {
+    "value": "Csevegések: egy csatornaüzenet, amely a csomóponton várakozik, amikor az alkalmazás újracsatlakozik, már nem vész el; ez főleg az üzeneteket gyorsítótárazó TCP-proxyn keresztüli kapcsolatokat érintette (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3de3af7ddf": {
+    "value": "Csevegések: a más nyelven kapott üzeneteken Fordítás gomb jelenik meg; a fordítás az eszközödön fut, az Eredeti megjelenítése pedig visszakapcsol; Beállítások > Csevegések > Fordítás (iOS 18 vagy újabb Apple Translationnel, Android Google ML Kittel a beleegyezésed után) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c1c7f95cc2": {
+    "value": "Csevegések: emoji reakciók csatorna- és közvetlen üzenetekre: nyomd hosszan a kapott üzenetet, Reagálás, válassz egy emojit; a reakciók címkékként jelennek meg az üzenet alatt, a címkére koppintva látod, ki reagált; a Beállítások > Értesítések > A saját üzeneteimre adott reakciók (alapértelmezés szerint bekapcsolva) jelzi az üzeneteidre érkező reakciókat. Kompatibilis a MeshCoreOne-nal; a meshcore-open reakciói fogadásra kerülnek (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0c1170489e": {
+    "value": "Csomópontok: egy csomópont részletoldala megmutatja azt az útvonalat, amelyen az utolsó advertje eljutott hozzád, ugrásonként, az átjátszók nevével, ahol ismertek (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8bace9e8ac": {
+    "value": "Csevegések: a @ beírása egy csatornaüzenetben megjeleníti a csatorna ismert feladóinak listáját; egy névre koppintva beszúrja a @[Name] szöveget és egy szóközt (iOS a szöveg végén egészít ki) (iOS + Android) (dm_c-05).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c7fb38d64e": {
+    "value": "Traceroute: az az ugrás, amelynek az előtagján más ismert átjátszók osztoznak, figyelmeztető sort kap, amely megnevezi őket (iOS + Android) (path-14).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_caae07bcfc": {
+    "value": "Beállítások, Csatornák: a „Public” csatorna mindig a lista tetején marad, egy kis kitűző ikonnal jelölve, a rendezési sorrendtől függetlenül (iOS + Android) (chan-20).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0744373934": {
+    "value": "Beállítások, Csatornák: a lista név vagy utolsó aktivitás szerint rendezhető; a csomópontodra telepített csatornák felül maradnak, az Android pedig mostantól úgy csoportosítja őket, mint az iOS (iOS + Android) (chan-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_666d64744d": {
+    "value": "Kontaktok: egy kontakt megosztás gombja mostantól a QR-kód mellett a „Megosztás zero-hop Advertként” lehetőséget kínálja, amely arra kéri a csomópontodat, hogy a kontakt advertjét egyszer elküldje rádión (iOS + Android) (impo-16).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_55241554e5": {
+    "value": "Beállítások: a Megjelenés részben Celsius vagy Fahrenheit közül választhatsz az érzékelők és csomópontok hőmérsékletéhez (iOS + Android) (tele-10).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8ab73b30ab": {
+    "value": "Csevegések: az el nem küldött szöveg beszélgetésenként mentésre kerül, és visszatér, amikor újra megnyitod a beszélgetést; a Beállítások > Csevegések > Piszkozatok mentése kikapcsolja, az „Az összes piszkozat törlése” pedig töröl mindent (iOS + Android) (dm_c-06).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_50521e496e": {
+    "value": "Csevegések: az üzenetben lévő koordinátapárok, például 53.550556,9.993333, linkek, amelyek a térképalkalmazást azon a helyen nyitják meg (iOS + Android) (dm_c-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9fffe431e8": {
+    "value": "Csatornák: a megosztott csatornalinkek és QR-kódok tartalmazzák a csatorna régióját (region_scope), egy ilyen link importálása pedig beállítja a régiót az új csatornán (iOS + Android) (regi-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_01f082826d": {
+    "value": "Csevegések: az üzenetben lévő e-mail-címek linkek; megerősítés után megnyílik a levelezőalkalmazás (iOS + Android) (dm_c-13).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9f7f7d0dc4": {
+    "value": "Átjátszó részletei: egy átjátszó pingelése mostantól előbb figyelmeztet, ha más ismert átjátszók vagy szobai szerverek osztoznak az ugrás-hashén, mert bármelyikük válaszolhat; a „Ping mindenképpen” elküldi a pinget, a Mégse nem küld semmit (iOS + Android) (path-32).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ee4c63aee7": {
+    "value": "Csevegések: a keresőmező mostantól a csevegéseidben és csatornáidban lévő üzeneteket is megtalálja; egy találat az adott üzenetnél nyitja meg a beszélgetést (iOS + Android) (dm_c-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_572aff59ce": {
+    "value": "Csevegések: a küldés gomb minden küldés után egy másodpercet vár, így egy dupla koppintás már nem küld ki egy üzenetet kétszer (iOS + Android) (dm_c-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5bb0c5c40": {
+    "value": "Csevegések: a Beállítások > Csevegések > Kijelző > „Képernyő bekapcsolva tartása beszélgetés közben” (alapértelmezés szerint kikapcsolva) megakadályozza, hogy a képernyő magától kikapcsoljon, amíg egy beszélgetés meg van nyitva, és az alkalmazás előtérben van; szerepel a biztonsági mentésekben (iOS + Android) (dm_c-10).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f21de6cd54": {
+    "value": "Csevegések: a Beállítások > Csevegések > Üzenetmező > „Üzenetmező fókuszálása megnyitáskor” (alapértelmezés szerint kikapcsolva) egyszer előhozza a billentyűzetet, amikor megnyitsz egy beszélgetést, olvasatlan üzenetekkel is, de soha nem keresési találatból érkezve; szerepel a biztonsági mentésekben (iOS + Android) (dm_c-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b1a76a6031": {
+    "value": "Csevegések: egy közvetlen beszélgetés címsora a név mellett megmutatja a kontakt avatarját (ugyanaz a kerek avatar, mint a csevegéslistában); rákoppintva megnyílnak a kontakt részletei (iOS + Android) (dm_c-24).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3b019f8c40": {
+    "value": "Csevegések: az a csatorna, amelynek értesítései „Ki” állásra vannak állítva, elnémított harang ikont mutat a csevegéslistában (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ebf0702d0f": {
+    "value": "Csevegések és Beállítások > Csatornák: az a csatorna, amelynek saját kulcsa van (nem vezethető le a nevéből, tehát nem hashtag csatorna és nem Public), egy lakat ikont mutat a neve mellett (iOS + Android) (chan-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3e7dd376de": {
+    "value": "Traceroute és átjátszó szomszédok: jelerősség-sávok minden SNR-érték mellett, a Beállítások > Személyre szabás küszöbértékei és színei szerint (iOS + Android) (path-30).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4fb49de53f": {
+    "value": "Az én csomópontom: rögzített megosztott pozíció esetén (csomópont-GPS kikapcsolva) egy új „Pozíció törlése” gomb megerősítés után törli a mentett pozíciót (iOS + Android) (devi-18).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9d4ec4ff5c": {
+    "value": "Az én csomópontom: a pozíció-választó be tudja illeszteni a vágólapról a koordinátákat, például 53.5511, 9.9937 (iOS + Android) (devi-27).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5b1db9dd07": {
+    "value": "Az én csomópontom: egy új „Kapcsolat” sor alul megmutatja, hogy a companionod Bluetoothon vagy WiFi-n keresztül van-e összekötve (iOS + Android, conn-01).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_22c44ade39": {
+    "value": "Traceroute térkép: minden szakaszfelirat mostantól a két ugrás közötti távolságot is mutatja, például 12.3 dB · 340 m, ha mindkettő pozíciója ismert; a GPS nélküli ugrásoknál csak az SNR marad (iOS + Android) (path-31).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f6db696e8f": {
+    "value": "A Kontakt hozzáadása és a Csatorna hozzáadása képes meshcore:// QR-kódot olvasni fényképről vagy képernyőképről (iOS + Android) (impo-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eda41ba45e": {
+    "value": "Android: az aktív fülre újra koppintva visszalép annak első képernyőjére, az első képernyőn pedig a lista tetejére görget, mint az iOS-en (ui_m-03).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f857afaad2": {
+    "value": "Az én csomópontom: kapcsoló a WiFi companionhoz történő automatikus újracsatlakozások kikapcsolásához (hasznos, ha egy másik telefon osztozik rajta) (iOS + Android, conn-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12a91eed0c": {
+    "value": "Beállítások: egy új „Újdonságok” oldal felsorolja minden verzió kiadási megjegyzéseit a dátumával (iOS + Android) (ui_m-13).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd7f2feaac": {
+    "value": "Helymeghatározás: a Helymeghatározás mező pozíciósora mostantól a magasságot is mutatja egész méterben, ha a csomópont jelent ilyet; a 0 magasság „ismeretlennek” számít, és kimarad (iOS + Android) (tele-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3dbe222f77": {
+    "value": "Csomópont párosítása: a keresési lap megmutatja, miért nem jelenik meg csomópont (Bluetooth kikapcsolva, hiányzó engedély, a Bluetooth nem elérhető, vagy sikertelen keresés a hibakódjával és egy Újrapróbálás gombbal) (iOS + Android, conn-12).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d691a0f21e": {
+    "value": "Android 12 és régebbi: a Beállítások > Nyelv mostantól felsorolja az alkalmazás nyelveit, és egyedül a KiekR-t állítja át, mint az Android 13+ és az iOS alkalmazásonkénti nyelve (ui_m-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_bb544ba6cc": {
+    "value": "A rádió előbeállítások a hivatalos MeshCore listát követik: új Canada, Costa Rica, Hungary / Slovakia, Netherlands (Limburg) és USA - Southern California bejegyzések, a Brazil csatlakozik az Australia: SA, WA bejegyzéshez, az Australia (Narrow) 4/7 kódolási arányt használ, és olyan előbeállítás alkalmazása után, amelynél a hivatalos lista más útvonal-hash szélességet javasol, az alkalmazás felajánlja a beállítás frissítését (iOS + Android) (devi-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5544f0f0dc": {
+    "value": "Android: ugyanazon csatorna vagy közvetlen beszélgetés értesítései csoportosítva jelennek meg, mint az iOS-en (noti-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_23064af144": {
+    "value": "Csevegések: az üzenetmező melletti „+” szövegként beszúrja az üzenetbe a csomópontod pozícióját, a saját kontaktodat vagy egy mentett kontaktot, abban a formátumban, amelyet a hivatalos MeshCore alkalmazás olvas; semmi nem kerül elküldésre, amíg a küldésre nem koppintasz (iOS + Android) (dm_c-03).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e60ccf46f4": {
+    "value": "Beállítások > Csevegések: igény szerint automatikusan törölheted a 7, 30, 90, 180 vagy 365 napnál régebbi csatornaüzeneteket az alkalmazás megnyitásakor (alapértelmezés: soha; egy párbeszédablak előbb megmutatja, hány üzenet törlődik; a közvetlen üzeneteket és a szobákat soha nem érinti) (iOS + Android) (chan-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_aa66f0959d": {
+    "value": "iOS: az értesítések mostantól akkor is megjelennek, amikor a KiekR meg van nyitva, például egy másik csevegés üzenete, miközben egyet olvasol vagy a csevegéslistát böngészed; a megnyitott csevegés néma marad, mint Androidon.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6d7492900a": {
+    "value": "mapme.sh aktív feltérképezés: a helyek csak akkor számítanak meglátogatottnak, ha a csomópontod Bluetoothon csatlakozik; csomópont nélkül, vagy egy máshol lévő WiFi companionnal a telefon pozícióját már nem jelentik meglátogatottként, és a GPS sem fut miatta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5fa3f1895": {
+    "value": "Android: a Helymeghatározás mező koordinátái tizedesvesszőt mutattak olyan nyelveken, mint a német és a francia; mostantól tizedespontot használnak, mint az iOS-en (tele-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a113a6fa22": {
+    "value": "A rádió előbeállítás vagy a haladó rádióbeállítások módosítása már nem kapcsolja ki a companion továbbítási módját, ha azt máshol kapcsolták be.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e0320c9d9d": {
+    "value": "Android: a „Még szinkronizál a csomóponttal” értesítések és a csomóponton lévő két kontakttelepítési hiba mindig angolul jelentek meg; mostantól az alkalmazás nyelvét követik, mint az iOS-en.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9010a3cb66": {
+    "value": "Az érzékelő csomópontok saját részletoldalt kapnak: hozzáférési állapot, hozzáférés ellenőrzése / admin bejelentkezés, telemetria koppintásra, 1 ó / 6 ó / 24 ó előzmények és egy riasztáskártya; az érzékelő riasztásai saját listán vannak, egyszer értesítenek, és szerepelnek a biztonsági mentésekben (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7cb154adb3": {
+    "value": "Érzékelő admin: adminként bejelentkezve az érzékelő oldala advertet (flood / zero-hop), az óra olvasását és szinkronizálását, a továbbítási módot és az admin konzolt kínálja (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ae3e41b0a2": {
+    "value": "Érzékelő: a „Kijelentkezés” elfelejti a mentett bejelentkezést (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b73966019f": {
+    "value": "Szobai szerver admin: a szobaképernyő megkapja az átjátszó admin eszközeit: advert, óraszinkronizálás, „Közzététel szerverként”, telemetria, továbbítási mód, „A vendégek olvashatnak”, szobajelszó és az admin konzol (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cf705781aa": {
+    "value": "A szobai szerver állapota megmutatja a „Tárolt bejegyzések” és a „Továbbított bejegyzések” értékét (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3abe770b0a": {
+    "value": "Átjátszó részletei: az Admin / Vendég címke mostantól azt is mutatja, mennyi ideje jelentkeztél be utoljára.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d3e272a55d": {
+    "value": "A companion órája előre jár: egy új „Óra javítása” véglegesen megjavítja, az újraindítás helyett, amely soha nem segített (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_41c13daed9": {
+    "value": "Az én csomópontom: a companionod által megerősített GPS-intervallumot a rendszer megjegyzi, és companionként megjeleníti (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_255ee30a47": {
+    "value": "Átjátszó admin: a továbbítási mód be/ki, rádió előbeállítások a „set radio” parancshoz, az átjátszó órája közvetlenül a bejelentkezési válaszból, „Szomszédok felderítése”, egyetlen szomszéd eltávolítása hosszú nyomással és „Az összes szomszéd eltávolítása” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_59c9cfe0e6": {
+    "value": "Traceroute: a „Visszaút hozzáadása” az A, B, C útvonalból A, B, C, B, A útvonalat csinál oda-vissza nyomkövetéshez (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b38a36bc23": {
+    "value": "A saját régió nélküli csatornák megmutatják, melyik régióval mennek ki valójában („alapértelmezett: <régió>” a listában, „Nincs (alapértelmezett: <régió>)” a részleteknél), ha a companionodnak van alapértelmezett hatóköre (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_24cf09abe0": {
+    "value": "Régiók kezelése: a „Flood tiltása” a wildcard régión (*) előbb rákérdez, mert az átjátszó ekkor minden régió nélküli flood csomagot eldob (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd2aaa016b": {
+    "value": "A meshcore-analyzer.eu felé történő feltöltések csak HTTPS-en mennek; az iOS MQTT megbízhatóbb háttérfeltöltésekhez újra lett építve (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d7d7398511": {
+    "value": "Az én csomópontom: a rögzített megosztott pozíció és a csomópont-GPS mostantól vagy-vagy: rögzített pozíció választása előbb rákérdez, és kikapcsolja a csomópont-GPS-t, így az advert valóban a választott pozíciót hordozza, újraindítás után is (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c3224998f6": {
+    "value": "A saját üzenetek az alkalmazás újraindítása után visszaestek „Küldés” állapotba, és soha nem lehetett újrapróbálni őket; a megszakadt küldések mostantól „nincs ACK” állapotot mutatnak újrapróbálással (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_630462c494": {
+    "value": "Egy üzenet újrapróbálása összeomolhatta a csevegéslistát (Android), vagy kétszer jelenítette meg az üzenetet.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a6cf3f6996": {
+    "value": "Android: összeomlás, amikor a rendszer megtagadta a háttérkapcsolati szolgáltatás indítását.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_23f8ea1384": {
+    "value": "Android: WiFi companion esetén egy megszakadt kapcsolat leállította a háttérszolgáltatást, így az csak az alkalmazás újbóli megnyitása után csatlakozott újra.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fbe5c20574": {
+    "value": "Android: az alsó lapok gyors lehúzás után folyamatosan fel-le ugráltak.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_431bbeabcb": {
+    "value": "iOS: sok figyelmeztetés, szalagcím, párbeszédablak és felirat (a Régiók kezelését is beleértve) minden nyelven angol volt.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b0ecd6da60": {
+    "value": "Egy csak olvasási jogú szobavendégnek megjelentek az admin eszközök (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dce1491a51": {
+    "value": "Érzékelő / szoba bejelentkezés és telemetria: a companion hibája mostantól azonnal megjelenik, nem 30 mp után „nincs válasz”; az oldal szalagcíme a megfelelő csomóponttípust nevezi meg (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_17d960d2ba": {
+    "value": "Az én csomópontom: a GPS bekapcsolása GPS-modul nélküli alaplapon mostantól azt mondja: „Ezen a firmware-verzión nem támogatott”, ahelyett hogy csendben visszabillenne (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7ded8fc837": {
+    "value": "Lefedettségi térkép: a „Beállítások megnyitása” mostantól a Fedezeti feltöltést nyitja meg (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fb5c920be4": {
+    "value": "Közösségi feltöltés: a bróker hibái (elutasítva, nem elérhető, JWT) a te nyelveden jelennek meg, Androidon pedig a rossz jelszavú brókert öt próbálkozás után kikapcsolja, mint az iOS, ahelyett hogy örökké újrapróbálkozna.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7d34901987": {
+    "value": "Lefedettség: a saját adásaid, az ugyanattól az autótól kétszer hallott ismétlések és a veled utazó átjátszó már nem festenek hamis lefedettséget (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_32a7449976": {
+    "value": "A hosszú csomópontnevek már nem vágódnak le az első szóköznél a Csomópontok listában (Android); a részletoldalak mostantól a teljes nevet mutatják a fejlécben lévő kártyán, és az átkerül a felső sávba, amint kigörgetted a képből.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e8f147ced9": {
+    "value": "Kontakt helymeghatározása: kérd le a GPS-pozícióját igény szerint (az akkumulátorfeszültsége akkor is megjelenik, ha a válaszban nincs pozíció), kövesd a térképen a telefonodhoz viszonyított távolsággal és irányszöggel (a térkép helymeghatározási hozzáférést kér, és jelzi, ha az ki van kapcsolva), vagy indíts egy korlátozott, 15 perces élő munkamenetet (legfeljebb 16 kérés, csak ismert útvonalon vagy közvetlen rádiótávolságon keresztül, soha nem mesh flood) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b7e0404114": {
+    "value": "Szobai szerver admin: a hozzáférési lista ugyanazt a képernyőt használja, mint az átjátszó: a neveket a kontaktjaidból és a hallott advertekből oldja fel, companiont adminként adhatsz hozzá kiválasztással vagy a kulcsának beírásával, a hozzáférés visszavonható; egy megjegyzés elmagyarázza, hogy a szobai szerver csak az admin jogúakat jelenti (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_38a894b33d": {
+    "value": "Android: egy szomszédra koppintva az átjátszó oldalán megnyílik az adott átjátszó, mint az iOS-en.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_83e58ada30": {
+    "value": "Az én csomópontom → Telemetria megosztása: válaszd ki, ki kérheti le a csomópontodtól az akkumulátor-/állapotadatokat, a helyadatokat és az érzékelőadatokat (senki, kiválasztott kontaktok vagy mindenki); minden kontakt részletei megmutatják, hogy jelenleg kérhet-e, kiválasztott kontaktok esetén kapcsolóval (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_bd9f85716e": {
+    "value": "Átjátszó admin: az átjátszó hozzáférési listájának kezelése. Nézd meg, mely companionoknak van hozzáférése (a nevek a kontaktjaidból és a hallott advertekből oldódnak fel), adj hozzá companiont kiválasztással vagy a kulcsának beírásával, válts az Admin és az Olvasás között, vagy vond vissza a hozzáférést (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8d9e2f7c80": {
+    "value": "Táblagépek: a „Telefonos elrendezés kényszerítése” beállítás a telefonos elrendezést mutatja táblagépeken és iPaden (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_856f02d21e": {
+    "value": "iOS: a meshcore-analyzer.eu felé menő MQTT-feltöltések HTTPS-en folytatódnak, amíg az alkalmazás a háttérben van.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fad1e97542": {
+    "value": "Szobai szerver admin: a szobaképernyő már nem kéri el a szobától a hozzáférési listát minden megnyitáskor; a lista akkor töltődik be, amikor megnyitod (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_91f23f5979": {
+    "value": "Az élő helymeghatározás mindig a teljes 15 percig fut, hacsak le nem állítod; egy megválaszolatlan kérés csak egy tippet mutat. A külön „Keresés a meshben” gomb megszűnt: ugyanazt csinálta, mint a „Lekérés most” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_402985c0fd": {
+    "value": "Android: a megjelenés közelebb került az iOS-hez: kapszula alakú szűrők és fülkijelző, kerek színes csomópont-avatarok, tágasabb listák, kerek térképgombok, sötét térkép sötét módban, a csomópont részleteinek fejléce kártyán.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_89921da745": {
+    "value": "„Közvetlen vétel”: az egy átjátszóhoz tartozó ismeretlen rövid azonosítók össze lesznek vonva az adott átjátszó sorába (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f36f7fb029": {
+    "value": "Android 8-tól 11-ig: a „Közvetlen vétel” megnyitása (a bal felső jeljelzőre koppintás a Csevegésekben) összeomlasztotta az alkalmazást.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_921d630883": {
+    "value": "Egy csatornakatalógusban szereplő csatorna hozzáadása (a legtöbb hashtag csatorna) kikapcsolva hagyta az értesítéseit (se riasztás, se alkalmazásikon-számláló); mostantól minden üzenetnél értesít, mint bármely más hozzáadott csatorna (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d5770b406c": {
+    "value": "iOS: a legújabb üzenet hosszú nyomása nyitott billentyűzettel az egész csevegést feketére váltotta az üzenetmenü megnyitása helyett.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c0511ab40a": {
+    "value": "Átjátszó állapotelőzmények: a vételi hibák az átjátszó újraindulása után nagy negatív változást mutattak (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0125da79a2": {
+    "value": "Az én csomópontom: a GPS „Fix” állapotot mutatott 0.0000, 0.0000 pozícióval, amikor a modulnak még nem volt pozíciója (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9f8fdabb5c": {
+    "value": "„Közvetlen vétel”: az ugrásokat egy átjátszóhoz csak a kulcs előtagja alapján rendeli, soha nem névegyezés alapján; „nem egyértelmű” csak akkor, ha két vagy több átjátszó egyezik, egyébként „ismeretlen átjátszó” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e314ec5cbe": {
+    "value": "Android: ha az alkalmazás Világos módra volt állítva, miközben a telefon sötét módban volt, az állapotsor ikonjai láthatatlanok voltak.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9590293af8": {
+    "value": "Android: a hosszú nyelveken (pl. magyarul) a fülek feliratai szó közepén tördelődtek.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ab51d3338e": {
+    "value": "Egy kontakt hozzáadása a csomópontodhoz, amikor nem volt ismert útvonal hozzá, „csak közvetlen szomszédok” értékre állította flood helyett, így a közvetlen rádiótávolságon kívüli kontaktnak szóló üzenetek és helykérések soha nem érkeztek meg; most flood-ként kerül hozzáadásra, az újbóli hozzáadás (pl. kedvencnek jelölés) pedig megtartja a csomópont által megtanult útvonalat (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9c7ac62810": {
+    "value": "iOS: egy WiFi companion „Kapcsolat bontva” állapotot mutatott minden alkalommal, amikor az alkalmazás visszatért a háttérből: a küldés le volt tiltva, és a csomópontra koppintás nem csatlakozott újra, noha az üzenetek tovább érkeztek; a kapcsolat mostantól csatlakoztatottként marad megjelenítve (akkor is, ha kikapcsolt Bluetooth mellett koppintasz egy Bluetooth companionra).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b19c9500df": {
+    "value": "Szobai szerver: kijelentkezés után, vagy miután eltávolítottad a saját bejegyzésedet a hozzáférési listából, a szobaképernyő tovább mutatta az „adminként bejelentkezve” állapotot, és nem kínált újabb bejelentkezést (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_74038dced4": {
+    "value": "Több nyelv teljesen mást nevezett a szobai szervernek (pl. szobaszerviz-személyzet, hotelszoba, hálószoba); a kifejezés mostantól helyes és egységes 23 nyelven.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c26771b9b9": {
+    "value": "Egy kontakt kedvencnek jelölése (vagy a csomópontra való újbóli hozzáadása) már nem törli azokat a telemetria-/helyengedélyeket, amelyeket egy másik alkalmazás adott a kontaktnak a csomóponton (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d72d9c06c1": {
+    "value": "A companion rádión keresztül olvasott hozzáférési listák a legtöbb bejegyzésszámnál „nincs válasz” eredménnyel tértek vissza (a válasz kitöltése nem lett eltávolítva); ez a szobai szerver hozzáférési listáját is érintette (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30cbe39a24": {
+    "value": "Csevegések: „Kedvencek rögzítése felülre” kapcsoló a ⋮ menüben. Alapértelmezés szerint kikapcsolva: az Összes lista ismét tisztán a legutóbbi üzenet szerint rendez; bekapcsolva a kedvenceket előre teszi, mint a 0.7.2/0.7.3 verzióban. A biztonsági mentéssel utazik (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6e679b5776": {
+    "value": "A „Közvetlen vétel” lap az SNR mellett az RSSI-t is mutatja, átjátszónként és csomagonként (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_afff0dfad1": {
+    "value": "Android táblagépek: a lista | részletek osztott nézetben a csevegéslista elrejthető a beszélgetés felső sávjából, így a csevegés megkapja a teljes szélességet (az iPaden ott a rendszer oldalsáv-kapcsolója).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3df103f3c1": {
+    "value": "Android: egy olvasatlan üzeneteket tartalmazó csevegés megnyitása az előzmények közepén landolt az „Új üzenetek” elválasztó helyett: a régebbi oldalak betöltője korábban lefutott, mint a megnyitáskori görgetés megérkezett.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7d9f4694a2": {
+    "value": "iOS: egy megnyitott csevegésbe való visszatérés (pl. fülváltás közben) visszaugratta a listát a régi „Új üzenetek” elválasztóhoz.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f1ab6b8cf6": {
+    "value": "„Közvetlen vétel” lap: kis telefonokon vagy nagy szöveggel a „Csomagok: N” betűnként tördelődött új sorba; most külön sorba kerül (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0e435599db": {
+    "value": "Android táblagépek: a csevegéslistában egy közvetlen üzenet sora elvesztette a nevét, és a „Nem a csomóponton” címke betűnként tördelődött.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f521ffa6c3": {
+    "value": "iPad: az osztott részletnézet a csatornaváltás után tovább az előző csatorna üzeneteit mutatta.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cc7c24b1c9": {
+    "value": "Átjátszó konzol: a most elküldött parancs azonnal függő sorként jelenik meg pörgő jelzéssel, amíg a válasz (vagy az időtúllépés) le nem váltja (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ca8569aad9": {
+    "value": "A csatornaütközési szalagcím mostantól megnevezi az érintett csatornát („Csatornaütközés: X” / „N csatornaütközés: X és további”) puszta szám helyett; az ütközési képernyő azonos nevű ütközésnél megmutatja mindkét oldal kulcs-ujjlenyomatát; egy megoldatlan, azonos nevű ütközésben elakadt csatorna „Konfliktus nyitva” jelvényt kap a csatornalistában (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_010519faec": {
+    "value": "Android, hálózati helyszolgáltató nélküli telefonok (GrapheneOS, Google Location Accuracy kikapcsolva): a Fedezeti feltöltés felkínálja a „GPS használata akkumulátorról” lehetőséget (alapértelmezés szerint kikapcsolva), hogy a KiekR meg tudja határozni magát, amíg mesh-forgalmat hall, akkor is, ha nem tölt; minden más telefonon semmi nem változik.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e7dba25e08": {
+    "value": "Android táblagépek: a Csevegések lista | részletek nézetben nyílnak: a csevegéslista balra marad, a beszélgetés kitölti a jobb oldalt (az iPaden ez a 0.2.3 óta megvan).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7995ba255d": {
+    "value": "Android táblagépek (600 dp és szélesebb): az öt szakasz egy bal oldali navigációs sávba kerül, amely minden képernyőn látható marad (a csevegésen belül is), az alsó sáv helyett, amely a mélyebb képernyőkön elrejtőzött (az iPad már megtartja a fülsorát).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_11b74abb22": {
+    "value": "Csevegés: amíg az előzményekben visszagörgetsz, a nap (Ma / Tegnap / a hét napja / dátum) az üzenetek tetején rögzítve marad, így egy üzenet ideje soha nem félreérthető (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b2d55fadd0": {
+    "value": "Csevegések: az „Összes megjelölése olvasottként” az új ⋮ menüben a keresőikon mellett: egy lépésben törli az összes jelvényt (megerősítéssel), hasznos biztonsági mentés importálása vagy hosszabb szünet után (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a1a247e78b": {
+    "value": "A kikapcsolt Bluetooth néven van nevezve: az „Az én csomópontom” oldal és a kapcsolati szalagcím „A Bluetooth ki van kapcsolva” szöveget mond puszta „Kapcsolat bontva” helyett; Androidon a Csatlakozás / Párosítás / az új tippsor megnyitja a rendszer „Bluetooth bekapcsolása” párbeszédét, és a csatlakozás folytatódik, amint engedélyezed (iOS-en a tipp látható: az iOS nem tudja helyetted bekapcsolni a Bluetoothot).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3099fb3baa": {
+    "value": "Útvonalkódolás: új alapértelmezés, ugrásonként 3 bájt egyedi útvonalakhoz (korábban 1); a beállítások szövege a 3-at ajánlja (a 2 is működik), és a többbájtosat már nem nevezi kísérletinek. Ha magad soha nem választottál szélességet, a következő csatlakozáskor megkérdezi, hogy az alkalmazás értékét (3 bájt) vagy a csomópont értékét használja-e, vagy döntsön később (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12436ff43e": {
+    "value": "A nem személy kontaktoktól származó kósza üzenetek egyszeri takarítása (egy migráció utáni menet az első indításkor frissítés után) már nem zavar meg snackbarral/riasztással: továbbra is lefut és naplóz, csak csendben (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7fb688b21d": {
+    "value": "Közösségi szabályok (az első indítás kapuja és a Beállítások): a szövegoszlop olvasható szélességre van korlátozva, és táblagépen / iPaden középre igazított, ahelyett hogy végigfutna az egész képernyőn (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0394e25547": {
+    "value": "A nagy csatornák csevegési előzményei mostantól oldalanként töltődnek be a legutóbbi üzenetek helyett, a régebbi üzeneteket pedig felfelé görgetve igény szerint hozza be (korábban nem volt mód elérni semmit a friss ablakon túl). Egy egyszeri rendezési index migráció fut le az első indításkor ezen frissítés után (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_07b891bdf4": {
+    "value": "iOS: egy nagy csatorna görgetése, miközben csomagok érkeznek tovább, már nem rendereli újra a megnyitott beszélgetést más csatornák csomagjai miatt (a visszhang-/vételi számok, a kézbesítési állapot és a cím továbbra is élőben frissül).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8da91773eb": {
+    "value": "A Csomópontok fül már nem számol újra a háttérben minden egyes beérkező csomagnál (TestFlight CPU-jelentés) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_38fc286a39": {
+    "value": "iOS: a „Paths & lookup” beállításcím le van fordítva.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4affd88136": {
+    "value": "iOS: az MQTT-bróker szerkesztője mostantól teljesen le van fordítva: „QoS”, „Új bróker”, Megjelenítés/Elrejtés a haladó szakaszhoz, a „A név megadása kötelező” / „A szerver megadása kötelező” hibák, a „Minden csomagot továbbít?” párbeszédablak és az „N sorban” számláló minden nyelven még angol volt.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a9728fd20e": {
+    "value": "Fordítások: a fordítási katalógusban már meglévő javítások mostantól tényleg eljutnak a felhasználókhoz: a brazil portugál „Contatos” / „contato” / „arquivo” szavakat használja az európai portugál alakok helyett, az ír a szobaszinkronizálási számot a megfelelő helyre teszi, a számok körüli hiányzó szóközöket pedig kijavították cseh, dán, horvát, lett, máltai, norvég, lengyel és portugál nyelven (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3f6fdecdfa": {
+    "value": "Android: átjátszó konzol. Az első parancs után az előzmények lefagyottnak tűntek: az új bejegyzések a 280 dp-s doboz látható része alá kerültek, amely soha nem görgetett. A doboz mostantól megnyitáskor és minden parancs után a legújabb bejegyzésre görget (az iOS ezt már tette).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e2e065c63d": {
+    "value": "iOS: csomópont részletei. Az „Advert · Munkamenet frissítése” sor bármely pontjára koppintás (az „Advert” feliratra is) megnyitotta az átjátszó bejelentkezési lapját, mert egy List-sor továbbítja a koppintást a sor gombjának; mostantól csak maga a „Munkamenet frissítése” gomb teszi ezt.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5a4d2ec71": {
+    "value": "iOS: a csatornaütközési képernyő szakaszcímei és választógombjai minden nyelven angolok voltak; mostantól le vannak fordítva, a hosszú feliratok pedig tördelődnek, ahelyett hogy levágódnának.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e22496bf49": {
+    "value": "KiekR térkép (map.kiekr.app): egy csak vendég-bejelentkezéssel meglátogatott átjátszó már nem töltődik fel úgy, mintha te lennél az admin. Az automatikus bejelentkezés / firmware-lekérés / szomszédlekérés feltöltései mostantól azt a szerepet küldik, amely a bejelentkezésednek ténylegesen van, a vendégjelszóval történő bejelentkezéseket is beleértve (amelyeket a firmware 0-s szerepként jelent, és amelyek korábban szerepkör nélkül, vagyis adminként jutottak el a szerverre) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_26fcdde87a": {
+    "value": "Átjátszó konzol: a vendégjelszó törlése (`set guest.password ` semmivel a szóköz után) hatástalan volt. A záró szóközt levágták, mielőtt az átjátszóhoz ért, amely „unknown config” választ adott. Most sértetlenül érkezik meg. Egy normál, nem üres vendégjelszót ez nem érint (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_507924fb10": {
+    "value": "A közvetlen vétel felugró ablaka (koppints a jeljelzőre a Csevegésekben) át lett tervezve: egy infósor felül, átjátszónként egy sor, amely az azonosító hosszától függetlenül igazított marad, minden sor az utolsó hallás idejét és egy „Csomagok: N” számot mutat, legfeljebb az utolsó 5 csomagig kinyitható másolható csomagazonosítóval; legfeljebb 10 átjátszósorra korlátozva, és az az átjátszó, amelyet csak egy rövid, nem egyértelmű azonosító ismer, ennek megfelelően van megjelölve (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_2b6bf56b67": {
+    "value": "iOS: MQTT-bróker szerkesztő. A Port mező egy sima portszám beírása közben engedhette, hogy az iOS vesszővel tagolt javaslatot szúrjon be (pl. „8,883”); az automatikus javítás ott ki lett kapcsolva (és a szomszédos Keepalive mezőn is, amelyen ugyanez a hiány volt).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e739e26eac": {
+    "value": "iOS: a lefedettségi térkép „a hozzájárulás ki van kapcsolva” szalagcíme a statisztikakártya és a jelmagyarázat tetején jelent meg azok helyett, így mindkettő olvashatatlan lett; mostantól egyszerre pontosan egy látszik: a „ki” szalagcím, a „még nincs semmi feltérképezve” üzenet, vagy a statisztikakártya + jelmagyarázat.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_079106bdfd": {
+    "value": "iOS: a lefedettség-felfedezés csengése lehalkította más alkalmazások hangját (zene, podcastok) addig, amíg a lefedettségi képernyő nyitva volt, nem csak a 0.21 s-os hang idejére. A lehalkítás mostantól körülbelül egy másodperccel a csengő vége után megszűnik, így a lejátszás azonnal folytatódik, ahelyett hogy több másodperc késéssel hangosan jönne vissza.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e8c7e79621": {
+    "value": "Egy közvetlen üzenetes beszélgetés elveszíthette a saját ELKÜLDÖTT üzeneteidet: ha a másik fél csomópontját nem személyként hirdették újra (pl. átjátszó módba váltott), az időszakos kósza üzenet takarítás törölte a teljes beszélgetést vele, beleértve azt is, amit küldtél. Mostantól csak olyan üzeneteket távolít el, amelyeket kaptál, soha nem azokat, amelyeket küldtél (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9cabe45907": {
+    "value": "Companionhoz csatlakoztatott eszközök (BLE): egy ritka rádiódekódolási hiba alkalmanként torz, bináris kinézetű üzenetet adhatott vissza, amikor újracsatlakozás után szinkronizálta az offline üzenetsort. Mostantól ugyanúgy kiszűrik, mint az élőben kapott üzeneteknél, a szinkronizálás többi részének megakasztása nélkül (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c168dd69cf": {
+    "value": "iOS: egy átjátszó szomszédlistájának megnyitása, majd egy szomszéd saját részletképernyőjére koppintás 30+ másodpercre közel 100%-on rögzíthette a fő szálat, és növelhette a memóriát: a két megnyitott részletképernyő ciklusban újra és újra dekódolta egymás gyorsítótárazott szomszédadatait.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a355426abe": {
+    "value": "Lefedettség hálózati helyszolgáltató nélküli telefonokon (GrapheneOS vagy kikapcsolt Google Location Accuracy): a 0.7.2 óta minden GPS-pozíciót elutasított, és semmi nem gyűlt össze, miközben az alkalmazás 15 másodpercenként próbálgatta a hiányzó szolgáltatót. Az élő GPS-pozíciók (saját vagy más alkalmazásoktól) ismét számítanak, az élőállapot-ellenőrzés kétpercenkénti egy próbálkozásra ritkul, a Fedezeti feltöltés állapota pedig megnevezi a hiányzó hálózati helymeghatározást (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d2fc4be158": {
+    "value": "Android: egy olvasatlan üzeneteket tartalmazó csevegés megnyitása ismét az „Új üzenetek” elválasztónál landol, és ott is marad. A tail-follow javítás óta közvetlenül a legújabb üzenetre ugorhatott, elrejtve az elválasztót (tesztelői jelentés 2026-09-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c86f2c4c27": {
+    "value": "map.kiekr.app: egy átjátszóba való bejelentkezés vagy a szomszédlistájának frissítése már nem tölt fel újra egy korábbi látogatásból gyorsítótárazott firmware-verziósztringet. Ez az elavult sztring visszabillenthette a térképet egy régebbi verzióra közvetlenül azután, hogy az üzemeltető jelentette a frissítést. Mostantól csak egy friss firmware-verzió-lekérés jelenti azt.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eb09e734c6": {
+    "value": "Az átjátszó / szobai szerver hozzáférési listára vagy tulajdonosi adatokra vonatkozó kérései mostantól azonnal meghiúsulnak, ha a csomópont elutasítja a küldést, ahelyett hogy akár 25-60 másodpercig pörögnének (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b5a4adb720": {
+    "value": "Android: biztonsági mentés visszaállítása után a Csomópontok/Csevegések listák azonnal frissülnek, ahelyett hogy a visszaállítás előtti kontaktokat mutatnák a következő mesh-eseményig.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cabcca3b04": {
+    "value": "Egy olyan biztonsági mentés visszaállítása, amelyben a mapme.sh / aktív feltérképezés / meshcore-analyzer.eu hozzájárulás be van kapcsolva, ugyanúgy rögzíti a beleegyezés pillanatát, mint egy kézi bekapcsolás, így az e beleegyezés előtt gyűjtött minták nem töltődnek fel (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b6fb7c3d34": {
+    "value": "Biztonsági mentés: az „Aktív feltérképezés (valós H10)” kapcsoló mostantól mindkét platformon része a biztonsági mentésnek, és azonnal visszaáll (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0cae415152": {
+    "value": "Biztonsági mentés: a katalógus automatikus ellenőrzésének beleegyezése mostantól része a biztonsági mentésnek; Androidon egy külön beállításfájlból egyszeri migrációval átkerült a fő beállítástárba, így a kapcsoló megtartja az értékét frissítések és visszaállítások között (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5cb4a500ce": {
+    "value": "Biztonsági mentés: a Csere típusú visszaállítás (Replace) megtartja egy kontakt átjátszó szerepkörét/jogosultságait, firmware-szintjét és -verzióját, útvonalstatisztikáit, tulajdonosi adatait és frissítési idejét. Korábban ezek törlődtek, és csak a következő mesh-kontaktus után tértek vissza (iOS + Android, a régebbi csomagok továbbra is importálhatók).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_02efa41c55": {
+    "value": "Android: egy olyan biztonsági mentés visszaállítása, amelyben a kiekr.app lefedettség, a mapme.sh vagy a meshcore-analyzer.eu be van kapcsolva, mostantól azonnal elkezdi a gyűjtést. Korábban tétlen maradt az alkalmazás újraindításáig (az iOS-en ez már rendben volt).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a934bd781d": {
+    "value": "A csatlakozás utáni „Csatornák szinkronizálása… / Kontaktok szinkronizálása… / Üzenetek szinkronizálása…” címke és az átjátszó szerepkör-feliratok (vendég / csak olvasható / admin, „éppen most”) mostantól le vannak fordítva, ahelyett hogy mindig angolul jelennének meg (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c1013e4923": {
+    "value": "A fenti javítás előtti biztonsági mentés összefésüléséből maradt duplikált üzenetek (a 0.7.0/0.7.1 hordozhatta őket) ezen a frissítésen egyszer kitisztulnak, minden üzenet legrégebbi másolatát megtartva, az olvasatlan számokat pedig érintetlenül hagyva (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b705201feb": {
+    "value": "iPad: a beszélgetések váltása az osztott nézetben megváltoztatta a címet, de tovább az előző beszélgetés üzeneteit mutatta; mostantól minden beszélgetés a saját nézetében nyílik meg (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30d27b118d": {
+    "value": "mapme.sh: a hallott átjátszó- és szoba-adverteket mostantól jelenti a mapme.sh felé (név és, ha az advert hordoz ilyet, pozíció), hogy az átjátszók elhelyezést és frissítést kapjanak a közösségi térképen. Companion/személy adverteket soha nem jelent; csomópontonként óránként legfeljebb egy jelentés (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1172a4da72": {
+    "value": "mapme.sh: a feltöltések mostantól a csatlakoztatott csomópont rádió előbeállítását (frekvencia, sávszélesség, SF, CR) is hordozzák, így a minták a térképen a megfelelő előbeállítás-szűrő alatt jelennek meg (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ad3ef75593": {
+    "value": "Közösségi szabályok az első indításkor: egy rövid szabályrendszer (nincs zaklatás, gyűlölet, fenyegetés, illegális tartalom vagy spam), amelyet el kell fogadni az alkalmazás használata előtt; újra elolvasható a Beállítások → Közösségi szabályok alatt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6fd9e04bd7": {
+    "value": "Közvetlen üzenetes kontakt letiltása (nyilvános kulcs alapján) a csatorna-feladók mellett; a letiltott kontaktok eltűnnek a csevegéslistából, az olvasatlan számokból és az értesítésekből a feloldásig. A Beállítások → Letiltott felhasználók mostantól mindkettőt felsorolja (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3f7e8bc25b": {
+    "value": "Az alkalmazás mostantól értesítést mutat, ha a csomópont kontakttáblája tele van, és nem tud automatikusan hozzáadni egy hallott kontaktot. Ez korábban észrevétlen maradt.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_314d767a0e": {
+    "value": "iOS: a Csevegések és a Beállítások mostantól valódi kétoszlopos lista/részletek elrendezést használnak iPaden egy széthúzott egyoszlopos helyett.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9898f9a978": {
+    "value": "Android: az alkalmazás már nem ír diagnosztikai naplófájlt (`kiekr-diagnose.txt`) a Letöltések mappádba minden indításkor; a hátrahagyott fájl egyszer eltávolításra kerül. A naplók továbbra is elérhetők a Beállítások → Súgó és támogatás → Naplók megosztása alatt.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_00c81de551": {
+    "value": "Csevegéslista: a kedvenc csatornák, kontaktok és szobák ismét felül vannak rögzítve (köztük a legújabb elöl), és csillagot viselnek. A kedvenc jelző az augusztusi lista-újratervezés óta elvesztette a hatását a rendezésre (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_71887d94b3": {
+    "value": "Üzenet jelentése: az alfa-tesztelők visszajelzése után ismét kikerült. A feladó vagy egy közvetlen üzenetes kontakt letiltása megmarad, a letiltás pedig már nem küldi el a letiltott üzenetet a KiekR csapatának (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fa5a430477": {
+    "value": "mapme.sh / meshcore-analyzer.eu: csak az egyik bekapcsolása (a kiekr.app lefedettségi térkép kikapcsolva hagyásával) mostantól tényleg rögzít mintákat. Korábban semmit nem gyűjtött, így a feltöltési oldalak üresek maradtak, és a háttér-GPS soha nem kapcsolt be, megadott engedély mellett sem (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_18665e3618": {
+    "value": "Egy üzeneteket tartalmazó biztonsági mentés összefésülése már nem duplikál minden üzenetet (a saját biztonsági mentésed összefésülése korábban megduplázta a beszélgetési előzményeket és az összes olvasatlan számot) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d6c2187508": {
+    "value": "A biztonsági mentés összefésülése már nem duplikálja az MQTT-brókereket (minden összefésülés hozzáadott még egy másolatot a csomag minden brókeréhez, és minden másolat külön csatlakozott); a meglévő duplikátumok indításkor egyszer kitisztulnak (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7f72c8e36d": {
+    "value": "A biztonsági mentés visszaállítása megtartja a közösségi feltöltési identitásodat (mapme.sh térképész, analyzer, MQTT megfigyelő, meshcore.io): a Play és a weboldal APK-ja közötti váltás vagy egy új telefonra költözés már nem hoz létre második térképészt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1ce244d4be": {
+    "value": "Android: az alkalmazás már nem tartja egész éjszaka ébren a telefon CPU-ját Bluetooth-kapcsolaton. A 0.7.1 óta a kapcsolati szolgáltatás a teljes élettartama alatt CPU wake lockot tartott (akkor is, amikor egy kikapcsolt csomópontra várakozva parkolt), így a telefon soha nem lépett felfüggesztett állapotba (mért: 19 ó 41 p akkumulátoron, nulla felfüggesztés; egy Pixel 10 Pro XL felhasználó egy éjszaka alatt 100 %-ról <10 %-ra veszített). A wake lockot mostantól csak akkor tartja, amíg egy WiFi/TCP companion kapcsolat csatlakoztatva van, ami az egyetlen eset, amely ezt igényli (a kernel másodpercek alatt megszakítja egy felfüggesztett TCP-socketet); a Bluetooth RX a Bluetooth-vezérlőn keresztül magától felébreszti a CPU-t.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_36c2016083": {
+    "value": "Egy törölt kontakt a biztonsági mentés visszaállítása után is törölt marad: a „ne támaszd fel” jelölők a biztonsági mentéssel utaznak, így egy Csere módú import (vagy egy utána érkező companion advert) már nem hozhatja vissza (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9072152ca5": {
+    "value": "A companionod automatikus hozzáadási szabálya (mely adverttípusokat adja hozzá automatikusan a csomópont, és az ugrásszám-korlát) mostantól túléli a biztonsági mentést és a visszaállítást, ahelyett hogy alaphelyzetbe állna (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_285273c391": {
+    "value": "mapme.sh / meshcore-analyzer.eu: azok a fogadott csomagok, amelyek továbbítási ugrásai 1 bájtos hasheket használnak (a firmware alapértelmezése, vagyis szinte az egész forgalom), mostantól feltöltődnek; korábban csendben eldobták őket, mielőtt elhagyták volna a telefont (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8b125ad6fa": {
+    "value": "mapme.sh / meshcore-analyzer.eu: minden minta mostantól pontosan egyszer töltődik fel. Az alkalmazás megjegyzi, mit kézbesített már, ahelyett hogy minden feltöltési időközben újra elküldené a teljes 7 napos ablakot, és a cél bekapcsolása előtt gyűjtött mintákat soha nem küldi el neki (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8ba7a73ed7": {
+    "value": "meshcore-analyzer.eu: a feltöltések lapozva történnek (500 minta kérésenként); a szerver 2000 mintás korlátját meghaladó felhalmozódásokat korábban „too many samples” hibával elutasították, és soha nem kézbesítették (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d30ffbf08f": {
+    "value": "Android: a mapme.sh munkamenet-tokent a 24 órás élettartama alatt újra felhasználja, feltöltésenként új munkamenet helyett, és a szabványos (res-8) feltöltés már nem áll meg a legújabb 500 mintánál.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d3a07fe06a": {
+    "value": "Lefedettségi térkép: egy fogadott csomag mostantól csak akkor kerül hatszögbe, ha a telefon pozíciója bizonyíthatóan friss (életkor és mozgás korlátozva, munkamenet él). Amikor a telefon leáll a helymeghatározás szállításával (az alkalmazás a háttérben csak „Az app használata közben” engedéllyel, automatikus szünet, Bluetooth-kapcsolat ciklus), a csomagok már nem kerülnek az utolsó ismert cellába, amely akár egy városnyi (vagy országnyi) távolságra is lehetett (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f727ee3ddb": {
+    "value": "iOS: a helymeghatározási munkamenet életben marad a csomópont-kapcsolat megszakadásai alatt, amíg a lefedettségi hozzájárulás vagy az aktív feltérképezés be van kapcsolva; a helymeghatározási hibák és az automatikus szünetek mostantól érvénytelenítik a pozíciót ahelyett, hogy figyelmen kívül hagynák őket; egy álló telefon kétpercenként újra megerősíti a pozícióját.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_81611c45de": {
+    "value": "iOS: a lefedettségi hozzájárulás bekapcsolása mostantól úgy kéri a háttérbeli helymeghatározást, ahogy az iOS elvárja (ideiglenes „Mindig” az iOS által mutatott utólagos kérdéssel), ahelyett hogy a „Használat közben” szinten megállna.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
   }
 }

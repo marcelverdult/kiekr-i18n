@@ -3,7 +3,7 @@
     "language": "de",
     "name": "Deutsch",
     "managed_by": "kiekr-team",
-    "updated": "2026-12-11"
+    "updated": "2026-12-13"
   },
   "app_upgrade_body": {
     "value": "Öffne die App erneut, um die neue Version fertig zu laden.",
@@ -10846,10 +10846,6 @@
     "value": "Keine Versionshinweise verfügbar.",
     "_human": true
   },
-  "changelog_footer_english": {
-    "value": "Die Versionshinweise sind auf Englisch.",
-    "_human": true
-  },
   "settings_chats_retention_never": {
     "value": "Nie löschen",
     "_human": true
@@ -14062,5 +14058,1205 @@
   "settings_coverage_last_target_hint": {
     "value": "Der Wardriver-Modus lässt mindestens ein Coverage-Ziel eingeschaltet. Um alle Coverage-Uploads zu beenden, wähle auf der Sharing-Seite einen anderen Modus.",
     "_human": true
+  },
+  "changelog_entry_9983a0e38c": {
+    "value": "Betreuter Modus: Ein Betreuer legt eine PIN fest und genehmigt Kanäle und Kontakte; die App zeigt dann nur diese Chats, und neue Kontakte und Kanäle kann nur ein Betreuer hinzufügen. Betreuer können GPS am Funkgerät einschalten und bekommen eine einmalige Akku-Warnung, wenn das Funkgerät unter 20 Prozent fällt, ein Admin setzt eine vergessene PIN über Funk zurück, und ein Abschnitt „Grenzen“ nennt, was die Sperre nicht abdeckt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5c4cdebf7c": {
+    "value": "Mein Node: Eine Seite „Akku-Profil“ pro Node erkennt den Zelltyp (LiPo 1S oder 2S, LiFePO4, kein Akku) anhand der Messwerte, du kannst ihn auch selbst wählen, und eine Repeater- oder Room-Server-Seite zeigt einen Akku-Prozentwert, sobald du dort einen Zelltyp wählst (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_631cfc0b32": {
+    "value": "Akku: Wähle Sparsam, Normal oder Schnell dafür, wie oft der Akku ausgelesen wird, die Sekunden stehen unter Erweitert (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0da2d16c28": {
+    "value": "Karte: Typ-Chips über der Karte (Alle und die vier Node-Typen), Pins und Cluster in der Farbe ihres Typs, wobei das Alter als blassere Pins gezeigt wird, und ein Tipp auf einen Pin zeigt unten eine Karte mit Name, Hops, Alter und Entfernung, die den Node öffnet (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_75f0985809": {
+    "value": "Nodes: Eine Typ-Leiste mit der Anzahl der Nodes pro Typ („Alle N“) über der Liste, und das Auto-Add-Banner erscheint nur, wenn es ein Problem gibt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_2c9660ea4e": {
+    "value": "Live-Funk: Wechsle zwischen Pakete und Übersicht, mit festen Zeitfenstern von 10 Sekunden bis 1 Stunde und einer ruhigen Y-Skala; die Übersicht umfasst dasselbe Zeitfenster wie die Pakete (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_08ef9abd7c": {
+    "value": "Repeater-Konsole: Befehle bekommen ein Formular mit Wertebereichen und einer Risikowarnung, du kannst Vorgaben pro Befehl speichern, und Scripts führen einen Befehl nach dem anderen aus, warten auf jede Antwort und lassen sich als Datei oder QR-Code teilen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0e6a0219d6": {
+    "value": "Nachrichtendetails und Advert-Pfad: Die Hops eines Pfads und eines Advert-Pfads lassen sich antippen, die Nachrichtendetails zeigen Repeater-Namen, und der Advert-Pfad zeigt, wann der Advert empfangen wurde (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4fc6e0f25": {
+    "value": "Funk-Presets: Neues Preset „Germany (SF7)“ mit 869.618 MHz, 62.5 kHz, SF7, CR 4/8; die Preset-Liste hakt ein Preset nur ab, wenn genau eine Zeile zu deinem Node passt, und merkt es sich, nachdem du bestätigt hast (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_63305fe126": {
+    "value": "Chat: Halte in einem Kanal den Sendepfeil gedrückt, um die Region für diese eine Nachricht zu wählen (oder sie ohne Region zu senden oder wieder über die eigene Region des Kanals); die nächste Nachricht geht wieder über die Region des Kanals raus (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6e432387c5": {
+    "value": "Node koppeln: Das Sheet listet auch die Bluetooth-Geräte auf, mit denen dein Handy gekoppelt ist, und wenn nach 8 Sekunden kein Node auftaucht, listet der Schalter „Alle Bluetooth-Geräte anzeigen“ Geräte in der Nähe mit Namen und starkem Signal (höchstens 10, das stärkste zuerst), die die App nicht prüfen konnte; das hilft Handys und Tablets, die die Ankündigung des Nodes nie sehen. Ist das gewählte Gerät kein MeshCore-Node oder befindet sich der Node im Update-Modus, sagt eine Meldung das, statt dass die Verbindung einfach aus bleibt (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b0881f0e7d": {
+    "value": "Tastatur: Jeder Bildschirm mit einem Textfeld hat über der Tastatur eine Schaltfläche „Fertig“, und auch das Herunterziehen der Liste schließt die Tastatur; dein Text bleibt erhalten und „Fertig“ sendet nie. In einem Chat gibt es keine Schaltfläche „Fertig“ (sie würde den Zeichenzähler verdecken), ziehe dort die Nachrichtenliste nach unten. Das Umbenennen deines Nodes oder eines Repeaters, das Hinzufügen einer Region und das Bestätigen eines Werksresets sind jetzt Sheets: Return schließt nur die Tastatur, und die Aktion läuft nur über die Schaltfläche oben (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4907e1169a": {
+    "value": "Traceroute: Die Repeater-Seite hat neben Ping eine Zeile „Traceroute über bekannten Pfad“, wenn der Repeater einen gelernten Pfad hat; sie öffnet das Traceroute-Werkzeug mit diesem Pfad und dem Rückweg schon ausgefüllt und sendet nichts, bis du auf „Traceroute starten“ tippst (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_43499b7573": {
+    "value": "Karte: Behalte Abdeckungs-Hexagone 7, 30 oder 90 Tage (Standard 7) unter „Kartenverlauf“ in den Abdeckungseinstellungen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f47fd247f3": {
+    "value": "Benachrichtigungen: Wenn die App sich neu verbindet und mehrere wartende Nachrichten von deinem Node abholt, bekommst du pro Chat eine Benachrichtigung, die zeigt, wie viele neue Nachrichten eingetroffen sind, statt einer pro Nachricht (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cddc11e1b7": {
+    "value": "Nodes: Der Tab „Nodes“ zeigt, ob Auto-Add an ist, und verlinkt auf die Auto-Add-Einstellungen, auch unter „In der Nähe suchen“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0506746ff0": {
+    "value": "Regionen: Kanäle und Kontakte können ohne Region senden, auch wenn dein Node eine Standardregion hat: Wähle in der Regionsliste „Ohne Region“ (mit einer Standardregion des Nodes braucht das Firmware v12 oder neuer), die Chat-Leiste weist darauf hin, und eine empfangene Kanalnachricht bietet „Ohne Region antworten“ für eine einzelne Antwort an. Die Kanalliste nennt einen Kanal ohne eigene Region jetzt wie die Regionsliste „Standard des Nodes“ und nicht mehr „unscoped“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c975eba7e8": {
+    "value": "Traceroute: „Präfix eingeben“ fügt einen Hop über sein Hex-Präfix hinzu (zum Beispiel A3), für einen Repeater, den die App nicht kennt; bekannte Repeater mit diesem Präfix werden unter dem Hop aufgelistet, und ein kurzes Präfix lässt den ganzen Trace so viele Bytes pro Hop verwenden, was die Liste anzeigt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_383b561fa6": {
+    "value": "Live-Ortung: Das Schließen der Karte beendet eine laufende Live-Sitzung nicht mehr. Solange sie läuft, zeigt eine grüne Leiste über der Tab-Leiste auf jedem Bildschirm den Kontakt, die verbleibende Zeit und eine Schaltfläche „Stopp“, und ein Tipp darauf öffnet die Karte des Kontakts; die Sitzung endet, wenn du auf „Stopp“ tippst, die 15 Minuten um sind oder die Verbindung endet (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_285fc6c7a9": {
+    "value": "Mein Node: Eine Zeile „Node-Uhr“ in den Einstellungen zeigt, ob die Uhr deines Nodes mit dem Handy übereinstimmt, und wenn sie vorgeht (Adverts werden dann eventuell ignoriert), führt eine Warnzeile oben zur Uhr-Reparatur; der Uhr-Chip in der Kopfzeile, das Banner und der Tipp auf „Uhr-Sync“ entfallen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd496e69fa": {
+    "value": "Mein Node: Wenn die Standardregion oder die Pfad-Hash-Breite deines Nodes von der App abweicht, kommen die beiden Fragen nacheinander, „Später entscheiden“ gilt, bis sich ein Wert oder der Node ändert, und über eine Zeile „Node weicht von der App ab“ in den Einstellungen kannst du später entscheiden (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ea7efee937": {
+    "value": "Regionen: Die Regionsliste in der Regionsverwaltung des Nodes zeigt die Badges „Standard“ und „Home“ an den passenden Regionen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_de7975e6ae": {
+    "value": "Demo-Modus: „Demo ohne Gerät ausprobieren“ auf dem Verbindungsbildschirm öffnet KiekR mit simulierten Kontakten; es wird nichts gesendet, und „Demo beenden“ bringt deine eigenen Daten zurück (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e02632c96a": {
+    "value": "Script-Editor: Wähle einen Befehl aus einer Liste mit Kategorien und einem Suchfeld (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3bcd4dfcc6": {
+    "value": "Einstellungen: Eine Zeile „App beenden“ fragt zuerst nach, beendet dann die Verbindung zu deinem Node und stoppt Hintergrunddienste und das Teilen, bis du die App wieder öffnest; deine Einstellungen und wartende Nachrichten bleiben erhalten (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9934da17c0": {
+    "value": "Teilen: Die Seite „Abdeckung“ hat für jedes Abdeckungsziel einen Schalter und erscheint nur im Wardriver-Modus; der Wechsel zum Wardriver fragt nach der Standortberechtigung, und um alle Abdeckungs-Uploads zu stoppen, wählst du auf der Seite „Teilen“ einen anderen Modus (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f2ea745ea7": {
+    "value": "Teilen: Die Wardriver-Bestätigung sagt, wohin deine Abdeckung geht (meshcore-analyzer.eu, mapme.sh) und unter welchem Mapper-Namen, mit dem Hinweis, dass ein Mapper-Name dein echter Name sein kann; Observer und Wardriver fragen nach deinem IATA-Code (Observer auch nach dem Observer-Namen), bevor sie an LetsMesh oder einen eigenen Broker senden (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_912568c96f": {
+    "value": "Community-Upload: Observer-Pakete und Abdeckungs-Stichproben tragen die Funkeinstellungen, mit denen sie gehört wurden, und Pakete für analyzer.eu werden nach 24 Stunden ohne Upload verworfen. Neue Installationen laden auch über mobile Daten hoch (Nur WLAN ist aus); ein Update ändert deine Wahl nie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c109703ce9": {
+    "value": "Benachrichtigungen: Die Warnung bei niedrigem Akkustand hat eine eigene Benachrichtigungskategorie „Akku niedrig“, sodass du sie in den Systemeinstellungen stummschalten oder ändern kannst, ohne Nachrichtenbenachrichtigungen anzufassen (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_99b7c3f0c0": {
+    "value": "Farben: Unter Einstellungen > Darstellung und Sprache > Farben änderst du die Farben der App, getrennt für hell und dunkel, mit einem Preset „Hoher Kontrast“, und exportierst und importierst deine Farben als Datei (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_232a4ef7e0": {
+    "value": "Chats: Avatare in der Chatliste sind Ringe in der Farbe der Art (direkt grün, Room violett, Kanal neutral); Grün bedeutet jetzt nur noch eine Person oder live, und der Zähler für Ungelesenes und die Uhrzeit sind neutral (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6ddd3ac38d": {
+    "value": "Konsole: Die Befehlszeile bricht lange Befehle über bis zu vier Zeilen um und sendet mit einem kleinen runden Pfeil-Button, der weiter vom Text entfernt sitzt, sodass man ihn beim Setzen des Cursors ans Ende nicht mehr trifft; Enter auf der Tastatur sendet (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d373251cf1": {
+    "value": "Repeater- und Sensor-Seite: Während eine Anfrage läuft (Statistik, Telemetrie, Trace, Besitzer, Regionen, Nachbarn, Firmware, Anmeldung), bleiben die anderen Anfrage-Buttons nutzbar; ein zweiter Tipp wartet, bis er dran ist, und zeigt seine Position mit einem Abbrechen-Button. Befehle, Ping, Umbenennen und Advert warten weiterhin, bis nichts anderes läuft (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_342bffe4dc": {
+    "value": "Chats: Webadressen und Telefonnummern in einer Nachricht werden jetzt auf iPhone und Android gleich erkannt: Telefonnummern sind auch auf Android Links (zuerst die übliche Link-Prüfung, dann die Wähl-App), kiekr.app ist auf dem iPhone ein Link, und Dateinamen wie config.json oder main.py sind auf Android keine Links mehr (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3105d3757a": {
+    "value": "Backup: Das MeshCore-kompatible JSON enthält jetzt Kanalregionen und Regions-Schlüssel im Format der offiziellen MeshCore-App 1.50, in beide Richtungen; beim Import einer solchen Datei werden ihre Regionen hinzugefügt und jeder Kanal kommt wieder in seine Region, und eine darin enthaltene Aufbewahrung erscheint in den Chat-Einstellungen nur als ausstehend, bis du sie bestätigst (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_160f38d836": {
+    "value": "Chats: „Meine Position teilen“ im Plus-Menü fügt jetzt einen Kartenlink (https://maps.google.com/?q=lat,lon) ein, der in Google Maps, Apple Karten oder im Browser öffnet, statt bloßer Koordinaten; der Link ist länger und braucht daher mehr freien Platz in der Nachricht (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c0e3f3782b": {
+    "value": "WLAN-Companion: Die App hält das Handy nicht mehr die ganze Zeit wach, solange es über WLAN verbunden ist (Android), und nach einer verlorenen WLAN-Verbindung versucht sie es immer langsamer erneut, nach den ersten 9 Minuten alle 15 Minuten statt alle 30 Sekunden (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b3c4b30295": {
+    "value": "Repeater-Konsole: Befehle hängen nicht mehr mit endlosem Spinner, wenn die Antwort auf einen früheren Befehl verloren ging; wartende Befehle behalten die Reihenfolge, in der du sie gesendet hast, und bekommen spätestens dann eine Antwort, wenn die Verbindung endet (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0f647b1366": {
+    "value": "WLAN-Companion: Wenn dein WLAN wegfällt und das Handy mit mobilen Daten und einem VPN (zum Beispiel WireGuard) zu deinem Heimnetz unterwegs ist, verbindet sich die App jetzt von selbst über den Tunnel wieder mit einem Companion mit privater Adresse (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_335501fd33": {
+    "value": "Chats: Das erneute Senden einer Nachricht, die als Antwort in einer Region gesendet wurde (zum Beispiel „In #de-mitte antworten“), behält diese Region, statt auf den Bereich des Kanals zurückzufallen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_723e734aa2": {
+    "value": "Chats: Beim Einfügen eines langen Textes wird dieser nicht mehr am Funklimit abgeschnitten; das Feld zeigt rot an, wie viele Bytes zu viel sind, das Senden wartet, bis du kürzt, und der Entwurf behält den vollen Text (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e9b8b3e18c": {
+    "value": "Repeater-Anmeldung: Ein Repeater, der wegen eines defekten Pfads nie geantwortet hat, antwortet wieder. Ein Kontakt kann nicht mehr Hop seines eigenen Pfads sein (so eingetippte Pfade werden abgelehnt, gespeicherte oder gelernte werden bereinigt), und ein Pfad, der nur den Repeater selbst enthält, bleibt nicht mehr auf deinem Node zurück (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6d3f089612": {
+    "value": "Mein Node: „Verbindung stoppen“ beendet einen Verbindungsversuch zu einem nicht erreichbaren Node sofort statt erst nach 45 Sekunden (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eedaa8ce83": {
+    "value": "Koppeln: Wenn die erste Verbindung zu einem Node direkt nach dem Scan auf manchen Handys fehlschlägt, versucht die App es von selbst noch einmal, und eine fehlgeschlagene Verbindung zu einem neuen Node verbindet im Hintergrund nicht mehr den vorherigen neu (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f26d0bc02a": {
+    "value": "Koppeln: Das Einschalten von Bluetooth aus „Mein Node“ startet keinen versteckten Scan mehr, und das Koppel-Sheet findet Nodes in der Nähe direkt nach dem Erteilen der Standortberechtigung statt erst nach einem Neustart der App (Android 8 bis 11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d996d31a0e": {
+    "value": "WLAN-Companion: Die App friert nicht mehr ein („App reagiert nicht“), während sie auf einem ausgelasteten Handy versucht, einen verlorenen WLAN-Companion zu erreichen (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eb6549bc6e": {
+    "value": "Traceroute und Ping: Ein Repeater muss nicht mehr zuerst auf deinem Node hinzugefügt werden, sodass ein Trace dorthin keinen älteren Kontakt mehr von einem vollen Node verdrängen kann (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d54e7066a2": {
+    "value": "Chats: Deine eigene Direktnachricht erscheint nicht mehr ein zweites Mal als Nachricht des Kontakts; bereits gespeicherte Kopien werden beim nächsten Start bereinigt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5b6d3686d2": {
+    "value": "Mein Node: Ein neuer Node-Name wird nach dem Speichern sofort angezeigt und springt auf den vorherigen Namen zurück, wenn der Node ihn ablehnt, nicht bestätigt oder die Verbindung vorher abbricht (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4a4731514": {
+    "value": "Community-Upload: Das Aus- und Wiedereinschalten eines Upload-Ziels lädt die Pakete der letzten 72 Stunden nicht mehr ein zweites Mal hoch; ein Ziel bekommt jedes Paket einmal, ab dem Zeitpunkt, an dem es eingeschaltet wurde (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b530ff39ab": {
+    "value": "Chats: Kanalnachrichten, die bei starkem Verkehr eintreffen, behalten ihre Hops und ihren Pfad, statt „vom Gerät“ anzuzeigen (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_94ef5e9d02": {
+    "value": "Chats: Eine Direktnachricht bleibt nach einer Funk-Suche nicht mehr auf „Senden“ hängen; sie versucht es weiter und endet rechtzeitig (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7bb0c46697": {
+    "value": "Node-Verbindung: Pakete, die dein Node kurz vor dem Abbruch der Verbindung gehört hat, werden nicht mehr verworfen; sie erscheinen wie alle anderen in den Chats und im Live-Funk (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d0082385eb": {
+    "value": "Mein Node: Nach „Reparieren und neu starten“ wartet die Uhr-Seite nicht mehr ewig; nach 2 Minuten sagt sie, was zu prüfen ist, wenn der Node nicht zurückkommt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ca23ea2630": {
+    "value": "Live-Ortung: Der Hinweis „Verbindung verloren“ auf der Karte verschwindet, sobald der Node wieder verbunden ist (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f23337e7a1": {
+    "value": "Kontakt teilen: „Meine Kontaktdaten“, der QR-Code und „Meinen Schlüssel teilen“ teilen immer Namen und Schlüssel desselben Nodes (des verbundenen oder, wenn offline, des letzten) und mischen nicht mehr zwei Nodes (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b79d4e34ae": {
+    "value": "Node-Verbindung: ESP32-Nodes verlieren keine Befehle mehr unbemerkt, wenn viele gleichzeitig rausgehen, zum Beispiel beim Verbinden (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5a7e8402fc": {
+    "value": "Node-Verbindung: Wenn dein Node eine Einstellung oder einen Kontakt nicht bestätigt, sagt die App das jetzt, statt stillschweigend zu scheitern, und ein unbeantworteter Kanalbeitrag zeigt nach 20 Sekunden „Erneut versuchen“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_921acb3dc1": {
+    "value": "Mein Node: Nach dem Wechsel zu einem anderen Companion zeigen Name, Akku, Akkukurve und Sensorkachel nicht mehr die Werte des vorherigen Geräts (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_da2821e366": {
+    "value": "Community-Upload: Eine eigene Instanz auf demselben Server wie eine andere (zum Beispiel mit anderen Topics) wird nach einem App-Update nicht mehr gelöscht (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fdde8f194f": {
+    "value": "WLAN-Companion: Wenn du auf einen anderen WLAN-Companion tippst, während einer verbunden ist, wechselt die App jetzt wirklich zu ihm, und „WLAN trennen“ beendet die alte Verbindung vollständig (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b3650a69ad": {
+    "value": "Chats: „Erneut versuchen“ ohne verbundenen Node sagt das jetzt in der Unterhaltung, statt nichts zu tun oder einen Versuch zu verbrauchen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4c8f631ad5": {
+    "value": "Chats: Eine Kanalnachricht, deren Bestätigung von deinem Node beim Ende der Verbindung noch offen war, bleibt nicht mehr für immer auf „Senden“; sie zeigt „Kein ACK“ mit „Erneut versuchen“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ce495d660d": {
+    "value": "Mein Node: Die Gerätekonsole bleibt nicht mehr auf „Wird ausgeführt…“, wenn die Antwort verloren geht; nach 20 Sekunden steht dort, dass der Node nicht geantwortet hat, und eine verspätete Antwort landet nicht mehr unter dem nächsten Befehl (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1e124a1b70": {
+    "value": "Nodes: Wenn die Verbindung zu deinem Node während einer Repeater-Anfrage, einer Live-Ortung oder einer Zugriffsliste abbricht, sagt die App das, statt „keine Antwort“ zu melden (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4f93e172e": {
+    "value": "Chats: Ein Tipp auf „Antworten“ bei einer Kanalnachricht löscht nicht mehr, was du schon getippt hast; die Erwähnung wird an deinen Text angehängt, und ein leeres Feld bekommt weiterhin „@[Name]: “ wie bisher (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6520674f23": {
+    "value": "Mein Node: Die Laufzeit zählt weiter, solange der Bildschirm offen ist, statt einzufrieren (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5ba5db0304": {
+    "value": "Chats: Der Hash und der Transport-Code in den Paketdetails lassen sich auswählen und kopieren; iOS zeigt jetzt auch den Transport-Code an (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a191d4ac3a": {
+    "value": "Chats: Zwei kurz nacheinander gesendete Nachrichten gehen jeweils in ihrer eigenen Region raus (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_751c568882": {
+    "value": "Große Schrift: Tab-Beschriftungen, der Chat-Filter und Banner bleiben mit der größten Systemschrift lesbar (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_16047a4af3": {
+    "value": "iOS: Der +-Button der Chat-Eingabe bleibt nicht mehr verborgen, nachdem sein Menü durch einen Tipp woanders geschlossen wurde, und er fluchtet wieder mit dem Textfeld.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_743770c0f2": {
+    "value": "Gedrehte Karten: Der Kompass wird auf der Abdeckungskarte (iOS + Android) und im Android-Tab „Karte“ nicht mehr von den Kartenbuttons verdeckt.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_20ea809a24": {
+    "value": "Chats: Eine Kanalnachricht, die beim Wiederverbinden der App auf dem Node wartet, geht nicht mehr verloren; das traf vor allem Verbindungen über einen TCP-Proxy, der Nachrichten zwischenspeichert (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3de3af7ddf": {
+    "value": "Chats: Empfangene Nachrichten in einer anderen Sprache bekommen einen Button „Übersetzen“; die Übersetzung läuft auf deinem Gerät, und „Original anzeigen“ schaltet zurück; Einstellungen > Chats > Übersetzung (iOS 18 oder neuer mit Apple Translation, Android mit Google ML Kit, nachdem du zugestimmt hast) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c1c7f95cc2": {
+    "value": "Chats: Emoji-Reaktionen auf Kanal- und Direktnachrichten: Halte eine empfangene Nachricht gedrückt, wähle „Reagieren“ und dann ein Emoji; Reaktionen erscheinen als Chips unter der Nachricht, tippe auf einen Chip, um zu sehen, wer reagiert hat; Einstellungen > Benachrichtigungen > Reaktionen auf meine Nachrichten (standardmäßig an) meldet Reaktionen auf deine Nachrichten. Kompatibel mit MeshCoreOne; Reaktionen von meshcore-open werden empfangen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0c1170489e": {
+    "value": "Nodes: Die Detailseite eines Nodes zeigt den Pfad, den sein letzter Advert zu dir genommen hat, Hop für Hop und mit Repeater-Namen, wo bekannt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8bace9e8ac": {
+    "value": "Chats: Wenn du in einer Kanalnachricht @ tippst, erscheint eine Liste der bekannten Absender des Kanals; ein Tipp auf einen Namen fügt @[Name] und ein Leerzeichen ein (iOS ergänzt am Textende) (iOS + Android) (dm_c-05).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c7fb38d64e": {
+    "value": "Traceroute: Ein Hop, dessen Präfix andere bekannte Repeater teilen, bekommt eine Warnzeile, die sie nennt (iOS + Android) (path-14).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_caae07bcfc": {
+    "value": "Einstellungen, Kanäle: Der öffentliche Kanal bleibt in der Liste immer oben, markiert mit einem kleinen Pin-Symbol, egal welche Sortierung gilt (iOS + Android) (chan-20).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0744373934": {
+    "value": "Einstellungen, Kanäle: Die Liste lässt sich nach Name oder letzter Aktivität sortieren; auf deinem Node installierte Kanäle bleiben oben, und Android gruppiert sie jetzt wie iOS (iOS + Android) (chan-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_666d64744d": {
+    "value": "Kontakte: Der Teilen-Button eines Kontakts bietet jetzt neben dem QR-Code „Als Zero-Hop-Advert teilen“ an, wodurch dein Node den Advert dieses Kontakts einmal über Funk sendet (iOS + Android) (impo-16).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_55241554e5": {
+    "value": "Einstellungen: Wähle unter Darstellung Celsius oder Fahrenheit für Sensor- und Node-Temperaturen (iOS + Android) (tele-10).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8ab73b30ab": {
+    "value": "Chats: Ungesendeter Text wird pro Unterhaltung gespeichert und kommt zurück, wenn du sie wieder öffnest; Einstellungen > Chats > Entwürfe speichern schaltet das ab, „Alle Entwürfe löschen“ leert sie (iOS + Android) (dm_c-06).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_50521e496e": {
+    "value": "Chats: Koordinatenpaare wie 53.550556,9.993333 in einer Nachricht sind Links, die die Karten-App an dieser Stelle öffnen (iOS + Android) (dm_c-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9fffe431e8": {
+    "value": "Kanäle: Geteilte Kanal-Links und QR-Codes enthalten die Region des Kanals (region_scope), und das Importieren eines solchen Links setzt die Region auf dem neuen Kanal (iOS + Android) (regi-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_01f082826d": {
+    "value": "Chats: E-Mail-Adressen in einer Nachricht sind Links; nach einer Bestätigung öffnet sich die Mail-App (iOS + Android) (dm_c-13).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9f7f7d0dc4": {
+    "value": "Repeater-Details: Beim Pingen eines Repeaters erscheint jetzt zuerst eine Warnung, wenn andere bekannte Repeater oder Room Server seinen Hop-Hash teilen, weil jeder von ihnen antworten kann; „Trotzdem pingen“ sendet den Ping, „Abbrechen“ sendet nichts (iOS + Android) (path-32).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ee4c63aee7": {
+    "value": "Chats: Das Suchfeld findet jetzt auch Nachrichten in deinen Chats und Kanälen; ein Treffer öffnet die Unterhaltung bei dieser Nachricht (iOS + Android) (dm_c-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_572aff59ce": {
+    "value": "Chats: Der Senden-Button wartet nach jedem Senden eine Sekunde, sodass ein Doppeltipp eine Nachricht nicht mehr zweimal postet (iOS + Android) (dm_c-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5bb0c5c40": {
+    "value": "Chats: Einstellungen > Chats > Anzeige > „Bildschirm während einer Unterhaltung anlassen“ (standardmäßig aus) verhindert, dass sich der Bildschirm von selbst ausschaltet, solange eine Unterhaltung offen ist und die App im Vordergrund ist; es ist in Backups enthalten (iOS + Android) (dm_c-10).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f21de6cd54": {
+    "value": "Chats: Einstellungen > Chats > Nachrichtenfeld > „Nachrichtenfeld beim Öffnen fokussieren“ (standardmäßig aus) bringt die Tastatur einmal hoch, wenn du eine Unterhaltung öffnest, auch wenn sie ungelesene Nachrichten hat, nie aber, wenn du von einem Suchtreffer kommst; es ist in Backups enthalten (iOS + Android) (dm_c-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b1a76a6031": {
+    "value": "Chats: Die Titelleiste einer Direktunterhaltung zeigt den Avatar des Kontakts neben dem Namen (derselbe runde Avatar wie in der Chatliste); ein Tipp darauf öffnet die Kontaktdetails (iOS + Android) (dm_c-24).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3b019f8c40": {
+    "value": "Chats: Ein Kanal, dessen Benachrichtigungen auf „Aus“ stehen, zeigt in der Chatliste ein Symbol mit durchgestrichener Glocke (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ebf0702d0f": {
+    "value": "Chats und Einstellungen > Kanäle: Ein Kanal mit eigenem Schlüssel (nicht aus seinem Namen ableitbar, also weder ein #Hashtag-Kanal noch Public) zeigt neben seinem Namen ein Schloss-Symbol (iOS + Android) (chan-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3e7dd376de": {
+    "value": "Traceroute und Repeater-Nachbarn: Signalbalken neben jedem SNR-Wert, nach den Schwellen und Farben aus Einstellungen > Anpassung (iOS + Android) (path-30).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4fb49de53f": {
+    "value": "Mein Node: Bei einer festen geteilten Position (Node-GPS aus) löscht ein neuer Button „Position löschen“ nach einer Bestätigung die gespeicherte Position (iOS + Android) (devi-18).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9d4ec4ff5c": {
+    "value": "Mein Node: Der Positionswähler kann Koordinaten wie 53.5511, 9.9937 aus der Zwischenablage einfügen (iOS + Android) (devi-27).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5b1db9dd07": {
+    "value": "Mein Node: Eine neue Zeile „Verbindung“ unten zeigt, ob dein Companion über Bluetooth oder WLAN verbunden ist (iOS + Android, conn-01).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_22c44ade39": {
+    "value": "Traceroute-Karte: Jedes Segmentlabel zeigt jetzt auch die Entfernung zwischen seinen beiden Hops, zum Beispiel 12.3 dB · 340 m, wenn beide eine bekannte Position haben; Hops ohne GPS zeigen weiter nur den SNR (iOS + Android) (path-31).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f6db696e8f": {
+    "value": "Kontakt hinzufügen und Kanal hinzufügen können einen meshcore://-QR-Code aus einem Foto oder Screenshot lesen (iOS + Android) (impo-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eda41ba45e": {
+    "value": "Android: Ein Tipp auf den aktiven Tab führt wieder zu seinem ersten Bildschirm, und auf dem ersten Bildschirm scrollt er die Liste nach oben, wie auf iOS (ui_m-03).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f857afaad2": {
+    "value": "Mein Node: Ein Schalter, um das automatische Wiederverbinden mit einem WLAN-Companion auszuschalten (nützlich, wenn ihn ein anderes Handy mitnutzt) (iOS + Android, conn-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12a91eed0c": {
+    "value": "Einstellungen: Eine neue Seite „Neuigkeiten“ listet die Release Notes jeder Version mit ihrem Datum auf (iOS + Android) (ui_m-13).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd7f2feaac": {
+    "value": "Orten: Die Positionszeile im Feld „Orten“ zeigt jetzt auch die Höhe in ganzen Metern, wenn der Node eine meldet; eine Höhe von 0 gilt als „unbekannt“ und wird weggelassen (iOS + Android) (tele-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3dbe222f77": {
+    "value": "Node koppeln: Das Scan-Sheet zeigt, warum kein Node erscheint (Bluetooth aus, Berechtigung fehlt, Bluetooth nicht verfügbar oder ein fehlgeschlagener Scan mit Fehlercode und einem Button „Erneut versuchen“) (iOS + Android, conn-12).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d691a0f21e": {
+    "value": "Android 12 und älter: Einstellungen > Sprache listet jetzt die Sprachen der App auf und schaltet KiekR allein um, wie die App-Sprache von Android 13+ und iOS (ui_m-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_bb544ba6cc": {
+    "value": "Funk-Presets folgen der offiziellen MeshCore-Liste: neue Einträge Canada, Costa Rica, Hungary / Slovakia, Netherlands (Limburg) und USA - Southern California, Brazil kommt zu Australia: SA, WA hinzu, Australia (Narrow) nutzt die Coding Rate 4/7, und nach dem Anwenden eines Presets, für das die offizielle Liste eine andere Pfad-Hash-Breite vorschlägt, bietet die App an, diese Einstellung zu aktualisieren (iOS + Android) (devi-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5544f0f0dc": {
+    "value": "Android: Benachrichtigungen desselben Kanals oder derselben Direktunterhaltung werden zusammengefasst, wie auf iOS (noti-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_23064af144": {
+    "value": "Chats: Das „+“ neben dem Nachrichtenfeld fügt die Position deines Nodes, deinen eigenen Kontakt oder einen gespeicherten Kontakt als Text in die Nachricht ein, im Format, das die offizielle MeshCore-App liest; gesendet wird erst, wenn du auf Senden tippst (iOS + Android) (dm_c-03).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e60ccf46f4": {
+    "value": "Einstellungen > Chats: Auf Wunsch werden Kanalnachrichten, die älter als 7, 30, 90, 180 oder 365 Tage sind, beim Öffnen der App automatisch gelöscht (Standard: nie; ein Dialog zeigt vorher, wie viele Nachrichten wegfallen; Direktnachrichten und Rooms werden nie angetastet) (iOS + Android) (chan-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_aa66f0959d": {
+    "value": "iOS: Benachrichtigungen erscheinen jetzt auch, während KiekR geöffnet ist, zum Beispiel bei einer Nachricht aus einem anderen Chat, während du einen liest oder die Chatliste durchsuchst; der Chat, den du offen hast, bleibt still, wie auf Android.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6d7492900a": {
+    "value": "mapme.sh-Aktiv-Mapping: Orte zählen nur dann als besucht, solange dein Node über Bluetooth verbunden ist; ohne Node oder mit einem WLAN-Companion an einem anderen Ort wird die Position des Handys nicht mehr als besucht gemeldet, und dafür läuft auch kein GPS mehr (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5fa3f1895": {
+    "value": "Android: Die Koordinaten im Feld „Orten“ zeigten in Sprachen wie Deutsch und Französisch ein Dezimalkomma; jetzt verwenden sie wie auf iOS einen Dezimalpunkt (tele-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a113a6fa22": {
+    "value": "Das Ändern des Funk-Presets oder der erweiterten Funkeinstellungen schaltet den Weiterleitungsmodus des Companions nicht mehr aus, wenn er woanders eingeschaltet wurde.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e0320c9d9d": {
+    "value": "Android: Die Hinweise „Synchronisiere noch mit dem Node“ und die beiden Fehler beim Installieren von Kontakten auf dem Node waren immer englisch; jetzt folgen sie wie auf iOS der App-Sprache.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9010a3cb66": {
+    "value": "Sensor-Nodes bekommen eine eigene Detailseite: Zugriffsstatus, Zugriff prüfen / Admin-Anmeldung, Telemetrie per Tipp, Verlauf über 1 h / 6 h / 24 h und eine Karte mit Alarmen; Sensor-Alarme werden in einer eigenen Liste geführt, melden sich je einmal und sind in Backups enthalten (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7cb154adb3": {
+    "value": "Sensor-Admin: Als Admin angemeldet, bietet die Sensor-Seite Advert (Flood / Zero-Hop), Uhr lesen und synchronisieren, Weiterleitungsmodus und die Admin-Konsole (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ae3e41b0a2": {
+    "value": "Sensor: „Abmelden“ vergisst die gespeicherte Anmeldung (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b73966019f": {
+    "value": "Room-Server-Admin: Der Room-Bildschirm bekommt die Admin-Werkzeuge des Repeaters: Advert, Uhr-Sync, „Als Server posten“, Telemetrie, Weiterleitungsmodus, „Gäste dürfen mitlesen“, Room-Passwort und die Admin-Konsole (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cf705781aa": {
+    "value": "Der Status des Room Servers zeigt „Gespeicherte Beiträge“ und „Übertragene Beiträge“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3abe770b0a": {
+    "value": "Repeater-Details: Der Chip Admin / Gast zeigt jetzt auch, wie lange deine letzte Anmeldung her ist.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d3e272a55d": {
+    "value": "Companion-Uhr geht vor: Eine neue Funktion „Uhr reparieren“ behebt das dauerhaft, statt des Neustarts, der nie geholfen hat (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_41c13daed9": {
+    "value": "Mein Node: Das GPS-Intervall, das dein Companion bestätigt hat, wird gemerkt und pro Companion angezeigt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_255ee30a47": {
+    "value": "Repeater-Admin: Weiterleitungsmodus an/aus, Funk-Presets für „set radio“, die Repeater-Uhr direkt aus der Anmeldeantwort, „Nachbarn suchen“, einzelne Nachbarn per Langdruck entfernen und „Alle Nachbarn entfernen“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_59c9cfe0e6": {
+    "value": "Traceroute: „Rückweg anhängen“ macht aus A, B, C ein A, B, C, B, A für einen Hin-und-zurück-Trace (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b38a36bc23": {
+    "value": "Kanäle ohne eigene Region zeigen, mit welcher Region sie tatsächlich rausgehen („Standard: <Region>“ in der Liste, „Keine (Standard: <Region>)“ im Detail), wenn dein Companion einen Standardbereich hat (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_24cf09abe0": {
+    "value": "Regionen verwalten: „Flood verbieten“ auf der Wildcard-Region (*) fragt zuerst nach, da der Repeater dann jedes Flood-Paket ohne Region verwirft (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd2aaa016b": {
+    "value": "Uploads zu meshcore-analyzer.eu laufen nur über HTTPS; iOS-MQTT wurde für zuverlässigere Hintergrund-Uploads neu gebaut (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d7d7398511": {
+    "value": "Mein Node: Eine feste geteilte Position und Node-GPS schließen sich jetzt aus; die Wahl einer festen Position fragt zuerst nach und schaltet Node-GPS aus, damit der Advert wirklich deine gewählte Position trägt, auch nach einem Neustart (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c3224998f6": {
+    "value": "Eigene Nachrichten fielen nach einem App-Neustart auf „Senden“ zurück und ließen sich nie wiederholen; unterbrochene Sendungen zeigen jetzt „Kein ACK“ mit „Erneut versuchen“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_630462c494": {
+    "value": "Das erneute Senden einer Nachricht konnte die Chatliste zum Absturz bringen (Android) oder die Nachricht doppelt anzeigen.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a6cf3f6996": {
+    "value": "Android: Absturz, wenn das System den Start des Hintergrund-Verbindungsdienstes verweigerte.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_23f8ea1384": {
+    "value": "Android: Bei einem WLAN-Companion stoppte eine abgebrochene Verbindung den Hintergrunddienst, sodass er sich erst wieder verband, wenn die App erneut geöffnet wurde.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fbe5c20574": {
+    "value": "Android: Bottom Sheets wippten nach einem schnellen Wischen immer weiter auf und ab.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_431bbeabcb": {
+    "value": "iOS: Viele Toasts, Banner, Dialoge und Beschriftungen (u. a. „Regionen verwalten“) waren in jeder Sprache englisch.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b0ecd6da60": {
+    "value": "Einem Room-Gast mit reinem Leserecht wurden die Admin-Werkzeuge angezeigt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dce1491a51": {
+    "value": "Sensor- / Room-Anmeldung und Telemetrie: Ein Companion-Fehler wird jetzt sofort angezeigt statt „keine Antwort“ nach 30 s; das Seitenbanner nennt die richtige Node-Art (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_17d960d2ba": {
+    "value": "Mein Node: Das Einschalten von GPS auf einem Board ohne GPS-Modul sagt jetzt „Auf dieser Firmware nicht unterstützt“, statt stillschweigend zurückzuspringen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7ded8fc837": {
+    "value": "Abdeckungskarte: „Einstellungen öffnen“ öffnet jetzt den Coverage-Upload (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fb5c920be4": {
+    "value": "Community-Upload: Broker-Fehler (abgelehnt, nicht erreichbar, JWT) werden in deiner Sprache angezeigt, und auf Android wird ein Broker mit falschem Passwort wie auf iOS nach fünf Versuchen abgeschaltet, statt endlos weiter zu versuchen.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7d34901987": {
+    "value": "Abdeckung: Eigene Sendungen, zweimal vom selben Auto gehörte Wiederholungen und ein Repeater, der mit dir mitreist, zeichnen keine falsche Abdeckung mehr (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_32a7449976": {
+    "value": "Lange Node-Namen werden in der Nodes-Liste nicht mehr am ersten Leerzeichen abgeschnitten (Android); Detailseiten zeigen den vollen Namen in der Kopfkarte, und er wandert in die obere Leiste, sobald er weggescrollt ist.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e8f147ced9": {
+    "value": "Einen Kontakt orten: Frage seine GPS-Position bei Bedarf ab (seine Akkuspannung wird auch angezeigt, wenn die Antwort keine Position enthält), verfolge ihn auf der Karte mit Entfernung und Richtung zu deinem Handy (die Karte fragt nach dem Standortzugriff und sagt, wenn er aus ist) oder starte eine begrenzte 15-Minuten-Live-Sitzung (bis zu 16 Anfragen, nur über eine bekannte Route oder direkte Funkreichweite, nie als Mesh-Flood) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b7e0404114": {
+    "value": "Room-Server-Admin: Die Zugriffsliste nutzt jetzt denselben Bildschirm wie beim Repeater: Namen werden aus deinen Kontakten und gehörten Adverts aufgelöst, füge einen Companion als Admin hinzu, indem du ihn auswählst oder seinen Schlüssel eingibst, und entziehe den Zugriff; ein Hinweis erklärt, dass der Room Server nur Admins meldet (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_38a894b33d": {
+    "value": "Android: Ein Tipp auf einen Nachbarn auf der Seite eines Repeaters öffnet diesen Repeater, wie auf iOS.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_83e58ada30": {
+    "value": "Mein Node → Telemetrie-Freigabe: Wähle, wer Akku-/Statusdaten, Standort und Sensordaten von deinem Node abfragen darf (aus, ausgewählte Kontakte oder alle); die Details jedes Kontakts zeigen, ob er gerade fragen darf, mit einem Schalter, wenn „ausgewählte Kontakte“ eingestellt ist (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_bd9f85716e": {
+    "value": "Repeater-Admin: Verwalte die Zugriffsliste des Repeaters. Sieh, welche Companions Zugriff haben (Namen werden aus deinen Kontakten und gehörten Adverts aufgelöst), füge einen Companion hinzu, indem du ihn auswählst oder seinen Schlüssel eingibst, stelle ihn zwischen Admin und Lesen um oder entziehe den Zugriff (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8d9e2f7c80": {
+    "value": "Tablets: Eine Einstellung „Handy-Ansicht erzwingen“ zeigt die Handy-Ansicht auf Tablets und iPad (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_856f02d21e": {
+    "value": "iOS: MQTT-Uploads zu meshcore-analyzer.eu laufen über HTTPS weiter, während die App im Hintergrund ist.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fad1e97542": {
+    "value": "Room-Server-Admin: Der Room-Bildschirm fragt den Room nicht mehr bei jedem Öffnen nach seiner Zugriffsliste; die Liste wird geladen, wenn du sie öffnest (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_91f23f5979": {
+    "value": "Die Live-Ortung läuft immer die vollen 15 Minuten, sofern du sie nicht stoppst; eine unbeantwortete Anfrage zeigt nur einen Hinweis. Der separate Button „Mesh durchsuchen“ ist weg: Er tat dasselbe wie „Jetzt abfragen“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_402985c0fd": {
+    "value": "Android: Das Aussehen wurde näher an iOS gebracht: Filter und Tab-Indikator im Pill-Stil, runde farbige Node-Avatare, großzügigere Listen, runde Kartenbuttons, dunkle Karte im Dunkelmodus, Kopfzeile der Node-Details auf einer Karte.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_89921da745": {
+    "value": "„Direkter Empfang“: Unbekannte Kurz-IDs, die zu einem Repeater gehören, werden in der Zeile dieses Repeaters zusammengeführt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f36f7fb029": {
+    "value": "Android 8 bis 11: Das Öffnen von „Direkter Empfang“ (Tipp auf den Signal-Chip oben links in den Chats) brachte die App zum Absturz.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_921d630883": {
+    "value": "Das Hinzufügen eines Kanals aus dem Kanalkatalog (die meisten Hashtag-Kanäle) ließ seine Benachrichtigungen aus (kein Alarm und keine Zählung am App-Badge); jetzt meldet er wie jeder andere hinzugefügte Kanal jede Nachricht (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d5770b406c": {
+    "value": "iOS: Langes Drücken auf die neueste Nachricht bei geöffneter Tastatur machte den ganzen Chat schwarz, statt das Nachrichtenmenü zu öffnen.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c0511ab40a": {
+    "value": "Verlauf des Repeater-Status: Empfangsfehler zeigten nach einem Neustart des Repeaters eine große negative Änderung (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0125da79a2": {
+    "value": "Mein Node: GPS zeigte „Fix“ bei 0.0000, 0.0000, solange das Modul noch keine Position hatte (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9f8fdabb5c": {
+    "value": "„Direkter Empfang“: Hops werden einem Repeater nur über sein Schlüssel-Präfix zugeordnet, nie über einen Namensvergleich; „mehrdeutig“ nur, wenn zwei oder mehr Repeater passen, sonst „unbekannter Repeater“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e314ec5cbe": {
+    "value": "Android: Wenn die App auf Hell gestellt war, während das Handy im Dunkelmodus war, waren die Symbole der Statusleiste unsichtbar.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9590293af8": {
+    "value": "Android: Tab-Beschriftungen in langen Sprachen (z. B. Ungarisch) brachen mitten im Wort um.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ab51d3338e": {
+    "value": "Das Hinzufügen eines Kontakts zu deinem Node, wenn keine Route zu ihm bekannt war, stellte ihn auf „nur direkte Nachbarn“ statt auf Flood, sodass Nachrichten und Standortanfragen an einen Kontakt außerhalb der direkten Funkreichweite nie ankamen; jetzt wird er als Flood hinzugefügt, und erneutes Hinzufügen (z. B. durch Favorisieren) behält die Route, die der Node gelernt hat (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9c7ac62810": {
+    "value": "iOS: Ein WLAN-Companion zeigte jedes Mal „Getrennt“, wenn die App aus dem Hintergrund zurückkam: Senden war blockiert, und ein Tipp auf den Node verband nicht neu, obwohl weiter Nachrichten ankamen; die Verbindung bleibt jetzt als verbunden angezeigt (auch nach einem Tipp auf einen Bluetooth-Companion bei ausgeschaltetem Bluetooth).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b19c9500df": {
+    "value": "Room Server: Nach dem Abmelden oder nach dem Entfernen deines eigenen Eintrags aus der Zugriffsliste zeigte der Room-Bildschirm weiter „Als Administrator angemeldet“ und bot keine Möglichkeit, sich wieder anzumelden (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_74038dced4": {
+    "value": "Mehrere Sprachen nannten den Room Server ganz anders (z. B. Zimmerservice-Personal, Hotelzimmer, Schlafzimmer); der Begriff ist jetzt in 23 Sprachen korrekt und einheitlich.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c26771b9b9": {
+    "value": "Das Favorisieren eines Kontakts (oder sein erneutes Hinzufügen zum Node) löscht nicht mehr die Telemetrie-/Standortberechtigungen, die eine andere App diesem Kontakt auf dem Node erteilt hatte (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d72d9c06c1": {
+    "value": "Zugriffslisten, die über ein Companion-Funkgerät gelesen wurden, kamen bei den meisten Eintragszahlen als „keine Antwort“ zurück (das Padding der Antwort wurde nicht entfernt); das betraf auch die Zugriffsliste des Room Servers (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30cbe39a24": {
+    "value": "Chats: Umschalter „Favoriten oben anheften“ im ⋮-Menü. Standardmäßig aus: Die Liste „Alle“ sortiert wieder rein nach der neuesten Nachricht; an, werden Favoriten zuerst angeheftet wie in 0.7.2/0.7.3. Wird im Backup mitgesichert (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6e679b5776": {
+    "value": "Das Sheet „Direkter Empfang“ zeigt RSSI neben SNR, pro Repeater und pro Paket (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_afff0dfad1": {
+    "value": "Android-Tablets: Die Chatliste in der Aufteilung Liste | Detail lässt sich in der oberen Leiste der Unterhaltung ausblenden, sodass der Chat die volle Breite bekommt (das iPad hat den System-Schalter für die Seitenleiste).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3df103f3c1": {
+    "value": "Android: Das Öffnen eines Chats mit ungelesenen Nachrichten landete irgendwo mitten im Verlauf statt bei der Trennlinie „Neue Nachrichten“: Der Lader für ältere Seiten feuerte, bevor das Scrollen beim Öffnen angekommen war.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7d9f4694a2": {
+    "value": "iOS: Die Rückkehr zu einem offenen Chat (z. B. beim Tab-Wechsel) sprang in der Liste zurück zur alten Trennlinie „Neue Nachrichten“.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f1ab6b8cf6": {
+    "value": "Sheet „Direkter Empfang“: Auf kleinen Handys oder mit großer Schrift brach „Pakete: N“ mit einem Buchstaben pro Zeile um; es steht jetzt in einer eigenen Zeile (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0e435599db": {
+    "value": "Android-Tablets: In der Chatliste verlor eine DM-Zeile ihren Namen, und der Chip „Nicht auf Node“ brach Buchstabe für Buchstabe um.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f521ffa6c3": {
+    "value": "iPad: Das geteilte Detail zeigte nach einem Kanalwechsel weiter die Nachrichten des vorherigen Kanals.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cc7c24b1c9": {
+    "value": "Repeater-Konsole: Der Befehl, den du gerade gesendet hast, erscheint sofort als wartende Zeile mit einem Spinner, bis die Antwort (oder das Zeitlimit) ihn ersetzt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ca8569aad9": {
+    "value": "Das Banner für Kanalkonflikte nennt jetzt den betroffenen Kanal („Kanalkonflikt: X“ / „N Kanalkonflikte: X und weitere“) statt einer bloßen Zahl; der Konfliktbildschirm zeigt bei einem Konflikt gleicher Namen den Schlüssel-Fingerabdruck jeder Seite; ein Kanal, der in einem ungelösten Konflikt gleicher Namen steckt, trägt in der Kanalliste das Badge „Konflikt offen“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_010519faec": {
+    "value": "Android, Handys ohne Netzwerk-Standortanbieter (GrapheneOS, Google Location Accuracy aus): Coverage-Upload bietet „GPS auch im Akkubetrieb“ (standardmäßig aus), damit KiekR sich selbst orten kann, während Mesh-Verkehr zu hören ist, auch wenn das Handy nicht lädt; auf allen anderen Handys ändert sich nichts.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e7dba25e08": {
+    "value": "Android-Tablets: Chats öffnen sich als Liste | Detail: Die Chatliste bleibt links, während die Unterhaltung die rechte Seite füllt (das iPad hat das seit 0.2.3).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7995ba255d": {
+    "value": "Android-Tablets (600 dp und breiter): Die fünf Bereiche wandern in eine Navigationsleiste links, die auf jedem Bildschirm sichtbar bleibt (auch in einem Chat), statt der unteren Leiste, die auf Drill-down-Bildschirmen verschwand (das iPad behält seine Tab-Leiste).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_11b74abb22": {
+    "value": "Chat: Während du im Verlauf zurückscrollst, bleibt der Tag (Heute / Gestern / Wochentag / Datum) oben an den Nachrichten angeheftet, sodass eine Nachrichtenzeit nie mehrdeutig ist (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b2d55fadd0": {
+    "value": "Chats: „Alle als gelesen markieren“ im neuen ⋮-Menü neben dem Suchsymbol: leert alle Badges auf einmal (mit Bestätigung), praktisch nach einem Backup-Import oder einer langen Pause (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a1a247e78b": {
+    "value": "Bluetooth aus wird als solches benannt: „Mein Node“ und das Verbindungsbanner sagen „Bluetooth ist aus“ statt eines bloßen „Getrennt“; auf Android öffnen Verbinden / Koppeln / die neue Hinweiszeile den System-Dialog zum Einschalten von Bluetooth, und die Verbindung geht weiter, sobald es erlaubt ist (iOS zeigt den Hinweis: iOS kann Bluetooth nicht für dich einschalten).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3099fb3baa": {
+    "value": "Pfad-Kodierung: Neuer Standard von 3 Bytes pro Hop für eindeutige Pfade (vorher 1); der Einstellungstext empfiehlt 3 (2 funktioniert auch), statt Mehrbyte als experimentell zu bezeichnen. Wenn du nie selbst eine Breite gewählt hast, fragt die nächste Verbindung, ob der Wert der App (3 Bytes) oder der Wert des Nodes gelten soll oder ob du später entscheidest (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12436ff43e": {
+    "value": "Die einmalige Bereinigung verirrter Nachrichten von Nicht-Personen-Kontakten (ein Durchlauf nach der Migration beim ersten Start nach einem Update) unterbricht dich nicht mehr mit einer Snackbar bzw. einem Alert: Sie läuft weiterhin und protokolliert weiterhin, nur still (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7fb688b21d": {
+    "value": "Community-Regeln (Sperre beim ersten Start und Einstellungen): Die Textspalte ist auf eine gut lesbare Breite begrenzt und auf Tablets / iPad zentriert, statt über den ganzen Bildschirm zu laufen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0394e25547": {
+    "value": "Der Chatverlauf in großen Kanälen lädt jetzt seitenweise statt nur die neuesten Nachrichten, wobei ältere Nachrichten beim Hochscrollen bei Bedarf nachgeladen werden (vorher gab es keine Möglichkeit, etwas jenseits dieses neuesten Fensters zu erreichen). Beim ersten Start nach diesem Update läuft einmalig ein Sortierindex bzw. eine Migration (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_07b891bdf4": {
+    "value": "iOS: Beim Scrollen in einem großen Kanal, während weiter Pakete eintreffen, wird die offene Unterhaltung nicht mehr für Pakete aus anderen Kanälen neu gezeichnet (Echo-/Empfangszähler, Zustellstatus und der Titel aktualisieren sich weiterhin live).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8da91773eb": {
+    "value": "Der Tab „Nodes“ rechnet im Hintergrund nicht mehr bei jedem einzelnen eingehenden Paket neu (TestFlight-CPU-Bericht) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_38fc286a39": {
+    "value": "iOS: Der Titel „Pfade & Abfrage“ der Einstellungen ist übersetzt.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4affd88136": {
+    "value": "iOS: Der MQTT-Broker-Editor ist jetzt vollständig übersetzt: „QoS“, „Neuer Broker“, Anzeigen/Ausblenden für den erweiterten Bereich, die Fehler „Ein Name ist erforderlich“ / „Ein Server ist erforderlich“, der Dialog „Jedes Paket weiterleiten?“ und der Zähler „N in Warteschlange“ waren in jeder Sprache noch englisch.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a9728fd20e": {
+    "value": "Übersetzungen: Korrekturen, die schon im Übersetzungskatalog standen, werden jetzt wirklich ausgeliefert: Brasilianisches Portugiesisch verwendet „Contatos“ / „contato“ / „arquivo“ statt europäisch-portugiesischer Formen, Irisch setzt die Zahl der Room-Synchronisierung an die richtige Stelle, und fehlende Leerzeichen um Zahlen sind in Tschechisch, Dänisch, Kroatisch, Lettisch, Maltesisch, Norwegisch, Polnisch und Portugiesisch behoben (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3f6fdecdfa": {
+    "value": "Android: Repeater-Konsole. Nach dem ersten Befehl wirkte der Verlauf eingefroren: Neue Einträge wurden unterhalb der Kante des 280-dp-Felds angehängt, das nie scrollte. Das Feld scrollt jetzt beim Öffnen und nach jedem Befehl zum neuesten Eintrag (iOS tat das schon).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e2e065c63d": {
+    "value": "iOS: Node-Details. Ein Tipp irgendwo in die Zeile „Advert · Sitzung aktualisieren“ (auch auf „Advert“) öffnete das Repeater-Anmelde-Sheet, weil eine List-Zeile ihren Tipp an den Button der Zeile weitergibt; jetzt tut das nur noch der Button „Sitzung aktualisieren“ selbst.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5a4d2ec71": {
+    "value": "iOS: Die Abschnittstitel und Auswahl-Buttons des Kanalkonflikt-Bildschirms waren in jeder Sprache englisch; jetzt sind sie übersetzt, und lange Beschriftungen brechen um, statt abgeschnitten zu werden.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e22496bf49": {
+    "value": "KiekR-Karte (map.kiekr.app): Ein Repeater, den du nur mit einer Gast-Anmeldung besucht hast, wird nicht mehr hochgeladen, als wärst du sein Admin. Die automatischen Uploads von Anmeldung / Firmware-Abruf / Nachbarn-Abruf senden jetzt die Rolle, die deine Anmeldung tatsächlich hat, auch bei Anmeldungen mit dem Gast-Passwort (das die Firmware als Rolle 0 meldet und das früher ohne Rolle, also als Admin, beim Server ankam) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_26fcdde87a": {
+    "value": "Repeater-Konsole: Das Löschen des Gast-Passworts (`set guest.password ` mit nichts nach dem Leerzeichen) hatte keine Wirkung. Das abschließende Leerzeichen wurde abgeschnitten, bevor es den Repeater erreichte, der mit „unknown config“ antwortete. Es kommt jetzt unverändert an. Ein normales, nicht leeres Gast-Passwort ist nicht betroffen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_507924fb10": {
+    "value": "Das Popup „Direkter Empfang“ (Tipp auf den Signal-Chip in den Chats) wurde neu gestaltet: eine Infozeile oben, eine Zeile pro Repeater, die unabhängig von der Länge der Kennung ausgerichtet bleibt und jeweils den Zeitpunkt des letzten Empfangs und eine Zählung „Pakete: N“ zeigt, aufklappbar auf die letzten 5 Pakete mit kopierbarer Paket-ID; begrenzt auf 10 Repeater-Zeilen, und ein Repeater, der nur über eine kurze, mehrdeutige Kennung bekannt ist, wird als solcher markiert (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_2b6bf56b67": {
+    "value": "iOS: MQTT-Broker-Editor. Beim Tippen einer einfachen Portnummer konnte iOS im Feld „Port“ einen Vorschlag mit Tausendertrennzeichen (z. B. „8,883“) einfügen; die Autokorrektur ist dort abgeschaltet (und beim benachbarten Feld „Keepalive“, das dieselbe Lücke hatte).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e739e26eac": {
+    "value": "iOS: Das Banner „Beitrag ist aus“ der Abdeckungskarte wurde über der Statistikkarte und der Legende gezeichnet, statt sie zu ersetzen, sodass beide unlesbar waren; jetzt wird immer genau eines davon gezeigt: das Banner „aus“, die Meldung „noch nichts kartiert“ oder die Statistikkarte mit Legende.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_079106bdfd": {
+    "value": "iOS: Der Entdeckungs-Klang der Abdeckung dämpfte die Audioausgabe anderer Apps (Musik, Podcasts), solange der Abdeckungsbildschirm offen blieb, statt nur für die 0.21 s des Tons. Die Dämpfung wird jetzt etwa eine Sekunde nach dem Ende des Klangs aufgehoben, sodass die Wiedergabe sofort weiterläuft, statt erst mehrere Sekunden später laut zurückzukommen.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e8c7e79621": {
+    "value": "Eine Direktnachrichten-Unterhaltung konnte deine eigenen GESENDETEN Nachrichten verlieren: Wenn der Node der Gegenseite als Nicht-Person neu beworben wurde (z. B. in den Repeater-Modus umgeschaltet), löschte die periodische Bereinigung verirrter Nachrichten die ganze Unterhaltung mit ihm, einschließlich dessen, was du gesendet hattest. Jetzt entfernt sie nur noch Nachrichten, die du empfangen hast, nie gesendete (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9cabe45907": {
+    "value": "Über Companion verbundene Geräte (BLE): Ein seltener Dekodierfehler im Funk konnte beim Synchronisieren der Offline-Nachrichtenwarteschlange nach dem Wiederverbinden gelegentlich eine verstümmelte, binär aussehende Nachricht liefern. Sie wird jetzt genauso herausgefiltert wie schon bei live empfangenen Nachrichten, ohne den Rest der Synchronisierung auszubremsen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c168dd69cf": {
+    "value": "iOS: Wer die Nachbarliste eines Repeaters öffnete und dann in die eigene Detailseite eines Nachbarn tippte, konnte den Haupt-Thread 30+ Sekunden lang bei fast 100 % CPU festnageln und den Speicher wachsen lassen: Die beiden offenen Detailseiten dekodierten die zwischengespeicherten Nachbardaten des jeweils anderen in einer Schleife immer wieder neu.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a355426abe": {
+    "value": "Abdeckung auf Handys ohne Netzwerk-Standortanbieter (GrapheneOS oder Google Location Accuracy ausgeschaltet): Seit 0.7.2 wurde jeder GPS-Fix verworfen und nichts erfasst, während die App den fehlenden Anbieter alle 15 s prüfte. Live-GPS-Fixes (eigene oder von anderen Apps) zählen wieder, die Lebendigkeitsprüfung geht auf einmal alle zwei Minuten zurück, und der Status des Coverage-Uploads nennt den fehlenden Netzwerk-Standort (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d2fc4be158": {
+    "value": "Android: Das Öffnen eines Chats mit ungelesenen Nachrichten landet wieder bei der Trennlinie „Neue Nachrichten“ und bleibt dort. Seit dem Tail-Follow-Fix konnte es direkt zur neuesten Nachricht springen und die Trennlinie verdecken (Tester-Meldung 2026-09-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c86f2c4c27": {
+    "value": "map.kiekr.app: Die Anmeldung an einem Repeater oder das Aktualisieren seiner Nachbarliste lädt keinen Firmware-Versions-String mehr erneut hoch, der von einem früheren Besuch zwischengespeichert war. Dieser veraltete String konnte die Karte direkt nach der Meldung des Updates durch den Betreiber auf eine ältere Version zurückspringen lassen. Nur noch ein frischer Abruf von „Firmware-Version“ meldet sie.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eb09e734c6": {
+    "value": "Repeater- / Room-Server-Anfragen nach der Zugriffsliste oder den Besitzerinfos schlagen jetzt sofort fehl, wenn der Node das Senden ablehnt, statt bis zu 25 bis 60 s zu drehen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b5a4adb720": {
+    "value": "Android: Nach dem Wiederherstellen eines Backups aktualisieren sich die Listen Nodes/Chats jetzt sofort, statt bis zum nächsten Mesh-Ereignis die Kontakte von vor der Wiederherstellung zu zeigen.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cabcca3b04": {
+    "value": "Das Wiederherstellen eines Backups, in dem der Beitrag zu mapme.sh / Aktiv-Mapping / meshcore-analyzer.eu eingeschaltet ist, hält den Zeitpunkt der Einwilligung jetzt genauso fest wie ein manuelles Einschalten, sodass vor dieser Einwilligung gesammelte Stichproben nicht hochgeladen werden (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b6fb7c3d34": {
+    "value": "Backup: Der Schalter „Aktives Mapping (echtes H10)“ wird auf beiden Plattformen jetzt im Backup mitgesichert und sofort wiederhergestellt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0cae415152": {
+    "value": "Backup: Die Einwilligung zur automatischen Katalogprüfung wird jetzt im Backup mitgesichert; auf Android wurde sie aus ihrer separaten Preferences-Datei mit einer einmaligen Migration in den Haupt-Einstellungsspeicher verschoben, sodass der Schalter seinen Wert über Updates und Wiederherstellungen behält (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5cb4a500ce": {
+    "value": "Backup: Eine Wiederherstellung im Modus „Ersetzen“ behält die Repeater-Rolle bzw. Berechtigungen eines Kontakts, Firmware-Stand und -Version, Pfadstatistiken, Besitzerinfos und die Aktualisierungszeit. Sie wurden früher gelöscht und kamen erst nach dem nächsten Mesh-Kontakt zurück (iOS + Android, ältere Bundles lassen sich weiterhin importieren).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_02efa41c55": {
+    "value": "Android: Das Wiederherstellen eines Backups, in dem kiekr.app-Abdeckung, mapme.sh oder meshcore-analyzer.eu eingeschaltet ist, beginnt jetzt sofort mit dem Sammeln. Früher blieb es bis zum Neustart der App untätig (iOS war schon in Ordnung).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a934bd781d": {
+    "value": "Der Chip „Synchronisiere Kanäle… / Kontakte… / Nachrichten…“ nach dem Verbinden und die Rollenbezeichnungen der Repeater (Gast / nur lesen / Admin, „gerade eben“) sind jetzt übersetzt, statt immer englisch zu erscheinen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c1013e4923": {
+    "value": "Doppelte Nachrichten, die vom Zusammenführen eines Backups vor dem obigen Fix übrig geblieben waren (0.7.0/0.7.1 konnten sie enthalten), werden bei diesem Update einmalig bereinigt, wobei die älteste Kopie jeder Nachricht erhalten bleibt und die Zähler für Ungelesenes unberührt bleiben (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b705201feb": {
+    "value": "iPad: Der Wechsel zwischen Unterhaltungen in der Split-Ansicht änderte den Titel, zeigte aber weiter die Nachrichten der vorherigen Unterhaltung; jetzt öffnet sich jede Unterhaltung in ihrer eigenen Ansicht (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30d27b118d": {
+    "value": "mapme.sh: Gehörte Repeater- und Room-Adverts werden jetzt an mapme.sh gemeldet (Name und, wenn der Advert eine trägt, Position), damit Repeater auf der Community-Karte platziert und aktualisiert werden. Companion-/Personen-Adverts werden nie gemeldet; höchstens eine Meldung pro Node und Stunde (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1172a4da72": {
+    "value": "mapme.sh: Uploads tragen jetzt das Funk-Preset (Frequenz, Bandbreite, SF, CR) des verbundenen Nodes, sodass die Stichproben auf der Karte unter dem richtigen Preset-Filter erscheinen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ad3ef75593": {
+    "value": "Community-Regeln beim ersten Start: Ein kurzes Regelwerk (keine Belästigung, kein Hass, keine Drohungen, keine illegalen Inhalte und kein Spam), das akzeptiert werden muss, bevor die App benutzt werden kann; später wieder lesbar unter Einstellungen → Community-Regeln (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6fd9e04bd7": {
+    "value": "Einen Direktnachrichten-Kontakt (per Public Key) zusätzlich zu Kanal-Absendern blockieren; blockierte Kontakte verschwinden aus der Chatliste, den Zählern für Ungelesenes und den Benachrichtigungen, bis die Blockierung aufgehoben wird. Einstellungen → Blockierte Nutzer listet jetzt beide (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3f7e8bc25b": {
+    "value": "Die App zeigt jetzt einen Hinweis, wenn die Kontakttabelle des Nodes voll ist und ein gehörter Kontakt nicht automatisch hinzugefügt werden kann. Das blieb früher unbemerkt.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_314d767a0e": {
+    "value": "iOS: Chats und Einstellungen nutzen auf dem iPad jetzt ein echtes zweispaltiges Liste/Detail-Layout statt einer auseinandergezogenen einzelnen Spalte.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9898f9a978": {
+    "value": "Android: Die App schreibt bei jedem Start keine Diagnose-Logdatei (`kiekr-diagnose.txt`) mehr in deinen Download-Ordner; die eine, die sie hinterlassen hat, wird einmalig entfernt. Logs gibt es weiterhin unter Einstellungen → Hilfe & Support → Protokolle teilen.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_00c81de551": {
+    "value": "Chatliste: Favorisierte Kanäle, Kontakte und Rooms sind wieder oben angeheftet (darunter die neuesten zuerst) und tragen einen Stern. Das Favoriten-Flag hatte seit dem Listen-Redesign im August seine Wirkung auf die Sortierung verloren (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_71887d94b3": {
+    "value": "Eine Nachricht melden: Nach dem Feedback der Alpha-Tester wieder entfernt. Das Blockieren eines Absenders oder eines Direktnachrichten-Kontakts bleibt, und das Blockieren schickt die blockierte Nachricht nicht mehr ans KiekR-Team (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fa5a430477": {
+    "value": "mapme.sh / meshcore-analyzer.eu: Das Einschalten nur eines davon (bei ausgeschalteter kiekr.app-Abdeckungskarte) zeichnet jetzt tatsächlich Stichproben auf. Früher wurde nichts gesammelt, sodass die Upload-Seiten leer blieben und das Hintergrund-GPS nie ansprang, auch mit erteilter Berechtigung (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_18665e3618": {
+    "value": "Das Zusammenführen eines Backups mit Nachrichten verdoppelt nicht mehr jede Nachricht (ein Zusammenführen deines eigenen Backups verdoppelte früher den Gesprächsverlauf und alle Zähler für Ungelesenes) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d6c2187508": {
+    "value": "Das Zusammenführen eines Backups verdoppelt keine MQTT-Broker mehr (jedes Zusammenführen fügte früher eine weitere Kopie jedes Brokers im Bundle hinzu, und jede Kopie verband sich für sich); vorhandene Duplikate werden beim Start einmalig bereinigt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7f72c8e36d": {
+    "value": "Das Wiederherstellen eines Backups behält deine Community-Upload-Identität (mapme.sh-Mapper, Analyzer, MQTT-Observer, meshcore.io): Der Wechsel zwischen der Play-Version und der APK von der Website oder der Umzug auf ein neues Handy legt keinen zweiten Mapper mehr an (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1ce244d4be": {
+    "value": "Android: Die App hält die CPU des Handys nicht mehr die ganze Nacht über eine Bluetooth-Verbindung wach. Seit 0.7.1 hielt der Verbindungsdienst während seiner gesamten Laufzeit einen CPU-Wakelock (auch während er geparkt auf einen ausgeschalteten Node wartete), sodass das Handy nie in den Suspend ging (gemessen: 19 h 41 m im Akkubetrieb, null Suspend; ein Nutzer mit einem Pixel 10 Pro XL verlor über Nacht 100 % → <10 %). Der Wakelock wird jetzt nur gehalten, solange eine WLAN-/TCP-Companion-Verbindung besteht, also in dem einen Fall, der ihn braucht (der Kernel kappt einen suspendierten TCP-Socket innerhalb von Sekunden); Bluetooth-Empfang weckt die CPU von selbst über den Bluetooth-Controller.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_36c2016083": {
+    "value": "Ein Kontakt, den du gelöscht hast, bleibt nach einer Backup-Wiederherstellung gelöscht: Die „do not resurrect“-Marker reisen im Backup mit, sodass ein Import im Modus „Ersetzen“ (oder ein danach eintreffender Companion-Advert) ihn nicht mehr zurückbringen kann (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9072152ca5": {
+    "value": "Die Auto-Add-Richtlinie deines Companions (welche Advert-Typen der Node automatisch hinzufügt, und das Hop-Limit) übersteht jetzt ein Backup und eine Wiederherstellung, statt zurückgesetzt zu werden (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_285273c391": {
+    "value": "mapme.sh / meshcore-analyzer.eu: Empfangene Pakete, deren Relay-Hops 1-Byte-Hashes verwenden (der Firmware-Standard, also fast der gesamte Verkehr), werden jetzt hochgeladen; sie wurden früher stillschweigend verworfen, bevor sie das Handy überhaupt verließen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8b125ad6fa": {
+    "value": "mapme.sh / meshcore-analyzer.eu: Jede Stichprobe wird jetzt genau einmal hochgeladen. Die App merkt sich, was sie schon geliefert hat, statt bei jedem Upload-Intervall das ganze 7-Tage-Fenster erneut zu senden, und Stichproben, die gesammelt wurden, bevor ein Ziel eingeschaltet wurde, werden nie dorthin gesendet (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8ba7a73ed7": {
+    "value": "meshcore-analyzer.eu: Uploads werden seitenweise gesendet (500 Stichproben pro Anfrage); Rückstände über dem Limit des Servers von 2000 Stichproben wurden früher mit „too many samples“ abgelehnt und nie geliefert (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d30ffbf08f": {
+    "value": "Android: Das mapme.sh-Sitzungstoken wird für seine 24-Stunden-Laufzeit wiederverwendet, statt pro Upload eine neue Sitzung anzulegen, und der Standard-Upload (res-8) bleibt nicht mehr bei den neuesten 500 Stichproben stehen.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d3a07fe06a": {
+    "value": "Abdeckungskarte: Ein empfangenes Paket wird nur noch dann in ein Hexagon eingeordnet, solange die Position des Handys nachweislich frisch ist (Alter und Bewegung begrenzt, Sitzung aktiv). Wenn das Handy keinen Standort mehr liefert (App im Hintergrund mit nur „Beim Verwenden“, automatische Pause, ein Zyklus der Bluetooth-Verbindung), werden Pakete nicht mehr in die zuletzt bekannte Zelle einsortiert, die eine Stadt (oder ein Land) entfernt sein konnte (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f727ee3ddb": {
+    "value": "iOS: Die Standortsitzung bleibt über Abbrüche der Node-Verbindung hinweg am Leben, solange der Abdeckungsbeitrag oder das aktive Mapping eingeschaltet ist; Standortfehler und automatische Pausen machen die Position jetzt ungültig, statt ignoriert zu werden; ein ruhendes Handy bestätigt seine Position alle zwei Minuten neu.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_81611c45de": {
+    "value": "iOS: Das Einschalten des Abdeckungsbeitrags fordert jetzt Hintergrund-Standort so an, wie iOS es erwartet (vorläufiges „Immer“ mit der Folgeabfrage, die iOS zeigt), statt bei „Beim Verwenden“ stehenzubleiben.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
   }
 }

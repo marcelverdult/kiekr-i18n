@@ -3,7 +3,7 @@
     "language": "lv",
     "name": "Latviešu",
     "managed_by": "community",
-    "updated": "2026-12-11"
+    "updated": "2026-12-13"
   },
   "add_channel_duplicate_key": {
     "value": "Šī atslēga jau pieder „%1$s“.",
@@ -13287,11 +13287,6 @@
     "_ai": true,
     "_seeded": "2026-10-06"
   },
-  "changelog_footer_english": {
-    "value": "Versijas piezīmes ir rakstītas angļu valodā.",
-    "_ai": true,
-    "_seeded": "2026-10-06"
-  },
   "settings_chats_retention_never": {
     "value": "Nekad nedzēst",
     "_ai": true,
@@ -17144,5 +17139,1205 @@
     "value": "Wardriver režīms atstāj ieslēgtu vismaz vienu pārklājuma mērķi. Lai apturētu visas pārklājuma augšupielādes, izvēlies citu režīmu lapā „Dalīšanās“.",
     "_ai": true,
     "_seeded": "2026-12-11"
+  },
+  "changelog_entry_9983a0e38c": {
+    "value": "Uzticības personas režīms: uzticības persona iestata PIN kodu un apstiprina kanālus un kontaktus; lietotne tad rāda tikai šīs tērzēšanas, un jaunus kontaktus un kanālus var pievienot tikai uzticības persona. Uzticības personas var ieslēgt GPS uz radio un saņemt vienu akumulatora brīdinājumu, kad radio uzlādes līmenis nokrītas zem 20 procentiem, administrators atiestata aizmirstu PIN kodu pa radio, un sadaļa „Ierobežojumi“ norāda, ko bloķēšana neaptver (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5c4cdebf7c": {
+    "value": "Mans mezgls: lapa „Akumulatora profils“ katram mezglam pēc rādījumiem nosaka elementa tipu (LiPo 1S vai 2S, LiFePO4, bez akumulatora), tu to vari izvēlēties arī pats, un atkārtotāja vai istabas servera lapa rāda akumulatora procentus, tiklīdz tur izvēlies elementa tipu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_631cfc0b32": {
+    "value": "Akumulators: izvēlies „Taupīgs“, „Parasts“ vai „Ātrs“, lai noteiktu, cik bieži tiek nolasīts akumulators; sekundes iestata sadaļā „Papildu funkcijas“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0da2d16c28": {
+    "value": "Karte: tipu filtri virs kartes („Visi“ un četri mezglu tipi), piespraudes un grupas sava tipa krāsā, ar vecumu, kas parādīts kā bālākas piespraudes, un pieskāriens piespraudei apakšā parāda kartīti ar nosaukumu, lēcieniem, vecumu un attālumu, kas atver mezglu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_75f0985809": {
+    "value": "Mezgli: virs saraksta tipu josla ar mezglu skaitu katram tipam („Visi N“), un automātiskās pievienošanas josla parādās tikai tad, ja ir problēma (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_2c9660ea4e": {
+    "value": "Tiešraides datplūsma: pārslēdzies starp „Paketes“ un „Kopsavilkums“, ar fiksētiem laika logiem no 10 sekundēm līdz 1 stundai un mierīgu Y skalu; kopsavilkums aptver to pašu logu kā paketes (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_08ef9abd7c": {
+    "value": "Atkārtotāja konsole: komandām ir veidlapa ar diapazoniem un riska brīdinājumu, katrai komandai vari saglabāt noklusējuma vērtības, un skripti izpilda vienu komandu pēc otras, gaida katru atbildi un var tikt kopīgoti kā fails vai QR kods (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0e6a0219d6": {
+    "value": "Ziņojuma informācija un adverta ceļš: ceļa un adverta ceļa lēcienus var nospiest, ziņojuma informācija rāda atkārtotāju nosaukumus, un adverta ceļš rāda, kad advertu saņēma (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4fc6e0f25": {
+    "value": "Radio iestatījumi: jauns iestatījums „Germany (SF7)“ ar 869.618 MHz, 62.5 kHz, SF7, CR 4/8; iestatījumu sarakstā iestatījums tiek atzīmēts tikai tad, ja tavam mezglam atbilst tieši viena rinda, un tiek atcerēts pēc tam, kad apstiprini (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_63305fe126": {
+    "value": "Tērzēšana: ilgi spied sūtīšanas bultiņu kanālā, lai izvēlētos reģionu tikai šim vienam ziņojumam (vai nosūtītu to bez reģiona, vai atkal kanāla paša reģionā); nākamais ziņojums atkal tiek nosūtīts kanāla reģionā (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6e432387c5": {
+    "value": "Mezgla savienošana: logā ir arī Bluetooth ierīces, ar kurām tavs tālrunis ir savienots, un, ja pēc 8 sekundēm neparādās neviens mezgls, slēdzis „Rādīt visas Bluetooth ierīces“ parāda tuvumā esošas ierīces ar nosaukumu un spēcīgu signālu (ne vairāk kā 10, spēcīgākās pirmās), kuras lietotne nevarēja pārbaudīt; tas palīdz tālruņiem un planšetdatoriem, kas nekad neredz mezgla paziņojumu. Ja izvēlētā ierīce nav MeshCore mezgls vai mezgls ir atjaunināšanas režīmā, ziņa to norāda, nevis savienojums vienkārši paliek izslēgts (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b0881f0e7d": {
+    "value": "Tastatūra: katrā ekrānā ar teksta lauku virs tastatūras ir poga „Pabeigts“, un, velkot sarakstu uz leju, tastatūra arī aizveras; tavs teksts paliek, un „Pabeigts“ nekad nesūta. Sarunā pogas „Pabeigts“ nav (tā aizsegtu rakstzīmju skaitītāju), tāpēc tur velc ziņojumu sarakstu uz leju. Sava mezgla vai atkārtotāja pārdēvēšana, reģiona pievienošana un rūpnīcas iestatījumu atjaunošanas apstiprināšana tagad ir logi: taustiņš Return tikai aizver tastatūru, un darbība tiek izpildīta tikai ar pogu augšā (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4907e1169a": {
+    "value": "Traceroute: atkārtotāja lapā blakus „Ping“ ir rinda „Traceroute pa zināmo ceļu“, ja atkārtotājam ir apgūts ceļš; tā atver Traceroute rīku ar jau aizpildītu ceļu un atpakaļceļu un neko nesūta, kamēr nepieskaries „Palaist traceroute“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_43499b7573": {
+    "value": "Karte: pārklājuma sešstūrus glabā 7, 30 vai 90 dienas (noklusējums 7) sadaļā „Kartes vēsture“ pārklājuma iestatījumos (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f47fd247f3": {
+    "value": "Paziņojumi: kad lietotne atkal izveido savienojumu un paņem no tava mezgla vairākus gaidošus ziņojumus, tu saņem vienu paziņojumu par katru tērzēšanu, kurā redzams, cik jaunu ziņojumu ienāca, nevis vienu par katru ziņojumu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cddc11e1b7": {
+    "value": "Mezgli: cilne „Mezgli“ rāda, vai ir ieslēgta automātiskā pievienošana, un satur saiti uz automātiskās pievienošanas iestatījumiem, arī sadaļā „Atklāj tuvumā“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0506746ff0": {
+    "value": "Reģioni: kanāli un kontakti var sūtīt bez reģiona, pat ja tavam mezglam ir noklusējuma reģions: reģionu sarakstā izvēlies „Bez reģiona“ (ar mezgla noklusējuma reģionu nepieciešama programmaparatūra v12 vai jaunāka), tērzēšanas josla to norāda, un saņemts kanāla ziņojums piedāvā „Atbildēt bez reģiona“ vienai atbildei. Kanālu saraksts tagad kanālu bez sava reģiona dēvē par „Mezgla noklusējums“ kā reģionu saraksts, nevis „unscoped“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c975eba7e8": {
+    "value": "Traceroute: „Ievadīt prefiksu“ pievieno lēcienu pēc tā heksadecimālā prefiksa (piemēram, A3) atkārtotājam, kuru lietotne nepazīst; zināmie atkārtotāji ar šo prefiksu ir uzskaitīti zem lēciena, un īss prefikss liek visam trasējumam izmantot tikpat baitu uz lēcienu, ko saraksts norāda (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_383b561fa6": {
+    "value": "Tiešā lokalizācija: kartes aizvēršana vairs nebeidz notiekošu tiešo sesiju. Kamēr tā darbojas, zaļa josla virs cilņu joslas katrā ekrānā rāda kontaktu, atlikušo laiku un pogu „Apturēt“, un, pieskaroties tai, atveras kontakta karte; sesija beidzas, kad pieskaries „Apturēt“, paiet 15 minūtes vai savienojums beidzas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_285fc6c7a9": {
+    "value": "Mans mezgls: rinda „Mezgla pulkstenis“ iestatījumos rāda, vai tava mezgla pulkstenis atbilst tālruņa pulkstenim, un, kad tas iet pa priekšu (adverti var tikt ignorēti), brīdinājuma rinda augšā ved uz pulksteņa labošanu; pulksteņa čipa galvenē, joslas un pieskāriena „Pulksteņa sinhronizācija“ vairs nav (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd496e69fa": {
+    "value": "Mans mezgls: ja tava mezgla noklusējuma reģions vai ceļa jaucējkoda platums atšķiras no lietotnes, abi jautājumi tiek uzdoti viens pēc otra, „Izlem vēlāk“ spēkā paliek, līdz mainās vērtība vai mezgls, un rinda „Mezgls atšķiras no lietotnes“ iestatījumos ļauj izlemt vēlāk (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ea7efee937": {
+    "value": "Reģioni: reģionu saraksts mezgla reģionu pārvaldībā rāda nozīmītes „Noklusējuma“ un „Mājas“ pie atbilstošajiem reģioniem (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_de7975e6ae": {
+    "value": "Demonstrācijas režīms: „Izmēģini demonstrāciju bez ierīces“ savienošanas ekrānā atver KiekR ar simulētiem kontaktiem; nekas netiek sūtīts, un „Iziet no demonstrācijas“ atgriež tavus datus (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e02632c96a": {
+    "value": "Skriptu redaktors: izvēlies komandu no saraksta ar kategorijām un meklēšanas lauku (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3bcd4dfcc6": {
+    "value": "Iestatījumi: rinda „Aizvērt lietotni“ vispirms pajautā, tad beidz savienojumu ar tavu mezglu un aptur fona pakalpojumus un kopīgošanu, līdz atkal atvērsi lietotni; tavi iestatījumi un rindā gaidošie ziņojumi paliek (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9934da17c0": {
+    "value": "Dalīšanās: pārklājuma lapā katram pārklājuma mērķim ir slēdzis, un tā parādās tikai Wardriver režīmā; pārslēdzoties uz Wardriver, tiek prasīta atrašanās vietas atļauja, un, lai apturētu visas pārklājuma augšupielādes, dalīšanās lapā izvēlies citu režīmu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f2ea745ea7": {
+    "value": "Dalīšanās: Wardriver apstiprinājums norāda, kurp dodas tavs pārklājums (meshcore-analyzer.eu, mapme.sh) un ar kādu kartogrāfa nosaukumu, ar norādi, ka kartogrāfa nosaukums var būt tavs īstais vārds; Novērotājs un Wardriver pieprasa tavu IATA kodu (Novērotājs arī novērotāja nosaukumu), pirms sūta uz LetsMesh vai pielāgotu brokeri (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_912568c96f": {
+    "value": "Kopienas augšupielāde: novērotāja paketes un pārklājuma paraugi satur radio iestatījumus, ar kādiem tie tika dzirdēti, un paketes, kas paredzētas analyzer.eu, tiek atmestas, ja 24 stundu laikā tās neizdodas augšupielādēt. Jaunas instalācijas augšupielādē arī pa mobilajiem datiem (tikai ar WiFi ir izslēgts); atjauninājums nekad nemaina tavu izvēli (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c109703ce9": {
+    "value": "Paziņojumi: zema akumulatora uzlādes brīdinājumam ir sava paziņojumu kategorija „Zems akumulatora līmenis“, tāpēc tu vari to izslēgt vai mainīt sistēmas iestatījumos, neskarot ziņojumu paziņojumus (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_99b7c3f0c0": {
+    "value": "Krāsas: Iestatījumi > Izskats un valoda > Krāsas ļauj mainīt lietotnes krāsas atsevišķi gaišajam un tumšajam režīmam, ar iestatījumu „Augsts kontrasts“, kā arī eksportēt un importēt tavas krāsas kā failu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_232a4ef7e0": {
+    "value": "Tērzēšanas: tērzēšanu saraksta avatāri ir gredzeni, kas krāsoti pēc veida (tiešā zaļa, istaba violeta, kanāls neitrāls); zaļā tagad nozīmē tikai personu vai tiešraidi, un nelasīto skaitītājs un laiks ir neitrāli (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6ddd3ac38d": {
+    "value": "Konsole: komandrinda sadala garas komandas līdz četrām rindām un sūta ar mazu apaļu bultiņas pogu tālāk no teksta, tāpēc, novietojot kursoru beigās, vairs netrāpi pa to; Enter uz tastatūras sūta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d373251cf1": {
+    "value": "Atkārtotāja un sensora lapa: kamēr darbojas viens pieprasījums (statistika, telemetrija, trasēšana, īpašnieks, reģioni, kaimiņi, programmaparatūra, pieteikšanās), pārējās pieprasījumu pogas paliek lietojamas; otrs pieskāriens gaida savu kārtu un rāda savu vietu ar atcelšanas pogu. Komandas, ping, pārdēvēšana un adverts joprojām gaida, līdz nekas cits nenotiek (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_342bffe4dc": {
+    "value": "Tērzēšanas: tīmekļa adreses un tālruņa numuri ziņojumā tagad tiek atpazīti vienādi iPhone un Android: tālruņa numuri Android ir saites (parastā saites pārbaude, tad zvanītājs), kiekr.app iPhone ir saite, un failu nosaukumi kā config.json vai main.py Android vairs nav saites (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3105d3757a": {
+    "value": "Dublējums: ar MeshCore saderīgais JSON tagad satur kanālu reģionus un reģionu atslēgas oficiālās MeshCore lietotnes 1.50 formātā, abos virzienos; importējot šādu failu, tiek pievienoti tā reģioni un katrs kanāls tiek atgriezts savā reģionā, un tajā esošais glabāšanas ilgums tērzēšanu iestatījumos tiek rādīts kā gaidošs, līdz apstiprini (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_160f38d836": {
+    "value": "Tērzēšanas: „Kopīgot manu pozīciju“ plusa izvēlnē tagad ievieto kartes saiti (https://maps.google.com/?q=lat,lon), kas atveras Google Maps, Apple Maps vai pārlūkā, nevis tukšas koordinātes; saite ir garāka, tāpēc ziņojumā vajag vairāk brīvas vietas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c0e3f3782b": {
+    "value": "WiFi companion: lietotne vairs netur tālruni nomodā visu laiku, kamēr tas ir savienots pa WiFi (Android), un pēc WiFi savienojuma zaudēšanas mēģina arvien lēnāk, ik pēc 15 minūtēm pēc pirmajām 9 minūtēm, nevis ik pēc 30 sekundēm (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b3c4b30295": {
+    "value": "Atkārtotāja konsole: komandas vairs nekarājas ar bezgalīgu griezes indikatoru, kad atbilde uz iepriekšēju komandu pazūd; gaidošās komandas saglabā tavu nosūtīšanas secību un saņem atbildi vēlākais tad, kad savienojums beidzas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0f647b1366": {
+    "value": "WiFi companion: kad tavs WiFi pazūd, bet tālrunis ir uz mobilajiem datiem ar VPN (piemēram, WireGuard) uz tavu mājas tīklu, lietotne tagad pati atkal izveido savienojumu ar companion ar privātu adresi caur tuneli (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_335501fd33": {
+    "value": "Tērzēšanas: atkārtoti nosūtot ziņojumu, kas tika nosūtīts kā atbilde reģionā (piemēram, Atbildēt #de-mitte), tas paliek tajā reģionā, nevis atgriežas pie kanāla darbības jomas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_723e734aa2": {
+    "value": "Tērzēšanas: ielīmējot garu tekstu, tas vairs netiek nogriezts pie radio ierobežojuma; lauks sarkanā krāsā parāda, cik baitu ir par daudz, nosūtīšana gaida, līdz saīsināsi, un melnraksts saglabā visu tekstu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e9b8b3e18c": {
+    "value": "Atkārtotāja pieteikšanās: atkārtotājs, kas nekad neatbildēja bojāta ceļa dēļ, atkal atbild. Kontakts vairs nevar būt sava ceļa lēciens (šādi ievadīti ceļi tiek noraidīti, saglabātie vai apgūtie tiek iztīrīti), un ceļš, kurā ir tikai pats atkārtotājs, vairs netiek atstāts tavā mezglā (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6d3f089612": {
+    "value": "Mans mezgls: „Pārtraukt savienošanos“ tagad nekavējoties beidz mēģinājumu izveidot savienojumu ar nesasniedzamu mezglu, nevis pēc 45 sekundēm (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eedaa8ce83": {
+    "value": "Savienošana: ja pirmais savienojums ar mezglu tūlīt pēc skenēšanas dažos tālruņos neizdodas, lietotne pati mēģina šo mezglu vēlreiz, un neveiksmīgs savienojums ar jaunu mezglu vairs fonā neatjauno iepriekšējo (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f26d0bc02a": {
+    "value": "Savienošana: Bluetooth ieslēgšana no „Mans mezgls“ vairs nesāk slēptu skenēšanu, un savienošanas logs atrod tuvumā esošos mezglus uzreiz pēc atrašanās vietas atļaujas piešķiršanas, nevis tikai pēc lietotnes restartēšanas (Android 8-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d996d31a0e": {
+    "value": "WiFi companion: lietotne vairs neiesalst („lietotne neatbild“), mēģinot sasniegt pazudušu WiFi companion noslogotā tālrunī (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eb6549bc6e": {
+    "value": "Traceroute un Ping: atkārtotājs vairs nav jāpievieno tavam mezglam iepriekš, tāpēc tā trasēšana vairs nevar izspiest vecāku kontaktu no pilna mezgla (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d54e7066a2": {
+    "value": "Tērzēšanas: tavs paša tiešais ziņojums vairs neparādās otrreiz kā kontakta ziņojums; jau saglabātās kopijas tiek iztīrītas nākamajā startēšanā (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5b6d3686d2": {
+    "value": "Mans mezgls: jauns mezgla nosaukums tiek parādīts uzreiz pēc saglabāšanas un atgriežas pie iepriekšējā, ja mezgls to noraida, neapstiprina vai savienojums pārtrūkst agrāk (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4a4731514": {
+    "value": "Kopienas augšupielāde: izslēdzot un atkal ieslēdzot augšupielādes mērķi, pēdējo 72 stundu paketes vairs netiek augšupielādētas otrreiz; mērķis katru paketi saņem vienreiz, no tā ieslēgšanas brīža (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b530ff39ab": {
+    "value": "Tērzēšanas: kanāla ziņojumi, kas ienāk lielas datplūsmas laikā, saglabā savus lēcienus un ceļu, nevis rāda „no ierīces“ (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_94ef5e9d02": {
+    "value": "Tērzēšanas: tiešais ziņojums pēc radio atklāšanas vairs nepaliek pie „Nosūtīšana“; tas turpina mēģināt un beidzas laikā (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7bb0c46697": {
+    "value": "Mezgla savienojums: paketes, ko tavs mezgls dzirdēja tieši pirms savienojuma pārtrūkšanas, vairs netiek izmestas; tās parādās tērzēšanās un tiešraides datplūsmā kā visas pārējās (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d0082385eb": {
+    "value": "Mans mezgls: pēc „Labot un pārstartēt“ pulksteņa lapa vairs negaida mūžīgi; pēc 2 minūtēm tā norāda, ko pārbaudīt, ja mezgls neatgriežas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ca23ea2630": {
+    "value": "Tiešā lokalizācija: paziņojums „savienojums zaudēts“ kartē pazūd, tiklīdz mezgls atkal ir savienots (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f23337e7a1": {
+    "value": "Kontakta kopīgošana: „Mani kontaktdati“, QR kods un „Kopīgot manu atslēgu“ vienmēr kopīgo viena un tā paša mezgla nosaukumu un atslēgu (pievienotā vai pēdējā, ja bezsaistē) un vairs nesamaisa divus mezglus (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b79d4e34ae": {
+    "value": "Mezgla savienojums: ESP32 mezgli vairs klusībā nezaudē komandas, kad daudzas tiek sūtītas reizē, piemēram, savienojoties (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5a7e8402fc": {
+    "value": "Mezgla savienojums: ja tavs mezgls neapstiprina iestatījumu vai kontaktu, lietotne tagad to pasaka, nevis klusībā neizdodas, un neatbildēts kanāla ieraksts pēc 20 sekundēm rāda „Mēģināt vēlreiz“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_921acb3dc1": {
+    "value": "Mans mezgls: pēc pārslēgšanās uz citu companion nosaukums, akumulators, akumulatora līkne un sensora flīze vairs nerāda iepriekšējās ierīces vērtības (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_da2821e366": {
+    "value": "Kopienas augšupielāde: pielāgota instance tajā pašā serverī kā cita (piemēram, ar citām tēmām) vairs netiek dzēsta pēc lietotnes atjaunināšanas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fdde8f194f": {
+    "value": "WiFi companion: pieskaroties citam WiFi companion, kamēr viens ir savienots, tagad tiešām pārslēdzas uz to, un „Atvienot WiFi“ pilnībā beidz veco savienojumu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b3650a69ad": {
+    "value": "Tērzēšanas: „Mēģināt vēlreiz“ bez savienota mezgla tagad to pasaka sarunā, nevis neko nedara vai neiztērē mēģinājumu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4c8f631ad5": {
+    "value": "Tērzēšanas: kanāla ziņojums, kura apstiprinājums no tava mezgla vēl bija atvērts, kad savienojums beidzās, vairs nepaliek pie „Nosūtīšana“ uz visiem laikiem; tas rāda „nav ACK“ ar „Mēģināt vēlreiz“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ce495d660d": {
+    "value": "Mans mezgls: ierīces konsole vairs nepaliek pie „Darbojas“, kad atbilde pazūd; pēc 20 sekundēm tā pasaka, ka mezgls neatbildēja, un vēlāk ienākusi atbilde vairs neparādās zem nākamās komandas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1e124a1b70": {
+    "value": "Mezgli: kad savienojums ar tavu mezglu pārtrūkst atkārtotāja pieprasījuma, tiešās lokalizācijas vai piekļuves saraksta laikā, lietotne to pasaka, nevis ziņo „nav atbildes“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4f93e172e": {
+    "value": "Tērzēšanas: pieskaroties „Atbildēt“ uz kanāla ziņojumu, jau uzrakstītais teksts vairs netiek izdzēsts; pieminējums tiek pievienots tavam tekstam, un tukšam laukam, kā iepriekš, tiek ievietots „@[Name]: “ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6520674f23": {
+    "value": "Mans mezgls: darbības laiks turpina skaitīt, kamēr ekrāns ir atvērts, nevis iesalst (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5ba5db0304": {
+    "value": "Tērzēšanas: jaucējkodu un transporta kodu paketes informācijā var atlasīt un kopēt; iOS tagad rāda arī transporta kodu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a191d4ac3a": {
+    "value": "Tērzēšanas: divi ātri viens pēc otra nosūtīti ziņojumi katrs iziet savā reģionā (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_751c568882": {
+    "value": "Liels teksts: cilņu etiķetes, tērzēšanu filtrs un joslas paliek salasāmas ar lielāko sistēmas fontu (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_16047a4af3": {
+    "value": "iOS: tērzēšanas ievades laukuma poga + vairs nepaliek paslēpta pēc tam, kad tās izvēlne aizvērta, pieskaroties citur, un atkal sakrīt ar teksta lauku.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_743770c0f2": {
+    "value": "Pagrieztas kartes: kompass vairs nav aizsegts ar kartes pogām pārklājuma kartē (iOS + Android) un Android kartes cilnē.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_20ea809a24": {
+    "value": "Tērzēšanas: kanāla ziņojums, kas gaida mezglā, kad lietotne atkal savienojas, vairs netiek zaudēts; tas galvenokārt skāra savienojumus caur TCP starpniekserveri, kas kešo ziņojumus (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3de3af7ddf": {
+    "value": "Tērzēšanas: saņemtajiem ziņojumiem citā valodā ir poga „Tulkot“; tulkošana notiek tavā ierīcē, un „Rādīt oriģinālu“ pārslēdz atpakaļ; Iestatījumi > Tērzēšanas > Tulkošana (iOS 18 vai jaunāka ar Apple Translation, Android ar Google ML Kit pēc tavas piekrišanas) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c1c7f95cc2": {
+    "value": "Tērzēšanas: emoji reakcijas uz kanāla un tiešajiem ziņojumiem: ilgi spied saņemtu ziņojumu, „Reaģēt“, izvēlies emoji; reakcijas parādās kā birkas zem ziņojuma, pieskaries birkai, lai redzētu, kas reaģēja; Iestatījumi > Paziņojumi > „Reakcijas uz maniem ziņojumiem“ (pēc noklusējuma ieslēgts) paziņo par reakcijām uz taviem ziņojumiem. Saderīgs ar MeshCoreOne; meshcore-open reakcijas tiek saņemtas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0c1170489e": {
+    "value": "Mezgli: mezgla informācijas lapa rāda ceļu, pa kuru līdz tev nonāca tā pēdējais adverts, lēciens pa lēcienam ar atkārtotāju nosaukumiem, kur tie zināmi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8bace9e8ac": {
+    "value": "Tērzēšanas: ierakstot @ kanāla ziņojumā, parādās kanāla zināmo sūtītāju saraksts; pieskaroties vārdam, tiek ievietots @[Name] un atstarpe (iOS pabeidz teksta beigās) (iOS + Android) (dm_c-05).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c7fb38d64e": {
+    "value": "Traceroute: lēcienam, kura prefiksu dala citi zināmi atkārtotāji, tiek parādīta brīdinājuma rinda, kas tos nosauc (iOS + Android) (path-14).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_caae07bcfc": {
+    "value": "Iestatījumi, Kanāli: publiskais kanāls vienmēr paliek saraksta augšā, atzīmēts ar mazu piespraudes ikonu, neatkarīgi no kārtošanas (iOS + Android) (chan-20).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0744373934": {
+    "value": "Iestatījumi, Kanāli: sarakstu var kārtot pēc nosaukuma vai pēdējās aktivitātes; tavā mezglā instalētie kanāli paliek augšā, un Android tos tagad grupē kā iOS (iOS + Android) (chan-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_666d64744d": {
+    "value": "Kontakti: kontakta kopīgošanas poga tagad piedāvā „Dalīties kā Advert ar nulles lēcienu“, kas lūdz tavu mezglu vienreiz nosūtīt šī kontakta advertu pa radio, blakus QR kodam (iOS + Android) (impo-16).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_55241554e5": {
+    "value": "Iestatījumi: sadaļā Izskats izvēlies Celsija vai Fārenheita grādus sensoru un mezglu temperatūrām (iOS + Android) (tele-10).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8ab73b30ab": {
+    "value": "Tērzēšanas: nenosūtīts teksts tiek saglabāts katrai sarunai un atgriežas, kad to atkal atver; Iestatījumi > Tērzēšanas > Saglabāt melnrakstus to izslēdz, „Dzēst visus melnrakstus“ tos notīra (iOS + Android) (dm_c-06).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_50521e496e": {
+    "value": "Tērzēšanas: koordinātu pāri kā 53.550556,9.993333 ziņojumā ir saites, kas atver kartes lietotni šajā vietā (iOS + Android) (dm_c-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9fffe431e8": {
+    "value": "Kanāli: kopīgotās kanālu saites un QR kodi satur kanāla reģionu (region_scope), un šādas saites importēšana iestata reģionu jaunajam kanālam (iOS + Android) (regi-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_01f082826d": {
+    "value": "Tērzēšanas: e-pasta adreses ziņojumā ir saites; pēc apstiprinājuma atveras pasta lietotne (iOS + Android) (dm_c-13).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9f7f7d0dc4": {
+    "value": "Atkārtotāja informācija: atkārtotāja pingošana tagad vispirms brīdina, ja citi zināmi atkārtotāji vai istabas serveri dala tā lēciena jaucējkodu, jo ikviens no tiem var atbildēt; „Tāpat pingot“ nosūta pingu, „Atcelt“ nenosūta neko (iOS + Android) (path-32).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ee4c63aee7": {
+    "value": "Tērzēšanas: meklēšanas lauks tagad atrod arī ziņojumus tavās tērzēšanās un kanālos; trāpījums atver sarunu pie šī ziņojuma (iOS + Android) (dm_c-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_572aff59ce": {
+    "value": "Tērzēšanas: sūtīšanas poga pēc katras nosūtīšanas gaida vienu sekundi, tāpēc dubultpieskāriens vairs neievieto ziņojumu divreiz (iOS + Android) (dm_c-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5bb0c5c40": {
+    "value": "Tērzēšanas: Iestatījumi > Tērzēšanas > Ekrāns > „Turēt ekrānu ieslēgtu sarunas laikā“ (pēc noklusējuma izslēgts) neļauj ekrānam izslēgties pašam, kamēr saruna ir atvērta un lietotne ir priekšplānā; tas tiek iekļauts dublējumos (iOS + Android) (dm_c-10).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f21de6cd54": {
+    "value": "Tērzēšanas: Iestatījumi > Tērzēšanas > Ziņojuma lauks > „Atverot fokusēt ziņojuma lauku“ (pēc noklusējuma izslēgts) vienreiz parāda tastatūru, kad atver sarunu, arī tad, ja tajā ir nelasīti ziņojumi, bet nekad, ja nonāc no meklēšanas trāpījuma; tas tiek iekļauts dublējumos (iOS + Android) (dm_c-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b1a76a6031": {
+    "value": "Tērzēšanas: tiešās sarunas virsrakstjoslā blakus vārdam redzams kontakta avatārs (tas pats apaļais avatārs kā tērzēšanu sarakstā); pieskaroties tam, atveras kontakta informācija (iOS + Android) (dm_c-24).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3b019f8c40": {
+    "value": "Tērzēšanas: kanāls ar paziņojumiem, kas iestatīti uz „Izslēgts“, tērzēšanu sarakstā rāda izslēgta zvaniņa ikonu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ebf0702d0f": {
+    "value": "Tērzēšanas un Iestatījumi > Kanāli: kanāls ar savu atslēgu (ko nevar atvasināt no nosaukuma, tātad ne #hashtag kanāls, ne Public) blakus nosaukumam rāda slēdzenes ikonu (iOS + Android) (chan-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3e7dd376de": {
+    "value": "Traceroute un atkārtotāja kaimiņi: signāla joslas blakus katrai SNR vērtībai, pēc sliekšņiem un krāsām no Iestatījumi > Pielāgošana (iOS + Android) (path-30).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4fb49de53f": {
+    "value": "Mans mezgls: ar fiksētu kopīgoto pozīciju (mezgla GPS izslēgts) jauna poga „Dzēst pozīciju“ pēc apstiprinājuma notīra saglabāto pozīciju (iOS + Android) (devi-18).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9d4ec4ff5c": {
+    "value": "Mans mezgls: pozīcijas atlasītājs var ielīmēt koordinātes kā 53.5511, 9.9937 no starpliktuves (iOS + Android) (devi-27).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5b1db9dd07": {
+    "value": "Mans mezgls: jauna rinda „Savienojums“ apakšā rāda, vai tavs companion ir savienots pa Bluetooth vai WiFi (iOS + Android, conn-01).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_22c44ade39": {
+    "value": "Traceroute karte: katra posma etiķete tagad rāda arī attālumu starp tā diviem lēcieniem, piemēram, 12.3 dB · 340 m, ja abiem ir zināma pozīcija; lēcieni bez GPS paliek tikai ar SNR (iOS + Android) (path-31).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f6db696e8f": {
+    "value": "Pievienot kontaktu un Pievienot kanālu var nolasīt meshcore:// QR kodu no fotoattēla vai ekrānuzņēmuma (iOS + Android) (impo-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eda41ba45e": {
+    "value": "Android: pieskaroties aktīvajai cilnei vēlreiz, atgriežas tās pirmajā ekrānā, bet pirmajā ekrānā saraksts tiek ritināts uz augšu, kā iOS (ui_m-03).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f857afaad2": {
+    "value": "Mans mezgls: slēdzis, lai izslēgtu automātiskos atkārtotos savienojumus ar WiFi companion (noder, ja to kopīgo cits tālrunis) (iOS + Android, conn-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12a91eed0c": {
+    "value": "Iestatījumi: jauna lapa „Kas jauns“ uzskaita katras versijas laidiena piezīmes ar datumu (iOS + Android) (ui_m-13).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd7f2feaac": {
+    "value": "Atrašanās vietas noteikšana: lauka „Atrašanās vietas noteikšana“ pozīcijas rinda tagad rāda arī augstumu veselos metros, ja mezgls to ziņo; augstums 0 tiek uzskatīts par „nezināmu“ un izlaists (iOS + Android) (tele-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3dbe222f77": {
+    "value": "Mezgla savienošana: skenēšanas logs parāda, kāpēc neparādās neviens mezgls (Bluetooth izslēgts, trūkst atļaujas, Bluetooth nav pieejams vai neizdevusies skenēšana ar kļūdas kodu un pogu „Mēģināt vēlreiz“) (iOS + Android, conn-12).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d691a0f21e": {
+    "value": "Android 12 un vecāks: Iestatījumi > Valoda tagad uzskaita lietotnes valodas un pārslēdz tikai KiekR, kā katras lietotnes valoda Android 13+ un iOS (ui_m-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_bb544ba6cc": {
+    "value": "Radio iestatījumi seko oficiālajam MeshCore sarakstam: jauni ieraksti Canada, Costa Rica, Hungary / Slovakia, Netherlands (Limburg) un USA - Southern California, Brazil pievienojas Australia: SA, WA, Australia (Narrow) izmanto kodēšanas ātrumu 4/7, un pēc iestatījuma lietošanas, kuram oficiālais saraksts iesaka citu ceļa jaucējkoda platumu, lietotne piedāvā atjaunināt šo iestatījumu (iOS + Android) (devi-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5544f0f0dc": {
+    "value": "Android: viena kanāla vai tiešās sarunas paziņojumi tiek grupēti kopā, kā iOS (noti-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_23064af144": {
+    "value": "Tērzēšanas: „+“ blakus ziņojuma laukam ievieto tava mezgla pozīciju, tavu kontaktu vai saglabātu kontaktu kā tekstu ziņojumā formātā, ko lasa oficiālā MeshCore lietotne; nekas netiek nosūtīts, kamēr nepieskaries sūtīšanai (iOS + Android) (dm_c-03).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e60ccf46f4": {
+    "value": "Iestatījumi > Tērzēšanas: pēc izvēles automātiski dzēst kanāla ziņojumus, kas vecāki par 7, 30, 90, 180 vai 365 dienām, kad lietotne tiek atvērta (noklusējums: nekad; dialoglodziņš vispirms parāda, cik ziņojumu tiks dzēsti; tiešie ziņojumi un istabas netiek skartas nekad) (iOS + Android) (chan-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_aa66f0959d": {
+    "value": "iOS: paziņojumi tagad parādās arī tad, kad KiekR ir atvērta, piemēram, ziņojums no citas tērzēšanas, kamēr lasi citu vai pārlūko tērzēšanu sarakstu; atvērtā tērzēšana paliek kluss, kā Android.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6d7492900a": {
+    "value": "mapme.sh aktīvā kartēšana: vietas tiek skaitītas kā apmeklētas tikai tad, kamēr tavs mezgls ir savienots pa Bluetooth; bez mezgla vai ar WiFi companion citā vietā tālruņa pozīcija vairs netiek ziņota kā apmeklēta, un GPS tam vairs nedarbojas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5fa3f1895": {
+    "value": "Android: koordinātes laukā „Atrašanās vietas noteikšana“ tādās valodās kā vācu un franču tika rādītas ar decimālkomatu; tagad tiek izmantots decimālpunkts, kā iOS (tele-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a113a6fa22": {
+    "value": "Radio iestatījuma vai papildu radio iestatījumu maiņa vairs neizslēdz companion atkārtošanas režīmu, ja tas tika ieslēgts citur.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e0320c9d9d": {
+    "value": "Android: paziņojumi „Vēl notiek sinhronizēšana ar mezglu“ un divas kontakta instalēšanas kļūdas mezglā vienmēr bija angļu valodā; tagad tie seko lietotnes valodai, kā iOS.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9010a3cb66": {
+    "value": "Sensoru mezgliem ir sava informācijas lapa: piekļuves statuss, piekļuves pārbaude / administratora pieteikšanās, telemetrija pēc pieskāriena, 1 h / 6 h / 24 h vēsture un brīdinājumu kartīte; sensoru brīdinājumi tiek glabāti savā sarakstā, paziņo katrs vienu reizi un tiek iekļauti dublējumos (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7cb154adb3": {
+    "value": "Sensora administrēšana: pieteicies kā administrators, sensora lapa piedāvā advertu (flood / nulles lēciens), pulksteņa nolasīšanu un sinhronizēšanu, atkārtošanas režīmu un administratora konsoli (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ae3e41b0a2": {
+    "value": "Sensors: „Iziet no sistēmas“ aizmirst saglabāto pieteikšanos (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b73966019f": {
+    "value": "Istabas servera administrēšana: istabas ekrāns iegūst atkārtotāja administrēšanas rīkus: advertu, pulksteņa sinhronizēšanu, „Publicēt kā serveris“, telemetriju, atkārtošanas režīmu, „Viesi var lasīt“, istabas paroli un administratora konsoli (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cf705781aa": {
+    "value": "Istabas servera statuss rāda „Saglabātie ieraksti“ un „Pārsūtītie ieraksti“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3abe770b0a": {
+    "value": "Atkārtotāja informācija: birka Administrators / Viesis tagad rāda arī to, cik sen pēdējo reizi pieteicies.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d3e272a55d": {
+    "value": "Companion pulkstenis iet pa priekšu: jauna „Labot pulksteni“ to novērš pilnībā, nevis ar restartēšanu, kas nekad nepalīdzēja (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_41c13daed9": {
+    "value": "Mans mezgls: GPS intervāls, ko tavs companion apstiprināja, tiek atcerēts un rādīts katram companion (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_255ee30a47": {
+    "value": "Atkārtotāja administrēšana: atkārtošanas režīms ieslēgts / izslēgts, radio iestatījumi komandai „set radio“, atkārtotāja pulkstenis tieši no pieteikšanās atbildes, „Atklāt kaimiņus“, viena kaimiņa noņemšana ar ilgu spiedienu un „Noņemt visus kaimiņus“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_59c9cfe0e6": {
+    "value": "Traceroute: „Pievienot atpakaļceļu“ pārvērš A, B, C par A, B, C, B, A trasējumam turp un atpakaļ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b38a36bc23": {
+    "value": "Kanāli bez sava reģiona rāda, ar kuru reģionu tie faktiski iziet („noklusējums: <region>“ sarakstā, „Nav (noklusējums: <region>)“ informācijā), ja tavam companion ir noklusējuma darbības joma (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_24cf09abe0": {
+    "value": "Reģionu pārvaldība: „Aizliegt Flood“ aizstājējzīmes reģionam (*) vispirms pajautā, jo tad atkārtotājs atmet katru flood paketi bez reģiona (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd2aaa016b": {
+    "value": "Augšupielādes uz meshcore-analyzer.eu notiek tikai pa HTTPS; iOS MQTT pārbūvēts uzticamākām fona augšupielādēm (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d7d7398511": {
+    "value": "Mans mezgls: fiksēta kopīgotā pozīcija un mezgla GPS tagad ir vai nu viens, vai otrs; izvēloties fiksētu pozīciju, vispirms tiek pajautāts un mezgla GPS tiek izslēgts, tāpēc adverts tiešām satur tavu izvēlēto pozīciju, arī pēc restartēšanas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c3224998f6": {
+    "value": "Paša ziņojumi pēc lietotnes restartēšanas atgriezās pie „Nosūtīšana“ un nekad nevarēja tikt atkārtoti nosūtīti; pārtrauktas nosūtīšanas tagad rāda „nav ACK“ ar atkārtotu mēģinājumu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_630462c494": {
+    "value": "Ziņojuma atkārtota nosūtīšana varēja izraisīt tērzēšanu saraksta avāriju (Android) vai parādīt ziņojumu divreiz.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a6cf3f6996": {
+    "value": "Android: avārija, kad sistēma atteicās palaist fona savienojuma pakalpojumu.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_23f8ea1384": {
+    "value": "Android: ar WiFi companion pārtraukts savienojums apturēja fona pakalpojumu, tāpēc tas atkal savienojās tikai pēc lietotnes atvēršanas.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fbe5c20574": {
+    "value": "Android: apakšējie logi turpināja lēkāt augšup un lejup pēc ātras pavilkšanas.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_431bbeabcb": {
+    "value": "iOS: daudzi īsie paziņojumi, joslas, dialogi un etiķetes (tostarp Reģionu pārvaldība) visās valodās bija angļu valodā.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b0ecd6da60": {
+    "value": "Tikai lasīšanai paredzētam istabas viesim tika rādīti administratora rīki (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dce1491a51": {
+    "value": "Sensora / istabas pieteikšanās un telemetrija: companion kļūda tagad tiek parādīta uzreiz, nevis „nav atbildes“ pēc 30 s; lapas josla nosauc pareizo mezgla veidu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_17d960d2ba": {
+    "value": "Mans mezgls: ieslēdzot GPS uz plates bez GPS moduļa, tagad tiek rādīts „Šajā programmaparatūras versijā nav atbalstīts“, nevis klusībā atgriezts atpakaļ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7ded8fc837": {
+    "value": "Pārklājuma karte: „Atvērt iestatījumus“ tagad atver pārklājuma augšupielādi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fb5c920be4": {
+    "value": "Kopienas augšupielāde: brokera kļūdas (noraidīts, nepieejams, JWT) tiek rādītas tavā valodā, un Android brokeris ar nepareizu paroli tagad tiek izslēgts pēc pieciem mēģinājumiem kā iOS, nevis mēģina bezgalīgi.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7d34901987": {
+    "value": "Pārklājums: tavas paša pārraides, no vienas un tās pašas automašīnas divreiz dzirdēti atkārtojumi un atkārtotājs, kas ceļo kopā ar tevi, vairs neuzzīmē nepatiesu pārklājumu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_32a7449976": {
+    "value": "Gari mezglu nosaukumi vairs netiek nogriezti pie pirmās atstarpes mezglu sarakstā (Android); informācijas lapas tagad rāda pilnu nosaukumu galvenes kartītē, un, ritinot to prom, tas pārvietojas uz augšējo joslu.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e8f147ced9": {
+    "value": "Kontakta atrašanās vietas noteikšana: pieprasi tā GPS pozīciju pēc pieprasījuma (tā akumulatora spriegums tiek rādīts arī tad, ja atbildē nav pozīcijas), izseko to kartē ar attālumu un azimutu līdz tavam tālrunim (karte pieprasa piekļuvi atrašanās vietai un pasaka, kad tā ir izslēgta) vai palaid ierobežotu 15 minūšu tiešo sesiju (līdz 16 pieprasījumiem, tikai pa zināmu maršrutu vai tiešā radio sasniedzamībā, nekad ar mesh flood) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b7e0404114": {
+    "value": "Istabas servera administrēšana: piekļuves saraksts tagad izmanto to pašu ekrānu kā atkārtotājs: vārdi tiek noteikti no tavākiem kontaktiem un dzirdētiem advertiem, pievieno companion kā administratoru, izvēloties to vai ievadot tā atslēgu, atsauc piekļuvi; piezīme paskaidro, ka istabas serveris ziņo tikai administratorus (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_38a894b33d": {
+    "value": "Android: pieskaroties kaimiņam atkārtotāja lapā, tiek atvērts šis atkārtotājs, kā iOS.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_83e58ada30": {
+    "value": "Mans mezgls → Telemetrijas koplietošana: izvēlies, kas var pieprasīt akumulatora / statusa, atrašanās vietas un sensoru datus no tava mezgla (izslēgts, izvēlēti kontakti vai visi); katra kontakta informācija rāda, vai tas pašlaik drīkst pieprasīt, ar slēdzi, ja iestatīts „izvēlēti kontakti“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_bd9f85716e": {
+    "value": "Atkārtotāja administrēšana: pārvaldi atkārtotāja piekļuves sarakstu. Skati, kuriem companion ir piekļuve (vārdi tiek noteikti no tavākiem kontaktiem un dzirdētiem advertiem), pievieno companion, izvēloties to vai ievadot tā atslēgu, pārslēdz to starp Administrators un Lasīt vai atsauc piekļuvi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8d9e2f7c80": {
+    "value": "Planšetdatori: iestatījums „Piespiedu tālruņa izkārtojums“ rāda tālruņa izkārtojumu planšetdatoros un iPad (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_856f02d21e": {
+    "value": "iOS: MQTT augšupielādes uz meshcore-analyzer.eu turpinās pa HTTPS, kamēr lietotne ir fonā.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fad1e97542": {
+    "value": "Istabas servera administrēšana: istabas ekrāns vairs nepieprasa istabai tās piekļuves sarakstu katru reizi, kad tas tiek atvērts; saraksts tiek ielādēts, kad to atver (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_91f23f5979": {
+    "value": "Tiešā lokalizācija vienmēr darbojas pilnas 15 minūtes, ja vien tu to neapturi; neatbildēts pieprasījums rāda tikai norādi. Atsevišķās pogas „Meklēt mesh“ vairs nav: tā darīja to pašu, ko „Pieprasīt tagad“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_402985c0fd": {
+    "value": "Android: izskats pietuvināts iOS: tablešu stila filtri un cilņu indikators, apaļi krāsaini mezglu avatāri, brīvāki saraksti, apaļas kartes pogas, tumša karte tumšajā režīmā, mezgla informācijas galvene kartītē.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_89921da745": {
+    "value": "„Tieša uztveršana“: nezināmi īsie ID, kas pieder vienam atkārtotājam, tiek apvienoti šī atkārtotāja rindā (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f36f7fb029": {
+    "value": "Android 8-11: atverot „Tieša uztveršana“ (pieskaroties signāla birkai augšā pa kreisi sadaļā Tērzēšanas), lietotne avarēja.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_921d630883": {
+    "value": "Pievienojot kanālu, kas ir kanālu katalogā (lielākā daļa hashtag kanālu), tā paziņojumi palika izslēgti (nav brīdinājuma un nav lietotnes nozīmītes skaita); tagad tas paziņo par katru ziņojumu kā jebkurš cits pievienots kanāls (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d5770b406c": {
+    "value": "iOS: ilgi nospiežot jaunāko ziņojumu ar atvērtu tastatūru, visa tērzēšana kļuva melna, nevis atvērās ziņojuma izvēlne.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c0511ab40a": {
+    "value": "Atkārtotāja statusa vēsture: saņemšanas kļūdas pēc atkārtotāja restartēšanas rādīja lielu negatīvu izmaiņu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0125da79a2": {
+    "value": "Mans mezgls: GPS rādīja „Fix“ pie 0.0000, 0.0000, kamēr modulim vēl nebija pozīcijas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9f8fdabb5c": {
+    "value": "„Tieša uztveršana“: lēcieni tiek piešķirti atkārtotājam tikai pēc tā atslēgas prefiksa, nekad pēc vārda atbilstības; „divnozīmīgs“ tikai tad, ja atbilst divi vai vairāki atkārtotāji, citādi „nezināms atkārtotājs“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e314ec5cbe": {
+    "value": "Android: ja lietotne iestatīta uz Gaišs, bet tālrunis ir tumšajā režīmā, statusa joslas ikonas bija neredzamas.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9590293af8": {
+    "value": "Android: cilņu etiķetes garās valodās (piemēram, ungāru) lauzās vārda vidū.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ab51d3338e": {
+    "value": "Pievienojot kontaktu tavam mezglam, kad maršruts uz to nebija zināms, tas tika iestatīts uz „tikai tiešie kaimiņi“, nevis uz flood, tāpēc ziņojumi un atrašanās vietas pieprasījumi kontaktam ārpus tiešās radio sasniedzamības nekad neienāca; tagad tas tiek pievienots kā flood, un atkārtota pievienošana (piemēram, atzīmējot ar zvaigznīti) saglabā maršrutu, ko mezgls ir apguvis (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9c7ac62810": {
+    "value": "iOS: WiFi companion katru reizi, kad lietotne atgriezās no fona, rādīja „Atvienots“: nosūtīšana bija bloķēta un pieskaršanās mezglam neatjaunoja savienojumu, lai gan ziņojumi turpināja ienākt; tagad savienojums paliek rādīts kā savienots (arī pēc pieskaršanās Bluetooth companion, kamēr Bluetooth ir izslēgts).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b19c9500df": {
+    "value": "Istabas serveris: pēc iziešanas vai pēc sava ieraksta noņemšanas no piekļuves saraksta istabas ekrāns turpināja rādīt „pieteicies kā administrators“ un nepiedāvāja iespēju pieteikties vēlreiz (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_74038dced4": {
+    "value": "Vairākās valodās istabas serveris tika dēvēts pavisam citādi (piemēram, viesnīcas istabu apkalpojošais personāls, viesnīcas numurs, guļamistaba); termins tagad ir pareizs un konsekvents 23 valodās.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c26771b9b9": {
+    "value": "Kontakta atzīmēšana ar zvaigznīti (vai tā atkārtota pievienošana mezglam) vairs neizdzēš telemetrijas / atrašanās vietas atļaujas, ko cita lietotne bija piešķīrusi šim kontaktam mezglā (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d72d9c06c1": {
+    "value": "Piekļuves saraksti, kas nolasīti caur companion radio, lielākajai ierakstu skaita daļai atgriezās kā „nav atbildes“ (atbildes papildinājums netika noņemts); tas ietekmēja arī istabas servera piekļuves sarakstu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30cbe39a24": {
+    "value": "Tērzēšanas: slēdzis „Piespraust favorītus augšā“ ⋮ izvēlnē. Pēc noklusējuma izslēgts: saraksts „Visi“ atkal tiek kārtots tikai pēc jaunākā ziņojuma; ieslēgts piesprauž favorītus pirmos kā 0.7.2/0.7.3. Tiek iekļauts dublējumā (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6e679b5776": {
+    "value": "Lapa „Tieša uztveršana“ rāda RSSI blakus SNR, katram atkārtotājam un katrai paketei (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_afff0dfad1": {
+    "value": "Android planšetdatori: tērzēšanu sarakstu saraksta | informācijas izkārtojumā var paslēpt sarunas augšējā joslā, lai saruna iegūtu pilnu platumu (iPad ir sistēmas sānjoslas slēdzis).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3df103f3c1": {
+    "value": "Android: atverot tērzēšanu ar nelasītiem ziņojumiem, tā nonāca kaut kur vēstures vidū, nevis pie atdalītāja „Jauni ziņojumi“: vecākās lapas ielādētājs nostrādāja, pirms bija pabeigta atvēršanas brīža ritināšana.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7d9f4694a2": {
+    "value": "iOS: atgriežoties atvērtā tērzēšanā (piemēram, pārslēdzot cilnes), saraksts atlēca atpakaļ pie vecā atdalītāja „Jauni ziņojumi“.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f1ab6b8cf6": {
+    "value": "Lapa „Tieša uztveršana“: mazos tālruņos vai ar lielu tekstu „Paketes: N“ lauzās pa vienam burtam rindā; tagad tas pārvietojas uz savu rindu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0e435599db": {
+    "value": "Android planšetdatori: tērzēšanu sarakstā tiešā ziņojuma rinda zaudēja vārdu, un birka „Nav mezglā“ lauzās pa burtam.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f521ffa6c3": {
+    "value": "iPad: sadalītais informācijas skats pēc kanālu pārslēgšanas turpināja rādīt iepriekšējā kanāla ziņojumus.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cc7c24b1c9": {
+    "value": "Atkārtotāja konsole: tikko nosūtītā komanda uzreiz parādās kā gaidoša rinda ar griezes indikatoru, līdz atbilde (vai noildze) to aizstāj (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ca8569aad9": {
+    "value": "Kanāla konflikta josla tagad nosauc skarto kanālu („Kanāla konflikts: X“ / „N kanālu konflikti: X un citi“), nevis tikai skaitli; konflikta ekrāns vienāda nosaukuma konflikta gadījumā rāda katras puses atslēgas pirkstu nospiedumu (fingerprint); kanālam, kas iestrēdzis neatrisinātā vienāda nosaukuma konfliktā, kanālu sarakstā ir nozīmīte „Konflikts atklāts“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_010519faec": {
+    "value": "Android, tālruņi bez tīkla atrašanās vietas nodrošinātāja (GrapheneOS, izslēgts Google Location Accuracy): pārklājuma augšupielāde piedāvā „Izmantot GPS no akumulatora“ (pēc noklusējuma izslēgts), lai KiekR varētu noteikt savu pozīciju, kamēr tiek dzirdēta mesh datplūsma, arī tad, kad netiek lādēts; visos pārējos tālruņos nekas nemainās.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e7dba25e08": {
+    "value": "Android planšetdatori: Tērzēšanas atveras kā saraksts | informācija: tērzēšanu saraksts paliek kreisajā pusē, kamēr saruna aizpilda labo pusi (iPad tas ir bijis kopš 0.2.3).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7995ba255d": {
+    "value": "Android planšetdatori (600 dp un platāki): piecas sadaļas pārvietojas uz navigācijas joslu kreisajā pusē, kas ir redzama katrā ekrānā (arī tērzēšanas iekšienē), nevis apakšējā josla, kas pazuda dziļākajos ekrānos (iPad jau saglabā savu cilņu joslu).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_11b74abb22": {
+    "value": "Tērzēšana: kamēr ritini vēsturi atpakaļ, diena (Šodien / Vakar / nedēļas diena / datums) paliek piesprausta ziņojumu augšā, tāpēc ziņojuma laiks nekad nav neskaidrs (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b2d55fadd0": {
+    "value": "Tērzēšanas: „Atzīmēt visu kā izlasītu“ jaunajā ⋮ izvēlnē blakus meklēšanas ikonai: notīra visas nozīmītes vienā piegājienā (ar apstiprinājumu), noder pēc dublējuma importa vai ilgas pauzes (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a1a247e78b": {
+    "value": "Izslēgts Bluetooth tiek nosaukts kā tāds: Mans mezgls un savienojuma josla saka „Bluetooth ir izslēgts“, nevis tikai „Atvienots“; Android sistēmā Savienot / Savienot pārī / jaunā norādes rinda atver sistēmas dialogu „ieslēdz Bluetooth“, un savienošana turpinās, kad tas ir atļauts (iOS rāda norādi: iOS nevar ieslēgt Bluetooth tavā vietā).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3099fb3baa": {
+    "value": "Ceļa kodēšana: jauns noklusējums 3 baiti uz lēcienu unikāliem ceļiem (bija 1); iestatījumu teksts iesaka 3 (2 arī darbojas), nevis dēvē vairāku baitu režīmu par eksperimentālu. Ja tu pats nekad neesi izvēlējies platumu, nākamā savienošanās jautā, vai izmantot lietotnes vērtību (3 baiti) vai mezgla vērtību, vai izlemt vēlāk (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12436ff43e": {
+    "value": "Vienreizēja klaiņojošu ziņojumu tīrīšana no kontaktiem, kas nav personas (pēcmigrācijas pāriešana pirmajā startēšanā pēc atjauninājuma), vairs netraucē ar īsu paziņojumu vai brīdinājumu: tā joprojām darbojas un joprojām raksta žurnālā, tikai klusi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7fb688b21d": {
+    "value": "Kopienas noteikumi (pirmās palaišanas vārti un Iestatījumi): teksta kolonna ir ierobežota līdz lasāmam platumam un planšetdatoros / iPad centrēta, nevis stiepjas pāri visam ekrānam (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0394e25547": {
+    "value": "Tērzēšanas vēsture lielos kanālos tagad tiek ielādēta pa lapai, nevis tikai jaunākie ziņojumi, un vecākie ziņojumi tiek ielādēti pēc pieprasījuma, kamēr ritini uz augšu (iepriekš nebija iespējas nokļūt pie neviena ziņojuma aiz šī jaunākā loga). Pirmajā palaišanā pēc šī atjauninājuma notiek vienreizēja kārtošanas indeksa izveide / migrācija (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_07b891bdf4": {
+    "value": "iOS: ritinot lielu kanālu, kamēr turpina ienākt paketes, atvērtā saruna vairs netiek pārzīmēta paketēm no citiem kanāliem (atbalss / uztveršanas skaitītāji, piegādes statuss un virsraksts joprojām atjaunojas tiešraidē).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8da91773eb": {
+    "value": "Mezglu cilne vairs nepārrēķinās fonā ar katru ienākošo paketi (TestFlight CPU pārskats) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_38fc286a39": {
+    "value": "iOS: iestatījumu virsraksts „Ceļi un meklēšana“ ir iztulkots.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4affd88136": {
+    "value": "iOS: MQTT brokera redaktors tagad ir pilnībā iztulkots: „QoS“, „Jauns brokeris“, Rādīt / Paslēpt papildu sadaļai, kļūdas „Vārds ir obligāts“ / „Ir nepieciešams serveris“, dialogs „Nosūtīt katru paketi?“ un skaitītājs „N rindā“ visās valodās vēl bija angļu valodā.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a9728fd20e": {
+    "value": "Tulkojumi: labojumi, kas jau bija tulkojumu katalogā, tagad tiešām tiek piegādāti: Brazīlijas portugāļu valoda lieto „Contatos“ / „contato“ / „arquivo“ Eiropas portugāļu formu vietā, īru valodā istabas sinhronizācijas skaitlis ir novietots pareizajā vietā, un trūkstošās atstarpes ap skaitļiem ir labotas čehu, dāņu, horvātu, latviešu, maltiešu, norvēģu, poļu un portugāļu valodā (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3f6fdecdfa": {
+    "value": "Android: atkārtotāja konsole. Pēc pirmās komandas vēsture šķita iesalusi: jauni ieraksti tika pievienoti zem 280 dp lodziņa redzamās daļas, kas nekad neritinājās. Lodziņš tagad ritinās līdz jaunākajam ierakstam atverot un pēc katras komandas (iOS to jau darīja).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e2e065c63d": {
+    "value": "iOS: mezgla informācija. Pieskaršanās jebkur rindā „Adverts · Atsvaidzināt sesiju“ (arī uz „Adverts“) atvēra atkārtotāja pieteikšanās logu, jo saraksta rinda pārsūta pieskārienu rindas pogai; tagad to dara tikai pati poga „Atsvaidzināt sesiju“.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5a4d2ec71": {
+    "value": "iOS: kanāla konflikta ekrāna sadaļu virsraksti un izvēles pogas visās valodās bija angļu valodā; tagad tie ir iztulkoti, un gari uzraksti tiek lauzti, nevis nogriezti.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e22496bf49": {
+    "value": "KiekR karte (map.kiekr.app): atkārtotājs, kas apmeklēts tikai ar viesa pieteikšanos, vairs netiek augšupielādēts tā, it kā tu būtu tā administrators. Automātiskās pieteikšanās / programmaparatūras iegūšanas / kaimiņu iegūšanas augšupielādes tagad sūta lomu, kas tavai pieteikšanās reizei tiešām ir, arī pieteikšanās ar viesa paroli (ko programmaparatūra ziņo kā lomu 0 un kas agrāk nonāca serverī bez lomas, t. i., kā administrators) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_26fcdde87a": {
+    "value": "Atkārtotāja konsole: viesa paroles notīrīšana (`set guest.password ` bez nekā aiz atstarpes) neko nedarīja. Noslēdzošā atstarpe tika nogriezta, pirms tā sasniedza atkārtotāju, kas atbildēja „unknown config“. Tagad tā nonāk neskarta. Parasta, netukša viesa parole nav ietekmēta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_507924fb10": {
+    "value": "Tiešās uztveršanas uznirstošais logs (pieskaries signāla birkai sadaļā Tērzēšanas) ir pārveidots: informācijas rinda augšā, viena rinda katram atkārtotājam, kas paliek izlīdzināta neatkarīgi no identifikatora garuma, katrā rindā redzams pēdējās dzirdēšanas laiks un skaitītājs „Paketes: N“, izvēršams līdz pēdējām 5 paketēm ar kopējamu paketes ID; ierobežots līdz 10 atkārtotāju rindām, un atkārtotājs, kas zināms tikai pēc īsa, neskaidra identifikatora, tiek attiecīgi atzīmēts (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_2b6bf56b67": {
+    "value": "iOS: MQTT brokera redaktors. Porta laukā iOS varēja ievietot ar komatu grupētu ieteikumu (piem., „8,883“), kamēr tika ievadīts parasts porta numurs; automātiskā labošana tur izslēgta (un blakus esošajā Keepalive laukā, kuram bija tāda pati nepilnība).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e739e26eac": {
+    "value": "iOS: pārklājuma kartes josla „ieguldījums ir izslēgts“ tika zīmēta virs statistikas kartītes un leģendas, nevis tās aizstājot, un abas kļuva nelasāmas; tagad vienlaikus tiek rādīts tieši viens no: josla „izslēgts“, ziņa „vēl nekas nav iezīmēts kartē“ vai statistikas kartīte ar leģendu.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_079106bdfd": {
+    "value": "iOS: pārklājuma atklāšanas zvans pievaldīja citu lietotņu skaņu (mūziku, podkāstus), kamēr pārklājuma ekrāns palika atvērts, nevis tikai uz 0.21 s toni. Pievaldīšana tagad tiek noņemta apmēram sekundi pēc zvana beigām, tāpēc atskaņošana turpinās uzreiz, nevis atgriežas skaļi pēc vairākām sekundēm.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e8c7e79621": {
+    "value": "Tiešās sarunas laikā varēja pazust tavi paša NOSŪTĪTIE ziņojumi: ja otras puses mezgls tika atkārtoti paziņots kā ne persona (piem., pārslēgts atkārtotāja režīmā), periodiskā klaiņojošo ziņojumu tīrīšana izdzēsa visu sarunu ar to, arī to, ko biji nosūtījis. Tagad tā noņem tikai saņemtos ziņojumus, nekad nosūtītos (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9cabe45907": {
+    "value": "Ar companion savienotas ierīces (BLE): rets radio dekodēšanas traucējums reizēm varēja atgriezt sagrozītu, bināram līdzīgu ziņojumu, sinhronizējot bezsaistes ziņojumu rindu pēc atkārtotas savienošanās. Tagad tas tiek filtrēts tāpat kā jau tika filtrēti tiešraidē saņemtie ziņojumi, nepiebremzējot pārējo sinhronizāciju (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c168dd69cf": {
+    "value": "iOS: atverot atkārtotāja kaimiņu sarakstu un pēc tam pieskaroties kaimiņa paša informācijas ekrānam, galvenais pavediens varēja iestrēgt pie aptuveni 100 % CPU un atmiņa augt 30+ sekundes: divi atvērtie informācijas ekrāni ciklā atkārtoti dekodēja viens otra kešotos kaimiņu datus.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a355426abe": {
+    "value": "Pārklājums tālruņos bez tīkla atrašanās vietas nodrošinātāja (GrapheneOS vai izslēgts Google Location Accuracy): kopš 0.7.2 katrs GPS fikss tika noraidīts un nekas netika vākts, kamēr lietotne ik pēc 15 s pārbaudīja neesošo nodrošinātāju. Tiešie GPS fiksi (paša vai no citām lietotnēm) atkal tiek skaitīti, dzīvīguma pārbaude tiek samazināta līdz reizei divās minūtēs, un pārklājuma augšupielādes statuss nosauc trūkstošo tīkla atrašanās vietu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d2fc4be158": {
+    "value": "Android: atverot tērzēšanu ar nelasītiem ziņojumiem, atkal nonāk pie atdalītāja „Jauni ziņojumi“ un paliek tur. Kopš beigu sekošanas labojuma tā varēja pārlēkt tieši uz jaunāko ziņojumu, paslēpjot atdalītāju (testētāja ziņojums 2026-09-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c86f2c4c27": {
+    "value": "map.kiekr.app: pieteikšanās atkārtotājā vai tā kaimiņu saraksta atsvaidzināšana vairs neaugšupielādē no iepriekšēja apmeklējuma kešotu programmaparatūras versijas virkni. Šī novecojusī virkne varēja pārslēgt karti atpakaļ uz vecāku versiju tūlīt pēc tam, kad operators bija ziņojis par atjauninājumu. Tagad to ziņo tikai jauns „Programmaparatūras versija“ ieguves pieprasījums.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eb09e734c6": {
+    "value": "Atkārtotāja / istabas servera pieprasījumi piekļuves sarakstam vai īpašnieka informācijai tagad neizdodas uzreiz, kad mezgls noraida nosūtīšanu, nevis griežas līdz pat 25-60 s (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b5a4adb720": {
+    "value": "Android: pēc dublējuma atjaunošanas Mezglu / Tērzēšanu saraksti tagad atjaunojas uzreiz, nevis rāda pirmsatjaunošanas kontaktus līdz nākamajam mesh notikumam.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cabcca3b04": {
+    "value": "Dublējuma atjaunošana, kurā ir ieslēgts mapme.sh / aktīvā kartēšana / meshcore-analyzer.eu ieguldījums, tagad fiksē piekrišanas brīdi tāpat kā manuāla ieslēgšana, tāpēc pirms šīs piekrišanas savāktie paraugi netiek augšupielādēti (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b6fb7c3d34": {
+    "value": "Dublējums: slēdzis „Aktīvā kartēšana (īstais H10)“ tagad tiek iekļauts dublējumā abās platformās un tiek atjaunots uzreiz (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0cae415152": {
+    "value": "Dublējums: kataloga automātiskās pārbaudes piekrišana tagad tiek iekļauta dublējumā; Android sistēmā tā pārvietota no atsevišķa preferenču faila uz galveno iestatījumu krātuvi ar vienreizēju migrāciju, tāpēc slēdzis saglabā vērtību atjauninājumos un atjaunošanās reizēs (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5cb4a500ce": {
+    "value": "Dublējums: atjaunošana režīmā „Aizstāt“ saglabā kontakta atkārtotāja lomu / atļaujas, programmaparatūras līmeni un versiju, ceļa statistiku, īpašnieka informāciju un atsvaidzināšanas laiku. Agrāk tie tika izdzēsti un atgriezās tikai pēc nākamā mesh kontakta (iOS + Android, vecāki komplekti joprojām tiek importēti).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_02efa41c55": {
+    "value": "Android: atjaunojot dublējumu, kurā ir ieslēgts kiekr.app pārklājums, mapme.sh vai meshcore-analyzer.eu, vākšana tagad sākas uzreiz. Agrāk tā palika dīkstāvē, līdz lietotne tika restartēta (iOS jau bija kārtībā).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a934bd781d": {
+    "value": "Birka „Sinhronizē kanālus… / kontaktus… / ziņojumus…“ pēc savienošanās un atkārtotāja lomu etiķetes (viesis / tikai lasīšanai / administrators, „tieši tagad“) tagad ir iztulkotas, nevis vienmēr rāda angļu valodu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c1013e4923": {
+    "value": "Dublētie ziņojumi, kas palikuši pēc dublējuma apvienošanas pirms iepriekš minētā labojuma (0.7.0/0.7.1 tos varēja saturēt), šajā atjauninājumā tiek vienreiz iztīrīti, saglabājot katra vecāko kopiju un neietekmējot nelasīto skaitu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b705201feb": {
+    "value": "iPad: pārslēdzot sarunas sadalītajā skatā, mainījās virsraksts, bet turpināja rādīties iepriekšējās sarunas ziņojumi; katra saruna tagad atveras savā skatā (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30d27b118d": {
+    "value": "mapme.sh: dzirdētie atkārtotāju un istabu adverti tagad tiek ziņoti uz mapme.sh (nosaukums un, ja adverts to satur, pozīcija), lai atkārtotāji tiktu novietoti un atsvaidzināti kopienas kartē. Companion / personu adverti netiek ziņoti nekad; ne vairāk kā viens ziņojums par mezglu stundā (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1172a4da72": {
+    "value": "mapme.sh: augšupielādes tagad satur pievienotā mezgla radio iestatījumu (frekvence, joslas platums, SF, CR), tāpēc paraugi kartē parādās zem pareizā iestatījuma filtra (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ad3ef75593": {
+    "value": "Kopienas noteikumi pirmajā palaišanā: īss noteikumu kopums (nekādas uzmākšanās, naida, draudu, nelikumīga satura vai surogātpasta), kas jāpieņem, pirms lietotni var izmantot; atkal lasāms sadaļā Iestatījumi → Kopienas noteikumi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6fd9e04bd7": {
+    "value": "Papildus kanāla sūtītājiem tagad var bloķēt arī tiešo ziņojumu kontaktu (pēc publiskās atslēgas); bloķētie kontakti pazūd no tērzēšanu saraksta, nelasīto skaita un paziņojumiem, līdz tiek atbloķēti. Iestatījumi → Bloķētie lietotāji tagad uzskaita abus (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3f7e8bc25b": {
+    "value": "Lietotne tagad parāda paziņojumu, kad mezgla kontaktu tabula ir pilna un tā nevar automātiski pievienot dzirdētu kontaktu. Agrāk tas palika nepamanīts.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_314d767a0e": {
+    "value": "iOS: Tērzēšanas un Iestatījumi iPad tagad izmanto īstu divu kolonnu saraksta / informācijas izkārtojumu, nevis izstieptu vienu kolonnu.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9898f9a978": {
+    "value": "Android: lietotne vairs katrā palaišanas reizē neraksta diagnostikas žurnāla failu (`kiekr-diagnose.txt`) tavā mapē Lejupielādes; atstātais fails tiek noņemts vienreiz. Žurnāli joprojām ir pieejami sadaļā Iestatījumi → Palīdzība un atbalsts → Dalīties ar žurnāliem.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_00c81de551": {
+    "value": "Tērzēšanu saraksts: favorītu kanāli, kontakti un istabas atkal tiek piesprausti augšā (starp tiem jaunākie pirmie) un tiem ir zvaigznīte. Favorīta karogs bija zaudējis ietekmi uz kārtošanu kopš augusta saraksta pārveidošanas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_71887d94b3": {
+    "value": "Ziņošana par ziņojumu: izņemta atpakaļ pēc alfa testētāju atsauksmēm. Sūtītāja vai tiešo ziņojumu kontakta bloķēšana paliek, un bloķēšana vairs nesūta bloķēto ziņojumu KiekR komandai (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fa5a430477": {
+    "value": "mapme.sh / meshcore-analyzer.eu: ieslēdzot tikai vienu no tiem (ar izslēgtu kiekr.app pārklājuma karti), paraugi tagad tiešām tiek ierakstīti. Agrāk netika vākts nekas, tāpēc augšupielādes lapas palika tukšas un fona GPS nekad neieslēdzās, pat ar piešķirtu atļauju (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_18665e3618": {
+    "value": "Dublējuma ar ziņojumiem apvienošana vairs neuzdubulto katru ziņojumu (paša dublējuma apvienošana agrāk uzdubultoja sarunu vēsturi un visus nelasīto skaitus) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d6c2187508": {
+    "value": "Dublējuma apvienošana vairs neuzdubulto MQTT brokerus (katra apvienošana agrāk pievienoja vēl vienu katra komplektā esošā brokera kopiju, un katra kopija savienojās pati); esošie dublikāti tiek vienreiz iztīrīti startēšanas laikā (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7f72c8e36d": {
+    "value": "Dublējuma atjaunošana saglabā tavu kopienas augšupielādes identitāti (mapme.sh kartogrāfs, analyzer, MQTT novērotājs, meshcore.io): pārslēgšanās starp Play un vietnes APK vai pāreja uz jaunu tālruni vairs neizveido otru kartogrāfu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1ce244d4be": {
+    "value": "Android: lietotne vairs netur tālruņa CPU nomodā visu nakti pa Bluetooth saiti. Kopš 0.7.1 savienojuma pakalpojums visu savu dzīves laiku turēja CPU wake lock (arī tad, kad tas bija novietots gaidīšanas režīmā uz izslēgtu mezglu), tāpēc tālrunis nekad neiegāja miega režīmā (izmērīts: 19 h 41 m uz akumulatora, nulle miega; Pixel 10 Pro XL lietotājs pa nakti zaudēja 100 % → <10 %). Wake lock tagad tiek turēts tikai tad, kad ir savienota WiFi / TCP companion saite, kas ir vienīgais gadījums, kuram tas vajadzīgs (kodols pārtrauc apturētu TCP ligzdu dažu sekunžu laikā); Bluetooth RX pamodina CPU pats caur Bluetooth kontrolieri.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_36c2016083": {
+    "value": "Izdzēsts kontakts pēc dublējuma atjaunošanas paliek izdzēsts: „neatdzīvināt“ atzīmes ceļo dublējumā, tāpēc imports režīmā „Aizstāt“ (vai vēlāk ienākošs companion adverts) to vairs nevar atgriezt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9072152ca5": {
+    "value": "Tava companion automātiskās pievienošanas politika (kādu veidu advertus mezgls pievieno automātiski, un lēcienu ierobežojums) tagad saglabājas pēc dublējuma un atjaunošanas, nevis tiek atiestatīta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_285273c391": {
+    "value": "mapme.sh / meshcore-analyzer.eu: saņemtās paketes, kuru retranslācijas lēcieni izmanto 1 baita jaucējkodus (programmaparatūras noklusējums, t. i., gandrīz visa datplūsma), tagad tiek augšupielādētas; agrāk tās tika klusi atmestas, vēl nepametot tālruni (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8b125ad6fa": {
+    "value": "mapme.sh / meshcore-analyzer.eu: katrs paraugs tagad tiek augšupielādēts tieši vienu reizi. Lietotne atceras, ko jau ir piegādājusi, nevis katrā augšupielādes intervālā no jauna sūta visu 7 dienu logu, un paraugi, kas savākti, pirms mērķis tika ieslēgts, tam nekad netiek sūtīti (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8ba7a73ed7": {
+    "value": "meshcore-analyzer.eu: augšupielādes tiek lapotas (500 paraugi vienā pieprasījumā); uzkrājumi virs servera 2000 paraugu robežas agrāk tika noraidīti ar „too many samples“ un nekad netika piegādāti (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d30ffbf08f": {
+    "value": "Android: mapme.sh sesijas marķieris tiek izmantots atkārtoti visā tā 24 stundu darbības laikā, nevis jauna sesija katrai augšupielādei, un standarta (res-8) augšupielāde vairs neapstājas pie jaunākajiem 500 paraugiem.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d3a07fe06a": {
+    "value": "Pārklājuma karte: saņemta pakete tagad tiek ievietota sešstūrī tikai tad, kamēr tālruņa pozīcija ir pierādāmi svaiga (vecums un kustība ierobežoti, sesija dzīva). Kad tālrunis pārstāj piegādāt atrašanās vietu (lietotne fonā ar atļauju „Lietojot“, automātiska pauze, Bluetooth saites cikls), paketes vairs netiek iedalītas pēdējai zināmajai šūnai, kas varēja atrasties pilsētas (vai valsts) attālumā (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f727ee3ddb": {
+    "value": "iOS: atrašanās vietas sesija tiek uzturēta dzīva cauri mezgla saites pārtraukumiem, kamēr ir ieslēgts pārklājuma ieguldījums vai aktīvā kartēšana; atrašanās vietas kļūdas un automātiskās pauzes tagad padara pozīciju nederīgu, nevis tiek ignorētas; nekustīgs tālrunis atkārtoti apstiprina savu pozīciju ik pēc divām minūtēm.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_81611c45de": {
+    "value": "iOS: ieslēdzot pārklājuma ieguldījumu, tagad tiek pieprasīta fona atrašanās vieta tā, kā iOS to sagaida (provizoriskais „Vienmēr“ ar iOS rādīto turpmāko uzvedni), nevis apstājas pie „Lietojot“.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
   }
 }

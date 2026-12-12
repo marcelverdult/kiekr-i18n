@@ -3,7 +3,7 @@
     "language": "ro",
     "name": "Română",
     "managed_by": "community",
-    "updated": "2026-12-11"
+    "updated": "2026-12-13"
   },
   "add_channel_duplicate_key": {
     "value": "Această cheie aparține deja site-ului „%1$s”.",
@@ -13287,11 +13287,6 @@
     "_ai": true,
     "_seeded": "2026-10-06"
   },
-  "changelog_footer_english": {
-    "value": "Notele de lansare sunt scrise în engleză.",
-    "_ai": true,
-    "_seeded": "2026-10-06"
-  },
   "settings_chats_retention_never": {
     "value": "Nu șterge niciodată",
     "_ai": true,
@@ -17144,5 +17139,1205 @@
     "value": "Modul Wardriver păstrează activă cel puțin o țintă de acoperire. Pentru a opri toate încărcările de acoperire, alege alt mod pe pagina Partajare.",
     "_ai": true,
     "_seeded": "2026-12-11"
+  },
+  "changelog_entry_9983a0e38c": {
+    "value": "Mod cu însoțitor: un supervizor setează un PIN și aprobă canale și contacte; aplicația afișează apoi doar acele discuții, iar contacte și canale noi pot fi adăugate numai de un supervizor. Supervizorii pot porni GPS-ul pe radio și primesc un singur avertisment de baterie când radioul scade sub 20 la sută, un admin resetează prin radio un PIN uitat, iar o secțiune Limite spune ce nu acoperă blocarea (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5c4cdebf7c": {
+    "value": "Nodul meu: o pagină Profilul bateriei pentru fiecare nod detectează tipul de celulă (LiPo 1S sau 2S, LiFePO4, fără baterie) din valorile citite, îl poți alege și singur, iar pagina unui repetor sau a unui server de cameră afișează un procent de baterie după ce alegi acolo un tip de celulă (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_631cfc0b32": {
+    "value": "Baterie: alege Economic, Normal sau Rapid pentru cât de des se citește bateria, cu secundele la Avansat (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0da2d16c28": {
+    "value": "Hartă: chip-uri de tip deasupra hărții (Toate și cele patru tipuri de noduri), pini și grupuri în culoarea tipului lor, cu vechimea arătată prin pini mai șterși, iar o atingere pe un pin afișează jos un card cu nume, salturi, vechime și distanță, care deschide nodul (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_75f0985809": {
+    "value": "Noduri: o bară de tipuri cu numărul de noduri pe tip („Toate N”) deasupra listei, iar bannerul de adăugare automată apare numai când există o problemă (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_2c9660ea4e": {
+    "value": "Trafic live: comută între Pachete și Rezumat, cu ferestre de timp fixe de la 10 secunde la 1 oră și o scară Y calmă; rezumatul acoperă aceeași fereastră ca pachetele (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_08ef9abd7c": {
+    "value": "Consola repetorului: comenzile primesc un formular cu intervale și un avertisment de risc, poți salva valori implicite pentru fiecare comandă, iar scripturile rulează câte o comandă pe rând, așteaptă fiecare răspuns și pot fi partajate ca fișier sau cod QR (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0e6a0219d6": {
+    "value": "Detaliile mesajului și calea anunțului: salturile unei căi și ale unei căi a anunțului pot fi atinse, detaliile mesajului afișează numele repetoarelor, iar calea anunțului arată când a fost primit anunțul (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4fc6e0f25": {
+    "value": "Presetări radio: presetare nouă „Germania (SF7)” cu 869.618 MHz, 62.5 kHz, SF7, CR 4/8; lista de presetări bifează o presetare doar când exact un rând se potrivește cu nodul tău și o ține minte după ce confirmi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_63305fe126": {
+    "value": "Discuție: ține apăsată săgeata de trimitere într-un canal pentru a alege regiunea pentru acest singur mesaj (sau trimite-l fără regiune, sau înapoi pe regiunea proprie a canalului); mesajul următor pleacă din nou pe regiunea canalului (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6e432387c5": {
+    "value": "Asociază un nod: panoul listează și dispozitivele Bluetooth cu care telefonul tău este asociat, iar când nu apare niciun nod după 8 secunde, un comutator „Arată toate dispozitivele Bluetooth” listează dispozitivele din apropiere cu nume și semnal puternic (cel mult 10, cele mai puternice primele) pe care aplicația nu le-a putut verifica; asta ajută telefoanele și tabletele care nu văd niciodată anunțul nodului. Când dispozitivul ales nu este un nod MeshCore sau nodul este în modul de actualizare, un mesaj spune asta, în loc ca conexiunea să rămână pur și simplu oprită (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b0881f0e7d": {
+    "value": "Tastatură: fiecare ecran cu un câmp de text are un buton Gata deasupra tastaturii, iar tragerea listei în jos închide și ea tastatura; textul tău rămâne, iar Gata nu trimite niciodată. Într-o discuție nu există buton Gata (ar acoperi contorul de caractere), așa că trage acolo lista de mesaje în jos. Redenumirea nodului tău sau a unui repetor, adăugarea unei regiuni și confirmarea unei resetări la setările din fabrică sunt acum panouri: Return doar închide tastatura, iar acțiunea rulează numai din butonul de sus (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4907e1169a": {
+    "value": "Traceroute: pagina repetorului are un rând „Traceroute pe calea cunoscută” lângă Ping când repetorul are o cale învățată; deschide instrumentul Traceroute cu acea cale și calea de întoarcere deja completate și nu trimite nimic până când atingi Rulează traceroute (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_43499b7573": {
+    "value": "Hartă: păstrează hexagoanele de acoperire 7, 30 sau 90 de zile (implicit 7) la Istoricul hărții, în setările de acoperire (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f47fd247f3": {
+    "value": "Notificări: după ce aplicația se reconectează și preia mai multe mesaje care așteptau pe nodul tău, primești o notificare pe discuție, cu numărul de mesaje noi, în loc de una pe mesaj (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cddc11e1b7": {
+    "value": "Noduri: fila Noduri arată dacă adăugarea automată este pornită și trimite la setările de adăugare automată, și în Descoperă locurile din apropiere (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0506746ff0": {
+    "value": "Regiuni: canalele și contactele pot trimite fără regiune, chiar și când nodul tău are o regiune implicită: alege „Fără regiune” în lista de regiuni (cu o regiune implicită a nodului este nevoie de firmware v12 sau mai nou), bara discuției o spune, iar un mesaj de canal primit oferă „Răspunde fără regiune” pentru un singur răspuns. Lista de canale numește acum „Implicit al nodului” un canal fără regiune proprie, ca lista de regiuni, și nu mai „fără domeniu de aplicare” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c975eba7e8": {
+    "value": "Traceroute: „Introdu prefixul” adaugă un salt după prefixul său hexazecimal (de exemplu A3) pentru un repetor pe care aplicația nu îl cunoaște; repetoarele cunoscute cu acest prefix sunt listate sub salt, iar un prefix scurt face ca întregul trasaj să folosească atâția octeți per salt, lucru pe care îl arată lista (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_383b561fa6": {
+    "value": "Localizare live: închiderea hărții nu mai încheie o sesiune live în curs. Cât timp rulează, o bară verde deasupra barei de file, pe fiecare ecran, arată contactul, timpul rămas și un buton Oprire, iar atingerea ei deschide harta contactului; sesiunea se încheie când atingi Oprire, când cele 15 minute au expirat sau când conexiunea se încheie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_285fc6c7a9": {
+    "value": "Nodul meu: un rând „Ceasul nodului” în Setări arată dacă ceasul nodului tău se potrivește cu cel al telefonului, iar când merge înainte (anunțurile pot fi ignorate) un rând de avertisment sus duce la repararea ceasului; chip-ul ceasului din antet, bannerul și atingerea „Sincronizarea ceasului” au dispărut (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd496e69fa": {
+    "value": "Nodul meu: când regiunea implicită a nodului tău sau lățimea hash-ului căii diferă de aplicație, cele două întrebări apar una după alta, „Decide mai târziu” rămâne valabil până se schimbă o valoare sau nodul, iar un rând „Nodul diferă de aplicație” în Setări îți permite să decizi mai târziu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ea7efee937": {
+    "value": "Regiuni: lista de regiuni din gestionarea regiunilor nodului afișează insignele „Implicită” și „Origine” pe regiunile potrivite (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_de7975e6ae": {
+    "value": "Mod demo: „Încearcă demo fără dispozitiv” pe ecranul de conectare deschide KiekR cu contacte simulate; nu se trimite nimic, iar „Ieși din demo” aduce înapoi datele tale (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e02632c96a": {
+    "value": "Editor de scripturi: alege o comandă dintr-o listă cu categorii și un câmp de căutare (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3bcd4dfcc6": {
+    "value": "Setări: un rând „Închide aplicația” întreabă mai întâi, apoi încheie conexiunea cu nodul tău și oprește serviciile din fundal și partajarea până când deschizi din nou aplicația; setările tale și mesajele din coadă rămân (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9934da17c0": {
+    "value": "Partajare: pagina Acoperire are un comutator pentru fiecare destinație de acoperire și apare numai în modul Wardriver; trecerea la Wardriver cere permisiunea de localizare, iar pentru a opri toate încărcările de acoperire alegi alt mod pe pagina Partajare (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f2ea745ea7": {
+    "value": "Partajare: confirmarea Wardriver spune unde ajunge acoperirea ta (meshcore-analyzer.eu, mapme.sh) și sub ce nume de cartograf, cu mențiunea că un nume de cartograf poate fi numele tău real; Observator și Wardriver cer codul tău IATA (Observator și numele de observator) înainte să trimită către LetsMesh sau către un broker personalizat (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_912568c96f": {
+    "value": "Încărcare comunitară: pachetele de observator și eșantioanele de acoperire poartă setările radio cu care au fost auzite, iar pachetele pentru analyzer.eu sunt eliminate după 24 de ore fără încărcare. Instalările noi încarcă și prin date mobile (Doar Wi-Fi este dezactivat); o actualizare nu schimbă niciodată alegerea ta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c109703ce9": {
+    "value": "Notificări: avertismentul de baterie descărcată are propria categorie de notificări „Baterie descărcată”, așa că îl poți dezactiva sau modifica din setările sistemului fără să atingi notificările de mesaje (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_99b7c3f0c0": {
+    "value": "Culori: Setări > Aspect și limbă > Culori îți permite să schimbi culorile aplicației, separat pentru modul luminos și cel întunecat, cu o presetare Contrast ridicat, și să exporți și să imporți culorile tale ca fișier (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_232a4ef7e0": {
+    "value": "Discuții: avatarele din lista de discuții sunt inele colorate după tip (direct verde, cameră violet, canal neutru); verdele înseamnă acum doar o persoană sau live, iar contorul de necitite și ora sunt neutre (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6ddd3ac38d": {
+    "value": "Consolă: linia de comandă împarte comenzile lungi pe până la patru rânduri și trimite cu un mic buton rotund cu săgeată, mai departe de text, așa că plasarea cursorului la sfârșit nu mai nimerește butonul; Enter pe tastatură trimite (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d373251cf1": {
+    "value": "Pagina repetorului și a senzorului: cât timp rulează o cerere (statistici, telemetrie, trasare, proprietar, regiuni, vecini, firmware, autentificare), celelalte butoane de cerere rămân utilizabile; o a doua atingere își așteaptă rândul și își arată poziția cu un buton de anulare. Comenzile, ping-ul, redenumirea și anunțul continuă să aștepte până nu mai rulează nimic altceva (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_342bffe4dc": {
+    "value": "Discuții: adresele web și numerele de telefon dintr-un mesaj sunt acum recunoscute la fel pe iPhone și pe Android: numerele de telefon sunt linkuri și pe Android (verificarea obișnuită a linkurilor, apoi aplicația de apelare), kiekr.app este link pe iPhone, iar numele de fișiere precum config.json sau main.py nu mai sunt linkuri pe Android (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3105d3757a": {
+    "value": "Copie de rezervă: JSON-ul compatibil MeshCore poartă acum regiunile canalelor și cheile regiunilor în formatul aplicației oficiale MeshCore 1.50, în ambele sensuri; importul unui astfel de fișier adaugă regiunile lui și pune fiecare canal înapoi în regiunea sa, iar o retenție conținută în el apare doar ca în așteptare în setările Discuțiilor până confirmi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_160f38d836": {
+    "value": "Discuții: „Distribuie poziția mea” din meniul plus inserează acum un link de hartă (https://maps.google.com/?q=lat,lon) care se deschide în Google Maps, Apple Maps sau browser, în loc de coordonate simple; linkul este mai lung, deci are nevoie de mai mult loc liber în mesaj (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c0e3f3782b": {
+    "value": "Companion Wi-Fi: aplicația nu mai ține telefonul treaz tot timpul cât este conectat prin Wi-Fi (Android), iar după pierderea conexiunii Wi-Fi reîncearcă din ce în ce mai rar, la fiecare 15 minute după primele 9 minute, în loc de la fiecare 30 de secunde (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b3c4b30295": {
+    "value": "Consola repetorului: comenzile nu mai rămân blocate într-un spinner fără sfârșit când răspunsul la o comandă anterioară s-a pierdut; comenzile în așteptare își păstrează ordinea în care le-ai trimis și primesc un răspuns cel târziu când conexiunea se încheie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0f647b1366": {
+    "value": "Companion Wi-Fi: când Wi-Fi-ul tău cade și telefonul este pe date mobile cu un VPN (de exemplu WireGuard) către rețeaua ta de acasă, aplicația se reconectează acum singură, prin tunel, la un companion cu adresă privată (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_335501fd33": {
+    "value": "Discuții: retrimiterea unui mesaj care a fost trimis ca răspuns într-o regiune (de exemplu Răspunde pe #de-mitte) păstrează acea regiune în loc să revină la domeniul de aplicare al canalului (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_723e734aa2": {
+    "value": "Discuții: lipirea unui text lung nu îl mai taie la limita radioului; câmpul arată cu roșu câți octeți sunt în plus, trimiterea așteaptă până îl scurtezi, iar ciorna păstrează textul complet (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e9b8b3e18c": {
+    "value": "Autentificare la repetor: un repetor care nu răspundea niciodată din cauza unei căi stricate răspunde din nou. Un contact nu mai poate fi un salt al propriei căi (căile tastate astfel sunt refuzate, cele salvate sau învățate sunt curățate), iar o cale care conține doar repetorul însuși nu mai rămâne pe nodul tău (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6d3f089612": {
+    "value": "Nodul meu: „Oprește conectarea” încheie acum imediat o încercare de conectare la un nod inaccesibil, în loc de după 45 de secunde (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eedaa8ce83": {
+    "value": "Asociere: când prima conectare la un nod, imediat după scanare, eșuează pe unele telefoane, aplicația încearcă din nou singură acel nod, iar o conectare eșuată la un nod nou nu mai reconectează în fundal nodul anterior (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f26d0bc02a": {
+    "value": "Asociere: pornirea Bluetooth din Nodul meu nu mai începe o scanare ascunsă, iar panoul de asociere găsește nodurile din apropiere imediat după ce acorzi permisiunea de localizare, nu abia după o repornire a aplicației (Android 8 până la 11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d996d31a0e": {
+    "value": "Companion Wi-Fi: aplicația nu mai îngheață („aplicația nu răspunde”) când încearcă să ajungă la un companion Wi-Fi pierdut pe un telefon ocupat (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eb6549bc6e": {
+    "value": "Traceroute și Ping: un repetor nu mai trebuie adăugat mai întâi pe nodul tău, deci trasarea lui nu mai poate scoate un contact mai vechi de pe un nod plin (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d54e7066a2": {
+    "value": "Discuții: propriul tău mesaj direct nu mai apare a doua oară ca mesaj de la contact; copiile deja stocate sunt curățate la următoarea pornire (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5b6d3686d2": {
+    "value": "Nodul meu: un nume nou de nod apare imediat după salvare și revine la numele anterior când nodul îl refuză, nu îl confirmă sau conexiunea cade mai întâi (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4a4731514": {
+    "value": "Încărcare comunitară: oprirea și repornirea unei destinații de încărcare nu mai încarcă a doua oară ultimele 72 de ore de pachete; o destinație primește fiecare pachet o singură dată, din momentul în care a fost pornită (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b530ff39ab": {
+    "value": "Discuții: mesajele de canal care sosesc în timpul traficului intens își păstrează salturile și calea în loc să arate „de pe dispozitiv” (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_94ef5e9d02": {
+    "value": "Discuții: un mesaj direct nu mai rămâne pe „Trimitere” după o descoperire prin radio; continuă să reîncerce și se termină la timp (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7bb0c46697": {
+    "value": "Legătura cu nodul: pachetele pe care nodul tău le-a auzit chiar înainte ca conexiunea să cadă nu mai sunt aruncate; apar în discuții și în traficul live ca toate celelalte (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d0082385eb": {
+    "value": "Nodul meu: după „Repară și repornește” pagina ceasului nu mai așteaptă la nesfârșit; după 2 minute spune ce să verifici când nodul nu revine (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ca23ea2630": {
+    "value": "Localizare live: avertismentul „conexiune pierdută” de pe hartă dispare când nodul este din nou conectat (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f23337e7a1": {
+    "value": "Partajarea contactului tău: „Datele mele de contact”, codul QR și „Distribuie cheia mea” partajează mereu numele și cheia aceluiași nod (cel conectat sau ultimul când ești offline) și nu mai amestecă două noduri (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b79d4e34ae": {
+    "value": "Legătura cu nodul: nodurile ESP32 nu mai pierd comenzi în tăcere când multe pleacă deodată, de exemplu în timpul conectării (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5a7e8402fc": {
+    "value": "Legătura cu nodul: când nodul tău nu confirmă o setare sau un contact, aplicația spune acum asta în loc să eșueze în tăcere, iar o postare în canal rămasă fără răspuns arată Reîncearcă după 20 de secunde (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_921acb3dc1": {
+    "value": "Nodul meu: după trecerea la alt companion, numele, bateria, curba bateriei și cardul senzorului nu mai arată valorile dispozitivului anterior (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_da2821e366": {
+    "value": "Încărcare comunitară: o instanță personalizată pe același server cu alta (de exemplu cu subiecte diferite) nu mai este ștearsă după o actualizare a aplicației (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fdde8f194f": {
+    "value": "Companion Wi-Fi: atingerea altui companion Wi-Fi cât timp unul este conectat trece acum cu adevărat la el, iar „Deconectează Wi-Fi” încheie complet vechea conexiune (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b3650a69ad": {
+    "value": "Discuții: Reîncearcă fără un nod conectat spune acum asta în conversație, în loc să nu facă nimic sau să consume o reîncercare (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4c8f631ad5": {
+    "value": "Discuții: un mesaj de canal a cărui confirmare de la nodul tău era încă deschisă când s-a încheiat conexiunea nu mai rămâne la nesfârșit pe „Trimitere”; arată „fără ACK” cu Reîncearcă (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ce495d660d": {
+    "value": "Nodul meu: consola dispozitivului nu mai rămâne pe „Rulează” când răspunsul se pierde; după 20 de secunde spune că nodul nu a răspuns, iar un răspuns întârziat nu mai ajunge sub comanda următoare (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1e124a1b70": {
+    "value": "Noduri: când conexiunea cu nodul tău cade în timpul unei cereri către un repetor, al unei localizări live sau al unei liste de acces, aplicația spune asta în loc să raporteze „fără răspuns” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4f93e172e": {
+    "value": "Discuții: atingerea lui Răspunde pe un mesaj de canal nu mai șterge ce ai scris deja; mențiunea este adăugată la textul tău, iar un câmp gol primește în continuare „@[Nume]: ” ca înainte (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6520674f23": {
+    "value": "Nodul meu: timpul de funcționare continuă să se numere cât timp ecranul este deschis, în loc să înghețe (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5ba5db0304": {
+    "value": "Discuții: hash-ul și codul de transport din detaliile pachetului pot fi selectate și copiate; iOS afișează acum și codul de transport (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a191d4ac3a": {
+    "value": "Discuții: două mesaje trimise rapid unul după altul pleacă fiecare pe propria regiune (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_751c568882": {
+    "value": "Text mare: etichetele filelor, filtrul de discuții și bannerele rămân lizibile cu cel mai mare font de sistem (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_16047a4af3": {
+    "value": "iOS: butonul + al compozitorului de discuții nu mai rămâne ascuns după ce meniul său este închis printr-o atingere în altă parte și se aliniază din nou cu câmpul de text.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_743770c0f2": {
+    "value": "Hărți rotite: busola nu mai este acoperită de butoanele hărții pe harta de acoperire (iOS + Android) și pe fila Hartă din Android.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_20ea809a24": {
+    "value": "Discuții: un mesaj de canal care așteaptă pe nod când aplicația se reconectează nu se mai pierde; asta afecta mai ales conexiunile printr-un proxy TCP care păstrează mesaje în cache (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3de3af7ddf": {
+    "value": "Discuții: mesajele primite într-o altă limbă primesc un buton Tradu; traducerea rulează pe dispozitivul tău, iar Afișează originalul revine la text; Setări > Discuții > Traducere (iOS 18 sau mai nou cu Apple Translation, Android cu Google ML Kit după ce ești de acord) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c1c7f95cc2": {
+    "value": "Discuții: reacții cu emoji la mesaje de canal și directe: ține apăsat pe un mesaj primit, Reacționează, alege un emoji; reacțiile apar ca chip-uri sub mesaj, atinge un chip ca să vezi cine a reacționat; Setări > Notificări > Reacții la mesajele mele (activat implicit) anunță reacțiile la mesajele tale. Compatibil cu MeshCoreOne; reacțiile din meshcore-open sunt primite (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0c1170489e": {
+    "value": "Noduri: pagina de detalii a unui nod arată calea pe care a urmat-o ultimul său anunț până la tine, salt cu salt, cu numele repetoarelor acolo unde sunt cunoscute (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8bace9e8ac": {
+    "value": "Discuții: tastarea @ într-un mesaj de canal afișează o listă cu expeditorii cunoscuți ai canalului; atingerea unui nume inserează @[Nume] și un spațiu (iOS completează la sfârșitul textului) (iOS + Android) (dm_c-05).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c7fb38d64e": {
+    "value": "Traceroute: un salt al cărui prefix este comun cu alte repetoare cunoscute primește o linie de avertisment care le numește (iOS + Android) (path-14).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_caae07bcfc": {
+    "value": "Setări, Canale: canalul public rămâne mereu în capul listei, marcat cu o mică pictogramă de pin, indiferent de ordinea de sortare (iOS + Android) (chan-20).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0744373934": {
+    "value": "Setări, Canale: lista poate fi sortată după nume sau după ultima activitate; canalele instalate pe nodul tău rămân deasupra, iar Android le grupează acum ca iOS (iOS + Android) (chan-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_666d64744d": {
+    "value": "Contacte: butonul de partajare al unui contact oferă acum „Distribuie ca anunț zero-hop”, care cere nodului tău să trimită o dată prin radio anunțul acelui contact, lângă codul QR (iOS + Android) (impo-16).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_55241554e5": {
+    "value": "Setări: alege Celsius sau Fahrenheit pentru temperaturile senzorilor și nodurilor la Aspect (iOS + Android) (tele-10).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8ab73b30ab": {
+    "value": "Discuții: textul netrimis este salvat pentru fiecare conversație și revine când o redeschizi; Setări > Discuții > Salvează ciornele îl dezactivează, Șterge toate ciornele le golește (iOS + Android) (dm_c-06).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_50521e496e": {
+    "value": "Discuții: perechile de coordonate precum 53.550556,9.993333 dintr-un mesaj sunt linkuri care deschid aplicația de hărți în acel punct (iOS + Android) (dm_c-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9fffe431e8": {
+    "value": "Canale: linkurile și codurile QR ale canalelor partajate poartă regiunea canalului (region_scope), iar importul unui astfel de link setează regiunea pe canalul nou (iOS + Android) (regi-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_01f082826d": {
+    "value": "Discuții: adresele de e-mail dintr-un mesaj sunt linkuri; după o confirmare se deschide aplicația de e-mail (iOS + Android) (dm_c-13).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9f7f7d0dc4": {
+    "value": "Detalii repetor: pingul către un repetor avertizează acum mai întâi când alte repetoare sau servere de cameră cunoscute au același hash de salt, deoarece oricare dintre ele poate răspunde; „Trimite ping oricum” trimite pingul, Anulează nu trimite nimic (iOS + Android) (path-32).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ee4c63aee7": {
+    "value": "Discuții: câmpul de căutare găsește acum și mesaje din discuțiile și canalele tale; un rezultat deschide conversația la acel mesaj (iOS + Android) (dm_c-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_572aff59ce": {
+    "value": "Discuții: butonul de trimitere așteaptă o secundă după fiecare trimitere, așa că o atingere dublă nu mai postează un mesaj de două ori (iOS + Android) (dm_c-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5bb0c5c40": {
+    "value": "Discuții: Setări > Discuții > Ecran > „Menține ecranul pornit în timpul unei conversații” (dezactivat implicit) oprește stingerea automată a ecranului cât timp o conversație este deschisă și aplicația este în prim-plan; este inclus în copiile de rezervă (iOS + Android) (dm_c-10).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f21de6cd54": {
+    "value": "Discuții: Setări > Discuții > Câmpul de mesaj > „Activează câmpul de mesaj la deschidere” (dezactivat implicit) ridică tastatura o dată când deschizi o conversație, și atunci când are mesaje necitite, niciodată când ajungi dintr-un rezultat de căutare; este inclus în copiile de rezervă (iOS + Android) (dm_c-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b1a76a6031": {
+    "value": "Discuții: bara de titlu a unei conversații directe arată avatarul contactului lângă nume (același avatar rotund ca în lista de discuții); atingerea lui deschide detaliile contactului (iOS + Android) (dm_c-24).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3b019f8c40": {
+    "value": "Discuții: un canal cu notificările setate pe „Dezactivat” arată o pictogramă de clopoțel mut în lista de discuții (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ebf0702d0f": {
+    "value": "Discuții și Setări > Canale: un canal cu cheie proprie (care nu poate fi dedusă din nume, deci nici canal #hashtag, nici Public) arată o pictogramă de lacăt lângă nume (iOS + Android) (chan-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3e7dd376de": {
+    "value": "Traceroute și vecinii repetorului: bare de semnal lângă fiecare valoare SNR, după pragurile și culorile din Setări > Personalizare (iOS + Android) (path-30).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4fb49de53f": {
+    "value": "Nodul meu: cu o poziție partajată fixă (GPS-ul nodului oprit), un nou buton „Șterge poziția” golește poziția salvată după o confirmare (iOS + Android) (devi-18).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9d4ec4ff5c": {
+    "value": "Nodul meu: selectorul de poziție poate lipi coordonate precum 53.5511, 9.9937 din clipboard (iOS + Android) (devi-27).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5b1db9dd07": {
+    "value": "Nodul meu: un nou rând „Conexiune” jos arată dacă companionul tău este legat prin Bluetooth sau Wi-Fi (iOS + Android, conn-01).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_22c44ade39": {
+    "value": "Harta traceroute: eticheta fiecărui segment arată acum și distanța dintre cele două salturi ale sale, de exemplu 12.3 dB · 340 m, când ambele au o poziție cunoscută; salturile fără GPS păstrează doar SNR (iOS + Android) (path-31).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f6db696e8f": {
+    "value": "Adaugă contact și Adaugă canal pot citi un cod QR meshcore:// dintr-o fotografie sau captură de ecran (iOS + Android) (impo-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eda41ba45e": {
+    "value": "Android: atingerea din nou a filei active revine la primul ei ecran, iar pe primul ecran derulează lista sus, ca pe iOS (ui_m-03).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f857afaad2": {
+    "value": "Nodul meu: comutator pentru oprirea reconectărilor automate la un companion Wi-Fi (util când alt telefon îl partajează) (iOS + Android, conn-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12a91eed0c": {
+    "value": "Setări: o pagină nouă „Noutăți” listează notele de lansare ale fiecărei versiuni, cu data ei (iOS + Android) (ui_m-13).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd7f2feaac": {
+    "value": "Localizare: linia de poziție a câmpului Localizare arată acum și altitudinea în metri întregi când nodul o raportează; o altitudine de 0 este tratată ca „necunoscută” și omisă (iOS + Android) (tele-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3dbe222f77": {
+    "value": "Asociază un nod: panoul de scanare arată de ce nu apare niciun nod (Bluetooth oprit, permisiune lipsă, Bluetooth indisponibil sau o scanare eșuată cu codul ei de eroare și un buton Reîncearcă) (iOS + Android, conn-12).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d691a0f21e": {
+    "value": "Android 12 și mai vechi: Setări > Limbă listează acum limbile aplicației și schimbă numai KiekR, ca limba per aplicație din Android 13+ și iOS (ui_m-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_bb544ba6cc": {
+    "value": "Presetările radio urmează lista oficială MeshCore: intrări noi Canada, Costa Rica, Ungaria / Slovacia, Țările de Jos (Limburg) și SUA - California de Sud, Brazilia se alătură la Australia: SA, WA, Australia (Narrow) folosește rata de codare 4/7, iar după aplicarea unei presetări pentru care lista oficială sugerează o altă lățime a hash-ului căii, aplicația se oferă să actualizeze acea setare (iOS + Android) (devi-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5544f0f0dc": {
+    "value": "Android: notificările aceluiași canal sau ale aceleiași conversații directe sunt grupate, ca pe iOS (noti-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_23064af144": {
+    "value": "Discuții: „+” de lângă câmpul de mesaj inserează în mesaj, ca text, poziția nodului tău, propriul tău contact sau un contact salvat, în formatul pe care îl citește aplicația oficială MeshCore; nu se trimite nimic până nu atingi trimiterea (iOS + Android) (dm_c-03).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e60ccf46f4": {
+    "value": "Setări > Discuții: opțional șterge automat mesajele de canal mai vechi de 7, 30, 90, 180 sau 365 de zile când se deschide aplicația (implicit: niciodată; un dialog arată mai întâi câte mesaje dispar; mesajele directe și camerele nu sunt atinse niciodată) (iOS + Android) (chan-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_aa66f0959d": {
+    "value": "iOS: notificările apar acum și când KiekR este deschis, de exemplu un mesaj din altă discuție în timp ce citești una sau răsfoiești lista de discuții; discuția pe care o ai deschisă rămâne liniștită, ca pe Android.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6d7492900a": {
+    "value": "Cartografierea activă mapme.sh: locurile contează ca vizitate numai cât timp nodul tău este conectat prin Bluetooth; fără nod, sau cu un companion Wi-Fi în altă parte, poziția telefonului nu mai este raportată ca vizitată, iar GPS-ul nu mai rulează pentru asta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5fa3f1895": {
+    "value": "Android: coordonatele din câmpul Localizare afișau virgulă zecimală în limbi precum germana și franceza; acum folosesc punct zecimal ca pe iOS (tele-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a113a6fa22": {
+    "value": "Schimbarea presetării radio sau a setărilor radio avansate nu mai oprește modul de repetare al companionului când fusese pornit în altă parte.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e0320c9d9d": {
+    "value": "Android: mesajele „Încă se sincronizează cu nodul” și cele două erori de instalare a contactului pe nod erau mereu în engleză; acum urmează limba aplicației, ca pe iOS.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9010a3cb66": {
+    "value": "Nodurile senzor primesc o pagină de detalii proprie: starea accesului, verificare acces / autentificare admin, telemetrie la atingere, istoric de 1 h / 6 h / 24 h și un card de alerte; alertele senzorului sunt păstrate într-o listă proprie, notifică o singură dată fiecare și sunt incluse în copiile de rezervă (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7cb154adb3": {
+    "value": "Admin senzor: autentificat ca admin, pagina senzorului oferă anunț (flood / zero-hop), citirea și sincronizarea ceasului, modul de repetare și consola de admin (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ae3e41b0a2": {
+    "value": "Senzor: „Deconectare” uită autentificarea salvată (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b73966019f": {
+    "value": "Admin server de cameră: ecranul camerei primește instrumentele de admin ale repetorului: anunț, sincronizarea ceasului, „Postează ca server”, telemetrie, modul de repetare, „Oaspeții pot citi”, parola camerei și consola de admin (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cf705781aa": {
+    "value": "Starea serverului de cameră arată „Postări stocate” și „Postări trimise” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3abe770b0a": {
+    "value": "Detalii repetor: chip-ul Admin / Oaspete arată acum și cu cât timp în urmă te-ai autentificat ultima oară.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d3e272a55d": {
+    "value": "Ceasul companionului merge înainte: un nou „Repară ceasul” rezolvă definitiv problema, în locul repornirii care nu ajuta niciodată (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_41c13daed9": {
+    "value": "Nodul meu: intervalul GPS confirmat de companionul tău este reținut și afișat pentru fiecare companion (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_255ee30a47": {
+    "value": "Admin repetor: modul de repetare pornit/oprit, presetări radio pentru „set radio”, ceasul repetorului direct din răspunsul de autentificare, „Descoperă vecinii”, eliminarea unui singur vecin prin apăsare lungă și „Elimină toți vecinii” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_59c9cfe0e6": {
+    "value": "Traceroute: „Adaugă calea de retur” transformă A, B, C în A, B, C, B, A pentru o trasare dus-întors (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b38a36bc23": {
+    "value": "Canalele fără regiune proprie arată cu ce regiune pleacă de fapt („implicit: <regiune>” în listă, „Niciuna (implicit: <regiune>)” în detalii) când companionul tău are un domeniu de aplicare implicit (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_24cf09abe0": {
+    "value": "Gestionarea regiunilor: „Refuză Flood” pe regiunea wildcard (*) întreabă mai întâi, deoarece repetorul renunță apoi la fiecare pachet flood fără regiune (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd2aaa016b": {
+    "value": "Încărcările către meshcore-analyzer.eu merg numai prin HTTPS; MQTT pentru iOS a fost reconstruit pentru încărcări mai fiabile în fundal (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d7d7398511": {
+    "value": "Nodul meu: o poziție partajată fixă și GPS-ul nodului sunt acum alternative; alegerea unei poziții fixe întreabă mai întâi și oprește GPS-ul nodului, astfel încât anunțul să poarte într-adevăr poziția aleasă, și după o repornire (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c3224998f6": {
+    "value": "Mesajele proprii reveneau pe „Trimitere” după o repornire a aplicației și nu mai puteau fi reîncercate; trimiterile întrerupte arată acum „fără ACK” cu reîncercare (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_630462c494": {
+    "value": "Reîncercarea unui mesaj putea face lista de discuții să se închidă brusc (Android) sau putea afișa mesajul de două ori.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a6cf3f6996": {
+    "value": "Android: oprire forțată a aplicației când sistemul refuza pornirea serviciului de conexiune din fundal.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_23f8ea1384": {
+    "value": "Android: cu un companion Wi-Fi, o conexiune pierdută oprea serviciul din fundal, așa că se reconecta abia după ce aplicația era deschisă din nou.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fbe5c20574": {
+    "value": "Android: panourile din partea de jos continuau să sară în sus și în jos după o glisare rapidă.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_431bbeabcb": {
+    "value": "iOS: multe notificări scurte, bannere, dialoguri și etichete (inclusiv Gestionarea regiunilor) erau în engleză în toate limbile.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b0ecd6da60": {
+    "value": "Un oaspete de cameră doar cu drept de citire vedea instrumentele de admin (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dce1491a51": {
+    "value": "Autentificare și telemetrie senzor / cameră: o eroare a companionului apare acum imediat, în loc de „fără răspuns” după 30 s; bannerul paginii numește tipul corect de nod (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_17d960d2ba": {
+    "value": "Nodul meu: pornirea GPS-ului pe o placă fără modul GPS spune acum „Nu este acceptat de acest firmware”, în loc să revină în tăcere (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7ded8fc837": {
+    "value": "Harta de acoperire: „Deschide setările” deschide acum Încărcare acoperire (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fb5c920be4": {
+    "value": "Încărcare comunitară: erorile brokerului (respins, indisponibil, JWT) sunt afișate în limba ta, iar pe Android un broker cu parolă greșită este acum oprit după cinci încercări, ca pe iOS, în loc să reîncerce la nesfârșit.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7d34901987": {
+    "value": "Acoperire: transmisiile tale proprii, repetările auzite de două ori de la aceeași mașină și un repetor care călătorește cu tine nu mai colorează acoperire falsă (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_32a7449976": {
+    "value": "Numele lungi de noduri nu mai sunt tăiate la primul spațiu în lista Noduri (Android); paginile de detalii arată acum numele complet în cardul antetului, iar acesta trece în bara de sus după ce iese din ecran prin derulare.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e8f147ced9": {
+    "value": "Localizarea unui contact: cere poziția lui GPS la cerere (tensiunea bateriei lui apare chiar și când răspunsul nu conține o poziție), urmărește-l pe hartă cu distanță și azimut față de telefonul tău (harta cere acces la localizare și spune când este oprită) sau pornește o sesiune live limitată de 15 minute (până la 16 cereri, numai printr-o rută cunoscută sau în raza directă, niciodată un flood în mesh) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b7e0404114": {
+    "value": "Admin server de cameră: lista de acces folosește acum același ecran ca repetorul: nume rezolvate din contactele tale și din anunțurile auzite, adaugă un companion ca admin alegându-l sau introducând cheia lui, revocă accesul; o notă explică faptul că serverul de cameră raportează numai adminii (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_38a894b33d": {
+    "value": "Android: atingerea unui vecin pe pagina unui repetor deschide acel repetor, ca pe iOS.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_83e58ada30": {
+    "value": "Nodul meu → Partajare telemetrie: alege cine poate cere de la nodul tău date de baterie/stare, locație și senzori (oprit, contacte selectate sau toți); detaliile fiecărui contact arată dacă are voie să ceară acum, cu un comutator când este setat pe contacte selectate (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_bd9f85716e": {
+    "value": "Admin repetor: gestionează lista de acces a repetorului. Vezi ce dispozitive companion au acces (nume rezolvate din contactele tale și din anunțurile auzite), adaugă un companion alegându-l sau introducând cheia lui, comută-l între Admin și Citire sau revocă accesul (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8d9e2f7c80": {
+    "value": "Tablete: o setare „Forțează aspectul de telefon” arată aspectul de telefon pe tablete și iPad (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_856f02d21e": {
+    "value": "iOS: încărcările MQTT către meshcore-analyzer.eu continuă prin HTTPS cât timp aplicația este în fundal.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fad1e97542": {
+    "value": "Admin server de cameră: ecranul camerei nu mai cere camerei lista de acces de fiecare dată când se deschide; lista se încarcă când o deschizi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_91f23f5979": {
+    "value": "Localizarea live rulează mereu cele 15 minute complete, dacă nu o oprești; o cerere fără răspuns afișează doar un indiciu. Butonul separat „Caută în mesh” a dispărut: făcea același lucru ca „Solicită acum” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_402985c0fd": {
+    "value": "Android: aspect apropiat de iOS: filtre în formă de pastilă și indicator de file, avatare de noduri rotunde și colorate, liste mai aerisite, butoane de hartă rotunde, hartă întunecată în modul întunecat, antetul detaliilor nodului pe un card.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_89921da745": {
+    "value": "„Recepție directă”: ID-urile scurte necunoscute care aparțin unui repetor sunt îmbinate în rândul acelui repetor (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f36f7fb029": {
+    "value": "Android 8 până la 11: deschiderea „Recepție directă” (atingerea chip-ului de semnal din stânga sus în Discuții) bloca aplicația.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_921d630883": {
+    "value": "Adăugarea unui canal care se află în catalogul de canale (majoritatea canalelor hashtag) lăsa notificările lui oprite (fără alertă și fără număr pe insigna aplicației); acum notifică la fiecare mesaj ca orice alt canal adăugat (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d5770b406c": {
+    "value": "iOS: apăsarea lungă pe cel mai nou mesaj cu tastatura deschisă făcea întreaga discuție neagră, în loc să deschidă meniul mesajului.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c0511ab40a": {
+    "value": "Istoricul stării repetorului: erorile de recepție arătau o mare schimbare negativă după repornirea repetorului (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0125da79a2": {
+    "value": "Nodul meu: GPS-ul arăta „Fix” la 0.0000, 0.0000 cât timp modulul nu avea încă o poziție (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9f8fdabb5c": {
+    "value": "„Recepție directă”: salturile sunt atribuite unui repetor numai după prefixul cheii lui, niciodată după potrivirea numelui; „ambiguu” numai când două sau mai multe repetoare se potrivesc, altfel „repetor necunoscut” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e314ec5cbe": {
+    "value": "Android: cu aplicația setată pe Luminos în timp ce telefonul este în modul întunecat, pictogramele barei de stare erau invizibile.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9590293af8": {
+    "value": "Android: etichetele filelor în limbi lungi (de exemplu maghiara) se rupeau în mijlocul cuvântului.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ab51d3338e": {
+    "value": "Adăugarea unui contact pe nodul tău când nu se cunoștea nicio rută spre el îl seta pe „doar vecini direcți” în loc de flood, așa că mesajele și cererile de localizare către un contact aflat în afara razei radio directe nu ajungeau niciodată; acum este adăugat ca flood, iar readăugarea lui (de exemplu prin marcarea cu stea) păstrează ruta învățată de nod (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9c7ac62810": {
+    "value": "iOS: un companion Wi-Fi arăta „Deconectat” de fiecare dată când aplicația revenea din fundal: trimiterea era blocată, iar atingerea nodului nu reconecta, deși mesajele continuau să sosească; legătura rămâne acum afișată ca fiind conectată (și după atingerea unui companion Bluetooth cu Bluetooth oprit).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b19c9500df": {
+    "value": "Server de cameră: după deconectare sau după eliminarea propriei intrări din lista de acces, ecranul camerei continua să afișeze „autentificat ca admin” și nu oferea nicio cale de a te autentifica din nou (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_74038dced4": {
+    "value": "Mai multe limbi numeau serverul de cameră cu totul altfel (de exemplu personal de room service, cameră de hotel, dormitor); termenul este acum corect și consecvent în 23 de limbi.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c26771b9b9": {
+    "value": "Marcarea unui contact cu stea (sau readăugarea lui pe nod) nu mai șterge permisiunile de telemetrie/locație pe care o altă aplicație le acordase acelui contact pe nod (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d72d9c06c1": {
+    "value": "Listele de acces citite printr-un radio companion reveneau ca „fără răspuns” pentru majoritatea numerelor de intrări (umplutura răspunsului nu era eliminată); asta afecta și lista de acces a serverului de cameră (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30cbe39a24": {
+    "value": "Discuții: comutator „Fixează favoritele sus” în meniul ⋮. Dezactivat implicit: lista Toate se sortează din nou doar după ultimul mesaj; activat fixează favoritele primele, ca în 0.7.2/0.7.3. Este inclus în copia de rezervă (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6e679b5776": {
+    "value": "Panoul „Recepție directă” arată RSSI lângă SNR, pentru fiecare repetor și fiecare pachet (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_afff0dfad1": {
+    "value": "Tablete Android: lista de discuții din vizualizarea împărțită listă | detalii poate fi ascunsă din bara de sus a conversației, ca discuția să aibă toată lățimea (iPad are comutatorul de bară laterală al sistemului).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3df103f3c1": {
+    "value": "Android: deschiderea unei discuții cu mesaje necitite ajungea undeva în mijlocul istoricului, în loc de separatorul „Mesaje noi”: încărcătorul paginii mai vechi pornea înainte ca derularea de la deschidere să se fi așezat.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7d9f4694a2": {
+    "value": "iOS: revenirea la o discuție deschisă (de exemplu la schimbarea filelor) făcea lista să sară înapoi la vechiul separator „Mesaje noi”.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f1ab6b8cf6": {
+    "value": "Panoul „Recepție directă”: pe telefoane mici sau cu text mare, „Pachete: N” se rupea câte o literă pe rând; acum trece pe propriul rând (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0e435599db": {
+    "value": "Tablete Android: în lista de discuții un rând de DM pierdea numele, iar chip-ul „Nu se află pe nod” se rupea literă cu literă.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f521ffa6c3": {
+    "value": "iPad: detaliul împărțit continua să arate mesajele canalului anterior după schimbarea canalului.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cc7c24b1c9": {
+    "value": "Consola repetorului: comanda pe care tocmai ai trimis-o apare imediat ca o linie în așteptare cu un spinner, până când răspunsul (sau expirarea) o înlocuiește (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ca8569aad9": {
+    "value": "Bannerul de conflict de canal numește acum canalul afectat („Conflict de canal: X” / „N conflicte de canale: X și altele”) în loc de un simplu număr; ecranul de conflict arată amprenta cheii fiecărei părți pentru un conflict de același nume; un canal blocat într-un conflict de același nume nerezolvat poartă o insignă „Conflict deschis” în lista de canale (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_010519faec": {
+    "value": "Android, telefoane fără furnizor de locație de rețea (GrapheneOS, Google Location Accuracy oprit): Încărcare acoperire oferă „Folosește GPS pe baterie” (dezactivat implicit), ca KiekR să se poată poziționa cât timp aude trafic mesh chiar și când nu se încarcă; pe toate celelalte telefoane nu se schimbă nimic.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e7dba25e08": {
+    "value": "Tablete Android: Discuțiile se deschid ca listă | detalii: lista de discuții rămâne în stânga, iar conversația umple dreapta (iPad are asta din 0.2.3).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7995ba255d": {
+    "value": "Tablete Android (600 dp și mai late): cele cinci secțiuni se mută într-o bară de navigare în stânga, care rămâne vizibilă pe fiecare ecran (inclusiv în interiorul unei discuții), în locul barei de jos care se ascundea pe ecranele de detaliu (iPad își păstrează deja bara de file).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_11b74abb22": {
+    "value": "Discuție: când derulezi înapoi prin istoric, ziua (Azi / Ieri / ziua săptămânii / data) rămâne fixată sus, deasupra mesajelor, așa că ora unui mesaj nu este niciodată ambiguă (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b2d55fadd0": {
+    "value": "Discuții: „Marchează tot ca citit” în noul meniu ⋮ de lângă pictograma de căutare: șterge toate insignele dintr-o dată (cu confirmare), util după un import de copie de rezervă sau după o pauză lungă (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a1a247e78b": {
+    "value": "Bluetooth oprit este numit ca atare: Nodul meu și bannerul de conexiune spun „Bluetooth este oprit” în loc de un simplu „Deconectat”; pe Android, Conectează / Asociază / noul rând de indiciu deschid dialogul de sistem pentru pornirea Bluetooth, iar conectarea continuă după ce permiți (iOS afișează indiciul: iOS nu poate porni Bluetooth în locul tău).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3099fb3baa": {
+    "value": "Codificarea traseului: nouă valoare implicită de 3 octeți per salt pentru căi unice (era 1); textul din setări recomandă 3 (2 funcționează și el) în loc să numească multi-octet experimental. Dacă nu ai ales niciodată singur o lățime, la următoarea conectare ești întrebat dacă folosești valoarea aplicației (3 octeți) sau valoarea nodului, sau decizi mai târziu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12436ff43e": {
+    "value": "Curățarea unică a mesajelor rătăcite de la contacte care nu sunt persoane (o trecere post-migrare la prima pornire după o actualizare) nu te mai întrerupe cu un snackbar/alertă: încă rulează și încă înregistrează, doar în tăcere (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7fb688b21d": {
+    "value": "Regulile comunității (poarta de la prima pornire și Setări): coloana de text este limitată la o lățime lizibilă și centrată pe tablete / iPad, în loc să se întindă pe tot ecranul (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0394e25547": {
+    "value": "Istoricul discuțiilor din canale mari se încarcă acum câte o pagină, nu doar cele mai recente mesaje, iar mesajele mai vechi sunt aduse la cerere pe măsură ce derulezi în sus (înainte nu exista nicio cale de a ajunge la ceva dincolo de acea fereastră recentă). Un index de sortare/migrare unică rulează la prima pornire după această actualizare (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_07b891bdf4": {
+    "value": "iOS: derularea unui canal mare în timp ce continuă să sosească pachete nu mai redesenează conversația deschisă pentru pachetele din alte canale (numărătorile de ecou/recepție, starea livrării și titlul se actualizează în continuare live).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8da91773eb": {
+    "value": "Fila Noduri nu mai recalculează în fundal la fiecare pachet primit (raport CPU TestFlight) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_38fc286a39": {
+    "value": "iOS: titlul setărilor „Căi și căutare” este tradus.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4affd88136": {
+    "value": "iOS: editorul de brokere MQTT este acum tradus complet: „QoS”, „Un nou broker”, Arată/Ascunde pentru secțiunea avansată, erorile „Numele este obligatoriu” / „Este necesar un server”, dialogul „Să redirecționez fiecare pachet?” și contorul „N în coadă” erau încă în engleză în toate limbile.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a9728fd20e": {
+    "value": "Traduceri: corecțiile care erau deja în catalogul de traduceri sunt acum livrate cu adevărat: portugheza braziliană folosește „Contatos” / „contato” / „arquivo” în loc de formele portugheze europene, irlandeza pune numărul de sincronizare al camerei la locul potrivit, iar spațiile lipsă din jurul numerelor sunt reparate în cehă, daneză, croată, letonă, malteză, norvegiană, poloneză și portugheză (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3f6fdecdfa": {
+    "value": "Android: consola repetorului. După prima comandă istoricul părea înghețat: intrările noi erau adăugate sub marginea de jos vizibilă a căsuței de 280 dp, care nu derula niciodată. Căsuța derulează acum la cea mai nouă intrare la deschidere și după fiecare comandă (iOS făcea deja asta).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e2e065c63d": {
+    "value": "iOS: detaliile nodului. Atingerea oriunde pe rândul „Anunț · Reîmprospătează sesiunea” (inclusiv pe „Anunț”) deschidea panoul de autentificare la repetor, deoarece un rând List își transmite atingerea butonului rândului; acum doar butonul „Reîmprospătează sesiunea” în sine o face.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5a4d2ec71": {
+    "value": "iOS: titlurile secțiunilor și butoanele de alegere ale ecranului de conflict de canal erau în engleză în toate limbile; acum sunt traduse, iar etichetele lungi trec pe rândul următor în loc să fie tăiate.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e22496bf49": {
+    "value": "Harta KiekR (map.kiekr.app): un repetor vizitat doar cu autentificare de oaspete nu mai este încărcat ca și cum ai fi adminul lui. Încărcările automate de autentificare / preluare firmware / preluare vecini trimit acum rolul pe care îl are de fapt autentificarea ta, inclusiv autentificările cu parola de oaspete (pe care firmware-ul o raportează ca rol 0 și care ajungeau pe server fără rol, adică drept admin) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_26fcdde87a": {
+    "value": "Consola repetorului: ștergerea parolei de oaspete (`set guest.password ` fără nimic după spațiu) nu avea efect. Spațiul final era tăiat înainte să ajungă la repetor, care răspundea „unknown config”. Acum ajunge intact. O parolă de oaspete normală, nevidă, nu este afectată (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_507924fb10": {
+    "value": "Fereastra „Recepție directă” (atinge chip-ul de semnal din Discuții) a fost reproiectată: o linie de informații sus, un rând pe repetor care rămâne aliniat indiferent de lungimea identificatorului, fiecare rând arătând ora ultimei auziri și un contor „Pachete: N”, extensibil până la ultimele 5 pachete cu un ID de pachet copiabil; limitat la 10 rânduri de repetoare, iar un repetor cunoscut doar printr-un identificator scurt și ambiguu este marcat ca atare (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_2b6bf56b67": {
+    "value": "iOS: editorul de brokere MQTT. Câmpul Port putea face iOS să insereze o sugestie grupată cu virgule (de exemplu „8,883”) în timp ce tastai un număr de port simplu; corecția automată a fost dezactivată acolo (și pe câmpul vecin Keepalive, care avea aceeași lacună).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e739e26eac": {
+    "value": "iOS: bannerul „contribuția este oprită” al hărții de acoperire apărea peste cardul de statistici și legendă în loc să le înlocuiască, făcându-le pe amândouă ilizibile; acum se afișează la un moment dat exact unul dintre bannerul „oprit”, mesajul „încă nimic cartografiat” sau cardul de statistici + legenda.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_079106bdfd": {
+    "value": "iOS: sunetul de descoperire a acoperirii reducea volumul audio al altor aplicații (muzică, podcasturi) cât timp ecranul de acoperire rămânea deschis, în loc de doar cele 0.21 s ale tonului. Reducerea se ridică acum la aproximativ o secundă după ce sunetul se termină, așa că redarea reia imediat, în loc să revină tare după mai multe secunde.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e8c7e79621": {
+    "value": "O conversație de mesaje directe putea pierde propriile tale mesaje TRIMISE: dacă nodul de cealaltă parte era anunțat din nou ca non-persoană (de exemplu trecut în mod repetor), curățarea periodică a mesajelor rătăcite ștergea întreaga conversație cu el, inclusiv ce ai trimis. Acum elimină doar mesajele pe care le-ai primit, niciodată pe cele pe care le-ai trimis (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9cabe45907": {
+    "value": "Dispozitive conectate prin companion (BLE): o defecțiune rară de decodare radio putea ocazional să returneze un mesaj corupt, cu aspect binar, la sincronizarea cozii de mesaje offline după reconectare. Acum este filtrat la fel cum era deja pentru mesajele primite live, fără să blocheze restul sincronizării (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c168dd69cf": {
+    "value": "iOS: deschiderea listei de vecini a unui repetor și apoi atingerea ecranului de detalii al unui vecin putea bloca firul principal aproape de 100% CPU și putea face memoria să crească peste 30 de secunde: cele două ecrane de detalii deschise decodau în buclă datele de vecini din cache ale celuilalt.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a355426abe": {
+    "value": "Acoperire pe telefoane fără furnizor de locație de rețea (GrapheneOS sau Google Location Accuracy oprit): de la 0.7.2 fiecare poziție GPS era respinsă și nu se colecta nimic, în timp ce aplicația sonda furnizorul lipsă la fiecare 15 s. Pozițiile GPS live (proprii sau de la alte aplicații) contează din nou, sonda de viabilitate încetinește la o dată la două minute, iar starea Încărcare acoperire numește locația de rețea lipsă (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d2fc4be158": {
+    "value": "Android: deschiderea unei discuții cu mesaje necitite ajunge din nou la separatorul „Mesaje noi” și rămâne acolo. De la corecția tail-follow putea sări direct la cel mai nou mesaj, ascunzând separatorul (raport de la tester 2026-09-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c86f2c4c27": {
+    "value": "map.kiekr.app: autentificarea la un repetor sau reîmprospătarea listei lui de vecini nu mai reîncarcă un șir de versiune firmware păstrat în cache de la o vizită anterioară. Acel șir învechit putea readuce harta la o versiune mai veche imediat după ce operatorul raportase actualizarea. Acum doar o preluare nouă a „Versiunii firmware” o raportează.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eb09e734c6": {
+    "value": "Cererile către repetor / server de cameră pentru lista de acces sau informațiile proprietarului eșuează acum imediat când nodul respinge trimiterea, în loc să se învârtă până la 25 până la 60 s (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b5a4adb720": {
+    "value": "Android: după restaurarea unei copii de rezervă, listele Noduri/Discuții se actualizează acum imediat, în loc să arate contactele de dinainte de restaurare până la următorul eveniment mesh.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cabcca3b04": {
+    "value": "Restaurarea unei copii de rezervă care are contribuția mapme.sh / cartografiere activă / meshcore-analyzer.eu pornită înregistrează acum momentul consimțământului la fel ca o pornire manuală, astfel încât eșantioanele colectate înainte de acel consimțământ nu sunt încărcate (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b6fb7c3d34": {
+    "value": "Copie de rezervă: comutatorul „Cartografiere activă (H10 real)” intră acum în copia de rezervă pe ambele platforme și este restaurat imediat (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0cae415152": {
+    "value": "Copie de rezervă: consimțământul pentru verificarea automată a catalogului intră acum în copia de rezervă; pe Android a fost mutat din fișierul lui separat de preferințe în depozitul principal de setări, cu o migrare unică, astfel încât comutatorul își păstrează valoarea între actualizări și restaurări (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5cb4a500ce": {
+    "value": "Copie de rezervă: o restaurare în modul Înlocuire păstrează rolul/permisiunile de repetor ale unui contact, nivelul și versiunea firmware, statisticile căii, informațiile proprietarului și ora reîmprospătării. Înainte erau șterse și reveneau abia după următorul contact mesh (iOS + Android, pachetele mai vechi se importă în continuare).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_02efa41c55": {
+    "value": "Android: restaurarea unei copii de rezervă care are acoperirea kiekr.app, mapme.sh sau meshcore-analyzer.eu activată începe acum imediat să colecteze. Înainte rămânea inactivă până la repornirea aplicației (iOS era deja în regulă).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a934bd781d": {
+    "value": "Chip-ul „Se sincronizează canalele… / contactele… / mesajele…” după conectare și etichetele de rol ale repetorului (oaspete / doar citire / admin, „chiar acum”) sunt acum traduse, în loc să apară mereu în engleză (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c1013e4923": {
+    "value": "Mesajele duplicate rămase de la îmbinarea unei copii de rezervă înainte de corecția de mai sus (0.7.0/0.7.1 le puteau aduce) sunt curățate o dată la această actualizare, păstrând cea mai veche copie a fiecăruia și lăsând neafectate numărătorile de necitite (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b705201feb": {
+    "value": "iPad: schimbarea conversațiilor în vizualizarea împărțită schimba titlul, dar continua să arate mesajele conversației anterioare; fiecare conversație se deschide acum în propria vizualizare (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30d27b118d": {
+    "value": "mapme.sh: anunțurile auzite de la repetoare și servere de cameră sunt acum raportate la mapme.sh (nume și, când anunțul poartă una, poziție), astfel încât repetoarele să fie plasate și reîmprospătate pe harta comunității. Anunțurile de companion/persoană nu sunt niciodată raportate; cel mult un raport pe nod pe oră (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1172a4da72": {
+    "value": "mapme.sh: încărcările poartă acum presetarea radio (frecvență, lățime de bandă, SF, CR) a nodului conectat, astfel încât eșantioanele să apară sub filtrul de presetare potrivit pe hartă (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ad3ef75593": {
+    "value": "Regulile comunității la prima pornire: un set scurt de reguli (fără hărțuire, ură, amenințări, conținut ilegal sau spam) care trebuie acceptat înainte ca aplicația să poată fi folosită; pot fi citite din nou la Setări → Regulile comunității (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6fd9e04bd7": {
+    "value": "Blochează un contact de mesaje directe (după cheia publică), pe lângă expeditorii din canale; contactele blocate dispar din lista de discuții, din numărătorile de necitite și din notificări până sunt deblocate. Setări → Utilizatori blocați listează acum ambele (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3f7e8bc25b": {
+    "value": "Aplicația afișează acum o notă când tabela de contacte a nodului este plină și nu poate adăuga automat un contact auzit. Asta trecea înainte neobservat.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_314d767a0e": {
+    "value": "iOS: Discuțiile și Setările folosesc acum un adevărat aspect pe două coloane listă/detalii pe iPad, în loc de o singură coloană întinsă.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9898f9a978": {
+    "value": "Android: aplicația nu mai scrie un fișier jurnal de diagnosticare (`kiekr-diagnose.txt`) în folderul tău Descărcări la fiecare pornire; cel rămas în urmă este eliminat o dată. Jurnalele rămân disponibile la Setări → Ajutor și asistență → Partajare jurnale.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_00c81de551": {
+    "value": "Lista de discuții: canalele, contactele și camerele favorite sunt din nou fixate sus (cele mai noi primele între ele) și poartă o stea. Marcajul de favorit își pierduse efectul asupra sortării de la redesenarea listei din august (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_71887d94b3": {
+    "value": "Raportează un mesaj: scos din nou după feedbackul testerilor alfa. Blocarea unui expeditor sau a unui contact de mesaje directe rămâne, iar blocarea nu mai trimite mesajul blocat echipei KiekR (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fa5a430477": {
+    "value": "mapme.sh / meshcore-analyzer.eu: pornirea doar a unuia dintre ele (cu harta de acoperire kiekr.app lăsată oprită) înregistrează acum cu adevărat eșantioane. Înainte nu colecta nimic, așa că paginile de încărcare rămâneau goale, iar GPS-ul din fundal nu pornea niciodată, chiar și cu permisiunea acordată (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_18665e3618": {
+    "value": "Îmbinarea unei copii de rezervă care include mesaje nu mai dublează fiecare mesaj (o îmbinare a propriei copii de rezervă dubla istoricul conversațiilor și toate numărătorile de necitite) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d6c2187508": {
+    "value": "Îmbinarea unei copii de rezervă nu mai dublează brokerele MQTT (fiecare îmbinare adăuga încă o copie a fiecărui broker din pachet, fiecare copie conectându-se separat); duplicatele existente sunt curățate o dată la pornire (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7f72c8e36d": {
+    "value": "Restaurarea unei copii de rezervă păstrează identitatea ta de încărcare comunitară (cartograf mapme.sh, analyzer, observator MQTT, meshcore.io): trecerea între APK-ul de pe Play și cel de pe site sau mutarea pe un telefon nou nu mai creează un al doilea cartograf (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1ce244d4be": {
+    "value": "Android: aplicația nu mai ține procesorul telefonului treaz toată noaptea printr-o legătură Bluetooth. De la 0.7.1 serviciul de conexiune ținea un wake lock de CPU pe toată durata vieții lui (chiar și în timp ce stătea parcat așteptând un nod oprit), așa că telefonul nu intra niciodată în suspendare (măsurat: 19 h 41 m pe baterie, zero suspendare; un utilizator de Pixel 10 Pro XL a pierdut 100 % → <10 % peste noapte). Wake lock-ul este acum ținut numai cât timp o legătură cu companion Wi-Fi/TCP este conectată, singurul caz care îl cere (kernelul taie un socket TCP suspendat în câteva secunde); recepția Bluetooth trezește procesorul singură prin controlerul Bluetooth.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_36c2016083": {
+    "value": "Un contact pe care l-ai șters rămâne șters după o restaurare din copia de rezervă: marcajele „nu învia” călătoresc în copia de rezervă, așa că un import în modul Înlocuire (sau un anunț de companion sosit ulterior) nu îl mai poate readuce (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9072152ca5": {
+    "value": "Politica ta de adăugare automată a companionului (ce tipuri de anunț adaugă automat nodul și limita de salturi) supraviețuiește acum unei copii de rezervă și restaurări, în loc să fie resetată (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_285273c391": {
+    "value": "mapme.sh / meshcore-analyzer.eu: pachetele primite ale căror salturi de retransmisie folosesc hash-uri de 1 octet (valoarea implicită a firmware-ului, adică aproape tot traficul) sunt acum încărcate; înainte erau aruncate în tăcere înainte să părăsească telefonul (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8b125ad6fa": {
+    "value": "mapme.sh / meshcore-analyzer.eu: fiecare eșantion este acum încărcat exact o dată. Aplicația ține minte ce a livrat deja, în loc să retrimită întreaga fereastră de 7 zile la fiecare interval de încărcare, iar eșantioanele colectate înainte ca o destinație să fie pornită nu îi sunt trimise niciodată (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8ba7a73ed7": {
+    "value": "meshcore-analyzer.eu: încărcările sunt paginate (500 de eșantioane pe cerere); backlogurile peste limita serverului de 2000 de eșantioane erau respinse cu „too many samples” și nu erau livrate niciodată (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d30ffbf08f": {
+    "value": "Android: tokenul de sesiune mapme.sh este refolosit pe durata lui de viață de 24 de ore, în loc de o sesiune nouă la fiecare încărcare, iar încărcarea standard (res-8) nu se mai oprește la cele mai noi 500 de eșantioane.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d3a07fe06a": {
+    "value": "Harta de acoperire: un pachet primit este acum plasat într-un hexagon numai cât timp poziția telefonului este dovedit proaspătă (vechime și mișcare limitate, sesiune vie). Când telefonul nu mai furnizează locația (aplicația în fundal doar cu „În timpul utilizării”, pauză automată, un ciclu al legăturii Bluetooth), pachetele nu mai sunt introduse în ultima celulă cunoscută, care putea fi la un oraș (sau o țară) distanță (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f727ee3ddb": {
+    "value": "iOS: sesiunea de locație este menținută vie în timpul căderilor legăturii cu nodul cât timp contribuția de acoperire sau cartografierea activă este pornită; erorile de locație și pauzele automate invalidează acum poziția în loc să fie ignorate; un telefon staționar își reconfirmă poziția la fiecare două minute.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_81611c45de": {
+    "value": "iOS: pornirea contribuției de acoperire cere acum locația în fundal așa cum se așteaptă iOS („Întotdeauna” provizoriu, cu solicitarea ulterioară afișată de iOS), în loc să se oprească la „În timpul utilizării”.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
   }
 }

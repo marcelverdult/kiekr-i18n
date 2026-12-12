@@ -3,7 +3,7 @@
     "language": "pt-BR",
     "name": "Português (Brasil)",
     "managed_by": "community",
-    "updated": "2026-12-11"
+    "updated": "2026-12-13"
   },
   "add_channel_duplicate_key": {
     "value": "Essa chave já pertence a \"%1$s\".",
@@ -13286,11 +13286,6 @@
     "_ai": true,
     "_seeded": "2026-10-06"
   },
-  "changelog_footer_english": {
-    "value": "As notas de versão são escritas em inglês.",
-    "_ai": true,
-    "_seeded": "2026-10-06"
-  },
   "settings_chats_retention_never": {
     "value": "Nunca excluir",
     "_ai": true,
@@ -17139,5 +17134,1205 @@
     "value": "O modo Wardriver mantém pelo menos um destino de cobertura ativado. Para parar todos os envios de cobertura, escolha outro modo na página Compartilhamento.",
     "_ai": true,
     "_seeded": "2026-12-11"
+  },
+  "changelog_entry_9983a0e38c": {
+    "value": "Modo com responsável: um responsável define um PIN e libera canais e contatos; o app então mostra só essas conversas, e novos contatos e canais só podem ser adicionados por um responsável. Os responsáveis podem ligar o GPS do rádio e recebem um único aviso de bateria quando o rádio cai abaixo de 20 por cento, um administrador redefine por rádio um PIN esquecido, e uma seção Limites diz o que o bloqueio não cobre (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5c4cdebf7c": {
+    "value": "Meu nó: uma página Perfil da bateria por nó detecta o tipo de célula (LiPo 1S ou 2S, LiFePO4, sem bateria) a partir das leituras, você pode escolhê-lo por conta própria, e a página de um repetidor ou servidor de sala mostra a porcentagem da bateria depois que você escolhe lá um tipo de célula (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_631cfc0b32": {
+    "value": "Bateria: escolha Econômico, Normal ou Rápido para a frequência com que a bateria é lida, com os segundos em Avançado (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0da2d16c28": {
+    "value": "Mapa: chips de tipo acima do mapa (Todos e os quatro tipos de nó), pinos e clusters na cor do seu tipo, com a idade indicada por pinos mais esmaecidos, e um toque em um pino mostra embaixo um cartão com nome, saltos, idade e distância que abre o nó (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_75f0985809": {
+    "value": "Nós: uma barra de tipos com o número de nós por tipo (\"Todos N\") acima da lista, e o banner de adição automática só aparece quando há um problema (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_2c9660ea4e": {
+    "value": "Tráfego ao vivo: alterne entre Pacotes e Resumo, com janelas de tempo fixas de 10 segundos a 1 hora e uma escala Y calma; o resumo cobre a mesma janela que os pacotes (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_08ef9abd7c": {
+    "value": "Console do repetidor: os comandos ganham um formulário com intervalos e um aviso de risco, você pode salvar padrões por comando, e os scripts executam um comando por vez, esperam cada resposta e podem ser compartilhados como arquivo ou código QR (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0e6a0219d6": {
+    "value": "Detalhes da mensagem e caminho do anúncio: os saltos de um caminho e de um caminho de anúncio podem ser tocados, os detalhes da mensagem mostram nomes de repetidores, e o caminho do anúncio mostra quando o anúncio foi recebido (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4fc6e0f25": {
+    "value": "Predefinições de rádio: nova predefinição \"Germany (SF7)\" com 869.618 MHz, 62.5 kHz, SF7, CR 4/8; a lista de predefinições marca uma predefinição só quando exatamente uma linha corresponde ao seu nó, e a lembra depois que você confirma (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_63305fe126": {
+    "value": "Conversa: mantenha pressionada a seta de envio em um canal para escolher a região só desta mensagem (ou enviá-la sem região, ou de volta na região própria do canal); a mensagem seguinte sai de novo na região do canal (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6e432387c5": {
+    "value": "Emparelhar um nó: o painel também lista os dispositivos Bluetooth com os quais seu celular já está emparelhado, e quando nenhum nó aparece depois de 8 segundos, uma chave \"Mostrar todos os dispositivos Bluetooth\" lista dispositivos próximos com nome e sinal forte (no máximo 10, os mais fortes primeiro) que o app não conseguiu verificar; isso ajuda celulares e tablets que nunca veem o anúncio do nó. Quando o dispositivo escolhido não é um nó MeshCore, ou o nó está em modo de atualização, uma mensagem avisa isso em vez de a conexão simplesmente continuar desligada (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b0881f0e7d": {
+    "value": "Teclado: toda tela com um campo de texto tem um botão Pronto acima do teclado, e arrastar a lista para baixo também fecha o teclado; seu texto permanece e Pronto nunca envia. Em uma conversa não há botão Pronto (ele cobriria o contador de caracteres), então arraste a lista de mensagens para baixo ali. Renomear seu nó ou um repetidor, adicionar uma região e confirmar uma redefinição de fábrica agora são painéis: Return só fecha o teclado, e a ação só roda pelo botão no topo (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4907e1169a": {
+    "value": "Traceroute: a página do repetidor tem uma linha \"Traceroute pelo caminho conhecido\" ao lado de Ping quando o repetidor tem um caminho aprendido; ela abre a ferramenta Traceroute com esse caminho e o caminho de volta já preenchidos, e não envia nada até você tocar em Execute o traceroute (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_43499b7573": {
+    "value": "Mapa: mantenha os hexágonos de cobertura por 7, 30 ou 90 dias (padrão 7) em Histórico do mapa, nas configurações de cobertura (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f47fd247f3": {
+    "value": "Notificações: depois que o app se reconecta e busca várias mensagens que aguardavam no seu nó, você recebe uma notificação por conversa mostrando quantas mensagens novas chegaram, em vez de uma por mensagem (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cddc11e1b7": {
+    "value": "Nós: a aba Nós mostra se a adição automática está ligada e leva às configurações de adição automática, também em Descubra os arredores (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0506746ff0": {
+    "value": "Regiões: canais e contatos podem enviar sem região, mesmo quando seu nó tem uma região padrão: escolha \"Sem região\" na lista de regiões (com uma região padrão do nó é preciso firmware v12 ou mais recente), a barra da conversa avisa isso, e uma mensagem de canal recebida oferece \"Responder sem região\" para uma única resposta. A lista de canais agora chama um canal sem região própria de \"Padrão do nó\", como a lista de regiões, e não mais de \"sem escopo\" (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c975eba7e8": {
+    "value": "Traceroute: \"Inserir prefixo\" adiciona um salto pelo seu prefixo hexadecimal (por exemplo A3) para um repetidor que o app não conhece; os repetidores conhecidos com esse prefixo são listados sob o salto, e um prefixo curto faz o trace inteiro usar essa quantidade de bytes por salto, o que a lista informa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_383b561fa6": {
+    "value": "Localização ao vivo: fechar o mapa não encerra mais uma sessão ao vivo em andamento. Enquanto ela roda, uma barra verde acima da barra de abas em todas as telas mostra o contato, o tempo restante e um botão Parar, e tocar nela abre o mapa do contato; a sessão termina quando você toca em Parar, os 15 minutos acabam ou a conexão termina (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_285fc6c7a9": {
+    "value": "Meu nó: uma linha \"Relógio do nó\" em Configurações mostra se o relógio do seu nó confere com o do celular, e quando ele está adiantado (anúncios podem ser ignorados) uma linha de aviso no topo leva ao reparo do relógio; o chip do relógio no cabeçalho, o banner e o toque em \"Sincronização de relógio\" sumiram (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd496e69fa": {
+    "value": "Meu nó: quando a região padrão ou a largura do hash de caminho do seu nó difere do app, as duas perguntas vêm uma após a outra, \"Decidir mais tarde\" vale até um valor ou o nó mudar, e uma linha \"O nó difere do app\" em Configurações permite decidir depois (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ea7efee937": {
+    "value": "Regiões: a lista de regiões no gerenciamento de regiões do nó mostra os selos \"Padrão\" e \"Origem\" nas regiões correspondentes (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_de7975e6ae": {
+    "value": "Modo demo: \"Experimentar a demo sem dispositivo\" na tela de conexão abre o KiekR com contatos simulados; nada é enviado, e \"Sair da demo\" traz de volta seus próprios dados (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e02632c96a": {
+    "value": "Editor de scripts: escolha um comando em uma lista com categorias e um campo de busca (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3bcd4dfcc6": {
+    "value": "Configurações: uma linha \"Sair do aplicativo\" pergunta antes, depois encerra a conexão com seu nó e para os serviços em segundo plano e o compartilhamento até você abrir o app de novo; suas configurações e as mensagens na fila permanecem (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9934da17c0": {
+    "value": "Compartilhamento: a página Cobertura tem uma chave para cada destino de cobertura e só aparece no modo Wardriver; mudar para Wardriver pede a permissão de localização, e para parar todos os envios de cobertura você escolhe outro modo na página Compartilhamento (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f2ea745ea7": {
+    "value": "Compartilhamento: a confirmação do Wardriver diz para onde vai sua cobertura (meshcore-analyzer.eu, mapme.sh) e sob qual nome de mapeador, com um aviso de que um nome de mapeador pode ser seu nome real; Observer e Wardriver pedem seu código IATA (Observer também o nome do observador) antes de enviar para o LetsMesh ou um broker personalizado (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_912568c96f": {
+    "value": "Envio pela comunidade: pacotes de observador e amostras de cobertura levam as configurações de rádio com as quais foram ouvidos, e pacotes para analyzer.eu são descartados depois de 24 horas sem envio. Novas instalações enviam também por dados móveis (Somente Wi-Fi desligado); uma atualização nunca muda sua escolha (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c109703ce9": {
+    "value": "Notificações: o aviso de bateria fraca tem sua própria categoria de notificação \"Bateria fraca\", para você silenciá-la ou alterá-la nas configurações do sistema sem mexer nas notificações de mensagens (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_99b7c3f0c0": {
+    "value": "Cores: Configurações > Aparência e idioma > Cores permite mudar as cores do app, separadamente para claro e escuro, com uma predefinição de Alto contraste, e exportar e importar suas cores como arquivo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_232a4ef7e0": {
+    "value": "Conversas: os avatares na lista de conversas são anéis coloridos por tipo (direta verde, sala violeta, canal neutro); verde agora só significa uma pessoa ou ao vivo, e o contador de não lidas e a hora são neutros (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6ddd3ac38d": {
+    "value": "Console: a linha de comando quebra comandos longos em até quatro linhas e envia com um pequeno botão de seta redondo mais afastado do texto, então posicionar o cursor no fim não o atinge mais; Enter no teclado envia (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d373251cf1": {
+    "value": "Página de repetidor e sensor: enquanto uma solicitação roda (estatísticas, telemetria, trace, proprietário, regiões, vizinhos, firmware, login), os outros botões de solicitação continuam utilizáveis; um segundo toque espera sua vez e mostra sua posição com um botão de cancelar. Comandos, ping, renomear e anúncio ainda esperam até que nada mais esteja rodando (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_342bffe4dc": {
+    "value": "Conversas: endereços web e números de telefone em uma mensagem agora são encontrados do mesmo jeito no iPhone e no Android: números de telefone também são links no Android (a verificação de link habitual, depois o discador), kiekr.app é um link no iPhone, e nomes de arquivo como config.json ou main.py não são mais links no Android (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3105d3757a": {
+    "value": "Backup: o JSON compatível com o MeshCore agora leva regiões de canal e chaves de região no formato do app oficial do MeshCore 1.50, nos dois sentidos; importar um arquivo assim adiciona suas regiões e põe cada canal de volta em sua região, e uma retenção que ele contenha só aparece como pendente nas configurações de Conversas até você confirmar (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_160f38d836": {
+    "value": "Conversas: \"Compartilhar minha posição\" no menu de mais agora insere um link de mapa (https://maps.google.com/?q=lat,lon) que abre no Google Maps, no Apple Maps ou no navegador, em vez de coordenadas soltas; o link é mais longo, então precisa de mais espaço livre na mensagem (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c0e3f3782b": {
+    "value": "Companion Wi-Fi: o app não mantém mais o celular acordado o tempo todo em que está conectado por Wi-Fi (Android), e depois de perder o link Wi-Fi ele tenta de novo cada vez mais devagar, a cada 15 minutos depois dos primeiros 9 minutos, em vez de a cada 30 segundos (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b3c4b30295": {
+    "value": "Console do repetidor: comandos não ficam mais travados com um indicador de carregamento sem fim quando a resposta a um comando anterior se perdeu; comandos em espera mantêm a ordem em que você os enviou e recebem resposta no mais tardar quando a conexão termina (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0f647b1366": {
+    "value": "Companion Wi-Fi: quando seu Wi-Fi cai e o celular está com dados móveis e uma VPN (por exemplo WireGuard) para sua rede doméstica, o app agora reconecta sozinho, pelo túnel, a um companion com endereço privado (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_335501fd33": {
+    "value": "Conversas: reenviar uma mensagem que foi enviada como resposta em uma região (por exemplo Responder em #de-mitte) mantém essa região em vez de voltar ao escopo do canal (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_723e734aa2": {
+    "value": "Conversas: colar um texto longo não o corta mais no limite do rádio; o campo mostra em vermelho quantos bytes passam do limite, o envio espera até você encurtar, e o rascunho guarda o texto completo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e9b8b3e18c": {
+    "value": "Login no repetidor: um repetidor que nunca respondia por causa de um caminho quebrado volta a responder. Um contato não pode mais ser um salto do próprio caminho (caminhos digitados assim são recusados, os salvos ou aprendidos são limpos), e um caminho que contém só o próprio repetidor não é mais deixado no seu nó (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6d3f089612": {
+    "value": "Meu nó: \"Interromper a conexão\" agora encerra na hora uma tentativa de conexão com um nó inalcançável, em vez de depois de 45 segundos (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eedaa8ce83": {
+    "value": "Emparelhamento: quando a primeira conexão com um nó logo após a busca falha em alguns celulares, o app tenta esse nó de novo sozinho, e uma conexão que falha com um nó novo não reconecta mais o anterior em segundo plano (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f26d0bc02a": {
+    "value": "Emparelhamento: ligar o Bluetooth a partir de Meu nó não inicia mais uma busca oculta, e o painel de emparelhamento encontra nós próximos logo depois de você conceder a permissão de localização, em vez de só depois de reiniciar o app (Android 8 a 11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d996d31a0e": {
+    "value": "Companion Wi-Fi: o app não trava mais (\"app não está respondendo\") enquanto tenta alcançar um companion Wi-Fi perdido em um celular sobrecarregado (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eb6549bc6e": {
+    "value": "Traceroute e Ping: um repetidor não precisa mais ser adicionado antes ao seu nó, então rastreá-lo não pode mais expulsar um contato mais antigo de um nó cheio (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d54e7066a2": {
+    "value": "Conversas: sua própria mensagem direta não aparece mais uma segunda vez como mensagem do contato; cópias já salvas são limpas na próxima inicialização (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5b6d3686d2": {
+    "value": "Meu nó: um novo nome de nó aparece logo depois de salvar e volta ao nome anterior quando o nó o recusa, não o confirma ou a conexão cai antes (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4a4731514": {
+    "value": "Envio pela comunidade: desligar e ligar de novo um destino de envio não envia mais uma segunda vez as últimas 72 horas de pacotes; um destino recebe cada pacote uma vez, a partir de quando foi ligado (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b530ff39ab": {
+    "value": "Conversas: mensagens de canal que chegam durante tráfego intenso mantêm seus saltos e caminho em vez de mostrar \"do dispositivo\" (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_94ef5e9d02": {
+    "value": "Conversas: uma mensagem direta não fica mais em \"enviando\" depois de uma descoberta por rádio; ela continua tentando e termina no prazo (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7bb0c46697": {
+    "value": "Link com o nó: pacotes que seu nó ouviu logo antes de a conexão cair não são mais descartados; eles aparecem nas conversas e no tráfego ao vivo como todos os outros (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d0082385eb": {
+    "value": "Meu nó: depois de \"Corrigir e reiniciar\", a página do relógio não espera mais para sempre; depois de 2 minutos ela diz o que verificar quando o nó não volta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ca23ea2630": {
+    "value": "Localização ao vivo: o aviso \"conexão perdida\" no mapa some quando o nó está conectado de novo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f23337e7a1": {
+    "value": "Compartilhar seu contato: \"Meus dados de contato\", o código QR e \"Compartilhar minha chave\" sempre compartilham o nome e a chave do mesmo nó (o conectado, ou o último quando offline) e não misturam mais dois nós (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b79d4e34ae": {
+    "value": "Link com o nó: nós ESP32 não perdem mais comandos em silêncio quando muitos saem de uma vez, por exemplo ao conectar (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5a7e8402fc": {
+    "value": "Link com o nó: quando seu nó não confirma uma configuração ou um contato, o app agora avisa em vez de falhar em silêncio, e uma postagem de canal sem resposta mostra Tentar novamente depois de 20 segundos (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_921acb3dc1": {
+    "value": "Meu nó: depois de trocar para outro companion, o nome, a bateria, a curva da bateria e o bloco do sensor não mostram mais os valores do dispositivo anterior (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_da2821e366": {
+    "value": "Envio pela comunidade: uma instância personalizada no mesmo servidor que outra (por exemplo com tópicos diferentes) não é mais excluída depois de uma atualização do app (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fdde8f194f": {
+    "value": "Companion Wi-Fi: tocar em outro companion Wi-Fi com um conectado agora realmente troca para ele, e \"Desconectar do Wi-Fi\" encerra por completo a conexão antiga (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b3650a69ad": {
+    "value": "Conversas: Tentar novamente sem um nó conectado agora avisa isso na conversa, em vez de não fazer nada ou gastar uma tentativa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4c8f631ad5": {
+    "value": "Conversas: uma mensagem de canal cuja confirmação do seu nó ainda estava em aberto quando a conexão terminou não fica mais em \"enviando\" para sempre; ela mostra \"sem ACK\" com Tentar novamente (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ce495d660d": {
+    "value": "Meu nó: o console do dispositivo não fica mais em \"Executando\" quando a resposta se perde; depois de 20 segundos ele diz que o nó não respondeu, e uma resposta tardia não cai mais sob o comando seguinte (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1e124a1b70": {
+    "value": "Nós: quando a conexão com seu nó cai durante uma solicitação a um repetidor, uma localização ao vivo ou uma lista de acesso, o app avisa isso em vez de informar \"sem resposta\" (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4f93e172e": {
+    "value": "Conversas: tocar em Responder em uma mensagem de canal não apaga mais o que você já digitou; a menção é adicionada ao seu texto, e um campo vazio ainda recebe \"@[Nome]: \" como antes (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6520674f23": {
+    "value": "Meu nó: o tempo de atividade continua contando enquanto a tela está aberta, em vez de congelar (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5ba5db0304": {
+    "value": "Conversas: o hash e o código de transporte nos detalhes do pacote podem ser selecionados e copiados; o iOS agora mostra também o código de transporte (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a191d4ac3a": {
+    "value": "Conversas: duas mensagens enviadas em seguida, uma logo após a outra, saem cada uma em sua própria região (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_751c568882": {
+    "value": "Texto grande: os rótulos das abas, o filtro de conversas e os banners continuam legíveis com a maior fonte do sistema (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_16047a4af3": {
+    "value": "iOS: o botão + do campo de composição da conversa não fica mais escondido depois que seu menu é fechado com um toque fora, e volta a se alinhar com o campo de texto.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_743770c0f2": {
+    "value": "Mapas girados: a bússola não fica mais coberta pelos botões do mapa no mapa de cobertura (iOS + Android) e na aba Mapa do Android.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_20ea809a24": {
+    "value": "Conversas: uma mensagem de canal que aguardava no nó quando o app se reconecta não se perde mais; isso atingia sobretudo conexões por um proxy TCP que guarda mensagens em cache (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3de3af7ddf": {
+    "value": "Conversas: mensagens recebidas em outro idioma ganham um botão Traduzir; a tradução roda no seu dispositivo e Mostrar original volta ao texto; Configurações > Conversas > Tradução (iOS 18 ou posterior com Apple Translation, Android com Google ML Kit depois que você concordar) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c1c7f95cc2": {
+    "value": "Conversas: reações com emoji em mensagens de canal e diretas: mantenha pressionada uma mensagem que você recebeu, Reagir, escolha um emoji; as reações aparecem como chips sob a mensagem, toque em um chip para ver quem reagiu; Configurações > Notificações > Reações às minhas mensagens (ligado por padrão) avisa das reações às suas mensagens. Compatível com o MeshCoreOne; reações do meshcore-open são recebidas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0c1170489e": {
+    "value": "Nós: a página de detalhes de um nó mostra o caminho que seu último anúncio fez até você, salto a salto, com nomes de repetidores quando conhecidos (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8bace9e8ac": {
+    "value": "Conversas: digitar @ em uma mensagem de canal mostra uma lista dos remetentes conhecidos do canal; tocar em um nome insere @[Nome] e um espaço (o iOS completa no fim do texto) (iOS + Android) (dm_c-05).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c7fb38d64e": {
+    "value": "Traceroute: um salto cujo prefixo outros repetidores conhecidos compartilham ganha uma linha de aviso que os nomeia (iOS + Android) (path-14).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_caae07bcfc": {
+    "value": "Configurações, Canais: o canal público fica sempre no topo da lista, marcado com um pequeno ícone de alfinete, seja qual for a ordem (iOS + Android) (chan-20).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0744373934": {
+    "value": "Configurações, Canais: a lista pode ser ordenada por nome ou por última atividade; canais instalados no seu nó ficam no topo, e o Android agora os agrupa como o iOS (iOS + Android) (chan-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_666d64744d": {
+    "value": "Contatos: o botão de compartilhar de um contato agora oferece \"Compartilhar como anúncio sem salto\", que pede ao seu nó que envie uma vez por rádio o anúncio desse contato, ao lado do código QR (iOS + Android) (impo-16).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_55241554e5": {
+    "value": "Configurações: escolha Celsius ou Fahrenheit para as temperaturas de sensores e nós em Aparência (iOS + Android) (tele-10).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8ab73b30ab": {
+    "value": "Conversas: o texto não enviado é salvo por conversa e volta quando você a reabre; Configurações > Conversas > Salvar rascunhos o desliga, Excluir todos os rascunhos os apaga (iOS + Android) (dm_c-06).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_50521e496e": {
+    "value": "Conversas: pares de coordenadas como 53.550556,9.993333 em uma mensagem são links que abrem o app de mapas nesse ponto (iOS + Android) (dm_c-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9fffe431e8": {
+    "value": "Canais: links e códigos QR de canal compartilhados levam a região do canal (region_scope), e importar um link assim define a região no novo canal (iOS + Android) (regi-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_01f082826d": {
+    "value": "Conversas: endereços de e-mail em uma mensagem são links; depois de uma confirmação o app de e-mail abre (iOS + Android) (dm_c-13).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9f7f7d0dc4": {
+    "value": "Detalhes do repetidor: dar ping em um repetidor agora avisa antes quando outros repetidores ou servidores de sala conhecidos compartilham seu hash de salto, porque qualquer um deles pode responder; \"Fazer ping mesmo assim\" envia o ping, Cancelar não envia nada (iOS + Android) (path-32).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ee4c63aee7": {
+    "value": "Conversas: o campo de busca agora também encontra mensagens nas suas conversas e canais; um resultado abre a conversa naquela mensagem (iOS + Android) (dm_c-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_572aff59ce": {
+    "value": "Conversas: o botão de enviar espera um segundo depois de cada envio, então um toque duplo não publica mais uma mensagem duas vezes (iOS + Android) (dm_c-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5bb0c5c40": {
+    "value": "Conversas: Configurações > Conversas > Tela > \"Manter a tela ligada durante uma conversa\" (desligado por padrão) impede que a tela se apague sozinha enquanto uma conversa está aberta e o app está em primeiro plano; está incluído nos backups (iOS + Android) (dm_c-10).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f21de6cd54": {
+    "value": "Conversas: Configurações > Conversas > Campo de mensagem > \"Focar o campo de mensagem ao abrir\" (desligado por padrão) abre o teclado uma vez ao abrir uma conversa, também quando ela tem mensagens não lidas, nunca quando você chega por um resultado de busca; está incluído nos backups (iOS + Android) (dm_c-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b1a76a6031": {
+    "value": "Conversas: a barra de título de uma conversa direta mostra o avatar do contato ao lado do nome (o mesmo avatar redondo da lista de conversas); tocar nele abre os detalhes do contato (iOS + Android) (dm_c-24).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3b019f8c40": {
+    "value": "Conversas: um canal com as notificações em \"Desligadas\" mostra um ícone de sino silenciado na lista de conversas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ebf0702d0f": {
+    "value": "Conversas e Configurações > Canais: um canal com chave própria (não derivável do nome, então nem um canal #hashtag nem Public) mostra um ícone de cadeado ao lado do nome (iOS + Android) (chan-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3e7dd376de": {
+    "value": "Traceroute e vizinhos do repetidor: barras de sinal ao lado de cada valor de SNR, seguindo os limites e as cores de Configurações > Personalização (iOS + Android) (path-30).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4fb49de53f": {
+    "value": "Meu nó: com uma posição compartilhada fixa (GPS do nó desligado), um novo botão \"Excluir posição\" apaga a posição salva depois de uma confirmação (iOS + Android) (devi-18).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9d4ec4ff5c": {
+    "value": "Meu nó: o seletor de posição pode colar coordenadas como 53.5511, 9.9937 da área de transferência (iOS + Android) (devi-27).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5b1db9dd07": {
+    "value": "Meu nó: uma nova linha \"Conexão\" no fim mostra se seu companion está ligado por Bluetooth ou Wi-Fi (iOS + Android, conn-01).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_22c44ade39": {
+    "value": "Mapa do traceroute: o rótulo de cada trecho agora mostra também a distância entre seus dois saltos, por exemplo 12.3 dB · 340 m, quando ambos têm posição conhecida; saltos sem GPS mantêm só o SNR (iOS + Android) (path-31).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f6db696e8f": {
+    "value": "Adicionar contato e Adicionar canal podem ler um código QR meshcore:// de uma foto ou captura de tela (iOS + Android) (impo-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eda41ba45e": {
+    "value": "Android: tocar de novo na aba ativa volta à sua primeira tela, e na primeira tela rola a lista até o topo, como no iOS (ui_m-03).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f857afaad2": {
+    "value": "Meu nó: chave para desligar as reconexões automáticas a um companion Wi-Fi (útil quando outro celular o compartilha) (iOS + Android, conn-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12a91eed0c": {
+    "value": "Configurações: uma nova página \"Novidades\" lista as notas de versão de cada versão com sua data (iOS + Android) (ui_m-13).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd7f2feaac": {
+    "value": "Localizar: a linha de posição do campo Localizar agora mostra também a altitude em metros inteiros quando o nó informa uma; uma altitude de 0 é tratada como \"desconhecida\" e deixada de fora (iOS + Android) (tele-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3dbe222f77": {
+    "value": "Emparelhar um nó: o painel de busca mostra por que nenhum nó aparece (Bluetooth desligado, permissão ausente, Bluetooth indisponível, ou uma busca com falha com seu código de erro e um botão Tentar novamente) (iOS + Android, conn-12).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d691a0f21e": {
+    "value": "Android 12 e anteriores: Configurações > Idioma agora lista os idiomas do app e troca só o KiekR, como o idioma por app do Android 13+ e do iOS (ui_m-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_bb544ba6cc": {
+    "value": "As predefinições de rádio seguem a lista oficial do MeshCore: novas entradas Canada, Costa Rica, Hungary / Slovakia, Netherlands (Limburg) e USA - Southern California, Brazil entra junto de Australia: SA, WA, Australia (Narrow) usa taxa de codificação 4/7, e depois de aplicar uma predefinição para a qual a lista oficial sugere outra largura de hash de caminho, o app oferece atualizar essa configuração (iOS + Android) (devi-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5544f0f0dc": {
+    "value": "Android: notificações do mesmo canal ou da mesma conversa direta são agrupadas, como no iOS (noti-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_23064af144": {
+    "value": "Conversas: o \"+\" ao lado do campo de mensagem insere como texto na mensagem a posição do seu nó, seu próprio contato ou um contato salvo, no formato que o app oficial do MeshCore lê; nada é enviado até você tocar em enviar (iOS + Android) (dm_c-03).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e60ccf46f4": {
+    "value": "Configurações > Conversas: opcionalmente exclui automaticamente mensagens de canal com mais de 7, 30, 90, 180 ou 365 dias quando o app abre (padrão: nunca; um diálogo mostra antes quantas mensagens saem; mensagens diretas e salas nunca são tocadas) (iOS + Android) (chan-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_aa66f0959d": {
+    "value": "iOS: as notificações agora aparecem também com o KiekR aberto, por exemplo uma mensagem de outra conversa enquanto você lê uma ou navega pela lista de conversas; a conversa que você tem aberta fica em silêncio, como no Android.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6d7492900a": {
+    "value": "Mapeamento ativo do mapme.sh: lugares só contam como visitados enquanto seu nó está conectado por Bluetooth; sem nó, ou com um companion Wi-Fi em outro lugar, a posição do celular não é mais informada como visitada e o GPS não roda mais para isso (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5fa3f1895": {
+    "value": "Android: as coordenadas no campo Localizar mostravam vírgula decimal em idiomas como alemão e francês; agora usam ponto decimal como no iOS (tele-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a113a6fa22": {
+    "value": "Mudar a predefinição de rádio ou as configurações avançadas de rádio não desliga mais o modo de encaminhamento do companion quando ele foi ligado em outro lugar.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e0320c9d9d": {
+    "value": "Android: os avisos \"Ainda sincronizando com o nó\" e os dois erros de instalação de contato no nó saíam sempre em inglês; agora seguem o idioma do app como no iOS.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9010a3cb66": {
+    "value": "Nós sensores ganham sua própria página de detalhes: status de acesso, verificar acesso / login de administrador, telemetria ao toque, histórico de 1 h / 6 h / 24 h e um cartão de alertas; alertas de sensor ficam em uma lista própria, avisam uma vez cada um e estão incluídos nos backups (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7cb154adb3": {
+    "value": "Administração do sensor: com login de administrador, a página do sensor oferece anúncio (flood / sem salto), leitura e sincronização do relógio, modo de encaminhamento e o console de administração (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ae3e41b0a2": {
+    "value": "Sensor: \"Sair\" esquece o login salvo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b73966019f": {
+    "value": "Administração do servidor de sala: a tela da sala ganha as ferramentas de administração do repetidor: anúncio, sincronização do relógio, \"Publicar como servidor\", telemetria, modo de encaminhamento, \"Convidados podem ler\", senha da sala e o console de administração (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cf705781aa": {
+    "value": "O status do servidor de sala mostra \"Posts armazenados\" e \"Posts enviados\" (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3abe770b0a": {
+    "value": "Detalhe do repetidor: o chip Admin / Convidado agora mostra também há quanto tempo você fez login pela última vez.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d3e272a55d": {
+    "value": "Relógio do companion adiantado: um novo \"Corrigir relógio\" resolve de vez, em vez da reinicialização que nunca ajudava (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_41c13daed9": {
+    "value": "Meu nó: o intervalo de GPS que seu companion confirmou é lembrado e mostrado por companion (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_255ee30a47": {
+    "value": "Administração do repetidor: modo de encaminhamento ligado/desligado, predefinições de rádio para \"set radio\", o relógio do repetidor direto da resposta do login, \"Descobrir vizinhos\", remover um único vizinho com toque longo e \"Remover todos os vizinhos\" (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_59c9cfe0e6": {
+    "value": "Traceroute: \"Adicionar caminho de retorno\" transforma A, B, C em A, B, C, B, A para um trace de ida e volta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b38a36bc23": {
+    "value": "Canais sem região própria mostram com qual região realmente saem (\"padrão: <região>\" na lista, \"Nenhuma (padrão: <região>)\" nos detalhes) quando seu companion tem um escopo padrão (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_24cf09abe0": {
+    "value": "Gerenciar regiões: \"Negar flood\" na região wildcard (*) pergunta antes, pois o repetidor então descarta todo pacote flood sem região (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd2aaa016b": {
+    "value": "Os envios para meshcore-analyzer.eu usam só HTTPS; MQTT do iOS reconstruído para envios em segundo plano mais confiáveis (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d7d7398511": {
+    "value": "Meu nó: uma posição compartilhada fixa e o GPS do nó agora são excludentes; escolher uma posição fixa pergunta antes e desliga o GPS do nó, para que o anúncio realmente leve a posição que você escolheu, também depois de uma reinicialização (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c3224998f6": {
+    "value": "Mensagens próprias voltavam a \"Enviando\" depois de reiniciar o app e nunca podiam ser tentadas de novo; envios interrompidos agora mostram \"sem ACK\" com nova tentativa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_630462c494": {
+    "value": "Tentar de novo uma mensagem podia travar a lista de conversas (Android) ou mostrar a mensagem duas vezes.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a6cf3f6996": {
+    "value": "Android: travamento quando o sistema se recusava a iniciar o serviço de conexão em segundo plano.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_23f8ea1384": {
+    "value": "Android: com um companion Wi-Fi, um link caído parava o serviço em segundo plano, então só reconectava quando o app era aberto de novo.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fbe5c20574": {
+    "value": "Android: os painéis inferiores continuavam quicando para cima e para baixo depois de um deslize rápido.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_431bbeabcb": {
+    "value": "iOS: muitos avisos, banners, diálogos e rótulos (incl. Gerenciar regiões) estavam em inglês em todos os idiomas.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b0ecd6da60": {
+    "value": "Um convidado somente leitura de uma sala via as ferramentas de administração (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dce1491a51": {
+    "value": "Login e telemetria de sensor / sala: um erro do companion agora aparece na hora, em vez de \"sem resposta\" após 30 s; o banner da página nomeia o tipo de nó correto (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_17d960d2ba": {
+    "value": "Meu nó: ligar o GPS em uma placa sem módulo GPS agora diz \"Não compatível com este firmware\" em vez de voltar em silêncio (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7ded8fc837": {
+    "value": "Mapa de cobertura: \"Abrir configurações\" agora abre Envio de cobertura (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fb5c920be4": {
+    "value": "Envio pela comunidade: erros do broker (recusado, indisponível, JWT) aparecem no seu idioma, e no Android um broker com senha errada agora é desligado depois de cinco tentativas como no iOS, em vez de tentar sem parar.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7d34901987": {
+    "value": "Cobertura: suas próprias transmissões, repetições ouvidas duas vezes do mesmo carro e um repetidor que viaja com você não pintam mais cobertura falsa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_32a7449976": {
+    "value": "Nomes longos de nó não são mais cortados no primeiro espaço na lista de Nós (Android); as páginas de detalhes agora mostram o nome completo no cartão do cabeçalho, e ele passa para a barra superior quando sai da vista ao rolar.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e8f147ced9": {
+    "value": "Localizar um contato: peça sua posição GPS sob demanda (a tensão da bateria dele aparece mesmo quando a resposta não traz posição), acompanhe-o no mapa com distância e direção até seu celular (o mapa pede acesso à localização e avisa quando ela está desligada), ou rode uma sessão ao vivo limitada de 15 minutos (até 16 solicitações, só por um caminho conhecido ou alcance direto, nunca um flood na malha) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b7e0404114": {
+    "value": "Administração do servidor de sala: a lista de acesso agora usa a mesma tela do repetidor: nomes resolvidos a partir dos seus contatos e dos anúncios ouvidos, adicione um companion como administrador escolhendo-o ou digitando sua chave, revogue o acesso; uma nota explica que o servidor de sala só informa administradores (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_38a894b33d": {
+    "value": "Android: tocar em um vizinho na página de um repetidor abre esse repetidor, como no iOS.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_83e58ada30": {
+    "value": "Meu nó → Compartilhamento de telemetria: escolha quem pode solicitar ao seu nó dados de bateria/status, localização e sensores (ninguém, contatos selecionados ou todos); os detalhes de cada contato mostram se ele pode perguntar agora, com uma chave quando está em contatos selecionados (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_bd9f85716e": {
+    "value": "Administração do repetidor: gerencie a lista de acesso do repetidor. Veja quais companions têm acesso (nomes resolvidos a partir dos seus contatos e dos anúncios ouvidos), adicione um companion escolhendo-o ou digitando sua chave, alterne-o entre Admin e Leitura, ou revogue o acesso (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8d9e2f7c80": {
+    "value": "Tablets: uma configuração \"Forçar layout de telefone\" mostra o layout de telefone em tablets e no iPad (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_856f02d21e": {
+    "value": "iOS: os envios MQTT para meshcore-analyzer.eu continuam por HTTPS enquanto o app está em segundo plano.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fad1e97542": {
+    "value": "Administração do servidor de sala: a tela da sala não pede mais à sala sua lista de acesso toda vez que abre; a lista é carregada quando você a abre (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_91f23f5979": {
+    "value": "A localização ao vivo sempre roda os 15 minutos completos, a menos que você pare; uma solicitação sem resposta só mostra uma dica. O botão separado \"Buscar na malha\" sumiu: ele fazia o mesmo que \"Solicitar agora\" (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_402985c0fd": {
+    "value": "Android: visual mais próximo do iOS: filtros e indicador de abas em forma de pílula, avatares de nó redondos e coloridos, listas mais folgadas, botões de mapa redondos, mapa escuro no modo escuro, cabeçalho de detalhes do nó em um cartão.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_89921da745": {
+    "value": "\"Recepção direta\": IDs curtos desconhecidos que pertencem a um repetidor são unidos na linha desse repetidor (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f36f7fb029": {
+    "value": "Android 8 a 11: abrir \"Recepção direta\" (tocando no chip de sinal no canto superior esquerdo em Conversas) fechava o app.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_921d630883": {
+    "value": "Adicionar um canal que está no catálogo de canais (a maioria dos canais hashtag) deixava suas notificações desligadas (sem alerta e sem contagem no ícone do app); agora ele notifica a cada mensagem como qualquer outro canal adicionado (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d5770b406c": {
+    "value": "iOS: pressionar e segurar a mensagem mais recente com o teclado aberto deixava a conversa inteira preta em vez de abrir o menu da mensagem.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c0511ab40a": {
+    "value": "Histórico de status do repetidor: erros de recepção mostravam uma grande variação negativa depois que o repetidor reiniciava (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0125da79a2": {
+    "value": "Meu nó: o GPS mostrava \"Fix\" em 0.0000, 0.0000 enquanto o módulo ainda não tinha posição (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9f8fdabb5c": {
+    "value": "\"Recepção direta\": saltos são atribuídos a um repetidor só pelo prefixo da chave, nunca por correspondência de nome; \"ambíguo\" só quando dois ou mais repetidores correspondem, caso contrário \"repetidor desconhecido\" (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e314ec5cbe": {
+    "value": "Android: com o app em Claro enquanto o celular está no modo escuro, os ícones da barra de status ficavam invisíveis.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9590293af8": {
+    "value": "Android: rótulos de abas em idiomas longos (por exemplo húngaro) quebravam no meio da palavra.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ab51d3338e": {
+    "value": "Adicionar um contato ao seu nó quando nenhum caminho até ele era conhecido o definia como \"só vizinhos diretos\" em vez de flood, então mensagens e solicitações de localização para um contato fora do alcance direto de rádio nunca chegavam; agora ele é adicionado como flood, e adicioná-lo de novo (por exemplo ao favoritá-lo com estrela) mantém o caminho que o nó aprendeu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9c7ac62810": {
+    "value": "iOS: um companion Wi-Fi mostrava \"Desconectado\" toda vez que o app voltava do segundo plano: o envio ficava bloqueado e tocar no nó não reconectava, embora as mensagens continuassem chegando; agora o link continua aparecendo como conectado (também depois de tocar em um companion Bluetooth com o Bluetooth desligado).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b19c9500df": {
+    "value": "Servidor de sala: depois de sair, ou de remover sua própria entrada da lista de acesso, a tela da sala continuava mostrando \"conectado como administrador\" e não oferecia como entrar de novo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_74038dced4": {
+    "value": "Vários idiomas chamavam o servidor de sala de algo totalmente diferente (por exemplo equipe de serviço de quarto, quarto de hotel, dormitório); agora o termo está correto e consistente em 23 idiomas.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c26771b9b9": {
+    "value": "Favoritar um contato com estrela (ou adicioná-lo de novo ao nó) não apaga mais as permissões de telemetria/localização que outro app tinha concedido a esse contato no nó (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d72d9c06c1": {
+    "value": "Listas de acesso lidas por um rádio companion voltavam como \"sem resposta\" para a maioria das quantidades de entradas (o preenchimento da resposta não era removido); isso também atingia a lista de acesso do servidor de sala (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30cbe39a24": {
+    "value": "Conversas: chave \"Fixar favoritos no topo\" no menu ⋮. Desligada por padrão: a lista Tudo ordena de novo só pela última mensagem; ligada, fixa os favoritos primeiro como em 0.7.2/0.7.3. Vai junto no backup (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6e679b5776": {
+    "value": "O painel \"Recepção direta\" mostra o RSSI ao lado do SNR, por repetidor e por pacote (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_afff0dfad1": {
+    "value": "Tablets Android: a lista de conversas na divisão lista | detalhe pode ser ocultada na barra superior da conversa para que a conversa ocupe a largura toda (o iPad tem o botão da barra lateral do sistema).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3df103f3c1": {
+    "value": "Android: abrir uma conversa com mensagens não lidas caía em algum ponto do histórico em vez de no divisor \"Novas mensagens\": o carregador da página mais antiga disparava antes de a rolagem de abertura ter terminado.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7d9f4694a2": {
+    "value": "iOS: voltar a uma conversa aberta (por exemplo ao trocar de aba) devolvia a lista ao antigo divisor \"Novas mensagens\".",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f1ab6b8cf6": {
+    "value": "Painel \"Recepção direta\": em celulares pequenos ou com texto grande, \"Pacotes: N\" quebrava uma letra por linha; agora vai para sua própria linha (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0e435599db": {
+    "value": "Tablets Android: na lista de conversas, uma linha de mensagem direta perdia o nome e o chip \"Não está no nó\" quebrava letra por letra.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f521ffa6c3": {
+    "value": "iPad: o detalhe da divisão continuava mostrando as mensagens do canal anterior depois de trocar de canal.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cc7c24b1c9": {
+    "value": "Console do repetidor: o comando que você acabou de enviar aparece na hora como uma linha pendente com um indicador de carregamento até que a resposta (ou o tempo esgotado) a substitua (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ca8569aad9": {
+    "value": "O banner de conflito de canal agora nomeia o canal afetado (\"Conflito de canal: X\" / \"N conflitos de canais: X e mais\") em vez de uma contagem simples; a tela de conflito mostra a impressão digital da chave de cada lado em um conflito de mesmo nome; um canal preso em um conflito de mesmo nome não resolvido leva um selo \"Conflito aberto\" na lista de canais (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_010519faec": {
+    "value": "Android, celulares sem provedor de localização de rede (GrapheneOS, Google Location Accuracy desligado): Envio de cobertura oferece \"Usar GPS na bateria\" (desligado por padrão) para que o KiekR possa se posicionar enquanto ouve tráfego da malha mesmo sem estar carregando; em qualquer outro celular nada muda.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e7dba25e08": {
+    "value": "Tablets Android: Conversas abrem como lista | detalhe: a lista de conversas fica à esquerda enquanto a conversa preenche a direita (o iPad tem isso desde 0.2.3).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7995ba255d": {
+    "value": "Tablets Android (600 dp e mais largos): as cinco seções passam para uma barra de navegação lateral à esquerda que fica visível em todas as telas (inclusive dentro de uma conversa) em vez da barra inferior que sumia nas telas de detalhe (o iPad já mantém sua barra de abas).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_11b74abb22": {
+    "value": "Conversa: enquanto você rola de volta pelo histórico, o dia (Hoje / Ontem / dia da semana / data) fica fixo no topo das mensagens, de modo que o horário de uma mensagem nunca fica ambíguo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b2d55fadd0": {
+    "value": "Conversas: \"Marcar tudo como lido\" no novo menu ⋮ ao lado do ícone de busca: zera todos os indicadores de uma vez (com confirmação), útil depois de importar um backup ou de uma pausa longa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a1a247e78b": {
+    "value": "Bluetooth desligado é nomeado como tal: Meu nó e o banner de conexão dizem \"O Bluetooth está desligado\" em vez de um simples \"Desconectado\"; no Android, Conectar / Emparelhar / a nova linha de dica abrem o diálogo do sistema para ligar o Bluetooth e a conexão continua quando permitido (o iOS mostra a dica: o iOS não pode ligar o Bluetooth por você).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3099fb3baa": {
+    "value": "Codificação de caminho: novo padrão de 3 bytes por salto para caminhos únicos (era 1); o texto das configurações recomenda 3 (2 também funciona) em vez de chamar o multibyte de experimental. Se você nunca escolheu uma largura por conta própria, a próxima conexão pergunta se deve usar o valor do app (3 bytes) ou o do nó, ou decidir depois (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12436ff43e": {
+    "value": "A limpeza única de mensagens soltas de contatos que não são pessoas (uma passada pós-migração na primeira inicialização depois de uma atualização) não interrompe mais você com um snackbar/alerta: ela ainda roda e ainda registra, só que em silêncio (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7fb688b21d": {
+    "value": "Regras comunitárias (tela da primeira inicialização e Configurações): a coluna de texto tem largura legível limitada e fica centralizada em tablets / iPad, em vez de se estender pela tela toda (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0394e25547": {
+    "value": "O histórico de conversa em canais grandes agora carrega uma página por vez, em vez de só as mensagens mais recentes, e as mensagens mais antigas são buscadas sob demanda conforme você rola para cima (antes não havia como chegar a nada além dessa janela recente). Um índice de ordenação / migração único roda na primeira inicialização depois desta atualização (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_07b891bdf4": {
+    "value": "iOS: rolar um canal grande enquanto pacotes continuam chegando não redesenha mais a conversa aberta por pacotes de outros canais (contagens de eco/recepção, status de entrega e título continuam atualizando ao vivo).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8da91773eb": {
+    "value": "A aba Nós não recalcula mais em segundo plano a cada pacote recebido (relatório de CPU do TestFlight) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_38fc286a39": {
+    "value": "iOS: o título de configurações \"Caminhos e pesquisa\" está traduzido.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4affd88136": {
+    "value": "iOS: o editor de brokers MQTT agora está totalmente traduzido: \"QoS\", \"Novo broker\", Mostrar/Ocultar para a seção avançada, os erros \"O nome é obrigatório\" / \"O servidor é obrigatório\", o diálogo \"Encaminhar todos os pacotes?\" e o contador \"N na fila\" ainda estavam em inglês em todos os idiomas.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a9728fd20e": {
+    "value": "Traduções: correções que já estavam no catálogo de traduções agora são realmente publicadas: o português brasileiro usa \"Contatos\" / \"contato\" / \"arquivo\" em vez das formas do português europeu, o irlandês coloca a contagem de sincronização de salas no lugar certo, e espaços que faltavam em volta de números foram corrigidos em tcheco, dinamarquês, croata, letão, maltês, norueguês, polonês e português (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3f6fdecdfa": {
+    "value": "Android: console do repetidor. Depois do primeiro comando o histórico parecia congelado: novas entradas eram acrescentadas abaixo da borda da caixa de 280 dp, que nunca rolava. Agora a caixa rola até a entrada mais recente ao abrir e depois de cada comando (o iOS já fazia isso).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e2e065c63d": {
+    "value": "iOS: detalhes do nó. Tocar em qualquer lugar da linha \"Anúncio · Atualizar sessão\" (inclusive em \"Anúncio\") abria o painel de login do repetidor, porque uma linha de lista repassa seu toque ao botão da linha; agora só o próprio botão \"Atualizar sessão\" faz isso.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5a4d2ec71": {
+    "value": "iOS: os títulos de seção e os botões de escolha da tela de conflito de canal estavam em inglês em todos os idiomas; agora estão traduzidos, e rótulos longos quebram em várias linhas em vez de serem cortados.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e22496bf49": {
+    "value": "Mapa do KiekR (map.kiekr.app): um repetidor visitado só com login de convidado não é mais enviado como se você fosse seu administrador. Os envios automáticos de login / busca de firmware / busca de vizinhos agora mandam o papel que seu login realmente tem, inclusive logins com a senha de convidado (que o firmware informa como papel 0 e que antes chegavam ao servidor sem papel, ou seja, como administrador) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_26fcdde87a": {
+    "value": "Console do repetidor: apagar a senha de convidado (`set guest.password ` sem nada depois do espaço) não tinha efeito. O espaço final era cortado antes de chegar ao repetidor, que respondia \"unknown config\". Agora ele chega intacto. Uma senha de convidado normal, não vazia, não é afetada (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_507924fb10": {
+    "value": "O popup de recepção direta (toque no chip de sinal em Conversas) foi redesenhado: uma linha de informação no topo, uma linha por repetidor que permanece alinhada independentemente do tamanho do identificador, cada linha mostrando a hora da última recepção e uma contagem \"Pacotes: N\", expansível até os últimos 5 pacotes com um ID de pacote copiável; limitado a 10 linhas de repetidor, e um repetidor conhecido só por um identificador curto e ambíguo é marcado como tal (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_2b6bf56b67": {
+    "value": "iOS: editor de brokers MQTT. O campo Porta podia fazer o iOS inserir uma sugestão agrupada com vírgula (por exemplo \"8,883\") ao digitar um número de porta simples; a correção automática foi desativada ali (e no campo vizinho Keepalive, que tinha a mesma lacuna).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e739e26eac": {
+    "value": "iOS: o banner \"contribuição desligada\" do mapa de cobertura era desenhado por cima do cartão de estatísticas e da legenda em vez de substituí-los, deixando ambos ilegíveis; agora aparece exatamente um destes de cada vez: o banner de \"desligado\", a mensagem \"nada mapeado ainda\" ou o cartão de estatísticas com a legenda.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_079106bdfd": {
+    "value": "iOS: o sinal sonoro de descoberta de cobertura abafava o áudio de outros apps (música, podcasts) enquanto a tela de cobertura ficava aberta, em vez de só durante o tom de 0,21 s. Agora o abafamento é retirado cerca de um segundo depois de o sinal terminar, então a reprodução volta logo em vez de voltar alta vários segundos depois.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e8c7e79621": {
+    "value": "Uma conversa de mensagem direta podia perder suas próprias mensagens ENVIADAS: se o nó do outro lado voltava a se anunciar como não pessoa (por exemplo mudado para modo repetidor), a limpeza periódica de mensagens soltas apagava a conversa inteira com ele, inclusive o que você tinha enviado. Agora ela só remove mensagens que você recebeu, nunca as que você enviou (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9cabe45907": {
+    "value": "Dispositivos conectados a um companion (BLE): uma falha rara de decodificação de rádio podia ocasionalmente devolver uma mensagem ilegível, de aparência binária, ao sincronizar a fila de mensagens offline depois de reconectar. Agora ela é filtrada do mesmo jeito que já era para mensagens recebidas ao vivo, sem travar o resto da sincronização (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c168dd69cf": {
+    "value": "iOS: abrir a lista de vizinhos de um repetidor e depois tocar para entrar na tela de detalhes de um vizinho podia prender a thread principal perto de 100 % de CPU e fazer a memória crescer por mais de 30 segundos: as duas telas de detalhes abertas ficavam redecodificando em loop os dados de vizinhos em cache uma da outra.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a355426abe": {
+    "value": "Cobertura em celulares sem provedor de localização de rede (GrapheneOS, ou Google Location Accuracy desligado): desde 0.7.2 toda posição GPS era rejeitada e nada era coletado, enquanto o app sondava o provedor ausente a cada 15 s. Posições GPS ao vivo (próprias ou de outros apps) voltam a contar, a sondagem de atividade passa a uma vez a cada dois minutos, e o status de Envio de cobertura nomeia a localização de rede ausente (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d2fc4be158": {
+    "value": "Android: abrir uma conversa com mensagens não lidas volta a cair no divisor \"Novas mensagens\" e fica lá. Desde a correção do acompanhamento do fim, ela podia saltar direto para a mensagem mais recente, escondendo o divisor (relato de testador de 2026-09-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c86f2c4c27": {
+    "value": "map.kiekr.app: fazer login em um repetidor ou atualizar sua lista de vizinhos não reenvia mais uma string de versão de firmware guardada em cache de uma visita anterior. Essa string desatualizada podia fazer o mapa voltar a uma versão mais antiga logo depois de o operador ter informado a atualização. Agora só uma nova busca de \"Versão do firmware\" a informa.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eb09e734c6": {
+    "value": "Solicitações ao repetidor / servidor de sala da lista de acesso ou das informações do proprietário agora falham na hora quando o nó recusa o envio, em vez de girar por 25 a 60 s (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b5a4adb720": {
+    "value": "Android: depois de restaurar um backup, as listas de Nós/Conversas agora atualizam na hora, em vez de mostrar os contatos de antes da restauração até o próximo evento da malha.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cabcca3b04": {
+    "value": "Restaurar um backup com a contribuição ao mapme.sh / mapeamento ativo / meshcore-analyzer.eu ligada agora registra o momento do consentimento como uma ativação manual faz, então amostras coletadas antes desse consentimento não são enviadas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b6fb7c3d34": {
+    "value": "Backup: a chave \"Mapeamento ativo (H10 real)\" agora vai no backup nas duas plataformas e é restaurada na hora (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0cae415152": {
+    "value": "Backup: o consentimento da verificação automática do catálogo agora vai no backup; no Android ele saiu do arquivo de preferências separado para o armazenamento principal de configurações com uma migração única, para que a chave mantenha seu valor entre atualizações e restaurações (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5cb4a500ce": {
+    "value": "Backup: uma restauração em modo Substituir mantém o papel/as permissões de repetidor de um contato, nível e versão de firmware, estatísticas de caminho, informações do proprietário e hora da atualização. Antes eram apagados e só voltavam depois do próximo contato com a malha (iOS + Android, pacotes mais antigos ainda são importados).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_02efa41c55": {
+    "value": "Android: restaurar um backup com a cobertura do kiekr.app, o mapme.sh ou o meshcore-analyzer.eu ligados agora começa a coletar logo. Antes ficava parado até o app ser reiniciado (o iOS já estava certo).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a934bd781d": {
+    "value": "O chip \"Sincronizando canais… / contatos… / mensagens…\" depois de conectar e os rótulos de papel do repetidor (convidado / somente leitura / administrador, \"agora mesmo\") agora estão traduzidos em vez de sempre aparecer em inglês (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c1013e4923": {
+    "value": "Mensagens duplicadas que sobraram de mesclar um backup antes da correção acima (0.7.0/0.7.1 podiam tê-las) são limpas uma vez nesta atualização, mantendo a cópia mais antiga de cada uma e sem afetar as contagens de não lidas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b705201feb": {
+    "value": "iPad: trocar de conversa na visão dividida mudava o título, mas continuava mostrando as mensagens da conversa anterior; agora cada conversa abre em sua própria visão (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30d27b118d": {
+    "value": "mapme.sh: anúncios de repetidores e salas ouvidos agora são informados ao mapme.sh (nome e, quando o anúncio traz uma, posição) para que repetidores sejam posicionados e atualizados no mapa da comunidade. Anúncios de companion/pessoa nunca são informados; no máximo um relatório por nó por hora (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1172a4da72": {
+    "value": "mapme.sh: os envios agora levam a predefinição de rádio (frequência, largura de banda, SF, CR) do nó conectado, para que as amostras apareçam sob o filtro de predefinição certo no mapa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ad3ef75593": {
+    "value": "Regras comunitárias na primeira inicialização: um conjunto curto de regras (sem assédio, ódio, ameaças, conteúdo ilegal ou spam) que precisa ser aceito antes de o app poder ser usado; pode ser lido de novo em Configurações → Regras comunitárias (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6fd9e04bd7": {
+    "value": "Bloquear um contato de mensagem direta (pela chave pública) além de remetentes de canal; contatos bloqueados somem da lista de conversas, das contagens de não lidas e das notificações até serem desbloqueados. Configurações → Usuários bloqueados agora lista os dois (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3f7e8bc25b": {
+    "value": "O app agora mostra um aviso quando a tabela de contatos do nó está cheia e não pode adicionar automaticamente um contato que ouviu. Isso antes passava despercebido.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_314d767a0e": {
+    "value": "iOS: Conversas e Configurações agora usam um layout real de duas colunas lista/detalhe no iPad, em vez de uma única coluna esticada.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9898f9a978": {
+    "value": "Android: o app não grava mais um arquivo de log de diagnóstico (`kiekr-diagnose.txt`) na sua pasta Downloads a cada inicialização; o que ele deixou para trás é removido uma vez. Os logs continuam disponíveis em Configurações → Ajuda e suporte → Compartilhar registros.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_00c81de551": {
+    "value": "Lista de conversas: canais, contatos e salas favoritos voltam a ficar fixados no topo (os mais novos primeiro entre eles) e levam uma estrela. A marca de favorito tinha perdido o efeito na ordenação desde o redesenho da lista de agosto (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_71887d94b3": {
+    "value": "Denunciar uma mensagem: retirado de novo após o feedback de testadores alfa. Bloquear um remetente ou um contato de mensagem direta continua, e bloquear não envia mais a mensagem bloqueada à equipe do KiekR (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fa5a430477": {
+    "value": "mapme.sh / meshcore-analyzer.eu: ligar só um deles (com o mapa de cobertura do kiekr.app desligado) agora realmente registra amostras. Antes não coletava nada, então as páginas de envio ficavam vazias e o GPS em segundo plano nunca ligava, mesmo com a permissão concedida (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_18665e3618": {
+    "value": "Mesclar um backup que inclui mensagens não duplica mais todas as mensagens (mesclar o seu próprio backup costumava dobrar o histórico de conversas e todas as contagens de não lidas) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d6c2187508": {
+    "value": "Mesclar um backup não duplica mais os brokers MQTT (cada mesclagem costumava adicionar outra cópia de cada broker do pacote, e cada cópia se conectava por conta própria); duplicatas existentes são limpas uma vez na inicialização (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7f72c8e36d": {
+    "value": "Restaurar um backup mantém sua identidade de envio pela comunidade (mapeador do mapme.sh, analyzer, observador MQTT, meshcore.io): alternar entre o APK da Play e o do site, ou mudar para um celular novo, não cria mais um segundo mapeador (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1ce244d4be": {
+    "value": "Android: o app não mantém mais a CPU do celular acordada a noite toda por causa de um link Bluetooth. Desde 0.7.1 o serviço de conexão mantinha um wake lock de CPU durante toda a sua vida (mesmo enquanto estacionado esperando um nó desligado), então o celular nunca entrava em suspensão (medido: 19 h 41 m na bateria, zero suspensão; um usuário de Pixel 10 Pro XL perdeu de 100 % para <10 % durante a noite). O wake lock agora só é mantido enquanto um link de companion Wi-Fi/TCP está conectado, o único caso que precisa dele (o kernel derruba em poucos segundos um socket TCP suspenso); a recepção Bluetooth acorda a CPU sozinha pelo controlador Bluetooth.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_36c2016083": {
+    "value": "Um contato que você excluiu continua excluído depois de restaurar um backup: os marcadores de \"não ressuscitar\" viajam no backup, então uma importação em modo Substituir (ou um anúncio de companion que chegue depois) não pode mais trazê-lo de volta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9072152ca5": {
+    "value": "A política de adição automática do seu companion (quais tipos de anúncio o nó adiciona sozinho, e o limite de saltos) agora sobrevive a um backup e restauração em vez de ser redefinida (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_285273c391": {
+    "value": "mapme.sh / meshcore-analyzer.eu: pacotes recebidos cujos saltos de retransmissão usam hashes de 1 byte (o padrão do firmware, ou seja, quase todo o tráfego) agora são enviados; antes eram descartados em silêncio antes mesmo de sair do celular (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8b125ad6fa": {
+    "value": "mapme.sh / meshcore-analyzer.eu: cada amostra agora é enviada exatamente uma vez. O app lembra o que já entregou, em vez de reenviar a janela inteira de 7 dias a cada intervalo de envio, e amostras coletadas antes de um destino ser ligado nunca são enviadas a ele (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8ba7a73ed7": {
+    "value": "meshcore-analyzer.eu: os envios são paginados (500 amostras por solicitação); backlogs acima do limite de 2000 amostras do servidor eram recusados com \"too many samples\" e nunca eram entregues (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d30ffbf08f": {
+    "value": "Android: o token de sessão do mapme.sh é reaproveitado durante suas 24 horas de vida, em vez de uma sessão nova por envio, e o envio padrão (res-8) não para mais nas 500 amostras mais recentes.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d3a07fe06a": {
+    "value": "Mapa de cobertura: um pacote recebido agora só é colocado em um hexágono enquanto a posição do celular for comprovadamente recente (idade e movimento limitados, sessão viva). Quando o celular para de entregar localização (app em segundo plano com só \"Ao usar o app\", pausa automática, um ciclo do link Bluetooth), os pacotes não são mais colocados na última célula conhecida, que podia estar a uma cidade (ou a um país) de distância (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f727ee3ddb": {
+    "value": "iOS: a sessão de localização é mantida viva durante quedas do link com o nó enquanto a contribuição de cobertura ou o mapeamento ativo estão ligados; erros de localização e pausas automáticas agora invalidam a posição em vez de serem ignorados; um celular parado confirma sua posição de novo a cada dois minutos.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_81611c45de": {
+    "value": "iOS: ligar a contribuição de cobertura agora pede a localização em segundo plano do jeito que o iOS espera (\"Sempre\" provisório com o aviso de acompanhamento mostrado pelo iOS), em vez de parar em \"Ao usar o app\".",
+    "_ai": true,
+    "_seeded": "2026-12-13"
   }
 }

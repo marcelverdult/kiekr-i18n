@@ -3,7 +3,7 @@
     "language": "fi",
     "name": "Suomi",
     "managed_by": "community",
-    "updated": "2026-12-11"
+    "updated": "2026-12-13"
   },
   "add_channel_duplicate_key": {
     "value": "Tämä avain kuuluu jo ”%1$s” -sivustolle.",
@@ -13285,11 +13285,6 @@
     "_ai": true,
     "_seeded": "2026-10-06"
   },
-  "changelog_footer_english": {
-    "value": "Julkaisutiedot on kirjoitettu englanniksi.",
-    "_ai": true,
-    "_seeded": "2026-10-06"
-  },
   "settings_chats_retention_never": {
     "value": "Älä koskaan poista",
     "_ai": true,
@@ -17137,5 +17132,1205 @@
     "value": "Wardriver-tila pitää vähintään yhden kattavuuskohteen päällä. Jos haluat lopettaa kaikki kattavuuden lähetykset, valitse Jakaminen-sivulta jokin toinen tila.",
     "_ai": true,
     "_seeded": "2026-12-11"
+  },
+  "changelog_entry_9983a0e38c": {
+    "value": "Tukitila: tukihenkilö asettaa PIN-koodin ja hyväksyy kanavat ja yhteystiedot; sovellus näyttää sen jälkeen vain nämä keskustelut, ja uusia yhteystietoja ja kanavia voi lisätä vain tukihenkilö. Tukihenkilöt voivat kytkeä radion GPS:n päälle ja saavat yhden akkuvaroituksen, kun radion akku laskee alle 20 prosentin; ylläpitäjä nollaa unohtuneen PIN-koodin radion kautta, ja Rajoitukset-osio kertoo, mitä lukitus ei kata (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5c4cdebf7c": {
+    "value": "Oma solmu: solmukohtainen Akkuprofiili-sivu tunnistaa kennotyypin (LiPo 1S tai 2S, LiFePO4, ei akkua) mittausarvoista, voit valita sen myös itse, ja toistimen tai huonepalvelimen sivu näyttää akun prosenttiluvun, kun olet valinnut siellä kennotyypin (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_631cfc0b32": {
+    "value": "Akku: valitse Säästö, Normaali tai Nopea sen mukaan, kuinka usein akku luetaan; sekunnit asetetaan kohdassa Edistynyt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0da2d16c28": {
+    "value": "Kartta: tyyppisirut kartan yläpuolella (Kaikki ja neljä solmutyyppiä), nastat ja klusterit tyyppinsä värisinä niin, että ikä näkyy haaleampina nastoina, ja nastan napautus avaa alareunaan kortin, jossa on nimi, hypyt, ikä ja etäisyys ja joka avaa solmun (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_75f0985809": {
+    "value": "Solmut: luettelon yläpuolella tyyppipalkki, jossa on solmujen määrä tyypeittäin (”Kaikki N”), ja automaattisen lisäyksen banneri näkyy vain, kun on ongelma (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_2c9660ea4e": {
+    "value": "Liikenne reaaliajassa: vaihda Pakettien ja Yhteenvedon välillä, kiinteät aikaikkunat 10 sekunnista 1 tuntiin ja rauhallinen Y-asteikko; yhteenveto kattaa saman ikkunan kuin paketit (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_08ef9abd7c": {
+    "value": "Toistimen konsoli: komennoille tulee lomake, jossa on arvoalueet ja riskivaroitus, voit tallentaa oletusarvot komentokohtaisesti, ja skriptit suorittavat yhden komennon kerrallaan, odottavat jokaisen vastauksen ja ne voi jakaa tiedostona tai QR-koodina (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0e6a0219d6": {
+    "value": "Viestin tiedot ja ilmoituksen reitti: reitin ja ilmoituksen reitin hyppyjä voi napauttaa, viestin tiedoissa näkyvät toistimien nimet, ja ilmoituksen reitti näyttää, milloin ilmoitus vastaanotettiin (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4fc6e0f25": {
+    "value": "Radion esiasetukset: uusi esiasetus ”Germany (SF7)” (869.618 MHz, 62.5 kHz, SF7, CR 4/8); esiasetusluettelo merkitsee esiasetuksen vain, kun täsmälleen yksi rivi vastaa solmuasi, ja muistaa sen vahvistuksen jälkeen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_63305fe126": {
+    "value": "Keskustelu: paina pitkään lähetysnuolta kanavassa valitaksesi alueen vain tälle yhdelle viestille (tai lähetä se ilman aluetta tai takaisin kanavan omalle alueelle); sen jälkeinen viesti lähtee taas kanavan alueella (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6e432387c5": {
+    "value": "Yhdistä solmu: näkymä listaa myös ne Bluetooth-laitteet, joihin puhelimesi on pariliitetty, ja kun solmua ei näy 8 sekunnin kuluttua, kytkin ”Näytä kaikki Bluetooth-laitteet” listaa lähellä olevat laitteet, joilla on nimi ja vahva signaali (enintään 10, vahvin ensin) ja joita sovellus ei voinut tarkistaa; tämä auttaa puhelimia ja tabletteja, jotka eivät koskaan näe solmun ilmoitusta. Kun valitsemasi laite ei ole MeshCore-solmu tai solmu on päivitystilassa, viesti kertoo sen sen sijaan, että yhteys vain pysyisi pois päältä (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b0881f0e7d": {
+    "value": "Näppäimistö: jokaisella tekstikentällä varustetulla näytöllä on Valmis-painike näppäimistön yläpuolella, ja luettelon vetäminen alas sulkee myös näppäimistön; tekstisi säilyy eikä Valmis koskaan lähetä. Keskustelussa Valmis-painiketta ei ole (se peittäisi merkkilaskurin), joten vedä siellä viestiluetteloa alas. Solmun tai toistimen nimeäminen uudelleen, alueen lisääminen ja tehdasasetusten palautuksen vahvistaminen ovat nyt näkymiä: Return sulkee vain näppäimistön, ja toiminto suoritetaan vain ylhäällä olevasta painikkeesta (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4907e1169a": {
+    "value": "Traceroute: toistimen sivulla on Pingin vieressä rivi ”Traceroute tunnettua reittiä pitkin”, kun toistimelle on opittu reitti; se avaa Traceroute-työkalun niin, että reitti ja paluureitti on jo täytetty, eikä lähetä mitään, ennen kuin napautat Suorita traceroute (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_43499b7573": {
+    "value": "Kartta: säilytä kattavuuden kuusikulmiot 7, 30 tai 90 päivää (oletus 7) kattavuusasetusten kohdassa Kartan historia (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f47fd247f3": {
+    "value": "Ilmoitukset: kun sovellus on muodostanut yhteyden uudelleen ja noutaa solmustasi useita odottavia viestejä, saat yhden ilmoituksen keskustelua kohden, ja se näyttää, kuinka monta uutta viestiä tuli, viestikohtaisen ilmoituksen sijaan (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cddc11e1b7": {
+    "value": "Solmut: Solmut-välilehti näyttää, onko automaattinen lisäys päällä, ja linkittää automaattisen lisäyksen asetuksiin, myös kohdassa Tutustu lähialueeseen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0506746ff0": {
+    "value": "Alueet: kanavat ja yhteystiedot voivat lähettää ilman aluetta, vaikka solmullasi olisi oletusalue: valitse ”Ilman aluetta” aluelistasta (solmun oletusalueen kanssa tämä vaatii laiteohjelmiston version v12 tai uudemman), keskustelupalkki kertoo sen, ja vastaanotettu kanavaviesti tarjoaa vaihtoehdon ”Vastaa ilman aluetta” yksittäistä vastausta varten. Kanavaluettelo kutsuu nyt kanavaa, jolla ei ole omaa aluetta, nimellä ”Solmun oletus” kuten aluelista, ei enää ”unscoped” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c975eba7e8": {
+    "value": "Traceroute: ”Anna etuliite” lisää hypyn sen heksaetuliitteellä (esimerkiksi A3) toistimelle, jota sovellus ei tunne; tunnetut toistimet, joilla on kyseinen etuliite, luetellaan hypyn alla, ja lyhyt etuliite saa koko jäljityksen käyttämään niin montaa tavua hyppyä kohden, mikä näkyy luettelossa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_383b561fa6": {
+    "value": "Live-paikannus: kartan sulkeminen ei enää lopeta käynnissä olevaa live-istuntoa. Sen aikana välilehtipalkin yläpuolella oleva vihreä palkki näyttää jokaisella näytöllä yhteystiedon, jäljellä olevan ajan ja Pysäytä-painikkeen, ja palkin napautus avaa yhteystiedon kartan; istunto päättyy, kun napautat Pysäytä, 15 minuuttia on kulunut tai yhteys katkeaa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_285fc6c7a9": {
+    "value": "Oma solmu: Asetuksissa oleva rivi ”Solmun kello” näyttää, vastaako solmusi kello puhelinta, ja kun se on edellä (ilmoitukset voidaan ohittaa), ylhäällä oleva varoitusrivi johtaa kellon korjaukseen; otsikon kellosiru, banneri ja ”Kellon synkronointi” -napautus on poistettu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd496e69fa": {
+    "value": "Oma solmu: kun solmusi oletusalue tai reitin hash-leveys poikkeaa sovelluksesta, kaksi kysymystä tulevat peräkkäin, ”Päätä myöhemmin” pitää voimassa, kunnes arvo tai solmu vaihtuu, ja Asetusten rivi ”Solmu poikkeaa sovelluksesta” antaa päättää myöhemmin (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ea7efee937": {
+    "value": "Alueet: solmun aluehallinnan aluelista näyttää ”Oletus”- ja ”Koti”-merkit vastaavilla alueilla (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_de7975e6ae": {
+    "value": "Demotila: yhteysnäytön ”Kokeile demoa ilman laitetta” avaa KiekRin simuloiduilla yhteystiedoilla; mitään ei lähetetä, ja ”Poistu demosta” palauttaa omat tietosi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e02632c96a": {
+    "value": "Skriptieditori: valitse komento luettelosta, jossa on luokat ja hakukenttä (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3bcd4dfcc6": {
+    "value": "Asetukset: rivi ”Sulje sovellus” kysyy ensin, päättää sitten yhteyden solmuusi ja pysäyttää taustapalvelut ja jakamisen, kunnes avaat sovelluksen uudelleen; asetuksesi ja jonossa olevat viestit säilyvät (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9934da17c0": {
+    "value": "Jakaminen: Kattavuus-sivulla on kytkin jokaiselle kattavuuskohteelle, ja se näkyy vain Wardriver-tilassa; Wardriveriin vaihtaminen pyytää sijaintilupaa, ja kaikkien kattavuuslatausten lopettamiseksi valitset Jakaminen-sivulta toisen tilan (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f2ea745ea7": {
+    "value": "Jakaminen: Wardriverin vahvistus kertoo, minne kattavuutesi menee (meshcore-analyzer.eu, mapme.sh) ja millä kartoittajan nimellä, sekä vihjeen, että kartoittajan nimi voi olla oikea nimesi; Tarkkailija ja Wardriver kysyvät IATA-koodisi (Tarkkailija myös tarkkailijan nimen) ennen kuin lähettävät LetsMeshiin tai omaan välittäjään (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_912568c96f": {
+    "value": "Yhteisön lähetys: tarkkailijapaketit ja kattavuusnäytteet kantavat mukanaan radioasetukset, joilla ne kuultiin, ja analyzer.eu:lle menevät paketit hylätään 24 tunnin kuluttua, jos latausta ei ole tapahtunut. Uudet asennukset lähettävät myös mobiilidatalla (Vain WiFi on pois päältä); päivitys ei koskaan muuta valintaasi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c109703ce9": {
+    "value": "Ilmoitukset: akun vähäisyysvaroituksella on oma ilmoitusluokkansa ”Akku vähissä”, jotta voit mykistää tai muuttaa sitä järjestelmäasetuksissa koskematta viesti-ilmoituksiin (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_99b7c3f0c0": {
+    "value": "Värit: Asetukset > Ulkoasu ja kieli > Värit antaa muuttaa sovelluksen värejä erikseen vaaleaa ja tummaa varten, mukana Korkea kontrasti -esiasetus, ja viedä ja tuoda värit tiedostona (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_232a4ef7e0": {
+    "value": "Keskustelut: keskusteluluettelon avatarit ovat lajin mukaan väritettyjä renkaita (suora vihreä, huone violetti, kanava neutraali); vihreä tarkoittaa nyt vain henkilöä tai livenä olevaa, ja lukemattomien laskuri ja aika ovat neutraaleja (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6ddd3ac38d": {
+    "value": "Konsoli: komentorivi rivittää pitkät komennot enintään neljälle riville ja lähettää pienellä pyöreällä nuolipainikkeella kauempana tekstistä, joten kohdistimen asettaminen loppuun ei enää osu siihen; näppäimistön Enter lähettää (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d373251cf1": {
+    "value": "Toistimen ja anturin sivu: kun yksi pyyntö on käynnissä (tilastot, telemetria, jäljitys, omistaja, alueet, naapurit, laiteohjelmisto, kirjautuminen), muut pyyntöpainikkeet pysyvät käytettävinä; toinen napautus odottaa vuoroaan ja näyttää paikkansa jonossa sekä peruutuspainikkeen. Komennot, ping, uudelleennimeäminen ja ilmoitus odottavat edelleen, kunnes mikään muu ei ole käynnissä (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_342bffe4dc": {
+    "value": "Keskustelut: verkko-osoitteet ja puhelinnumerot viestissä tunnistetaan nyt samalla tavalla iPhonella ja Androidilla: puhelinnumerot ovat linkkejä myös Androidilla (tavallinen linkkitarkistus, sitten soitin), kiekr.app on linkki iPhonella, ja tiedostonimet kuten config.json tai main.py eivät enää ole linkkejä Androidilla (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3105d3757a": {
+    "value": "Varmuuskopiointi: MeshCore-yhteensopiva JSON sisältää nyt kanavien alueet ja alueavaimet virallisen MeshCore-sovelluksen 1.50 muodossa, molempiin suuntiin; tällaisen tiedoston tuonti lisää sen alueet ja palauttaa kunkin kanavan omalle alueelleen, ja siinä oleva säilytysaika näkyy Keskustelut-asetuksissa vain odottavana, kunnes vahvistat sen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_160f38d836": {
+    "value": "Keskustelut: plus-valikon ”Jaa oma sijainti” lisää nyt karttalinkin (https://maps.google.com/?q=lat,lon), joka avautuu Google Mapsissa, Apple Mapsissa tai selaimessa, paljaiden koordinaattien sijaan; linkki on pidempi, joten se tarvitsee viestissä enemmän vapaata tilaa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c0e3f3782b": {
+    "value": "WiFi-companion: sovellus ei enää pidä puhelinta hereillä koko sitä aikaa, kun se on yhdistetty WiFin kautta (Android), ja WiFi-yhteyden katkettua se yrittää yhä harvemmin, 15 minuutin välein ensimmäisten 9 minuutin jälkeen, eikä enää 30 sekunnin välein (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b3c4b30295": {
+    "value": "Toistimen konsoli: komennot eivät enää jää jumiin loputtomaan pyörivään latausmerkkiin, kun aiemman komennon vastaus katosi; odottavat komennot säilyttävät lähetysjärjestyksen ja saavat vastauksen viimeistään yhteyden päättyessä (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0f647b1366": {
+    "value": "WiFi-companion: kun WiFisi katkeaa ja puhelin on mobiilidatalla ja käytössä on VPN (esimerkiksi WireGuard) kotiverkkoosi, sovellus yhdistää nyt itse uudelleen yksityisen osoitteen companioniin tunnelin kautta (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_335501fd33": {
+    "value": "Keskustelut: sellaisen viestin uudelleenlähetys, joka lähetettiin vastauksena alueella (esimerkiksi Vastaa osoitteessa #de-mitte), säilyttää kyseisen alueen sen sijaan, että palaisi kanavan alueeseen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_723e734aa2": {
+    "value": "Keskustelut: pitkän tekstin liittäminen ei enää katkaise sitä radion rajalla; kenttä näyttää punaisella, montako tavua on liikaa, lähetys odottaa, kunnes lyhennät tekstiä, ja luonnos säilyttää koko tekstin (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e9b8b3e18c": {
+    "value": "Toistimen kirjautuminen: toistin, joka ei koskaan vastannut rikkinäisen reitin takia, vastaa taas. Yhteystieto ei voi enää olla oman reittinsä hyppy (tällaiset kirjoitetut reitit hylätään, tallennetut tai opitut siivotaan), eikä reittiä, jossa on vain toistin itse, jätetä enää solmuusi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6d3f089612": {
+    "value": "Oma solmu: ”Keskeytä yhteyden muodostaminen” päättää nyt yhteysyrityksen tavoittamattomaan solmuun heti eikä 45 sekunnin kuluttua (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eedaa8ce83": {
+    "value": "Pariliitos: kun ensimmäinen yhteys solmuun heti skannauksen jälkeen epäonnistuu joillakin puhelimilla, sovellus yrittää kyseistä solmua itse uudelleen, eikä uuteen solmuun epäonnistunut yhteys enää yhdistä edellistä uudelleen taustalla (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f26d0bc02a": {
+    "value": "Pariliitos: Bluetoothin kytkeminen päälle Omasta solmusta ei enää käynnistä piilotettua skannausta, ja pariliitosnäkymä löytää lähellä olevat solmut heti sijaintiluvan antamisen jälkeen eikä vasta sovelluksen uudelleenkäynnistyksen jälkeen (Android 8-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d996d31a0e": {
+    "value": "WiFi-companion: sovellus ei enää jäädy (”sovellus ei vastaa”), kun se yrittää tavoittaa kadonnutta WiFi-companionia kuormitetulla puhelimella (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eb6549bc6e": {
+    "value": "Traceroute ja Ping: toistinta ei tarvitse enää lisätä ensin solmuusi, joten sen jäljittäminen ei voi enää työntää vanhempaa yhteystietoa pois täydestä solmusta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d54e7066a2": {
+    "value": "Keskustelut: oma yksityisviestisi ei enää näy toisen kerran yhteystiedon viestinä; jo tallennetut kopiot siivotaan seuraavassa käynnistyksessä (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5b6d3686d2": {
+    "value": "Oma solmu: uusi solmun nimi näkyy heti tallennuksen jälkeen ja palaa edelliseen nimeen, jos solmu hylkää sen, ei vahvista sitä tai yhteys katkeaa ensin (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4a4731514": {
+    "value": "Yhteisön lähetys: lähetyskohteen kytkeminen pois ja takaisin päälle ei enää lähetä viimeisten 72 tunnin paketteja toista kertaa; kohde saa kunkin paketin kerran, siitä hetkestä alkaen, kun se kytkettiin päälle (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b530ff39ab": {
+    "value": "Keskustelut: ruuhkan aikana saapuvat kanavaviestit säilyttävät hyppynsä ja reittinsä sen sijaan, että näyttäisivät ”laitteesta” (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_94ef5e9d02": {
+    "value": "Keskustelut: yksityisviesti ei enää jää tilaan ”Lähetys” radiolöydön jälkeen; se yrittää edelleen ja päättyy ajallaan (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7bb0c46697": {
+    "value": "Solmuyhteys: paketteja, jotka solmusi kuuli juuri ennen yhteyden katkeamista, ei enää heitetä pois; ne näkyvät keskusteluissa ja liikenteessä reaaliajassa kuten kaikki muutkin (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d0082385eb": {
+    "value": "Oma solmu: ”Korjaa ja käynnistä uudelleen” -toiminnon jälkeen kellosivu ei enää odota ikuisesti; 2 minuutin kuluttua se kertoo, mitä tarkistaa, kun solmu ei palaa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ca23ea2630": {
+    "value": "Live-paikannus: kartan ”yhteys katkennut” -ilmoitus poistuu, kun solmu on taas yhdistetty (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f23337e7a1": {
+    "value": "Yhteystietosi jakaminen: ”Omat yhteystiedot”, QR-koodi ja ”Jaa oma avaimeni” jakavat aina saman solmun nimen ja avaimen (yhdistetyn tai offline-tilassa viimeisimmän) eivätkä enää sekoita kahta solmua (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b79d4e34ae": {
+    "value": "Solmuyhteys: ESP32-solmut eivät enää menetä komentoja huomaamatta, kun niitä lähtee paljon kerralla, esimerkiksi yhdistettäessä (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5a7e8402fc": {
+    "value": "Solmuyhteys: kun solmusi ei vahvista asetusta tai yhteystietoa, sovellus kertoo sen nyt eikä epäonnistu huomaamatta, ja vastaamaton kanavaviesti näyttää Yritä uudelleen 20 sekunnin kuluttua (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_921acb3dc1": {
+    "value": "Oma solmu: toiseen companioniin vaihdon jälkeen nimi, akku, akkukäyrä ja anturiruutu eivät enää näytä edellisen laitteen arvoja (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_da2821e366": {
+    "value": "Yhteisön lähetys: toisen kanssa samalla palvelimella oleva oma instanssi (esimerkiksi eri aiheilla) ei enää poistu sovelluspäivityksen jälkeen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fdde8f194f": {
+    "value": "WiFi-companion: toisen WiFi-companionin napautus yhdistettynä ollessa vaihtaa nyt todella siihen, ja ”Katkaise WiFi-yhteys” päättää vanhan yhteyden kokonaan (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b3650a69ad": {
+    "value": "Keskustelut: Yritä uudelleen ilman yhdistettyä solmua kertoo sen nyt keskustelussa sen sijaan, että ei tekisi mitään tai kuluttaisi yritystä (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4c8f631ad5": {
+    "value": "Keskustelut: kanavaviesti, jonka vahvistus solmultasi oli yhä avoinna yhteyden päättyessä, ei enää jää ikuisesti tilaan ”Lähetys”; se näyttää ”ei ACK:ia” ja Yritä uudelleen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ce495d660d": {
+    "value": "Oma solmu: laitekonsoli ei enää jää tilaan ”Käynnissä”, kun vastaus katoaa; 20 sekunnin kuluttua se kertoo, ettei solmu vastannut, eikä myöhäinen vastaus enää päädy seuraavan komennon alle (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1e124a1b70": {
+    "value": "Solmut: kun yhteys solmuusi katkeaa toistimen pyynnön, live-paikannuksen tai pääsyluettelon aikana, sovellus kertoo sen sen sijaan, että ilmoittaisi ”ei vastausta” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4f93e172e": {
+    "value": "Keskustelut: Vastaa-napautus kanavaviestissä ei enää pyyhi jo kirjoittamaasi; maininta lisätään tekstiisi, ja tyhjään kenttään tulee edelleen ”@[Nimi]: ” kuten ennenkin (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6520674f23": {
+    "value": "Oma solmu: käyttöaika jatkaa laskemista, kun näyttö on auki, eikä jäädy (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5ba5db0304": {
+    "value": "Keskustelut: paketin tietojen tiiviste (hash) ja siirtokoodi ovat valittavissa ja kopioitavissa; iOS näyttää nyt myös siirtokoodin (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a191d4ac3a": {
+    "value": "Keskustelut: kaksi nopeasti peräkkäin lähetettyä viestiä lähtee kumpikin omalla alueellaan (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_751c568882": {
+    "value": "Suuri teksti: välilehtien nimet, keskustelusuodatin ja bannerit pysyvät luettavina suurimmalla järjestelmäfontilla (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_16047a4af3": {
+    "value": "iOS: keskusteluviestin kentän +-painike ei enää jää piiloon, kun sen valikko suljetaan napauttamalla muualle, ja se on taas samassa linjassa tekstikentän kanssa.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_743770c0f2": {
+    "value": "Käännetyt kartat: kompassi ei enää jää karttapainikkeiden peittoon kattavuuskartalla (iOS + Android) ja Androidin Kartta-välilehdellä.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_20ea809a24": {
+    "value": "Keskustelut: kanavaviesti, joka odottaa solmulla sovelluksen yhdistäessä uudelleen, ei enää katoa; tämä osui enimmäkseen viestejä välimuistiin tallentavan TCP-välityspalvelimen kautta kulkeviin yhteyksiin (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3de3af7ddf": {
+    "value": "Keskustelut: vastaanotetuille toisenkielisille viesteille tulee Käännä-painike; käännös tapahtuu laitteellasi ja Näytä alkuperäinen vaihtaa takaisin; Asetukset > Keskustelut > Käännös (iOS 18 tai uudempi Apple Translationilla, Android Google ML Kitillä suostumuksesi jälkeen) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c1c7f95cc2": {
+    "value": "Keskustelut: emoji-reaktiot kanava- ja yksityisviesteihin: paina pitkään saamaasi viestiä, Reagoi, valitse emoji; reaktiot näkyvät siruina viestin alla, napauta sirua nähdäksesi, kuka reagoi; Asetukset > Ilmoitukset > Reaktiot viesteihini (oletuksena päällä) ilmoittaa viesteihisi tulleista reaktioista. Yhteensopiva MeshCoreOnen kanssa; meshcore-openin reaktiot vastaanotetaan (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0c1170489e": {
+    "value": "Solmut: solmun tietosivu näyttää reitin, jonka sen viimeisin ilmoitus kulki luoksesi, hyppy hypyltä toistimien nimineen, missä ne tunnetaan (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8bace9e8ac": {
+    "value": "Keskustelut: @-merkin kirjoittaminen kanavaviestiin näyttää luettelon kanavan tunnetuista lähettäjistä; nimen napautus lisää @[Nimi] ja välilyönnin (iOS täydentää tekstin loppuun) (iOS + Android) (dm_c-05).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c7fb38d64e": {
+    "value": "Traceroute: hyppy, jonka etuliitteen muut tunnetut toistimet jakavat, saa varoitusrivin, jossa ne mainitaan (iOS + Android) (path-14).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_caae07bcfc": {
+    "value": "Asetukset, Kanavat: julkinen kanava pysyy aina luettelon kärjessä pienellä nastakuvakkeella merkittynä lajittelujärjestyksestä riippumatta (iOS + Android) (chan-20).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0744373934": {
+    "value": "Asetukset, Kanavat: luettelon voi lajitella nimen tai viimeisen toiminnan mukaan; solmuusi asennetut kanavat pysyvät ylhäällä, ja Android ryhmittelee ne nyt kuten iOS (iOS + Android) (chan-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_666d64744d": {
+    "value": "Yhteystiedot: yhteystiedon jakopainike tarjoaa nyt vaihtoehdon ”Jaa zero-hop-ilmoituksena”, joka pyytää solmuasi lähettämään kyseisen yhteystiedon ilmoituksen kerran radion kautta, QR-koodin vieressä (iOS + Android) (impo-16).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_55241554e5": {
+    "value": "Asetukset: valitse Celsius tai Fahrenheit anturien ja solmujen lämpötiloille Ulkoasu-kohdassa (iOS + Android) (tele-10).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8ab73b30ab": {
+    "value": "Keskustelut: lähettämätön teksti tallennetaan keskustelukohtaisesti ja palaa, kun avaat keskustelun uudelleen; Asetukset > Keskustelut > Tallenna luonnokset kytkee sen pois, Poista kaikki luonnokset tyhjentää ne (iOS + Android) (dm_c-06).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_50521e496e": {
+    "value": "Keskustelut: viestin koordinaattiparit kuten 53.550556,9.993333 ovat linkkejä, jotka avaavat karttasovelluksen kyseiseen kohtaan (iOS + Android) (dm_c-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9fffe431e8": {
+    "value": "Kanavat: jaetut kanavalinkit ja QR-koodit sisältävät kanavan alueen (region_scope), ja tällaisen linkin tuonti asettaa alueen uudelle kanavalle (iOS + Android) (regi-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_01f082826d": {
+    "value": "Keskustelut: viestin sähköpostiosoitteet ovat linkkejä; vahvistuksen jälkeen sähköpostisovellus avautuu (iOS + Android) (dm_c-13).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9f7f7d0dc4": {
+    "value": "Toistimen tiedot: toistimen pingaus varoittaa nyt ensin, kun muut tunnetut toistimet tai huonepalvelimet jakavat sen hyppytiivisteen (hop hash), koska mikä tahansa niistä voi vastata; ”Pingaa silti” lähettää pingin, Peruuta ei lähetä mitään (iOS + Android) (path-32).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ee4c63aee7": {
+    "value": "Keskustelut: hakukenttä löytää nyt myös viestejä keskusteluistasi ja kanavistasi; osuma avaa keskustelun kyseisen viestin kohdalta (iOS + Android) (dm_c-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_572aff59ce": {
+    "value": "Keskustelut: lähetyspainike odottaa sekunnin jokaisen lähetyksen jälkeen, joten kaksoisnapautus ei enää julkaise viestiä kahdesti (iOS + Android) (dm_c-11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5bb0c5c40": {
+    "value": "Keskustelut: Asetukset > Keskustelut > Näyttö > ”Pidä näyttö päällä keskustelun aikana” (oletuksena pois) estää näyttöä sammumasta itsestään, kun keskustelu on auki ja sovellus on etualalla; se sisältyy varmuuskopioihin (iOS + Android) (dm_c-10).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f21de6cd54": {
+    "value": "Keskustelut: Asetukset > Keskustelut > Viestikenttä > ”Aktivoi viestikenttä avattaessa” (oletuksena pois) tuo näppäimistön esiin kerran, kun avaat keskustelun, myös silloin, kun siinä on lukemattomia viestejä, ei koskaan silloin, kun tulet hakuosumasta; se sisältyy varmuuskopioihin (iOS + Android) (dm_c-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b1a76a6031": {
+    "value": "Keskustelut: yksityiskeskustelun otsikkopalkki näyttää yhteystiedon avatarin nimen vieressä (sama pyöreä avatar kuin keskusteluluettelossa); sen napautus avaa yhteystiedon tiedot (iOS + Android) (dm_c-24).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3b019f8c40": {
+    "value": "Keskustelut: kanava, jonka ilmoitukset on asetettu tilaan ”Pois”, näyttää keskusteluluettelossa mykistetyn kellon kuvakkeen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ebf0702d0f": {
+    "value": "Keskustelut ja Asetukset > Kanavat: kanava, jolla on oma avain (ei johdettavissa nimestä, eli ei #hashtag-kanava eikä Public), näyttää lukkokuvakkeen nimensä vieressä (iOS + Android) (chan-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3e7dd376de": {
+    "value": "Traceroute ja toistimen naapurit: signaalipalkit kunkin SNR-arvon vieressä noudattaen kynnysarvoja ja värejä kohdasta Asetukset > Räätälöinti (iOS + Android) (path-30).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4fb49de53f": {
+    "value": "Oma solmu: kiinteällä jaetulla sijainnilla (solmun GPS pois) uusi ”Poista sijainti” -painike tyhjentää tallennetun sijainnin vahvistuksen jälkeen (iOS + Android) (devi-18).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9d4ec4ff5c": {
+    "value": "Oma solmu: sijainninvalitsin voi liittää koordinaatit kuten 53.5511, 9.9937 leikepöydältä (iOS + Android) (devi-27).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5b1db9dd07": {
+    "value": "Oma solmu: uusi ”Yhteys”-rivi alareunassa näyttää, onko companionisi linkitetty Bluetoothin vai WiFin kautta (iOS + Android, conn-01).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_22c44ade39": {
+    "value": "Traceroute-kartta: jokainen segmentin otsikko näyttää nyt myös sen kahden hypyn välisen etäisyyden, esimerkiksi 12.3 dB · 340 m, kun molemmilla on tunnettu sijainti; hypyt ilman GPS:ää näyttävät vain SNR:n (iOS + Android) (path-31).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f6db696e8f": {
+    "value": "Lisää yhteystieto ja Lisää kanava voivat lukea meshcore://-QR-koodin valokuvasta tai kuvakaappauksesta (iOS + Android) (impo-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eda41ba45e": {
+    "value": "Android: aktiivisen välilehden napautus uudelleen palauttaa sen ensimmäiseen näyttöön, ja ensimmäisellä näytöllä vierittää luettelon alkuun, kuten iOS:ssä (ui_m-03).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f857afaad2": {
+    "value": "Oma solmu: kytkin, jolla WiFi-companioniin tehtävät automaattiset uudelleenyhdistämiset voi kytkeä pois (hyödyllinen, kun toinen puhelin jakaa sen) (iOS + Android, conn-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12a91eed0c": {
+    "value": "Asetukset: uusi ”Uutta”-sivu listaa jokaisen version julkaisutiedot päivämäärineen (iOS + Android) (ui_m-13).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd7f2feaac": {
+    "value": "Paikanna: Paikanna-kentän sijaintirivi näyttää nyt myös korkeuden täysinä metreinä, kun solmu ilmoittaa sellaisen; korkeus 0 käsitellään arvona ”tuntematon” ja jätetään pois (iOS + Android) (tele-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3dbe222f77": {
+    "value": "Yhdistä solmu: skannausnäkymä näyttää, miksi solmua ei näy (Bluetooth pois, lupa puuttuu, Bluetooth ei käytettävissä tai epäonnistunut skannaus virhekoodeineen ja Yritä uudelleen -painikkeineen) (iOS + Android, conn-12).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d691a0f21e": {
+    "value": "Android 12 ja vanhempi: Asetukset > Kieli listaa nyt sovelluksen kielet ja vaihtaa vain KiekRin, kuten Android 13+:n ja iOS:n sovelluskohtainen kieli (ui_m-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_bb544ba6cc": {
+    "value": "Radion esiasetukset noudattavat virallista MeshCore-luetteloa: uudet Canada-, Costa Rica-, Hungary / Slovakia-, Netherlands (Limburg)- ja USA - Southern California -merkinnät, Brazil liittyy Australia: SA, WA -merkintöjen seuraan, Australia (Narrow) käyttää koodausnopeutta 4/7, ja kun on otettu käyttöön esiasetus, jolle virallinen luettelo ehdottaa eri reitin hash-leveyttä, sovellus tarjoaa kyseisen asetuksen päivittämistä (iOS + Android) (devi-04).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5544f0f0dc": {
+    "value": "Android: saman kanavan tai yksityiskeskustelun ilmoitukset ryhmitellään yhteen, kuten iOS:ssä (noti-07).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_23064af144": {
+    "value": "Keskustelut: viestikentän vieressä oleva ”+” lisää solmusi sijainnin, oman yhteystietosi tai tallennetun yhteystiedon tekstinä viestiin muodossa, jonka virallinen MeshCore-sovellus lukee; mitään ei lähetetä, ennen kuin napautat lähetä (iOS + Android) (dm_c-03).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e60ccf46f4": {
+    "value": "Asetukset > Keskustelut: halutessasi poista kanavaviestit, jotka ovat vanhempia kuin 7, 30, 90, 180 tai 365 päivää, automaattisesti sovelluksen avautuessa (oletus: ei koskaan; ensin dialogi näyttää, kuinka monta viestiä poistuu; yksityisviesteihin ja huoneisiin ei koskaan kosketa) (iOS + Android) (chan-02).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_aa66f0959d": {
+    "value": "iOS: ilmoitukset näkyvät nyt myös silloin, kun KiekR on auki, esimerkiksi toisen keskustelun viesti, kun luet yhtä tai selaat keskusteluluetteloa; avoinna oleva keskustelu pysyy hiljaa, kuten Androidilla.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6d7492900a": {
+    "value": "mapme.sh:n aktiivinen kartoitus: paikat lasketaan käydyiksi vain niin kauan kuin solmusi on yhdistetty Bluetoothilla; ilman solmua tai WiFi-companionin ollessa jossain muualla puhelimen sijaintia ei enää raportoida käydyksi eikä GPS enää toimi sitä varten (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5fa3f1895": {
+    "value": "Android: Paikanna-kentän koordinaateissa näkyi desimaalipilkku kielillä kuten saksa ja ranska; ne käyttävät nyt desimaalipistettä kuten iOS:ssä (tele-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a113a6fa22": {
+    "value": "Radion esiasetuksen tai edistyneiden radioasetusten muuttaminen ei enää kytke pois companionin välitystilaa, kun se oli kytketty päälle muualla.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e0320c9d9d": {
+    "value": "Android: ilmoitukset ”Synkronointi solmun kanssa kesken” ja kaksi yhteystiedon asennusvirhettä solmulla olivat aina englanniksi; ne noudattavat nyt sovelluksen kieltä kuten iOS:ssä.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9010a3cb66": {
+    "value": "Anturisolmuilla on oma tietosivu: pääsytila, tarkista pääsy / ylläpitäjän kirjautuminen, telemetria napautuksesta, 1 h / 6 h / 24 h historia ja hälytyskortti; anturihälytykset säilytetään omassa luettelossaan, ilmoittavat kukin kerran ja sisältyvät varmuuskopioihin (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7cb154adb3": {
+    "value": "Anturin ylläpito: ylläpitäjänä kirjautuneena anturisivu tarjoaa ilmoituksen (flood / zero-hop), kellon lukemisen ja synkronoinnin, välitystilan ja ylläpitokonsolin (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ae3e41b0a2": {
+    "value": "Anturi: ”Kirjaudu ulos” unohtaa tallennetun kirjautumisen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b73966019f": {
+    "value": "Huonepalvelimen ylläpito: huonenäyttö saa toistimen ylläpitotyökalut: ilmoitus, kellon synkronointi, ”Julkaise palvelimena”, telemetria, välitystila, ”Vieraat voivat lukea”, huoneen salasana ja ylläpitokonsoli (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cf705781aa": {
+    "value": "Huonepalvelimen tila näyttää ”Tallennetut viestit” ja ”Välitetyt viestit” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3abe770b0a": {
+    "value": "Toistimen tiedot: Järjestelmänvalvoja / Vieras -siru näyttää nyt myös, kuinka kauan sitten kirjauduit viimeksi sisään.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d3e272a55d": {
+    "value": "Companionin kello edellä: uusi ”Korjaa kello” korjaa asian pysyvästi sen uudelleenkäynnistyksen sijaan, josta ei koskaan ollut apua (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_41c13daed9": {
+    "value": "Oma solmu: GPS-väli, jonka companionisi vahvisti, tallennetaan ja näytetään companion-kohtaisesti (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_255ee30a47": {
+    "value": "Toistimen ylläpito: välitystila päälle/pois, radion esiasetukset komentoa ”set radio” varten, toistimen kello suoraan kirjautumisvastauksesta, ”Etsi naapureita”, yksittäisen naapurin poisto pitkällä painalluksella ja ”Poista kaikki naapurit” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_59c9cfe0e6": {
+    "value": "Traceroute: ”Liitä paluureitti” muuttaa A, B, C:n muotoon A, B, C, B, A edestakaista jäljitystä varten (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b38a36bc23": {
+    "value": "Kanavat ilman omaa aluetta näyttävät, millä alueella ne todellisuudessa lähtevät (”oletus: <alue>” luettelossa, ”Ei mitään (oletus: <alue>)” tiedoissa), kun companionillasi on oletusalue (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_24cf09abe0": {
+    "value": "Hallitse alueita: ”Estä Flood” jokerimerkkialueella (*) kysyy ensin, koska toistin pudottaa silloin jokaisen flood-paketin, jolla ei ole aluetta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dd2aaa016b": {
+    "value": "Lataukset osoitteeseen meshcore-analyzer.eu kulkevat vain HTTPS:n kautta; iOS:n MQTT on rakennettu uudelleen luotettavampia taustalatauksia varten (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d7d7398511": {
+    "value": "Oma solmu: kiinteä jaettu sijainti ja solmun GPS ovat nyt joko-tai; kiinteän sijainnin valinta kysyy ensin ja kytkee solmun GPS:n pois, jotta ilmoitus todella kantaa valitsemaasi sijaintia, myös uudelleenkäynnistyksen jälkeen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c3224998f6": {
+    "value": "Omat viestit palasivat tilaan ”Lähetys” sovelluksen uudelleenkäynnistyksen jälkeen eikä niitä voinut koskaan yrittää uudelleen; keskeytyneet lähetykset näyttävät nyt ”ei ACK:ia” ja uudelleenyrityksen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_630462c494": {
+    "value": "Viestin uudelleenyritys saattoi kaataa keskusteluluettelon (Android) tai näyttää viestin kahdesti.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a6cf3f6996": {
+    "value": "Android: kaatuminen, kun järjestelmä kieltäytyi käynnistämästä yhteyden taustapalvelua.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_23f8ea1384": {
+    "value": "Android: WiFi-companionin kanssa katkennut yhteys pysäytti taustapalvelun, joten se yhdistyi uudelleen vasta, kun sovellus avattiin uudelleen.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fbe5c20574": {
+    "value": "Android: alalaidan näkymät pomppivat ylös ja alas nopean pyyhkäisyn jälkeen.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_431bbeabcb": {
+    "value": "iOS: monet toastit, bannerit, dialogit ja nimikkeet (mukaan lukien Hallitse alueita) olivat englanniksi kaikilla kielillä.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b0ecd6da60": {
+    "value": "Vain luku -huonevieras näki ylläpitotyökalut (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_dce1491a51": {
+    "value": "Anturin / huoneen kirjautuminen ja telemetria: companionin virhe näkyy nyt heti eikä ”ei vastausta” 30 s kuluttua; sivun banneri nimeää oikean solmutyypin (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_17d960d2ba": {
+    "value": "Oma solmu: GPS:n kytkeminen päälle laudalla, jossa ei ole GPS-moduulia, sanoo nyt ”Tätä laiteohjelmistoversiota ei tueta” sen sijaan, että kytkin palaisi huomaamatta takaisin (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7ded8fc837": {
+    "value": "Kattavuuskartta: ”Avaa asetukset” avaa nyt Kattavuuden latauksen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fb5c920be4": {
+    "value": "Yhteisön lähetys: välittäjän virheet (hylätty, ei saatavilla, JWT) näytetään omalla kielelläsi, ja Androidilla välittäjä, jolla on väärä salasana, kytketään nyt pois viiden yrityksen jälkeen kuten iOS:ssä sen sijaan, että yritettäisiin ikuisesti.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7d34901987": {
+    "value": "Kattavuus: omat lähetyksesi, samalta autolta kahdesti kuullut toistot ja mukanasi kulkeva toistin eivät enää maalaa väärää kattavuutta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_32a7449976": {
+    "value": "Pitkiä solmun nimiä ei enää katkaista ensimmäiseen välilyöntiin Solmut-luettelossa (Android); tietosivut näyttävät nyt koko nimen otsikkokortissa, ja se siirtyy yläpalkkiin, kun se on vieritetty pois näkyvistä.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e8f147ced9": {
+    "value": "Yhteystiedon paikantaminen: pyydä sen GPS-sijainti tarvittaessa (sen akun jännite näkyy, vaikka vastauksessa ei olisi sijaintia), seuraa sitä kartalla etäisyyden ja suunnan kanssa puhelimeesi (kartta pyytää sijaintilupaa ja kertoo, kun se on pois päältä) tai suorita rajattu 15 minuutin live-istunto (enintään 16 pyyntöä, vain tunnetun reitin tai suoran kantaman kautta, ei koskaan mesh-floodia) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b7e0404114": {
+    "value": "Huonepalvelimen ylläpito: pääsyluettelo käyttää nyt samaa näyttöä kuin toistin: nimet haetaan yhteystiedoistasi ja kuulluista ilmoituksista, lisää companion ylläpitäjäksi valitsemalla se tai antamalla sen avain, peruuta pääsy; huomautus selittää, että huonepalvelin raportoi vain ylläpitäjät (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_38a894b33d": {
+    "value": "Android: toistimen sivulla olevan naapurin napautus avaa kyseisen toistimen, kuten iOS:ssä.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_83e58ada30": {
+    "value": "Oma solmu > Telemetrian jakaminen: valitse, kuka voi pyytää solmultasi akku-/tilatietoja, sijaintia ja anturidataa (ei kukaan, valitut yhteystiedot tai kaikki); jokaisen yhteystiedon tiedot näyttävät, saako se tällä hetkellä kysyä, ja kytkimen, kun valittuna on valitut yhteystiedot (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_bd9f85716e": {
+    "value": "Toistimen ylläpito: hallitse toistimen pääsyluetteloa. Näet, millä companioneilla on pääsy (nimet haetaan yhteystiedoistasi ja kuulluista ilmoituksista), lisää companion valitsemalla se tai antamalla sen avain, vaihda se tilojen Järjestelmänvalvoja ja Luku välillä tai peruuta pääsy (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8d9e2f7c80": {
+    "value": "Tabletit: asetus ”Pakota puhelinasettelu” näyttää puhelinasettelun tableteilla ja iPadilla (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_856f02d21e": {
+    "value": "iOS: MQTT-lataukset osoitteeseen meshcore-analyzer.eu jatkuvat HTTPS:n yli, kun sovellus on taustalla.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fad1e97542": {
+    "value": "Huonepalvelimen ylläpito: huonenäyttö ei enää pyydä huoneelta sen pääsyluetteloa joka kerta, kun se avataan; luettelo ladataan, kun avaat sen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_91f23f5979": {
+    "value": "Live-paikannus kestää aina täydet 15 minuuttia, ellet pysäytä sitä; vastaamaton pyyntö näyttää vain vihjeen. Erillinen ”Etsi mesh-verkosta” -painike on poistettu: se teki saman kuin ”Pyydä nyt” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_402985c0fd": {
+    "value": "Android: ulkoasu lähempänä iOS:ää: pillerimuotoiset suodattimet ja välilehtiosoitin, pyöreät värilliset solmuavatarit, tilavammat luettelot, pyöreät karttapainikkeet, tumma kartta tummassa tilassa, solmun tietojen otsikko kortilla.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_89921da745": {
+    "value": "”Suora vastaanotto”: tuntemattomat lyhyet tunnisteet, jotka kuuluvat yhdelle toistimelle, yhdistetään kyseisen toistimen riviin (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f36f7fb029": {
+    "value": "Android 8-11: ”Suoran vastaanoton” avaaminen (vasemman yläkulman signaalisirun napautus Keskusteluissa) kaatoi sovelluksen.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_921d630883": {
+    "value": "Kanavan lisääminen, joka on kanavakatalogissa (useimmat hashtag-kanavat), jätti sen ilmoitukset pois päältä (ei hälytystä eikä sovelluskuvakkeen laskuria); se ilmoittaa nyt jokaisesta viestistä kuten mikä tahansa muu lisätty kanava (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d5770b406c": {
+    "value": "iOS: uusimman viestin pitkä painallus näppäimistön ollessa auki muutti koko keskustelun mustaksi sen sijaan, että viestivalikko olisi avautunut.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c0511ab40a": {
+    "value": "Toistimen tilahistoria: vastaanottovirheet näyttivät suuren negatiivisen muutoksen toistimen uudelleenkäynnistyksen jälkeen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0125da79a2": {
+    "value": "Oma solmu: GPS näytti ”Fix” kohdassa 0.0000, 0.0000, vaikka moduulilla ei vielä ollut sijaintia (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9f8fdabb5c": {
+    "value": "”Suora vastaanotto”: hypyt liitetään toistimeen vain sen avaimen etuliitteen perusteella, ei koskaan nimen perusteella; ”epäselvä” vain, kun kaksi tai useampi toistin vastaa, muuten ”tuntematon toistin” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e314ec5cbe": {
+    "value": "Android: kun sovellus oli asetettu tilaan Vaalea ja puhelin oli tummassa tilassa, tilapalkin kuvakkeet olivat näkymättömiä.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9590293af8": {
+    "value": "Android: välilehtien nimet pitkillä kielillä (esim. unkari) rivittyivät kesken sanan.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ab51d3338e": {
+    "value": "Yhteystiedon lisääminen solmuusi, kun siihen ei tunnettu reittiä, asetti sen tilaan ”vain suorat naapurit” floodin sijaan, joten viestit ja sijaintipyynnöt suoran radiokantaman ulkopuolella olevalle yhteystiedolle eivät koskaan päässeet perille; se lisätään nyt floodina, ja uudelleenlisäys (esim. tähdellä merkitseminen) säilyttää reitin, jonka solmu on oppinut (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9c7ac62810": {
+    "value": "iOS: WiFi-companion näytti ”Yhteys katkaistu” aina, kun sovellus palasi taustalta: lähetys oli estetty eikä solmun napautus yhdistänyt uudelleen, vaikka viestejä tuli edelleen; yhteys näytetään nyt yhdistettynä (myös Bluetooth-companionin napautuksen jälkeen, kun Bluetooth on pois päältä).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b19c9500df": {
+    "value": "Huonepalvelin: uloskirjautumisen jälkeen tai oman merkinnän poistamisen jälkeen pääsyluettelosta huonenäyttö näytti yhä ”kirjautunut ylläpitäjänä” eikä tarjonnut keinoa kirjautua uudelleen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_74038dced4": {
+    "value": "Useat kielet kutsuivat huonepalvelinta aivan joksikin muuksi (esim. huonepalvelun henkilökunta, hotellihuone, makuuhuone); termi on nyt oikea ja yhdenmukainen 23 kielessä.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c26771b9b9": {
+    "value": "Yhteystiedon tähdellä merkitseminen (tai sen lisääminen uudelleen solmuun) ei enää pyyhi telemetria-/sijaintilupia, jotka toinen sovellus oli antanut kyseiselle yhteystiedolle solmulla (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d72d9c06c1": {
+    "value": "Companion-radion kautta luetut pääsyluettelot palasivat tuloksella ”ei vastausta” useimmilla merkintämäärillä (vastauksen täyte ei poistunut); tämä vaikutti myös huonepalvelimen pääsyluetteloon (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30cbe39a24": {
+    "value": "Keskustelut: ”Kiinnitä suosikit ylimmäksi” -kytkin ⋮-valikossa. Oletuksena pois: Kaikki-luettelo lajitellaan taas pelkästään viimeisimmän viestin mukaan; päällä se kiinnittää suosikit ensin kuten versioissa 0.7.2/0.7.3. Kulkee varmuuskopion mukana (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6e679b5776": {
+    "value": "”Suora vastaanotto” -näkymä näyttää RSSI:n SNR:n vieressä, toistimittain ja paketeittain (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_afff0dfad1": {
+    "value": "Android-tabletit: keskusteluluettelon voi piilottaa lista | tiedot -jaossa keskustelun yläpalkista, jotta keskustelu saa koko leveyden (iPadilla on järjestelmän sivupalkin kytkin).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3df103f3c1": {
+    "value": "Android: lukemattomia viestejä sisältävän keskustelun avaaminen päätyi historian keskivaiheille sen sijaan, että olisi päätynyt ”Uudet viestit” -erottimeen: vanhempien sivujen lataaja laukesi ennen kuin avaushetken vieritys oli ehtinyt perille.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7d9f4694a2": {
+    "value": "iOS: paluu avoimeen keskusteluun (esim. välilehteä vaihdettaessa) hyppäsi luettelon takaisin vanhaan ”Uudet viestit” -erottimeen.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f1ab6b8cf6": {
+    "value": "”Suora vastaanotto” -näkymä: pienillä puhelimilla tai suurella tekstillä ”Paketit: N” rivittyi yksi kirjain riville; se siirtyy nyt omalle rivilleen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0e435599db": {
+    "value": "Android-tabletit: keskusteluluettelossa yksityisviestirivi menetti nimensä ja ”Ei solmussa” -siru rivittyi kirjain kerrallaan.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f521ffa6c3": {
+    "value": "iPad: jaettu tietonäkymä näytti kanavaa vaihdettaessa yhä edellisen kanavan viestejä.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cc7c24b1c9": {
+    "value": "Toistimen konsoli: juuri lähettämäsi komento näkyy heti odottavana rivinä pyörivän latausmerkin kanssa, kunnes vastaus (tai aikakatkaisu) korvaa sen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ca8569aad9": {
+    "value": "Kanavakonfliktin banneri nimeää nyt kyseisen kanavan (”Kanavakonflikti: X” / ”N kanavakonfliktia: X ja lisää”) pelkän lukumäärän sijaan; konfliktinäyttö näyttää kummankin puolen avaimen sormenjäljen saman nimen konfliktissa; kanava, joka on jumissa ratkaisemattomassa saman nimen konfliktissa, saa kanavaluetteloon merkin ”Konflikti avoinna” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_010519faec": {
+    "value": "Android, puhelimet ilman verkkosijaintipalvelua (GrapheneOS, Google Location Accuracy pois): Kattavuuden lataus tarjoaa ”Käytä GPS:ää akulla” (oletuksena pois), jotta KiekR voi paikantaa itsensä mesh-liikenteen kuuluessa myös silloin, kun puhelinta ei ladata; kaikilla muilla puhelimilla mikään ei muutu.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e7dba25e08": {
+    "value": "Android-tabletit: Keskustelut avautuvat muodossa lista | tiedot: keskusteluluettelo pysyy vasemmalla, kun keskustelu täyttää oikean puolen (iPadilla tämä on ollut versiosta 0.2.3 lähtien).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7995ba255d": {
+    "value": "Android-tabletit (600 dp ja leveämmät): viisi osiota siirtyvät vasemmalle navigointipalkkiin, joka pysyy näkyvissä jokaisella näytöllä (myös keskustelun sisällä) alapalkin sijaan, joka katosi alinäytöillä (iPadilla välilehtipalkki pysyy jo).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_11b74abb22": {
+    "value": "Keskustelu: kun vierität historiaa taaksepäin, päivä (Tänään / Eilen / viikonpäivä / päivämäärä) pysyy kiinnitettynä viestien yläreunaan, joten viestin aika ei ole koskaan epäselvä (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b2d55fadd0": {
+    "value": "Keskustelut: ”Merkitse kaikki luetuiksi” uudessa ⋮-valikossa hakukuvakkeen vieressä: tyhjentää kaikki merkit kerralla (vahvistuksen jälkeen), kätevä varmuuskopion tuonnin tai pitkän tauon jälkeen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a1a247e78b": {
+    "value": "Bluetooth pois päältä nimetään sellaisenaan: Oma solmu ja yhteysbanneri sanovat ”Bluetooth on pois päältä” pelkän ”Yhteys katkaistu” -tekstin sijaan; Androidilla Yhdistä / Pariliitä / uusi vihjerivi avaavat järjestelmän ”kytke Bluetooth päälle” -dialogin ja yhteys jatkuu, kun lupa on annettu (iOS näyttää vihjeen: iOS ei voi kytkeä Bluetoothia päälle puolestasi).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3099fb3baa": {
+    "value": "Reittien koodaus: uusi oletus 3 tavua hyppyä kohden yksilöllisille reiteille (aiemmin 1); asetusteksti suosittelee arvoa 3 (myös 2 toimii) sen sijaan, että kutsuisi monitavuista kokeelliseksi. Jos et ole koskaan valinnut leveyttä itse, seuraava yhdistäminen kysyy, käytetäänkö sovelluksen arvoa (3 tavua) vai solmun arvoa, vai päätetäänkö myöhemmin (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12436ff43e": {
+    "value": "Kertaluonteinen siivous, joka poistaa harhaviestit henkilöiksi lukeutumattomilta yhteystiedoilta (ensimmäisellä käynnistyksellä päivityksen jälkeen ajettava migraation jälkeinen läpikäynti), ei enää keskeytä sinua snackbarilla/dialogilla: se ajetaan ja kirjaa edelleen lokiin, mutta hiljaa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7fb688b21d": {
+    "value": "Yhteisösäännöt (ensimmäisen käynnistyksen portti ja Asetukset): tekstisarake rajataan luettavaan leveyteen ja keskitetään tableteilla / iPadilla sen sijaan, että se kulkisi koko näytön poikki (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0394e25547": {
+    "value": "Keskusteluhistoria suurissa kanavissa latautuu nyt yksi sivu kerrallaan pelkkien uusimpien viestien sijaan, ja vanhemmat viestit haetaan tarpeen mukaan ylös vieritettäessä (aiemmin ei ollut keinoa päästä tuoreen ikkunan taakse). Kertaluonteinen lajitteluindeksi/migraatio ajetaan ensimmäisellä käynnistyksellä tämän päivityksen jälkeen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_07b891bdf4": {
+    "value": "iOS: suuren kanavan vieritys pakettien saapuessa jatkuvasti ei enää piirrä avointa keskustelua uudelleen muiden kanavien paketeista (kaiku-/vastaanottolaskurit, toimitustila ja otsikko päivittyvät edelleen livenä).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8da91773eb": {
+    "value": "Solmut-välilehti ei enää laske uudelleen taustalla jokaista yksittäistä saapuvaa pakettia kohden (TestFlightin CPU-raportti) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_38fc286a39": {
+    "value": "iOS: asetusten otsikko ”Polut ja hakutoiminnot” on käännetty.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4affd88136": {
+    "value": "iOS: MQTT-välittäjän muokkain on nyt kokonaan käännetty: ”QoS”, ”Uusi välittäjä”, Näytä/Piilota edistyneelle osiolle, virheet ”Nimi vaaditaan” / ”Palvelin vaaditaan”, dialogi ”Välitetäänkö jokainen paketti eteenpäin?” ja laskuri ”N jonossa” olivat yhä englanniksi kaikilla kielillä.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a9728fd20e": {
+    "value": "Käännökset: käännöskatalogissa jo olleet korjaukset toimitetaan nyt oikeasti: brasilianportugali käyttää muotoja ”Contatos” / ”contato” / ”arquivo” eurooppalaisen portugalin muotojen sijaan, iiri sijoittaa huonesynkronoinnin määrän oikeaan kohtaan, ja puuttuvat välilyönnit lukujen ympäriltä on korjattu tšekin, tanskan, kroatian, latvian, maltan, norjan, puolan ja portugalin kielessä (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3f6fdecdfa": {
+    "value": "Android: toistimen konsoli. Ensimmäisen komennon jälkeen historia näytti jäätyneeltä: uudet merkinnät lisättiin 280 dp:n laatikon taitteen alapuolelle, joka ei koskaan vieriytynyt. Laatikko vierittyy nyt uusimpaan merkintään avattaessa ja jokaisen komennon jälkeen (iOS teki tämän jo).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e2e065c63d": {
+    "value": "iOS: solmun tiedot. Napautus mistä tahansa ”Ilmoitus · Päivitä istunto” -rivillä (myös kohdassa ”Ilmoitus”) avasi toistimen kirjautumisnäkymän, koska List-rivi välittää napautuksen rivin painikkeelle; nyt vain itse ”Päivitä istunto” -painike tekee niin.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f5a4d2ec71": {
+    "value": "iOS: kanavakonfliktinäytön osioiden otsikot ja valintapainikkeet olivat englanniksi kaikilla kielillä; ne on nyt käännetty, ja pitkät nimikkeet rivittyvät sen sijaan, että ne leikattaisiin pois.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e22496bf49": {
+    "value": "KiekR-kartta (map.kiekr.app): toistin, jossa on käyty vain vierastunnuksella, ei enää lataudu ikään kuin olisit sen ylläpitäjä. Automaattiset lataukset kirjautumisesta / laiteohjelmiston hausta / naapurien hausta lähettävät nyt roolin, joka kirjautumisellasi todella on, myös vieraan salasanalla tehdyt kirjautumiset (jotka laiteohjelmisto ilmoittaa roolina 0 ja jotka aiemmin pääsivät palvelimelle ilman roolia, eli ylläpitäjänä) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_26fcdde87a": {
+    "value": "Toistimen konsoli: vieraan salasanan tyhjentäminen (`set guest.password ` ilman mitään välilyönnin jälkeen) ei vaikuttanut mitenkään. Loppuvälilyönti trimmattiin pois ennen kuin se saavutti toistimen, joka vastasi ”unknown config”. Nyt se saapuu ehjänä. Tavallinen, ei-tyhjä vieraan salasana ei muutu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_507924fb10": {
+    "value": "Suoran vastaanoton ponnahdusikkuna (napauta signaalisirua Keskusteluissa) on suunniteltu uudelleen: tietorivi ylhäällä, yksi rivi toistinta kohden, joka pysyy tasattuna tunnisteen pituudesta riippumatta, jokainen rivi näyttää viimeksi kuulemisajan ja ”Paketit: N” -määrän, ja sen voi laajentaa näyttämään 5 viimeisintä pakettia kopioitavine paketin tunnuksineen; enintään 10 toistinriviä, ja toistin, joka tunnetaan vain lyhyestä, epäselvästä tunnisteesta, merkitään sellaiseksi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_2b6bf56b67": {
+    "value": "iOS: MQTT-välittäjän muokkain. Port-kenttä saattoi saada iOS:n lisäämään pilkulla ryhmitellyn ehdotuksen (esim. ”8,883”) tavallista porttinumeroa kirjoitettaessa; automaattinen korjaus on poistettu käytöstä siellä (ja viereisessä Keepalive-kentässä, jossa oli sama aukko).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e739e26eac": {
+    "value": "iOS: kattavuuskartan ”osallistuminen pois” -banneri piirtyi tilastokortin ja selitteen päälle sen sijaan, että olisi korvannut ne, jolloin molemmat olivat lukukelvottomia; nyt näkyy kerrallaan täsmälleen yksi seuraavista: ”pois”-banneri, ”mitään ei ole vielä kartoitettu” -viesti tai tilastokortti + selite.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_079106bdfd": {
+    "value": "iOS: kattavuuden löytöääni vaimensi muiden sovellusten ääntä (musiikki, podcastit) niin kauan kuin kattavuusnäyttö oli auki eikä vain 0.21 s kestävän äänen ajan. Vaimennus vapautuu nyt noin sekunnin äänen päättymisen jälkeen, joten toisto jatkuu heti eikä palaa kovaäänisenä useita sekunteja myöhässä.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e8c7e79621": {
+    "value": "Yksityisviestikeskustelu saattoi menettää omat LÄHETTÄMÄSI viestit: jos toisen osapuolen solmu ilmoitettiin uudelleen muuna kuin henkilönä (esim. vaihdettiin toistintilaan), säännöllinen harhaviestien siivous poisti koko keskustelun heidän kanssaan, mukaan lukien lähettämäsi. Nyt se poistaa vain vastaanottamiasi viestejä, ei koskaan lähettämiäsi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9cabe45907": {
+    "value": "Companion-yhdistetyt laitteet (BLE): harvinainen radion dekoodausvika saattoi toisinaan palauttaa sekavan, binäärin näköisen viestin, kun offline-viestijonoa synkronoitiin uudelleenyhdistämisen jälkeen. Se suodatetaan nyt pois samalla tavalla kuin se jo suodatettiin livenä vastaanotetuille viesteille, pysäyttämättä synkronoinnin loppuosaa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c168dd69cf": {
+    "value": "iOS: toistimen naapuriluettelon avaaminen ja sitten napautus naapurin omaan tietonäyttöön saattoi lukita pääsäikeen lähelle 100 % CPU:ta ja kasvattaa muistia yli 30 sekuntia: kaksi avointa tietonäyttöä dekoodasi toistensa välimuistissa olevaa naapuridataa uudelleen silmukassa.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a355426abe": {
+    "value": "Kattavuus puhelimilla ilman verkkosijaintipalvelua (GrapheneOS tai Google Location Accuracy pois): versiosta 0.7.2 lähtien jokainen GPS-sijainti hylättiin eikä mitään kerätty, kun taas sovellus tarkisti puuttuvaa palvelua 15 s välein. Live-GPS-sijainnit (omat tai muilta sovelluksilta) lasketaan taas, elossaolotarkistus harvenee kerran kahdessa minuutissa, ja Kattavuuden latauksen tila nimeää puuttuvan verkkosijainnin (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d2fc4be158": {
+    "value": "Android: lukemattomia viestejä sisältävän keskustelun avaaminen päätyy taas ”Uudet viestit” -erottimeen ja pysyy siinä. Hännän seurantakorjauksen jälkeen se saattoi hypätä suoraan uusimpaan viestiin ja piilottaa erottimen (testaajan raportti 2026-09-21).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c86f2c4c27": {
+    "value": "map.kiekr.app: toistimeen kirjautuminen tai sen naapuriluettelon päivitys ei enää lataa uudelleen aiemmasta käynnistä välimuistiin jäänyttä laiteohjelmistoversiomerkkijonoa. Tuo vanhentunut merkkijono saattoi kääntää kartan takaisin vanhempaan versioon heti sen jälkeen, kun operaattori oli ilmoittanut päivityksen. Nyt vain uusi ”Firmware version” -haku ilmoittaa sen.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_eb09e734c6": {
+    "value": "Toistimen / huonepalvelimen pyynnöt pääsyluetteloa tai omistajatietoja varten epäonnistuvat nyt heti, kun solmu hylkää lähetyksen, sen sijaan että pyörisivät jopa 25-60 s (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b5a4adb720": {
+    "value": "Android: varmuuskopion palautuksen jälkeen Solmut-/Keskustelut-luettelot päivittyvät nyt heti sen sijaan, että näyttäisivät ennen palautusta olleet yhteystiedot seuraavaan mesh-tapahtumaan asti.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cabcca3b04": {
+    "value": "Sellaisen varmuuskopion palautus, jossa mapme.sh / aktiivinen kartoitus / meshcore-analyzer.eu-osallistuminen on kytketty päälle, kirjaa nyt suostumushetken samalla tavalla kuin manuaalinen päällekytkentä, joten ennen suostumusta kerättyjä näytteitä ei ladata (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b6fb7c3d34": {
+    "value": "Varmuuskopiointi: ”Aktiivinen kartoitus (todellinen H10)” -kytkin kulkee nyt varmuuskopion mukana molemmilla alustoilla ja palautetaan heti (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0cae415152": {
+    "value": "Varmuuskopiointi: katalogin automaattisen tarkistuksen suostumus kulkee nyt varmuuskopion mukana; Androidilla se siirrettiin erillisestä asetustiedostostaan pääasetusvarastoon kertaluonteisella migraatiolla, joten kytkin säilyttää arvonsa päivitysten ja palautusten yli (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5cb4a500ce": {
+    "value": "Varmuuskopiointi: Korvaa-palautus säilyttää yhteystiedon toistinroolin/oikeudet, laiteohjelmistotason ja version, reittitilastot, omistajatiedot ja päivitysajan. Ne pyyhittiin ennen ja palasivat vasta seuraavan mesh-yhteyden jälkeen (iOS + Android, vanhemmat paketit tuodaan edelleen).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_02efa41c55": {
+    "value": "Android: sellaisen varmuuskopion palautus, jossa kiekr.app-kattavuus, mapme.sh tai meshcore-analyzer.eu on kytketty päälle, alkaa nyt kerätä heti. Aiemmin se pysyi toimettomana, kunnes sovellus käynnistettiin uudelleen (iOS oli jo kunnossa).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a934bd781d": {
+    "value": "”Synkronoidaan kanavia… / yhteystietoja… / viestejä…” -siru yhdistämisen jälkeen ja toistimen roolinimikkeet (vieras / vain luku / ylläpitäjä, ”juuri nyt”) on nyt käännetty sen sijaan, että ne näyttäisivät aina englantia (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c1013e4923": {
+    "value": "Päällekkäiset viestit, jotka jäivät varmuuskopion yhdistämisestä ennen yllä olevaa korjausta (0.7.0/0.7.1 saattoivat sisältää niitä), siivotaan kerran tässä päivityksessä, kustakin säilytetään vanhin kopio, ja lukemattomien laskurit eivät muutu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b705201feb": {
+    "value": "iPad: keskustelujen vaihtaminen jaetussa näkymässä muutti otsikon mutta näytti yhä edellisen keskustelun viestit; kukin keskustelu avautuu nyt omassa näkymässään (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30d27b118d": {
+    "value": "mapme.sh: kuullut toistin- ja huoneilmoitukset raportoidaan nyt mapme.sh:lle (nimi ja, kun ilmoitus sisältää sellaisen, sijainti), jotta toistimet sijoitetaan ja päivitetään yhteisökartalle. Companion-/henkilöilmoituksia ei koskaan raportoida; enintään yksi raportti solmua kohden tunnissa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1172a4da72": {
+    "value": "mapme.sh: lataukset sisältävät nyt yhdistetyn solmun radion esiasetuksen (taajuus, kaistanleveys, SF, CR), joten näytteet näkyvät kartalla oikean esiasetussuodattimen alla (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ad3ef75593": {
+    "value": "Yhteisösäännöt ensimmäisellä käynnistyksellä: lyhyt joukko sääntöjä (ei häirintää, vihaa, uhkailua, laitonta sisältöä eikä roskapostia), jotka on hyväksyttävä ennen kuin sovellusta voi käyttää; luettavissa jälleen kohdassa Asetukset > Yhteisösäännöt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6fd9e04bd7": {
+    "value": "Estä yksityisviestiyhteystieto (julkisen avaimen perusteella) kanavan lähettäjien lisäksi; estetyt yhteystiedot katoavat keskusteluluettelosta, lukemattomien laskureista ja ilmoituksista, kunnes esto puretaan. Asetukset > Estetyt käyttäjät listaa nyt molemmat (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3f7e8bc25b": {
+    "value": "Sovellus näyttää nyt ilmoituksen, kun solmun yhteystietotaulukko on täynnä eikä se voi lisätä automaattisesti kuulemaansa yhteystietoa. Tämä jäi aiemmin huomaamatta.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_314d767a0e": {
+    "value": "iOS: Keskustelut ja Asetukset käyttävät nyt iPadilla todellista kaksipalstaista luettelo/tiedot-asettelua venytetyn yksipalstaisen sijaan.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9898f9a978": {
+    "value": "Android: sovellus ei enää kirjoita diagnostiikkalokitiedostoa (`kiekr-diagnose.txt`) Lataukset-kansioosi jokaisella käynnistyksellä; jäljelle jäänyt poistetaan kerran. Lokit ovat edelleen saatavilla kohdassa Asetukset > Ohjeet ja tuki > Jaa lokit.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_00c81de551": {
+    "value": "Keskusteluluettelo: suosikkikanavat, -yhteystiedot ja -huoneet on taas kiinnitetty ylös (uusin ensin niiden joukossa) ja niissä on tähti. Suosikkilippu oli menettänyt vaikutuksensa lajitteluun elokuun luettelouudistuksen jälkeen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_71887d94b3": {
+    "value": "Viestin ilmoittaminen: poistettu jälleen alfatestaajien palautteen jälkeen. Lähettäjän tai yksityisviestiyhteystiedon esto säilyy, eikä estäminen enää lähetä estettyä viestiä KiekR-tiimille (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fa5a430477": {
+    "value": "mapme.sh / meshcore-analyzer.eu: vain toisen kytkeminen päälle (kiekr.app-kattavuuskartta pois päältä) tallentaa nyt todella näytteitä. Aiemmin mitään ei kerätty, joten latausnäytöt pysyivät tyhjinä eikä taustan GPS koskaan käynnistynyt, vaikka lupa oli annettu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_18665e3618": {
+    "value": "Viestejä sisältävän varmuuskopion yhdistäminen ei enää kahdenna jokaista viestiä (oman varmuuskopion yhdistäminen kaksinkertaisti ennen keskusteluhistorian ja kaikki lukemattomien laskurit) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d6c2187508": {
+    "value": "Varmuuskopion yhdistäminen ei enää kahdenna MQTT-välittäjiä (jokainen yhdistäminen lisäsi ennen toisen kopion jokaisesta paketin välittäjästä, ja jokainen kopio yhdistyi erikseen); olemassa olevat kaksoiskappaleet siivotaan kerran käynnistyksessä (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7f72c8e36d": {
+    "value": "Varmuuskopion palautus säilyttää yhteisölatauksen identiteettisi (mapme.sh-kartoittaja, analyzer, MQTT-tarkkailija, meshcore.io): Play- ja verkkosivu-APK:n välillä vaihtaminen tai uuteen puhelimeen siirtyminen ei enää luo toista kartoittajaa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1ce244d4be": {
+    "value": "Android: sovellus ei enää pidä puhelimen suoritinta hereillä koko yötä Bluetooth-yhteyden yli. Versiosta 0.7.1 lähtien yhteyspalvelu piti CPU-wakelockia koko elinaikansa (myös silloin, kun se oli parkissa odottamassa sammutettua solmua), joten puhelin ei koskaan siirtynyt suspend-tilaan (mitattu: 19 h 41 m akulla, nolla suspendia; Pixel 10 Pro XL -käyttäjä menetti 100 % → <10 % yön aikana). Wakelockia pidetään nyt vain, kun WiFi/TCP-companion-yhteys on yhdistetty, mikä on ainoa tapaus, joka sitä tarvitsee (ydin katkaisee suspend-tilassa olevan TCP-sokettin sekunneissa); Bluetooth RX herättää suorittimen Bluetooth-ohjaimen kautta itsestään.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_36c2016083": {
+    "value": "Poistamasi yhteystieto pysyy poistettuna varmuuskopion palautuksen jälkeen: ”älä herätä henkiin” -merkinnät kulkevat varmuuskopion mukana, joten Korvaa-tilan tuonti (tai sen jälkeen saapuva companion-ilmoitus) ei enää voi tuoda sitä takaisin (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9072152ca5": {
+    "value": "Companionisi automaattisen lisäyksen käytäntö (mitä ilmoitustyyppejä solmu lisää automaattisesti, ja hyppyraja) säilyy nyt varmuuskopion ja palautuksen yli sen sijaan, että se nollautuisi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_285273c391": {
+    "value": "mapme.sh / meshcore-analyzer.eu: vastaanotetut paketit, joiden välityshypyt käyttävät 1-tavuisia hasheja (laiteohjelmiston oletus, eli lähes kaikki liikenne), ladataan nyt; ne pudotettiin aiemmin huomaamatta ennen kuin ne ehtivät lähteä puhelimesta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8b125ad6fa": {
+    "value": "mapme.sh / meshcore-analyzer.eu: jokainen näyte ladataan nyt täsmälleen kerran. Sovellus muistaa, minkä se on jo toimittanut, sen sijaan että lähettäisi koko 7 päivän ikkunan uudelleen jokaisella latausvälillä, ja ennen kohteen kytkemistä päälle kerättyjä näytteitä ei koskaan lähetetä sille (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8ba7a73ed7": {
+    "value": "meshcore-analyzer.eu: lataukset sivutetaan (500 näytettä pyyntöä kohden); palvelimen 2000 näytteen rajan ylittävät jonot hylättiin aiemmin viestillä ”too many samples” eikä niitä koskaan toimitettu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d30ffbf08f": {
+    "value": "Android: mapme.sh-istuntotunnus käytetään uudelleen sen 24 tunnin elinajan ajan sen sijaan, että jokaista latausta varten luotaisiin uusi istunto, ja vakiolataus (res-8) ei enää pysähdy uusimpaan 500 näytteeseen.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d3a07fe06a": {
+    "value": "Kattavuuskartta: vastaanotettu paketti sijoitetaan nyt kuusikulmioon vain silloin, kun puhelimen sijainti on todistettavasti tuore (ikä ja liike rajattuja, istunto elossa). Kun puhelin lakkaa toimittamasta sijaintia (sovellus taustalla vain ”Käytön aikana” -luvalla, automaattinen tauko, Bluetooth-yhteyden kierto), paketteja ei enää sijoiteta viimeksi tunnettuun soluun, joka saattoi olla kaupungin (tai maan) päässä (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f727ee3ddb": {
+    "value": "iOS: sijaintiistunto pidetään hengissä solmuyhteyden katkojen yli, kun kattavuusosallistuminen tai aktiivinen kartoitus on päällä; sijaintivirheet ja automaattiset tauot mitätöivät nyt sijainnin sen sijaan, että ne ohitettaisiin; paikallaan oleva puhelin vahvistaa sijaintinsa uudelleen kahden minuutin välein.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_81611c45de": {
+    "value": "iOS: kattavuusosallistumisen kytkeminen päälle pyytää nyt taustasijaintia tavalla, jota iOS odottaa (väliaikainen ”Aina” ja iOS:n näyttämä jatkokysely) sen sijaan, että pysähtyisi tilaan ”Käytön aikana”.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
   }
 }
