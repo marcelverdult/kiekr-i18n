@@ -29,7 +29,7 @@ Community-managed translations for the [KiekR](https://kiekr.app) app
 | Lietuvių       | `lt` |       100% |     5 |      3692 | community  |
 | Latviešu       | `lv` |       100% |     5 |      3692 | community  |
 | Malti          | `mt` |       100% |     6 |      3691 | community  |
-| Norsk bokmål   | `nb` |       100% |     6 |      3691 | community  |
+| Norsk bokmål   | `nb` |       100% |   806 |      2891 | community  |
 | Português (Portugal) | `pt-PT` |       100% |     6 |      3691 | community  |
 | Română         | `ro` |       100% |     6 |      3691 | community  |
 | Русский        | `ru` |       100% |     5 |      3692 | community  |
