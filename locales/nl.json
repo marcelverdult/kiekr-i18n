@@ -15870,23 +15870,13 @@
     "_ai": true,
     "_seeded": "2026-12-11"
   },
-  "changelog_entry_9983a0e38c": {
-    "value": "Begeleide modus: een begeleider stelt een PIN in en keurt kanalen en contacten goed; de app toont dan alleen die chats, en nieuwe contacten en kanalen kunnen alleen door een begeleider worden toegevoegd. Begeleiders kunnen GPS op de radio inschakelen en krijgen één accuwaarschuwing wanneer de radio onder 20 procent komt, een beheerder reset een vergeten PIN via de radio, en een onderdeel \"Grenzen\" zegt wat de vergrendeling niet dekt (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_5c4cdebf7c": {
-    "value": "Mijn node: een pagina Accuprofiel per node herkent het celtype (LiPo 1S of 2S, LiFePO4, geen accu) aan de hand van de metingen, je kunt het ook zelf kiezen, en een repeater- of room-serverpagina toont een accupercentage zodra je daar een celtype kiest (iOS + Android).",
+    "value": "Mijn node: een pagina Accuprofiel per node herkent het celtype (LiPo 1S of 2S, LiFePO4, geen accu) aan de hand van de metingen, je kunt het ook zelf kiezen, en de pagina van een repeater of room server toont een accupercentage zodra je daar een celtype kiest (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
   "changelog_entry_631cfc0b32": {
     "value": "Accu: kies Zuinig, Normaal of Snel voor hoe vaak de accu wordt uitgelezen, met de seconden onder Geavanceerd (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_0da2d16c28": {
-    "value": "Kaart: typechips boven de kaart (Alle en de vier nodetypen), pins en clusters in de kleur van hun type waarbij de leeftijd als vagere pins wordt getoond, en een tik op een pin toont onderaan een kaart met naam, hops, leeftijd en afstand die de node opent (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -15920,16 +15910,6 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_6e432387c5": {
-    "value": "Een node koppelen: de sheet toont ook de Bluetooth-apparaten waarmee je telefoon is gekoppeld, en als er na 8 seconden geen node verschijnt, toont de schakelaar \"Alle Bluetooth-apparaten tonen\" apparaten in de buurt met een naam en een sterk signaal (maximaal 10, sterkste eerst) die de app niet kon controleren; dit helpt telefoons en tablets die de aankondiging van de node nooit zien. Als het gekozen apparaat geen MeshCore-node is of de node in updatemodus staat, meldt een bericht dat, in plaats van dat de verbinding gewoon uit blijft (Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_b0881f0e7d": {
-    "value": "Toetsenbord: elk scherm met een tekstveld heeft een knop Klaar boven het toetsenbord, en het omlaag slepen van de lijst sluit het toetsenbord ook; je tekst blijft staan en Klaar verzendt nooit. In een chat is er geen knop Klaar (die zou de tekenteller bedekken), sleep daar de berichtenlijst omlaag. Het hernoemen van je node of een repeater, het toevoegen van een regio en het bevestigen van een fabrieksreset zijn nu sheets: Return sluit alleen het toetsenbord, en de actie loopt alleen via de knop bovenaan (iOS).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_4907e1169a": {
     "value": "Traceroute: de repeaterpagina heeft naast Ping een rij \"Traceroute via het bekende pad\" als de repeater een geleerd pad heeft; die opent de traceroutetool met dat pad en de terugweg al ingevuld en verzendt niets totdat je op Voer traceroute uit tikt (iOS + Android).",
     "_ai": true,
@@ -15950,11 +15930,6 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_0506746ff0": {
-    "value": "Regio's: kanalen en contacten kunnen zonder regio verzenden, ook als je node een standaardregio heeft: kies \"Zonder regio\" in de regiolijst (met een standaardregio op de node is daarvoor firmware v12 of nieuwer nodig), de chatbalk meldt dat, en een ontvangen kanaalbericht biedt \"Antwoorden zonder regio\" voor één enkel antwoord. De kanaallijst noemt een kanaal zonder eigen regio nu \"Standaard van de node\", net als de regiolijst, en niet meer \"unscoped\" (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_c975eba7e8": {
     "value": "Traceroute: \"Voorvoegsel invoeren\" voegt een hop toe via zijn hex-voorvoegsel (bijvoorbeeld A3), voor een repeater die de app niet kent; bekende repeaters met dat voorvoegsel worden onder de hop vermeld, en een kort voorvoegsel zorgt dat de hele trace zoveel bytes per hop gebruikt, wat de lijst aangeeft (iOS + Android).",
     "_ai": true,
@@ -15962,11 +15937,6 @@
   },
   "changelog_entry_383b561fa6": {
     "value": "Live-lokalisatie: het sluiten van de kaart beëindigt een lopende livesessie niet meer. Zolang die loopt, toont een groene balk boven de tabbalk op elk scherm het contact, de resterende tijd en een knop Stoppen, en een tik erop opent de kaart van het contact; de sessie eindigt als je op Stoppen tikt, de 15 minuten om zijn of de verbinding eindigt (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_285fc6c7a9": {
-    "value": "Mijn node: een rij \"Node-klok\" in Instellingen toont of de klok van je node overeenkomt met die van de telefoon, en als hij voorloopt (adverts kunnen dan worden genegeerd) leidt een waarschuwingsrij bovenaan naar het klokherstel; de klokchip in de kop, de banner en de tik op \"Kloksynchronisatie\" zijn verdwenen (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -16005,11 +15975,6 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_912568c96f": {
-    "value": "Community-upload: observerpakketten en dekkingssamples bevatten de radio-instellingen waarmee ze zijn gehoord, en pakketten voor analyzer.eu worden na 24 uur zonder upload weggegooid. Nieuwe installaties uploaden ook via mobiele data (Alleen wifi staat uit); een update verandert nooit je keuze (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_c109703ce9": {
     "value": "Meldingen: de waarschuwing voor een bijna lege accu heeft een eigen meldingscategorie \"Accu bijna leeg\", zodat je die in de systeeminstellingen kunt dempen of wijzigen zonder berichtmeldingen aan te raken (Android).",
     "_ai": true,
@@ -16020,13 +15985,8 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_232a4ef7e0": {
-    "value": "Chats: avatars in de chatlijst zijn ringen in de kleur van het soort (direct groen, room paars, kanaal neutraal); groen betekent nu alleen nog een persoon of live, en de teller voor ongelezen berichten en de tijd zijn neutraal (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_6ddd3ac38d": {
-    "value": "Console: de opdrachtregel breekt lange opdrachten af over maximaal vier regels en verzendt met een kleine ronde pijlknop die verder van de tekst staat, zodat je er bij het plaatsen van de cursor aan het einde niet meer op tikt; Enter op het toetsenbord verzendt (iOS + Android).",
+    "value": "Console: de opdrachtregel toont lange opdrachten over maximaal vier regels en verzendt met een kleine ronde pijlknop die verder van de tekst staat, zodat je er bij het plaatsen van de cursor aan het einde niet meer op tikt; Enter op het toetsenbord verzendt (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -16050,18 +16010,8 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_c0e3f3782b": {
-    "value": "Wifi-companion: de app houdt de telefoon niet langer de hele tijd wakker zolang die via wifi is verbonden (Android), en na een verbroken wifi-verbinding probeert ze het steeds langzamer opnieuw, na de eerste 9 minuten om de 15 minuten in plaats van elke 30 seconden (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_b3c4b30295": {
     "value": "Repeater-console: opdrachten blijven niet meer hangen met een eindeloze spinner als het antwoord op een eerdere opdracht zoek was; wachtende opdrachten behouden de volgorde waarin je ze hebt verzonden en krijgen uiterlijk een antwoord als de verbinding eindigt (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_0f647b1366": {
-    "value": "Wifi-companion: als je wifi wegvalt en de telefoon op mobiele data zit met een VPN (bijvoorbeeld WireGuard) naar je thuisnetwerk, maakt de app nu zelf via de tunnel weer verbinding met een companion met een privéadres (Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -16087,16 +16037,6 @@
   },
   "changelog_entry_eedaa8ce83": {
     "value": "Koppelen: als de eerste verbinding met een node direct na de scan op sommige telefoons mislukt, probeert de app die node zelf nog een keer, en een mislukte verbinding met een nieuwe node verbindt op de achtergrond niet meer de vorige opnieuw (Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_f26d0bc02a": {
-    "value": "Koppelen: het inschakelen van Bluetooth vanuit Mijn node start geen verborgen scan meer, en de koppelsheet vindt nodes in de buurt direct nadat je de locatietoestemming hebt gegeven in plaats van pas na een herstart van de app (Android 8 tot 11).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_d996d31a0e": {
-    "value": "Wifi-companion: de app loopt niet meer vast (\"app reageert niet\") terwijl ze op een drukke telefoon probeert een verloren wifi-companion te bereiken (Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -16167,11 +16107,6 @@
   },
   "changelog_entry_da2821e366": {
     "value": "Community-upload: een eigen instantie op dezelfde server als een andere (bijvoorbeeld met andere topics) wordt na een app-update niet meer verwijderd (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_fdde8f194f": {
-    "value": "Wifi-companion: als je op een andere wifi-companion tikt terwijl er een is verbonden, schakelt de app er nu echt naartoe over, en \"WiFi verbreken\" beëindigt de oude verbinding volledig (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -16250,188 +16185,13 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_8bace9e8ac": {
-    "value": "Chats: als je @ typt in een kanaalbericht, verschijnt een lijst met de bekende afzenders van het kanaal; een tik op een naam voegt @[Name] en een spatie in (iOS vult aan het einde van de tekst aan) (iOS + Android) (dm_c-05).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_c7fb38d64e": {
-    "value": "Traceroute: een hop waarvan het voorvoegsel door andere bekende repeaters wordt gedeeld, krijgt een waarschuwingsregel die ze noemt (iOS + Android) (path-14).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_caae07bcfc": {
-    "value": "Instellingen, Kanalen: het openbare kanaal blijft altijd bovenaan de lijst staan, gemarkeerd met een klein pinpictogram, ongeacht de sortering (iOS + Android) (chan-20).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_0744373934": {
-    "value": "Instellingen, Kanalen: de lijst kan worden gesorteerd op naam of laatste activiteit; kanalen die op je node zijn geïnstalleerd blijven bovenaan, en Android groepeert ze nu zoals iOS (iOS + Android) (chan-11).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_666d64744d": {
-    "value": "Contacten: de deelknop van een contact biedt nu naast de QR-code \"Delen als zero-hop advert\" aan, waarmee je node het advert van dat contact één keer via de radio verzendt (iOS + Android) (impo-16).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_55241554e5": {
-    "value": "Instellingen: kies Celsius of Fahrenheit voor sensor- en nodetemperaturen onder Weergave (iOS + Android) (tele-10).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_8ab73b30ab": {
-    "value": "Chats: niet-verzonden tekst wordt per gesprek bewaard en komt terug als je het gesprek weer opent; Instellingen > Chats > Concepten bewaren schakelt dat uit, Alle concepten verwijderen wist ze (iOS + Android) (dm_c-06).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_50521e496e": {
-    "value": "Chats: coördinatenparen zoals 53.550556,9.993333 in een bericht zijn links die de kaartapp op die plek openen (iOS + Android) (dm_c-04).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_9fffe431e8": {
-    "value": "Kanalen: gedeelde kanaallinks en QR-codes bevatten de regio van het kanaal (region_scope), en het importeren van zo'n link stelt de regio op het nieuwe kanaal in (iOS + Android) (regi-04).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_01f082826d": {
-    "value": "Chats: e-mailadressen in een bericht zijn links; na een bevestiging opent de mailapp (iOS + Android) (dm_c-13).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_9f7f7d0dc4": {
-    "value": "Repeaterdetails: bij het pingen van een repeater verschijnt nu eerst een waarschuwing als andere bekende repeaters of room-servers zijn hophash delen, omdat elk van hen kan antwoorden; \"Toch pingen\" verzendt de ping, Annuleren verzendt niets (iOS + Android) (path-32).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_ee4c63aee7": {
-    "value": "Chats: het zoekveld vindt nu ook berichten in je chats en kanalen; een treffer opent het gesprek bij dat bericht (iOS + Android) (dm_c-07).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_572aff59ce": {
-    "value": "Chats: de verzendknop wacht na elke verzending een seconde, zodat een dubbele tik een bericht niet meer twee keer plaatst (iOS + Android) (dm_c-11).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_f5bb0c5c40": {
-    "value": "Chats: Instellingen > Chats > Scherm > \"Scherm aan laten tijdens een gesprek\" (standaard uit) voorkomt dat het scherm zichzelf uitschakelt zolang een gesprek open is en de app op de voorgrond staat; het zit in back-ups (iOS + Android) (dm_c-10).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_f21de6cd54": {
-    "value": "Chats: Instellingen > Chats > Berichtveld > \"Berichtveld activeren bij openen\" (standaard uit) haalt het toetsenbord één keer omhoog als je een gesprek opent, ook als het ongelezen berichten heeft, nooit als je van een zoektreffer komt; het zit in back-ups (iOS + Android) (dm_c-02).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_b1a76a6031": {
-    "value": "Chats: de titelbalk van een direct gesprek toont de avatar van het contact naast de naam (dezelfde ronde avatar als in de chatlijst); een tik erop opent de contactdetails (iOS + Android) (dm_c-24).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_3b019f8c40": {
     "value": "Chats: een kanaal waarvan de meldingen op \"Uit\" staan, toont een doorgestreept belpictogram in de chatlijst (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_ebf0702d0f": {
-    "value": "Chats en Instellingen > Kanalen: een kanaal met een eigen sleutel (niet af te leiden van zijn naam, dus noch een #hashtagkanaal noch Public) toont een slotpictogram naast zijn naam (iOS + Android) (chan-21).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_3e7dd376de": {
-    "value": "Traceroute en repeaterburen: signaalbalken naast elke SNR-waarde, volgens de drempels en kleuren uit Instellingen > Aanpassing (iOS + Android) (path-30).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_4fb49de53f": {
-    "value": "Mijn node: bij een vaste gedeelde positie (node-GPS uit) wist een nieuwe knop \"Positie verwijderen\" na een bevestiging de opgeslagen positie (iOS + Android) (devi-18).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_9d4ec4ff5c": {
-    "value": "Mijn node: de positiekiezer kan coördinaten zoals 53.5511, 9.9937 van het klembord plakken (iOS + Android) (devi-27).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_5b1db9dd07": {
-    "value": "Mijn node: een nieuwe rij \"Verbinding\" onderaan toont of je companion via Bluetooth of wifi is gekoppeld (iOS + Android, conn-01).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_22c44ade39": {
-    "value": "Traceroutekaart: elk segmentlabel toont nu ook de afstand tussen zijn twee hops, bijvoorbeeld 12.3 dB · 340 m, als beide een bekende positie hebben; hops zonder GPS tonen alleen de SNR (iOS + Android) (path-31).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_f6db696e8f": {
-    "value": "Contact toevoegen en Kanaal toevoegen kunnen een meshcore://-QR-code uit een foto of screenshot lezen (iOS + Android) (impo-07).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_eda41ba45e": {
-    "value": "Android: een nieuwe tik op het actieve tabblad gaat terug naar het eerste scherm, en op het eerste scherm scrolt de lijst naar boven, zoals op iOS (ui_m-03).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_f857afaad2": {
-    "value": "Mijn node: een schakelaar om het automatisch opnieuw verbinden met een wifi-companion uit te zetten (handig als een andere telefoon hem deelt) (iOS + Android, conn-04).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_12a91eed0c": {
-    "value": "Instellingen: een nieuwe pagina \"Wat is er nieuw\" toont de release notes van elke versie met hun datum (iOS + Android) (ui_m-13).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_dd7f2feaac": {
-    "value": "Lokaliseren: de positieregel van het veld Lokaliseren toont nu ook de hoogte in hele meters als de node er een meldt; een hoogte van 0 wordt als \"onbekend\" behandeld en weggelaten (iOS + Android) (tele-21).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_3dbe222f77": {
-    "value": "Een node koppelen: de scansheet toont waarom er geen node verschijnt (Bluetooth uit, toestemming ontbreekt, Bluetooth niet beschikbaar, of een mislukte scan met zijn foutcode en een knop Opnieuw proberen) (iOS + Android, conn-12).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_d691a0f21e": {
-    "value": "Android 12 en ouder: Instellingen > Taal toont nu de talen van de app en schakelt alleen KiekR om, zoals de taal per app van Android 13+ en iOS (ui_m-02).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_bb544ba6cc": {
-    "value": "Radiopresets volgen de officiële MeshCore-lijst: nieuwe items Canada, Costa Rica, Hungary / Slovakia, Netherlands (Limburg) en USA - Southern California, Brazil komt bij Australia: SA, WA, Australia (Narrow) gebruikt coderingssnelheid 4/7, en na het toepassen van een preset waarvoor de officiële lijst een andere padhashbreedte voorstelt, biedt de app aan die instelling bij te werken (iOS + Android) (devi-04).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_5544f0f0dc": {
-    "value": "Android: meldingen van hetzelfde kanaal of hetzelfde directe gesprek worden gegroepeerd, zoals op iOS (noti-07).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_23064af144": {
-    "value": "Chats: de \"+\" naast het berichtveld voegt de positie van je node, je eigen contact of een opgeslagen contact als tekst in het bericht in, in het formaat dat de officiële MeshCore-app leest; er wordt niets verzonden totdat je op verzenden tikt (iOS + Android) (dm_c-03).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_e60ccf46f4": {
-    "value": "Instellingen > Chats: optioneel kanaalberichten die ouder zijn dan 7, 30, 90, 180 of 365 dagen automatisch verwijderen wanneer de app opent (standaard: nooit; een dialoog toont eerst hoeveel berichten verdwijnen; directe berichten en rooms worden nooit aangeraakt) (iOS + Android) (chan-02).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_aa66f0959d": {
     "value": "iOS: meldingen verschijnen nu ook terwijl KiekR open is, bijvoorbeeld een bericht uit een andere chat terwijl je er een leest of door de chatlijst bladert; de chat die je open hebt, blijft stil, zoals op Android.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_6d7492900a": {
-    "value": "mapme.sh actief mappen: plaatsen tellen alleen als bezocht zolang je node via Bluetooth is verbonden; zonder node, of met een wifi-companion ergens anders, wordt de positie van de telefoon niet meer als bezocht gemeld en draait er daarvoor ook geen GPS meer (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_f5fa3f1895": {
-    "value": "Android: de coördinaten in het veld Lokaliseren toonden in talen als Duits en Frans een decimale komma; ze gebruiken nu een decimale punt zoals op iOS (tele-21).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -16461,22 +16221,17 @@
     "_seeded": "2026-12-13"
   },
   "changelog_entry_b73966019f": {
-    "value": "Room-serverbeheer: het roomscherm krijgt de beheertools van de repeater: advert, kloksynchronisatie, \"Plaatsen als server\", telemetrie, doorstuurmodus, \"Gasten kunnen lezen\", roomwachtwoord en de beheerconsole (iOS + Android).",
+    "value": "Room server beheren: het roomscherm krijgt de beheertools van de repeater: advert, kloksynchronisatie, \"Plaatsen als server\", telemetrie, doorstuurmodus, \"Gasten kunnen lezen\", roomwachtwoord en de beheerconsole (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
   "changelog_entry_cf705781aa": {
-    "value": "De status van de room-server toont \"Opgeslagen berichten\" en \"Verzonden berichten\" (iOS + Android).",
+    "value": "De status van de room server toont \"Opgeslagen berichten\" en \"Verzonden berichten\" (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
   "changelog_entry_3abe770b0a": {
     "value": "Repeaterdetails: de chip Beheerder / Gast toont nu ook hoe lang geleden je voor het laatst bent ingelogd.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_d3e272a55d": {
-    "value": "Companionklok loopt voor: een nieuwe functie \"Klok repareren\" lost dat voorgoed op, in plaats van de herstart die nooit hielp (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -16530,16 +16285,6 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_23f8ea1384": {
-    "value": "Android: bij een wifi-companion stopte een verbroken verbinding de achtergronddienst, waardoor die pas weer verbond nadat de app opnieuw was geopend.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_fbe5c20574": {
-    "value": "Android: bottom sheets bleven op en neer stuiteren na een snelle veegbeweging.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_431bbeabcb": {
     "value": "iOS: veel toasts, banners, dialogen en labels (o.a. Regio's beheren) waren in elke taal Engels.",
     "_ai": true,
@@ -16586,17 +16331,12 @@
     "_seeded": "2026-12-13"
   },
   "changelog_entry_b7e0404114": {
-    "value": "Room-serverbeheer: de toegangslijst gebruikt nu hetzelfde scherm als de repeater: namen worden opgezocht uit je contacten en gehoorde adverts, voeg een companion als beheerder toe door hem te kiezen of zijn sleutel in te voeren, en trek toegang in; een opmerking legt uit dat de room-server alleen beheerders meldt (iOS + Android).",
+    "value": "Room server beheren: de toegangslijst gebruikt nu hetzelfde scherm als de repeater: namen worden opgezocht uit je contacten en gehoorde adverts, voeg een companion als beheerder toe door hem te kiezen of zijn sleutel in te voeren, en trek toegang in; een opmerking legt uit dat de room server alleen beheerders meldt (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
   "changelog_entry_38a894b33d": {
     "value": "Android: een tik op een buur op de pagina van een repeater opent die repeater, zoals op iOS.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_83e58ada30": {
-    "value": "Mijn node → Telemetrie delen: kies wie accu-/statusgegevens, locatie en sensorgegevens van je node mag opvragen (uit, geselecteerde contacten of iedereen); de details van elk contact tonen of hij nu mag vragen, met een schakelaar als geselecteerde contacten is ingesteld (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -16616,17 +16356,12 @@
     "_seeded": "2026-12-13"
   },
   "changelog_entry_fad1e97542": {
-    "value": "Room-serverbeheer: het roomscherm vraagt de room niet meer bij elke opening om zijn toegangslijst; de lijst wordt geladen wanneer je hem opent (iOS + Android).",
+    "value": "Room server beheren: het roomscherm vraagt de room niet meer bij elke opening om zijn toegangslijst; de lijst wordt geladen wanneer je hem opent (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
   "changelog_entry_91f23f5979": {
     "value": "Live-lokalisatie loopt altijd de volle 15 minuten, tenzij je hem stopt; een onbeantwoord verzoek toont alleen een hint. De aparte knop \"Mesh doorzoeken\" is verdwenen: die deed hetzelfde als \"Nu aanvragen\" (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_402985c0fd": {
-    "value": "Android: uiterlijk dichter bij iOS gebracht: filters en tabindicator in pillstijl, ronde gekleurde nodeavatars, ruimere lijsten, ronde kaartknoppen, donkere kaart in de donkere modus, kop van de nodedetails op een kaart.",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -16680,18 +16415,8 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_9c7ac62810": {
-    "value": "iOS: een wifi-companion toonde elke keer \"Verbinding verbroken\" als de app terugkwam van de achtergrond: verzenden was geblokkeerd en een tik op de node verbond niet opnieuw, terwijl er wel berichten bleven binnenkomen; de verbinding blijft nu als verbonden getoond (ook na een tik op een Bluetooth-companion terwijl Bluetooth uit staat).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_b19c9500df": {
-    "value": "Room-server: na het afmelden, of na het verwijderen van je eigen vermelding uit de toegangslijst, bleef het roomscherm \"Aangemeld als beheerder\" tonen en bood het geen manier om weer in te loggen (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_74038dced4": {
-    "value": "Meerdere talen noemden de room-server heel anders (bijv. roomservicepersoneel, hotelkamer, slaapkamer); de term is nu correct en consistent in 23 talen.",
+    "value": "Room server: na het afmelden, of na het verwijderen van je eigen vermelding uit de toegangslijst, bleef het roomscherm \"Aangemeld als beheerder\" tonen en bood het geen manier om weer in te loggen (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -16700,18 +16425,8 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_d72d9c06c1": {
-    "value": "Toegangslijsten die via een companionradio werden gelezen, kwamen bij de meeste aantallen vermeldingen terug als \"geen antwoord\" (de padding van het antwoord werd niet verwijderd); dit trof ook de toegangslijst van de room-server (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_30cbe39a24": {
     "value": "Chats: schakelaar \"Favorieten boven vastzetten\" in het ⋮-menu. Standaard uit: de lijst Alle sorteert weer puur op het laatste bericht; aan zet favorieten eerst vast zoals in 0.7.2/0.7.3. Zit in de back-up (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_6e679b5776": {
-    "value": "Het sheet \"Directe ontvangst\" toont RSSI naast SNR, per repeater en per pakket (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -16720,18 +16435,8 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_3df103f3c1": {
-    "value": "Android: het openen van een chat met ongelezen berichten belandde ergens midden in de geschiedenis in plaats van bij de scheidingslijn \"Nieuwe berichten\": de lader voor oudere pagina's vuurde af voordat het scrollen bij het openen was aangekomen.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_7d9f4694a2": {
     "value": "iOS: terugkeren naar een open chat (bijv. bij het wisselen van tabblad) liet de lijst terugspringen naar de oude scheidingslijn \"Nieuwe berichten\".",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_f1ab6b8cf6": {
-    "value": "Sheet \"Directe ontvangst\": op kleine telefoons of met grote tekst brak \"Pakketten: N\" af met één letter per regel; het staat nu op een eigen regel (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -16775,11 +16480,6 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_b2d55fadd0": {
-    "value": "Chats: \"Alles als gelezen markeren\" in het nieuwe ⋮-menu naast het zoekpictogram: wist alle badges in één keer (met bevestiging), handig na een back-upimport of een lange pauze (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_a1a247e78b": {
     "value": "Bluetooth uit wordt als zodanig benoemd: Mijn node en de verbindingsbanner zeggen \"Bluetooth staat uit\" in plaats van een kaal \"Verbinding verbroken\"; op Android openen Verbinden / Koppelen / de nieuwe hintrij het systeemdialoogvenster om Bluetooth in te schakelen, en de verbinding gaat door zodra dat is toegestaan (iOS toont de hint: iOS kan Bluetooth niet voor je inschakelen).",
     "_ai": true,
@@ -16791,7 +16491,7 @@
     "_seeded": "2026-12-13"
   },
   "changelog_entry_12436ff43e": {
-    "value": "De eenmalige opruiming van verdwaalde berichten van contacten die geen persoon zijn (een doorgang na de migratie bij de eerste start na een update) onderbreekt je niet meer met een snackbar/alert: ze draait nog steeds en logt nog steeds, alleen stil (iOS + Android).",
+    "value": "De eenmalige opruiming van verdwaalde berichten van contacten die geen persoon zijn (draait na de migratie bij de eerste start na een update) onderbreekt je niet meer met een melding: ze draait nog steeds en logt nog steeds, alleen stil (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -16807,11 +16507,6 @@
   },
   "changelog_entry_07b891bdf4": {
     "value": "iOS: scrollen in een groot kanaal terwijl er pakketten blijven binnenkomen, tekent het geopende gesprek niet meer opnieuw voor pakketten uit andere kanalen (echo-/ontvangsttellers, bezorgstatus en de titel blijven live bijwerken).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_8da91773eb": {
-    "value": "Het tabblad Nodes herberekent op de achtergrond niet meer bij elk afzonderlijk binnenkomend pakket (TestFlight-CPU-rapport) (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -16835,11 +16530,6 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_e2e065c63d": {
-    "value": "iOS: nodedetails. Een tik ergens in de rij \"Advert · Sessie vernieuwen\" (ook op \"Advert\") opende het repeaterloginsheet, omdat een lijstrij zijn tik doorgeeft aan de knop van de rij; nu doet alleen de knop \"Sessie vernieuwen\" zelf dat.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_f5a4d2ec71": {
     "value": "iOS: de sectietitels en keuzeknoppen van het kanaalconflictscherm waren in elke taal Engels; ze zijn nu vertaald, en lange labels worden afgebroken in plaats van afgekapt.",
     "_ai": true,
@@ -16852,11 +16542,6 @@
   },
   "changelog_entry_26fcdde87a": {
     "value": "Repeater-console: het wissen van het gastwachtwoord (`set guest.password ` met niets na de spatie) had geen effect. De afsluitende spatie werd weggeknipt voordat ze de repeater bereikte, die met \"unknown config\" antwoordde. Ze komt nu ongewijzigd aan. Een normaal, niet-leeg gastwachtwoord is niet getroffen (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_507924fb10": {
-    "value": "De popup voor directe ontvangst (tik op de signaalchip in Chats) is opnieuw ontworpen: een inforegel bovenaan, één rij per repeater die uitgelijnd blijft ongeacht de lengte van de identificatie en telkens de laatst-gehoord-tijd en een telling \"Pakketten: N\" toont, uitklapbaar tot de laatste 5 pakketten met een kopieerbaar pakket-ID; beperkt tot 10 repeaterrijen, en een repeater die alleen via een korte, dubbelzinnige identificatie bekend is, wordt als zodanig gemarkeerd (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -16875,38 +16560,18 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_e8c7e79621": {
-    "value": "Een direct gesprek kon je eigen VERZONDEN berichten kwijtraken: als de node van de andere kant opnieuw als niet-persoon werd geadverteerd (bijv. omgeschakeld naar repeatermodus), verwijderde de periodieke opruiming van verdwaalde berichten het hele gesprek met hem, inclusief wat je had verzonden. Nu verwijdert ze alleen nog berichten die je hebt ontvangen, nooit verzonden (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_9cabe45907": {
     "value": "Via een companion verbonden apparaten (BLE): een zeldzame decodeerstoring van de radio kon bij het synchroniseren van de offline berichtenwachtrij na het opnieuw verbinden af en toe een verminkt, binair ogend bericht opleveren. Het wordt nu op dezelfde manier uitgefilterd als al gold voor live ontvangen berichten, zonder de rest van de synchronisatie te vertragen (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
   "changelog_entry_c168dd69cf": {
-    "value": "iOS: het openen van de burenlijst van een repeater en dan tikken op de eigen detailpagina van een buur kon de hoofdthread 30+ seconden bijna op 100% CPU vastzetten en het geheugen laten groeien: de twee geopende detailpagina's decodeerden in een lus steeds opnieuw elkaars gecachte burengegevens.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_a355426abe": {
-    "value": "Dekking op telefoons zonder netwerklocatieprovider (GrapheneOS, of Google Location Accuracy uitgeschakeld): sinds 0.7.2 werd elke GPS-fix verworpen en werd niets verzameld, terwijl de app de ontbrekende provider elke 15 s controleerde. Live GPS-fixes (eigen of van andere apps) tellen weer mee, de levendigheidscontrole schaalt terug naar eens per twee minuten, en de status van Upload van dekking noemt de ontbrekende netwerklocatie (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_d2fc4be158": {
-    "value": "Android: het openen van een chat met ongelezen berichten komt weer terecht bij de scheidingslijn \"Nieuwe berichten\" en blijft daar. Sinds de tail-follow-fix kon het direct naar het nieuwste bericht springen en de scheidingslijn verbergen (testermelding 2026-09-21).",
+    "value": "iOS: het openen van de burenlijst van een repeater en dan tikken op de eigen detailpagina van een buur kon de app 30+ seconden bijna op 100% CPU laten draaien en vastlopen en het geheugen laten groeien: de twee geopende detailpagina's decodeerden in een lus steeds opnieuw elkaars gecachte burengegevens.",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
   "changelog_entry_c86f2c4c27": {
     "value": "map.kiekr.app: inloggen bij een repeater of het vernieuwen van zijn burenlijst uploadt niet meer opnieuw een firmwareversiestring die bij een eerder bezoek was gecachet. Die verouderde string kon de kaart terugzetten naar een oudere versie direct nadat de beheerder de update had gemeld. Alleen een verse ophaling van \"Firmwareversie\" meldt hem nu.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_eb09e734c6": {
-    "value": "Verzoeken aan een repeater / room-server om de toegangslijst of eigenaarsgegevens mislukken nu meteen als de node het verzenden weigert, in plaats van tot 25 tot 60 s te draaien (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -16965,16 +16630,6 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_ad3ef75593": {
-    "value": "Communityregels bij de eerste start: een korte set regels (geen intimidatie, haat, bedreigingen, illegale inhoud of spam) die moet worden geaccepteerd voordat de app kan worden gebruikt; weer te lezen onder Instellingen → Community-regels (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_6fd9e04bd7": {
-    "value": "Een direct-berichtcontact blokkeren (via publieke sleutel) naast kanaalafzenders; geblokkeerde contacten verdwijnen uit de chatlijst, de tellers voor ongelezen berichten en de meldingen totdat ze worden gedeblokkeerd. Instellingen → Gebruikers die zijn geblokkeerd toont nu beide (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_3f7e8bc25b": {
     "value": "De app toont nu een melding wanneer de contacttabel van de node vol is en een gehoord contact niet automatisch kan worden toegevoegd. Dit bleef vroeger onopgemerkt.",
     "_ai": true,
@@ -16985,18 +16640,8 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_9898f9a978": {
-    "value": "Android: de app schrijft bij elke start geen diagnoselogbestand (`kiekr-diagnose.txt`) meer naar je map Downloads; het ene dat ze heeft achtergelaten, wordt eenmalig verwijderd. Logs zijn nog steeds beschikbaar onder Instellingen → Hulp & ondersteuning → Logboeken delen.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_00c81de551": {
     "value": "Chatlijst: favoriete kanalen, contacten en rooms staan weer bovenaan vastgezet (daarbinnen de nieuwste eerst) en dragen een ster. De favorietenvlag had sinds het herontwerp van de lijst in augustus zijn effect op de sortering verloren (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_71887d94b3": {
-    "value": "Een bericht melden: na feedback van alfatesters weer verwijderd. Het blokkeren van een afzender of een direct-berichtcontact blijft, en blokkeren stuurt het geblokkeerde bericht niet meer naar het KiekR-team (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17017,16 +16662,6 @@
   },
   "changelog_entry_7f72c8e36d": {
     "value": "Het herstellen van een back-up behoudt je communityuploadidentiteit (mapme.sh-mapper, analyzer, MQTT-observer, meshcore.io): wisselen tussen de Play-versie en de website-APK, of overstappen naar een nieuwe telefoon, maakt geen tweede mapper meer aan (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_1ce244d4be": {
-    "value": "Android: de app houdt de CPU van de telefoon niet meer de hele nacht wakker via een Bluetooth-verbinding. Sinds 0.7.1 hield de verbindingsdienst gedurende zijn hele levensduur een CPU-wakelock vast (ook terwijl hij geparkeerd wachtte op een uitgeschakelde node), zodat de telefoon nooit in suspend ging (gemeten: 19 u 41 m op batterij, nul suspend; een gebruiker met een Pixel 10 Pro XL verloor 's nachts 100 % → <10 %). De wakelock wordt nu alleen vastgehouden zolang een wifi-/TCP-companionverbinding verbonden is, het ene geval dat hem nodig heeft (de kernel verbreekt een gesuspendeerde TCP-socket binnen enkele seconden); Bluetooth-ontvangst wekt de CPU zelf via de Bluetooth-controller.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_36c2016083": {
-    "value": "Een contact dat je hebt verwijderd, blijft verwijderd na een back-upherstel: de \"do not resurrect\"-markeringen reizen mee in de back-up, zodat een import in de modus Vervangen (of een daarna binnenkomend companionadvert) het niet meer kan terugbrengen (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17067,6 +16702,406 @@
   },
   "changelog_entry_81611c45de": {
     "value": "iOS: het inschakelen van de dekkingsbijdrage vraagt nu achtergrondlocatie aan zoals iOS verwacht (voorlopig \"Altijd\" met de vervolgvraag die iOS toont), in plaats van bij \"Tijdens gebruik\" te stoppen.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_50a0dc38ad": {
+    "value": "Begeleide modus: een begeleider stelt een pincode in en keurt kanalen en contacten goed; de app toont dan alleen die chats, en nieuwe contacten en kanalen kunnen alleen door een begeleider worden toegevoegd (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_42a8fc9cf0": {
+    "value": "Begeleide modus: begeleiders kunnen GPS op de node aan- en uitzetten en krijgen één accuwaarschuwing als de node onder 20 procent komt, een beheerder reset een vergeten pincode via de radio, en een onderdeel Beperkingen laat zien wat de vergrendeling niet dekt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1aec63e856": {
+    "value": "Kaart: typechips boven de kaart (Alle en de vier nodetypen), pins en clusters in de kleur van hun type waarbij de leeftijd als vagere pins wordt getoond, en een tik op een pin toont onderaan een kaart met naam, hops, leeftijd en afstand die de node opent (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_631b3f0260": {
+    "value": "Een node koppelen: het koppelvenster toont ook de Bluetooth-apparaten waarmee je telefoon al is gekoppeld (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_95cdae03a2": {
+    "value": "Een node koppelen: als er na 8 seconden geen node verschijnt, toont de schakelaar \"Alle Bluetooth-apparaten tonen\" apparaten in de buurt met een naam en een sterk signaal (maximaal 10, de sterkste eerst) die de app niet kon controleren; dit helpt telefoons en tablets die de aankondiging van de node nooit zien (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8affb1c08a": {
+    "value": "Een node koppelen: als het gekozen apparaat geen MeshCore-node is, of de node in updatemodus staat, meldt een bericht dat, in plaats van dat de verbinding gewoon uit blijft (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_89c12f03f8": {
+    "value": "Toetsenbord: elk scherm met een tekstveld heeft een knop Klaar boven het toetsenbord, en de lijst omlaag slepen sluit het toetsenbord ook; je tekst blijft staan en Klaar verzendt nooit. In een chat is er geen knop Klaar (die zou de tekenteller bedekken), sleep daar de berichtenlijst omlaag (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_17195c1028": {
+    "value": "Toetsenbord: het hernoemen van je node of een repeater, het toevoegen van een regio en het bevestigen van een fabrieksreset zijn nu invoervensters: de Return-toets sluit alleen het toetsenbord, en de actie wordt alleen uitgevoerd met de knop bovenaan (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1cec414f1c": {
+    "value": "Regio's: kanalen en contacten kunnen zonder regio verzenden, ook als je node een standaardregio heeft: kies \"Zonder regio\" in de regiolijst (met een standaardregio op de node is firmware v12 of nieuwer nodig), de chatbalk meldt dat, en een ontvangen kanaalbericht biedt \"Antwoorden zonder regio\" voor één enkel antwoord (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_125a9d364b": {
+    "value": "Mijn node: een rij \"Node-klok\" in Instellingen toont of de klok van je node overeenkomt met die van de telefoon, en als hij vooruitloopt (adverts kunnen worden genegeerd) leidt een waarschuwingsrij bovenaan naar het repareren van de klok (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fef20b5af4": {
+    "value": "Community-upload: observerpakketten en dekkingssamples bevatten de radio-instellingen waarmee ze zijn gehoord, en pakketten voor analyzer.eu worden na 24 uur zonder upload weggegooid. Nieuwe installaties uploaden ook via mobiele data (Alleen wifi staat uit); een update verandert je keuze nooit (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_15d4d517f9": {
+    "value": "Mijn node: de klokchip in de kop, de banner en de tik op \"Kloksynchronisatie\" zijn verdwenen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0555c2b477": {
+    "value": "Regio's: de kanaallijst noemt een kanaal zonder eigen regio nu \"Standaard van de node\", net als de regiolijst, en niet meer \"unscoped\" (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5a64d28901": {
+    "value": "Chats: avatars in de chatlijst zijn ringen in een kleur per soort (direct groen, room paars, kanaal neutraal); groen betekent nu alleen een persoon of live, en de teller voor ongelezen berichten en de tijd zijn neutraal (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4394a3eabb": {
+    "value": "Wifi-companion: de app houdt de telefoon niet meer de hele tijd wakker zolang er via wifi verbinding is (Android), en na een verbroken wifi-verbinding probeert hij het steeds langzamer opnieuw, na de eerste 9 minuten elke 15 minuten, in plaats van elke 30 seconden (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_09faa0690f": {
+    "value": "Wifi-companion: als je wifi wegvalt en de telefoon op mobiele data zit met een VPN (bijvoorbeeld WireGuard) naar je thuisnetwerk, maakt de app nu zelf weer verbinding met een companion met een privéadres via de tunnel (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f7623afd12": {
+    "value": "Koppelen: het inschakelen van Bluetooth via Mijn node start geen verborgen scan meer, en het koppelvenster vindt nodes in de buurt direct nadat je de locatietoestemming hebt gegeven, in plaats van pas na een herstart van de app (Android 8 tot 11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4a4f883b14": {
+    "value": "Wifi-companion: de app loopt niet meer vast (\"app reageert niet\") terwijl hij op een drukke telefoon probeert een verbroken wifi-companion te bereiken (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8d9285d8ed": {
+    "value": "Wifi-companion: als je op een andere wifi-companion tikt terwijl er een verbonden is, schakelt de app nu echt over, en \"Wifi-verbinding verbreken\" beëindigt de oude verbinding volledig (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3a5f0bff2a": {
+    "value": "Chats: als je @ typt in een kanaalbericht, verschijnt een lijst met de bekende afzenders van het kanaal; een tik op een naam voegt @[Naam] en een spatie in (iOS vult aan het einde van de tekst aan) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d787b0ea92": {
+    "value": "Traceroute: een hop waarvan het voorvoegsel door andere bekende repeaters wordt gedeeld, krijgt een waarschuwingsregel met hun namen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3fac0d38ac": {
+    "value": "Instellingen, Kanalen: het openbare kanaal blijft altijd bovenaan de lijst staan, met een klein speldpictogram, ongeacht de sortering (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cdf127d1ec": {
+    "value": "Instellingen, Kanalen: de lijst kan worden gesorteerd op naam of op laatste activiteit; kanalen die op je node staan, blijven bovenaan, en Android groepeert ze nu zoals iOS (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a06f223ace": {
+    "value": "Contacten: de deelknop van een contact biedt nu naast de QR-code \"Delen als zero-hop advert\", waarmee je node het advert van dat contact één keer via de radio verzendt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_33232f5fb3": {
+    "value": "Instellingen: kies onder Weergave Celsius of Fahrenheit voor sensor- en nodetemperaturen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ed2535c976": {
+    "value": "Chats: niet verzonden tekst wordt per gesprek bewaard en komt terug als je het gesprek opnieuw opent; Instellingen > Chats > Concepten bewaren schakelt dit uit, Alle concepten verwijderen wist ze (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b9816c6deb": {
+    "value": "Chats: coördinatenparen zoals 53.550556,9.993333 in een bericht zijn links die de kaartapp op die plek openen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c9e050613f": {
+    "value": "Kanalen: gedeelde kanaallinks en QR-codes bevatten de regio van het kanaal (region_scope), en het importeren van zo'n link stelt de regio van het nieuwe kanaal in (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_06643be59c": {
+    "value": "Chats: e-mailadressen in een bericht zijn links; na een bevestiging opent de mailapp (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7aa9ddfd75": {
+    "value": "Repeaterdetails: een repeater pingen waarschuwt nu eerst als andere bekende repeaters of room servers dezelfde hophash hebben, omdat elk van hen kan antwoorden; \"Toch pingen\" verzendt de ping, Annuleren verzendt niets (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_73f414b18a": {
+    "value": "Chats: het zoekveld vindt nu ook berichten in je chats en kanalen; een treffer opent het gesprek bij dat bericht (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a0fa1d7601": {
+    "value": "Chats: de verzendknop wacht na elke verzending een seconde, zodat een dubbele tik een bericht niet twee keer plaatst (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_03bcec229a": {
+    "value": "Chats: Instellingen > Chats > Scherm > \"Scherm aan laten tijdens een gesprek\" (standaard uit) voorkomt dat het scherm uitgaat terwijl een gesprek open is en de app op de voorgrond staat; het zit in de back-up (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4a43db052": {
+    "value": "Chats: Instellingen > Chats > Berichtveld > \"Berichtveld activeren bij openen\" (standaard uit) haalt het toetsenbord één keer naar boven als je een gesprek opent, ook met ongelezen berichten, nooit als je van een zoekresultaat komt; het zit in de back-up (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_028011b5d2": {
+    "value": "Chats: de titelbalk van een direct gesprek toont de avatar van het contact naast de naam (dezelfde ronde avatar als in de chatlijst); een tik erop opent de contactgegevens (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_16d6b071a1": {
+    "value": "Chats en Instellingen > Kanalen: een kanaal met een eigen sleutel (niet af te leiden uit de naam, dus geen #hashtagkanaal en niet Public) toont een slotpictogram naast de naam (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12778621ca": {
+    "value": "Traceroute en repeaterburen: signaalbalkjes naast elke SNR-waarde, volgens de drempels en kleuren uit Instellingen > Aanpassing (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b17734196b": {
+    "value": "Mijn node: bij een vaste gedeelde positie (node-GPS uit) wist een nieuwe knop \"Positie verwijderen\" na een bevestiging de opgeslagen positie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b8fe4064ea": {
+    "value": "Mijn node: de positiekiezer kan coördinaten zoals 53.5511, 9.9937 van het klembord plakken (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cb7c3ec64e": {
+    "value": "Mijn node: een nieuwe rij \"Verbinding\" onderaan toont of je companion via Bluetooth of wifi is verbonden (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7169fee227": {
+    "value": "Traceroutekaart: het label van elk segment toont nu ook de afstand tussen de twee hops, bijvoorbeeld 12.3 dB · 340 m, als beide een bekende positie hebben; hops zonder GPS tonen alleen de SNR (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0abee29dfd": {
+    "value": "Contact toevoegen en Kanaal toevoegen kunnen een meshcore://-QR-code uit een foto of screenshot lezen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_69a876d3ca": {
+    "value": "Android: een nieuwe tik op het actieve tabblad gaat terug naar het eerste scherm, en op het eerste scherm scrolt de lijst naar boven, zoals op iOS.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6607757800": {
+    "value": "Mijn node: een schakelaar om het automatisch opnieuw verbinden met een wifi-companion uit te zetten (handig als een andere telefoon hem deelt) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8e3e8d6621": {
+    "value": "Instellingen: een nieuwe pagina \"Wat is er nieuw\" toont de release notes van elke versie met de datum (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_35d07a8da7": {
+    "value": "Lokaliseren: de positieregel van het veld Lokaliseren toont nu ook de hoogte in hele meters als de node er een meldt; een hoogte van 0 geldt als \"onbekend\" en wordt weggelaten (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12140b016e": {
+    "value": "Een node koppelen: het scanvenster toont waarom er geen node verschijnt (Bluetooth uit, toestemming ontbreekt, Bluetooth niet beschikbaar, of een mislukte scan met foutcode en een knop Opnieuw proberen) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_72dd78ebad": {
+    "value": "Android 12 en ouder: Instellingen > Taal toont nu de talen van de app en schakelt alleen KiekR om, zoals de taalkeuze per app van Android 13+ en iOS.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8f72dfc5f7": {
+    "value": "Radiopresets volgen de officiële MeshCore-lijst: nieuwe items voor Canada, Costa Rica, Hongarije / Slowakije, Nederland (Limburg) en USA - Southern California, Brazilië komt bij Australia: SA, WA, Australia (Narrow) gebruikt coderingssnelheid 4/7, en na het toepassen van een preset waarvoor de officiële lijst een andere padhashbreedte voorstelt, biedt de app aan die instelling bij te werken (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8d4aa01349": {
+    "value": "Android: meldingen van hetzelfde kanaal of hetzelfde directe gesprek worden gegroepeerd, zoals op iOS.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4b9c8c5921": {
+    "value": "Chats: de \"+\" naast het berichtveld voegt de positie van je node, je eigen contact of een opgeslagen contact als tekst in het bericht in, in het formaat dat de officiële MeshCore-app leest; er wordt niets verzonden totdat je op verzenden tikt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1ab76d400e": {
+    "value": "Instellingen > Chats: optioneel kanaalberichten ouder dan 7, 30, 90, 180 of 365 dagen automatisch verwijderen wanneer de app opent (standaard: nooit; een dialoog toont eerst hoeveel berichten verdwijnen; directe berichten en rooms blijven altijd ongemoeid) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_420d40e1f9": {
+    "value": "Actief mappen met mapme.sh: plaatsen tellen alleen als bezocht zolang je node via Bluetooth is verbonden; zonder node, of met een wifi-companion ergens anders, wordt de positie van de telefoon niet meer als bezocht gemeld en draait GPS er niet meer voor (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_03ea530395": {
+    "value": "Android: de coördinaten in het veld Lokaliseren toonden in talen als Duits en Frans een decimale komma; ze gebruiken nu een decimale punt, zoals op iOS.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_879474335b": {
+    "value": "Android: bij een wifi-companion stopte een verbroken verbinding de achtergronddienst, waardoor hij pas weer verbond nadat de app opnieuw was geopend.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_995d1bacbb": {
+    "value": "Android: onderste panelen bleven op en neer stuiteren na een snelle veeg.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cdc76cb749": {
+    "value": "Een companionklok die vooruitloopt, wordt nu opgelost met \"Klok repareren\" (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4986dfc398": {
+    "value": "Mijn node > Telemetrie delen: kies wie accu-/statusgegevens, locatie en sensorgegevens bij je node mag opvragen (uit, geselecteerde contacten of iedereen); bij elk contact staat of het nu mag vragen, met een schakelaar bij geselecteerde contacten (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9c057b2799": {
+    "value": "Android: uiterlijk dichter bij iOS gebracht: afgeronde filters en tabindicator, ronde gekleurde node-avatars, ruimere lijsten, ronde kaartknoppen, donkere kaart in de donkere modus, kop van de nodedetails op een kaart.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_793511a011": {
+    "value": "iOS: een wifi-companion toonde elke keer \"Verbinding verbroken\" als de app terugkwam van de achtergrond: verzenden was geblokkeerd en een tik op de node maakte geen verbinding, hoewel er wel berichten binnenkwamen; de verbinding blijft nu als verbonden getoond (ook na een tik op een Bluetooth-companion terwijl Bluetooth uit staat).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ba602a293e": {
+    "value": "De term \"room server\" is nu in 23 talen consistent.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30b92f2a24": {
+    "value": "Toegangslijsten die via een companion werden uitgelezen, kwamen bij de meeste aantallen items terug als \"geen antwoord\" (de opvulling van het antwoord werd niet verwijderd); dit trof ook de toegangslijst van de room server (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c8e62f16fb": {
+    "value": "Het venster \"Directe ontvangst\" toont RSSI naast SNR, per repeater en per pakket (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d5a58ec089": {
+    "value": "Android: een chat met ongelezen berichten openen komt weer uit bij de scheidingslijn \"Nieuwe berichten\"; het laden van de oudere pagina ging af voordat de scrollbeweging bij het openen was afgerond.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e9fe505153": {
+    "value": "Venster \"Directe ontvangst\": op kleine telefoons of met grote tekst brak \"Pakketten: N\" af met één letter per regel; het staat nu op een eigen regel (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cda13c1981": {
+    "value": "Chats: \"Alles als gelezen markeren\" in het nieuwe ⋮-menu naast het zoekpictogram: wist alle badges in één keer (met een bevestiging), handig na het importeren van een back-up of na een lange pauze (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3707d5c971": {
+    "value": "Het tabblad Nodes rekent niet meer op de achtergrond bij elk binnenkomend pakket opnieuw (gemeld door een tester) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_01a054b4fa": {
+    "value": "iOS: nodedetails. Een tik ergens in de rij \"Advert · Sessie vernieuwen\" (ook op \"Advert\") opende het loginvenster van de repeater, omdat een lijstrij zijn tik doorgeeft aan de knop van de rij; nu doet alleen de knop \"Sessie vernieuwen\" zelf dat.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_aa9e8ea320": {
+    "value": "Het venster voor directe ontvangst (tik op de signaalchip in Chats) is opnieuw ontworpen: een inforegel bovenaan en één rij per repeater die uitgelijnd blijft, hoe lang de ID ook is (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_19f9f95b23": {
+    "value": "Directe ontvangst: elke rij toont de tijd van de laatste ontvangst en een teller \"Pakketten: N\" en klapt open naar de laatste 5 pakketten met een kopieerbare pakket-ID; maximaal 10 repeaterrijen, en een repeater die alleen aan een korte, dubbelzinnige ID bekend is, wordt zo gemarkeerd (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_52932e0159": {
+    "value": "Een direct gesprek kon je eigen verzonden berichten kwijtraken: als de node van de ander opnieuw werd geadverteerd als niet-persoon (bijvoorbeeld omgezet naar repeatermodus), verwijderde de periodieke opruiming van verdwaalde berichten het hele gesprek met die persoon, inclusief wat je had verzonden. Ze verwijdert nu alleen nog berichten die je hebt ontvangen, nooit berichten die je hebt verzonden (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0a1bddfa5b": {
+    "value": "Dekking op telefoons zonder netwerklocatieprovider (GrapheneOS, of met Google Location Accuracy uit): sinds 0.7.2 werd elke GPS-fix geweigerd en werd niets verzameld (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b54184520e": {
+    "value": "Dekking: op die telefoons tellen live GPS-fixes (eigen of van andere apps) weer mee, de controle op de ontbrekende provider draait nu eens per twee minuten in plaats van elke 15 seconden, en de status van Upload van dekking noemt de ontbrekende netwerklocatie (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_33a79e537a": {
+    "value": "Android: een chat met ongelezen berichten openen komt weer uit bij de scheidingslijn \"Nieuwe berichten\" en blijft daar. Sinds een eerdere fix voor het volgen van nieuwe berichten kon hij direct naar het nieuwste bericht springen, waardoor de scheidingslijn verborgen bleef.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_35c8ef8140": {
+    "value": "Verzoeken aan repeater / room server om de toegangslijst of eigenaargegevens mislukken nu direct als de node het verzenden weigert, in plaats van 25 tot 60 s te blijven draaien (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e6ecf6c24f": {
+    "value": "Communityregels bij de eerste start: een korte reeks regels (geen intimidatie, haat, bedreigingen, illegale inhoud of spam) die je moet accepteren voordat je de app kunt gebruiken; later weer te lezen onder Instellingen > Community-regels (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_690208c1d3": {
+    "value": "Een direct contact blokkeren (op publieke sleutel), naast kanaalafzenders; geblokkeerde contacten verdwijnen uit de chatlijst, de tellers voor ongelezen berichten en de meldingen totdat je ze deblokkeert. Instellingen > Gebruikers die zijn geblokkeerd toont nu beide (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e30657a12b": {
+    "value": "Android: de app schrijft niet meer bij elke start een diagnostisch logbestand (`kiekr-diagnose.txt`) naar je map Downloads; het bestand dat er nog stond, wordt eenmalig verwijderd. Logboeken blijven beschikbaar onder Instellingen > Hulp & ondersteuning > Logboeken delen.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6673933316": {
+    "value": "Android: de telefoon blijft niet meer de hele nacht wakker bij een Bluetooth-verbinding, zodat de accu 's nachts niet meer leegloopt. Sinds 0.7.1 hield de verbindingsdienst de CPU de hele tijd wakker; nu doet hij dat alleen nog zolang een wifi-companion is verbonden, het enige geval waarin dat nodig is.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_96539b3240": {
+    "value": "Een contact dat je hebt verwijderd, blijft na het terugzetten van een back-up verwijderd: de markeringen die de verwijdering onthouden, zitten in de back-up, zodat een import in de modus Vervangen (of een daarna binnenkomend companion-advert) het niet meer terug kan brengen (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   }

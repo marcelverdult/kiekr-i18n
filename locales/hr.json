@@ -17140,11 +17140,6 @@
     "_ai": true,
     "_seeded": "2026-12-11"
   },
-  "changelog_entry_9983a0e38c": {
-    "value": "Način s osobom od povjerenja: osoba od povjerenja postavlja PIN i odobrava kanale i kontakte; aplikacija tada prikazuje samo te razgovore, a nove kontakte i kanale može dodavati samo osoba od povjerenja. Osobe od povjerenja mogu uključiti GPS na radiju i dobivaju jedno upozorenje o bateriji kad radio padne ispod 20 posto, administrator resetira zaboravljeni PIN preko radija, a odjeljak Ograničenja kaže što zaključavanje ne pokriva (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_5c4cdebf7c": {
     "value": "Moj čvor: stranica Profil baterije po čvoru iz očitanja prepoznaje vrstu ćelije (LiPo 1S ili 2S, LiFePO4, bez baterije), možeš je i ručno odabrati, a stranica repetitora ili sobnog poslužitelja prikazuje postotak baterije čim tamo odabereš vrstu ćelije (iOS + Android).",
     "_ai": true,
@@ -17152,11 +17147,6 @@
   },
   "changelog_entry_631cfc0b32": {
     "value": "Baterija: odaberi Štedljivo, Normalno ili Brzo za učestalost očitavanja baterije, a sekunde su pod Napredno (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_0da2d16c28": {
-    "value": "Karta: čipovi vrsta iznad karte (Svi i četiri vrste čvorova), pribadače i klasteri u boji svoje vrste, a starost se prikazuje blijeđim pribadačama; dodir na pribadaču prikazuje karticu pri dnu s imenom, skokovima, starošću i udaljenošću koja otvara čvor (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17190,16 +17180,6 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_6e432387c5": {
-    "value": "Upari čvor: prozor navodi i Bluetooth uređaje s kojima je tvoj telefon uparen, a kad se nakon 8 sekundi ne pojavi nijedan čvor, prekidač „Prikaži sve Bluetooth uređaje” navodi obližnje uređaje s imenom i jakim signalom (najviše 10, najjači prvi) koje aplikacija nije mogla provjeriti; to pomaže telefonima i tabletima koji nikad ne vide objavu čvora. Kad odabrani uređaj nije MeshCore čvor ili je čvor u načinu ažuriranja, poruka to kaže umjesto da veza jednostavno ostane isključena (Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_b0881f0e7d": {
-    "value": "Tipkovnica: svaki zaslon s tekstualnim poljem ima gumb Gotovo iznad tipkovnice, a povlačenje popisa prema dolje također zatvara tipkovnicu; tvoj tekst ostaje, a Gotovo nikad ne šalje. U razgovoru nema gumba Gotovo (prekrivao bi brojač znakova), pa tamo povuci popis poruka prema dolje. Preimenovanje tvog čvora ili repetitora, dodavanje regije i potvrda tvorničkog resetiranja sada su prozori: Return samo zatvara tipkovnicu, a radnja se izvršava samo gumbom na vrhu (iOS).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_4907e1169a": {
     "value": "Traceroute: stranica repetitora ima redak „Traceroute preko poznatog puta” pored Ping kad repetitor ima naučenu stazu; otvara alat Traceroute s već popunjenom tom stazom i povratnim putem i ne šalje ništa dok ne dodirneš Pokreni traceroute (iOS + Android).",
     "_ai": true,
@@ -17220,11 +17200,6 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_0506746ff0": {
-    "value": "Regije: kanali i kontakti mogu slati bez regije, čak i kad tvoj čvor ima zadanu regiju: odaberi „Bez regije” na popisu regija (sa zadanom regijom čvora treba firmver v12 ili noviji), traka razgovora to navodi, a primljena poruka kanala nudi „Odgovori bez regije” za jedan odgovor. Popis kanala sada kanal bez vlastite regije naziva „Zadano za čvor”, kao popis regija, a ne više „unscoped” (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_c975eba7e8": {
     "value": "Traceroute: „Unesi prefiks” dodaje skok prema njegovom heksadecimalnom prefiksu (na primjer A3) za repetitor koji aplikacija ne poznaje; poznati repetitori s tim prefiksom navedeni su ispod skoka, a kratak prefiks tjera cijeli trag da koristi toliko bajtova po skoku, što popis navodi (iOS + Android).",
     "_ai": true,
@@ -17232,11 +17207,6 @@
   },
   "changelog_entry_383b561fa6": {
     "value": "Lociranje uživo: zatvaranje karte više ne prekida aktivnu sesiju uživo. Dok traje, zelena traka iznad trake kartica na svakom zaslonu prikazuje kontakt, preostalo vrijeme i gumb Zaustavi, a dodir na nju otvara kartu kontakta; sesija završava kad dodirneš Zaustavi, kad istekne 15 minuta ili kad veza završi (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_285fc6c7a9": {
-    "value": "Moj čvor: redak „Sat čvora” u Postavkama pokazuje podudara li se sat tvog čvora s telefonom, a kad ide unaprijed (adverti se mogu ignorirati), redak s upozorenjem na vrhu vodi na popravak sata; čip sata u zaglavlju, natpis i dodir „Sinkronizacija sata” više ne postoje (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17275,11 +17245,6 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_912568c96f": {
-    "value": "Prijenos zajednici: paketi Observera i uzorci pokrivenosti nose radio postavke na kojima su čuti, a paketi za analyzer.eu odbacuju se nakon 24 sata bez prijenosa. Nove instalacije prenose i preko mobilnih podataka (samo WiFi je isključeno); ažuriranje nikad ne mijenja tvoj odabir (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_c109703ce9": {
     "value": "Obavijesti: upozorenje o niskoj bateriji ima vlastitu kategoriju obavijesti „Baterija je niska”, pa je u postavkama sustava možeš utišati ili promijeniti bez diranja obavijesti o porukama (Android).",
     "_ai": true,
@@ -17287,11 +17252,6 @@
   },
   "changelog_entry_99b7c3f0c0": {
     "value": "Boje: Postavke > Izgled i jezik > Boje omogućuje promjenu boja aplikacije, zasebno za svijetli i tamni način, s presetom Visoki kontrast, te izvoz i uvoz tvojih boja kao datoteke (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_232a4ef7e0": {
-    "value": "Razgovori: avatari na popisu razgovora su prstenovi obojeni prema vrsti (izravni zeleni, soba ljubičasta, kanal neutralan); zelena sada znači samo osobu ili uživo, a brojač nepročitanih i vrijeme su neutralni (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17320,18 +17280,8 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_c0e3f3782b": {
-    "value": "WiFi companion: aplikacija više ne drži telefon budnim cijelo vrijeme dok je povezan preko WiFi-ja (Android), a nakon izgubljene WiFi veze pokušava ponovno sve sporije, svakih 15 minuta nakon prvih 9 minuta, umjesto svakih 30 sekundi (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_b3c4b30295": {
     "value": "Konzola repetitora: naredbe se više ne zaglave s beskonačnim spinnerom kad je odgovor na raniju naredbu izgubljen; naredbe na čekanju zadržavaju redoslijed slanja i dobivaju odgovor najkasnije kad veza završi (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_0f647b1366": {
-    "value": "WiFi companion: kad ti WiFi nestane, a telefon je na mobilnim podacima s VPN-om (na primjer WireGuard) prema tvojoj kućnoj mreži, aplikacija se sada sama ponovno povezuje s companionom s privatnom adresom kroz tunel (Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17357,16 +17307,6 @@
   },
   "changelog_entry_eedaa8ce83": {
     "value": "Uparivanje: kad prvo spajanje s čvorom neposredno nakon skeniranja ne uspije na nekim telefonima, aplikacija sama ponovno pokušava s tim čvorom, a neuspjelo spajanje s novim čvorom više u pozadini ne spaja prethodni (Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_f26d0bc02a": {
-    "value": "Uparivanje: uključivanje Bluetootha iz Moj čvor više ne pokreće skriveno skeniranje, a prozor za uparivanje pronalazi obližnje čvorove odmah nakon što odobriš dozvolu za lokaciju, a ne tek nakon ponovnog pokretanja aplikacije (Android 8 do 11).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_d996d31a0e": {
-    "value": "WiFi companion: aplikacija se više ne zamrzava („aplikacija ne reagira”) dok pokušava doći do izgubljenog WiFi companiona na zauzetom telefonu (Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17437,11 +17377,6 @@
   },
   "changelog_entry_da2821e366": {
     "value": "Prijenos zajednici: vlastita instanca na istom poslužitelju kao druga (na primjer s drugim temama) više se ne briše nakon ažuriranja aplikacije (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_fdde8f194f": {
-    "value": "WiFi companion: dodir na drugi WiFi companion dok je jedan povezan sada stvarno prebacuje na njega, a „Odspoji WiFi” potpuno prekida staru vezu (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17520,188 +17455,13 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_8bace9e8ac": {
-    "value": "Razgovori: upisivanje @ u poruku kanala prikazuje popis poznatih pošiljatelja kanala; dodir na ime umeće @[Name] i razmak (iOS dovršava na kraju teksta) (iOS + Android) (dm_c-05).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_c7fb38d64e": {
-    "value": "Traceroute: skok čiji prefiks dijele drugi poznati repetitori dobiva redak upozorenja koji ih navodi (iOS + Android) (path-14).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_caae07bcfc": {
-    "value": "Postavke, Kanali: javni kanal uvijek ostaje na vrhu popisa, označen malom ikonom pribadače, bez obzira na redoslijed sortiranja (iOS + Android) (chan-20).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_0744373934": {
-    "value": "Postavke, Kanali: popis se može sortirati po imenu ili po posljednjoj aktivnosti; kanali instalirani na tvom čvoru ostaju na vrhu, a Android ih sada grupira kao iOS (iOS + Android) (chan-11).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_666d64744d": {
-    "value": "Kontakti: gumb za dijeljenje kontakta sada nudi „Podijeli kao Advert s nultim preskokom”, što traži od tvog čvora da jednom pošalje advert tog kontakta preko radija, uz QR kod (iOS + Android) (impo-16).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_55241554e5": {
-    "value": "Postavke: odaberi Celzije ili Fahrenheite za temperature senzora i čvorova u odjeljku Izgled (iOS + Android) (tele-10).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_8ab73b30ab": {
-    "value": "Razgovori: neposlani tekst sprema se po razgovoru i vraća se kad ga ponovno otvoriš; Postavke > Razgovori > Spremi skice to isključuje, Izbriši sve skice ih briše (iOS + Android) (dm_c-06).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_50521e496e": {
-    "value": "Razgovori: parovi koordinata poput 53.550556,9.993333 u poruci su poveznice koje otvaraju aplikaciju karte na toj točki (iOS + Android) (dm_c-04).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_9fffe431e8": {
-    "value": "Kanali: dijeljene poveznice i QR kodovi kanala nose regiju kanala (region_scope), a uvoz takve poveznice postavlja regiju na novom kanalu (iOS + Android) (regi-04).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_01f082826d": {
-    "value": "Razgovori: adrese e-pošte u poruci su poveznice; nakon potvrde otvara se aplikacija za e-poštu (iOS + Android) (dm_c-13).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_9f7f7d0dc4": {
-    "value": "Detalji repetitora: pingiranje repetitora sada prvo upozorava kad drugi poznati repetitori ili sobni poslužitelji dijele njegov hash skoka, jer bilo koji od njih može odgovoriti; „Ipak pingaj” šalje ping, Otkaži ne šalje ništa (iOS + Android) (path-32).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_ee4c63aee7": {
-    "value": "Razgovori: polje za pretraživanje sada pronalazi i poruke u tvojim razgovorima i kanalima; pogodak otvara razgovor na toj poruci (iOS + Android) (dm_c-07).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_572aff59ce": {
-    "value": "Razgovori: gumb za slanje čeka jednu sekundu nakon svakog slanja, pa dvostruki dodir više ne objavljuje poruku dvaput (iOS + Android) (dm_c-11).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_f5bb0c5c40": {
-    "value": "Razgovori: Postavke > Razgovori > Zaslon > „Drži zaslon uključenim tijekom razgovora” (zadano isključeno) sprječava da se zaslon sam isključi dok je razgovor otvoren, a aplikacija u prvom planu; uključeno je u sigurnosne kopije (iOS + Android) (dm_c-10).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_f21de6cd54": {
-    "value": "Razgovori: Postavke > Razgovori > Polje za poruku > „Fokusiraj polje za poruku pri otvaranju” (zadano isključeno) jednom prikazuje tipkovnicu kad otvoriš razgovor, i kad ima nepročitanih poruka, nikad kad dolaziš iz pogotka pretraživanja; uključeno je u sigurnosne kopije (iOS + Android) (dm_c-02).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_b1a76a6031": {
-    "value": "Razgovori: naslovna traka izravnog razgovora prikazuje avatar kontakta pored imena (isti okrugli avatar kao na popisu razgovora); dodir na njega otvara detalje kontakta (iOS + Android) (dm_c-24).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_3b019f8c40": {
     "value": "Razgovori: kanal s obavijestima postavljenima na „Isključeno” prikazuje ikonu prekriženog zvona na popisu razgovora (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_ebf0702d0f": {
-    "value": "Razgovori i Postavke > Kanali: kanal s vlastitim ključem (koji se ne može izvesti iz imena, dakle ni #hashtag kanal ni Public) prikazuje ikonu lokota pored imena (iOS + Android) (chan-21).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_3e7dd376de": {
-    "value": "Traceroute i susjedi repetitora: trake signala pored svake SNR vrijednosti, prema pragovima i bojama iz Postavke > Prilagodba (iOS + Android) (path-30).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_4fb49de53f": {
-    "value": "Moj čvor: s fiksnom dijeljenom pozicijom (GPS čvora isključen) novi gumb „Izbriši poziciju” nakon potvrde briše spremljenu poziciju (iOS + Android) (devi-18).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_9d4ec4ff5c": {
-    "value": "Moj čvor: birač pozicije može zalijepiti koordinate poput 53.5511, 9.9937 iz međuspremnika (iOS + Android) (devi-27).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_5b1db9dd07": {
-    "value": "Moj čvor: novi redak „Povezanost” pri dnu pokazuje je li tvoj companion povezan preko Bluetootha ili WiFi-ja (iOS + Android, conn-01).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_22c44ade39": {
-    "value": "Traceroute karta: oznaka svakog segmenta sada prikazuje i udaljenost između njegova dva skoka, na primjer 12.3 dB · 340 m, kad su oba skoka s poznatom pozicijom; skokovi bez GPS-a zadržavaju samo SNR (iOS + Android) (path-31).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_f6db696e8f": {
-    "value": "Dodaj kontakt i Dodaj kanal mogu pročitati meshcore:// QR kod iz fotografije ili snimke zaslona (iOS + Android) (impo-07).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_eda41ba45e": {
-    "value": "Android: ponovni dodir na aktivnu karticu vraća na njezin prvi zaslon, a na prvom zaslonu pomiče popis na vrh, kao na iOS-u (ui_m-03).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_f857afaad2": {
-    "value": "Moj čvor: prekidač za isključivanje automatskog ponovnog spajanja na WiFi companion (korisno kad ga dijeli drugi telefon) (iOS + Android, conn-04).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_12a91eed0c": {
-    "value": "Postavke: nova stranica „Što je novo” navodi bilješke o izdanju svake verzije s datumom (iOS + Android) (ui_m-13).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_dd7f2feaac": {
-    "value": "Lociranje: redak pozicije u polju Lociranje sada prikazuje i nadmorsku visinu u cijelim metrima kad je čvor javi; visina 0 smatra se „nepoznatom” i izostavlja se (iOS + Android) (tele-21).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_3dbe222f77": {
-    "value": "Upari čvor: prozor skeniranja prikazuje zašto se nijedan čvor ne pojavljuje (Bluetooth isključen, nedostaje dozvola, Bluetooth nedostupan ili neuspjelo skeniranje s kodom pogreške i gumbom Ponovno pokušaj) (iOS + Android, conn-12).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_d691a0f21e": {
-    "value": "Android 12 i stariji: Postavke > Jezik sada navodi jezike aplikacije i mijenja samo KiekR, kao jezik po aplikaciji na Androidu 13+ i iOS-u (ui_m-02).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_bb544ba6cc": {
-    "value": "Radio preseti prate službeni MeshCore popis: novi unosi Canada, Costa Rica, Hungary / Slovakia, Netherlands (Limburg) i USA - Southern California, Brazil se pridružuje Australia: SA, WA, Australia (Narrow) koristi stopu kodiranja 4/7, a nakon primjene preseta za koji službeni popis predlaže drugu širinu hasha staze aplikacija nudi ažuriranje te postavke (iOS + Android) (devi-04).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_5544f0f0dc": {
-    "value": "Android: obavijesti istog kanala ili izravnog razgovora grupiraju se zajedno, kao na iOS-u (noti-07).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_23064af144": {
-    "value": "Razgovori: „+” pored polja za poruku umeće poziciju tvog čvora, tvoj vlastiti kontakt ili spremljeni kontakt kao tekst u poruku, u formatu koji čita službena MeshCore aplikacija; ništa se ne šalje dok ne dodirneš slanje (iOS + Android) (dm_c-03).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_e60ccf46f4": {
-    "value": "Postavke > Razgovori: po želji automatski izbriši poruke kanala starije od 7, 30, 90, 180 ili 365 dana kad se aplikacija otvori (zadano: nikad; dijalog prvo prikazuje koliko poruka odlazi; izravne poruke i sobe se nikad ne diraju) (iOS + Android) (chan-02).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_aa66f0959d": {
     "value": "iOS: obavijesti se sada pojavljuju i dok je KiekR otvoren, na primjer poruka iz drugog razgovora dok čitaš jedan ili pregledavaš popis razgovora; otvoreni razgovor ostaje tih, kao na Androidu.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_6d7492900a": {
-    "value": "mapme.sh aktivno mapiranje: mjesta se računaju kao posjećena samo dok je tvoj čvor povezan preko Bluetootha; bez čvora ili s WiFi companionom negdje drugdje pozicija telefona više se ne prijavljuje kao posjećena i GPS se za to više ne pokreće (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_f5fa3f1895": {
-    "value": "Android: koordinate u polju Lociranje prikazivale su decimalni zarez na jezicima poput njemačkog i francuskog; sada koriste decimalnu točku kao na iOS-u (tele-21).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17742,11 +17502,6 @@
   },
   "changelog_entry_3abe770b0a": {
     "value": "Detalji repetitora: čip Administrator / Gost sada prikazuje i koliko je prije bila tvoja posljednja prijava.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_d3e272a55d": {
-    "value": "Sat companiona ide unaprijed: novi „Popravi sat” to rješava trajno umjesto ponovnog pokretanja koje nikad nije pomoglo (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17797,16 +17552,6 @@
   },
   "changelog_entry_a6cf3f6996": {
     "value": "Android: rušenje kad je sustav odbio pokrenuti pozadinsku uslugu povezivanja.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_23f8ea1384": {
-    "value": "Android: kod WiFi companiona prekinuta veza zaustavljala je pozadinsku uslugu, pa se ponovno povezivala tek kad bi se aplikacija ponovno otvorila.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_fbe5c20574": {
-    "value": "Android: donji prozori nastavljali su poskakivati gore-dolje nakon brzog povlačenja.",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17865,11 +17610,6 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_83e58ada30": {
-    "value": "Moj čvor → Dijeljenje telemetrije: odaberi tko može od tvog čvora tražiti podatke o bateriji/statusu, lokaciji i senzorima (isključeno, odabrani kontakti ili svi); detalji svakog kontakta pokazuju smije li trenutačno pitati, s prekidačem kad je postavljeno na odabrane kontakte (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_bd9f85716e": {
     "value": "Administracija repetitora: upravljaj popisom pristupa repetitora. Vidi koji companioni imaju pristup (imena razriješena iz tvojih kontakata i čutih adverta), dodaj companion odabirom ili unosom njegova ključa, prebaci ga između Administrator i Čitanje ili opozovi pristup (iOS + Android).",
     "_ai": true,
@@ -17892,11 +17632,6 @@
   },
   "changelog_entry_91f23f5979": {
     "value": "Lociranje uživo uvijek traje punih 15 minuta osim ako ga ne zaustaviš; zahtjev bez odgovora prikazuje samo savjet. Zasebni gumb „Traži mesh” je uklonjen: radio je isto što i „Zatraži sada” (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_402985c0fd": {
-    "value": "Android: izgled približen iOS-u: filtri i indikator kartica u obliku pilule, okrugli obojeni avatari čvorova, prostraniji popisi, okrugli gumbi karte, tamna karta u tamnom načinu, zaglavlje detalja čvora na kartici.",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17950,18 +17685,8 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_9c7ac62810": {
-    "value": "iOS: WiFi companion prikazivao je „Odvojeno” svaki put kad se aplikacija vratila iz pozadine: slanje je bilo blokirano, a dodir na čvor nije ponovno spajao, iako su poruke i dalje stizale; veza sada ostaje prikazana kao povezana (i nakon dodira na Bluetooth companion dok je Bluetooth isključen).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_b19c9500df": {
     "value": "Sobni poslužitelj: nakon odjave ili nakon uklanjanja vlastitog unosa s popisa pristupa zaslon sobe i dalje je prikazivao „prijavljen kao administrator” i nije nudio način ponovne prijave (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_74038dced4": {
-    "value": "Nekoliko jezika sobni je poslužitelj nazivalo nečim sasvim drugim (npr. osoblje hotelske službe za sobe, hotelska soba, spavaća soba); pojam je sada ispravan i dosljedan na 23 jezika.",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17970,18 +17695,8 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_d72d9c06c1": {
-    "value": "Popisi pristupa pročitani preko companion radija vraćali su se kao „nema odgovora” za većinu brojeva unosa (dopuna odgovora nije uklonjena); to je pogađalo i popis pristupa sobnog poslužitelja (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_30cbe39a24": {
     "value": "Razgovori: prekidač „Prikvači favorite na vrh” u izborniku ⋮. Zadano isključeno: popis Svi ponovno se sortira isključivo prema posljednjoj poruci; uključeno prikvačuje favorite prvo kao u 0.7.2/0.7.3. Uključeno je u sigurnosnu kopiju (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_6e679b5776": {
-    "value": "Prozor „Izravno primanje” prikazuje RSSI pored SNR-a, po repetitoru i po paketu (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17990,18 +17705,8 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_3df103f3c1": {
-    "value": "Android: otvaranje razgovora s nepročitanim porukama završavalo je negdje usred povijesti umjesto na razdjelniku „Nove poruke”: učitavač starije stranice pokrenuo se prije nego što se završio pomak pri otvaranju.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_7d9f4694a2": {
     "value": "iOS: povratak na otvoreni razgovor (npr. promjenom kartica) vraćao je popis na stari razdjelnik „Nove poruke”.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_f1ab6b8cf6": {
-    "value": "Prozor „Izravno primanje”: na malim telefonima ili s velikim tekstom „Paketi: N” lomilo se po jedno slovo u retku; sada prelazi u vlastiti redak (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -18045,11 +17750,6 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_b2d55fadd0": {
-    "value": "Razgovori: „Označi sve kao pročitano” u novom izborniku ⋮ pored ikone pretraživanja briše sve značke odjednom (uz potvrdu), zgodno nakon uvoza sigurnosne kopije ili duže stanke (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_a1a247e78b": {
     "value": "Isključeni Bluetooth sada se tako i naziva: Moj čvor i natpis veze kažu „Bluetooth je isključen” umjesto golog „Odvojeno”; na Androidu Poveži / Upari / novi redak savjeta otvaraju sistemski dijalog za uključivanje Bluetootha, a povezivanje se nastavlja nakon dopuštenja (iOS prikazuje savjet: iOS ne može uključiti Bluetooth umjesto tebe).",
     "_ai": true,
@@ -18080,11 +17780,6 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_8da91773eb": {
-    "value": "Kartica Čvorovi više se ne preračunava u pozadini za svaki pojedini dolazni paket (TestFlight CPU izvješće) (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_38fc286a39": {
     "value": "iOS: naslov postavki „Staze i pretraživanje” je preveden.",
     "_ai": true,
@@ -18105,11 +17800,6 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_e2e065c63d": {
-    "value": "iOS: detalji čvora. Dodir bilo gdje u retku „Advert · Osvježi sesiju” (uključujući na „Advert”) otvarao je prozor za prijavu na repetitor, jer List redak prosljeđuje svoj dodir gumbu retka; sada to radi samo sam gumb „Osvježi sesiju”.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_f5a4d2ec71": {
     "value": "iOS: naslovi odjeljaka i gumbi za odabir na zaslonu sukoba kanala bili su na engleskom na svim jezicima; sada su prevedeni, a dugi natpisi se prelamaju umjesto da budu odrezani.",
     "_ai": true,
@@ -18122,11 +17812,6 @@
   },
   "changelog_entry_26fcdde87a": {
     "value": "Konzola repetitora: brisanje lozinke za goste (`set guest.password ` bez ičega iza razmaka) nije imalo učinka. Razmak na kraju bio je odrezan prije nego što je stigao do repetitora, koji je odgovarao „unknown config”. Sada stiže netaknut. Uobičajena, neprazna lozinka za goste nije pogođena (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_507924fb10": {
-    "value": "Skočni prozor „Izravno primanje” (dodir na čip signala u Razgovorima) je preoblikovan: informativni redak na vrhu, jedan redak po repetitoru koji ostaje poravnat bez obzira na duljinu identifikatora, svaki redak prikazuje vrijeme zadnjeg prijema i broj „Paketi: N”, može se proširiti na posljednjih 5 paketa s ID-om paketa koji se može kopirati; ograničeno na 10 redaka repetitora, a repetitor poznat samo po kratkom, dvosmislenom identifikatoru označen je kao takav (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -18145,11 +17830,6 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_e8c7e79621": {
-    "value": "Izravni razgovor mogao je izgubiti tvoje vlastite POSLANE poruke: ako je čvor druge strane ponovno oglašen kao ne-osoba (npr. prebačen u način repetitora), periodično čišćenje zalutalih poruka brisalo je cijeli razgovor s njima, uključujući poslane. Sada uklanja samo primljene poruke, nikad poslane (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_9cabe45907": {
     "value": "Uređaji povezani preko companiona (BLE): rijedak problem s dekodiranjem radija mogao je povremeno vratiti iskrivljenu poruku nalik binarnoj pri sinkronizaciji reda čekanja izvanmrežnih poruka nakon ponovnog povezivanja. Sada se filtrira na isti način kao što se već radilo za poruke primljene uživo, bez zastoja ostatka sinkronizacije (iOS + Android).",
     "_ai": true,
@@ -18160,23 +17840,8 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_a355426abe": {
-    "value": "Pokrivenost na telefonima bez davatelja mrežne lokacije (GrapheneOS ili Google Location Accuracy isključen): od 0.7.2 svaki je GPS fix bio odbijen i ništa se nije prikupljalo, dok je aplikacija svakih 15 s ispitivala nepostojećeg davatelja. Fixevi uživo (vlastiti ili iz drugih aplikacija) ponovno se računaju, provjera živosti smanjuje se na jednom u dvije minute, a status Učitavanja pokrivenosti navodi nedostajuću mrežnu lokaciju (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_d2fc4be158": {
-    "value": "Android: otvaranje razgovora s nepročitanim porukama ponovno završava na razdjelniku „Nove poruke” i tamo ostaje. Od ispravka praćenja repa moglo je skočiti ravno na najnoviju poruku i sakriti razdjelnik (izvješće testera 2026-09-21).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_c86f2c4c27": {
     "value": "map.kiekr.app: prijava na repetitor ili osvježavanje njegova popisa susjeda više ne prenosi ponovno niz verzije firmvera predmemoriran iz ranijeg posjeta. Taj zastarjeli niz mogao je vratiti kartu na stariju verziju odmah nakon što je operator prijavio ažuriranje. Sada ga prijavljuje samo svježi dohvat „Verzija firmvera”.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_eb09e734c6": {
-    "value": "Zahtjevi repetitora / sobnog poslužitelja za popis pristupa ili podatke o vlasniku sada odmah ne uspijevaju kad čvor odbije slanje, umjesto da se vrte do 25 do 60 s (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -18235,16 +17900,6 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_ad3ef75593": {
-    "value": "Pravila zajednice pri prvom pokretanju: kratak skup pravila (bez uznemiravanja, mržnje, prijetnji, nezakonitog sadržaja ili spama) koja se moraju prihvatiti prije korištenja aplikacije; ponovno čitljiva pod Postavke → Pravila zajednice (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_6fd9e04bd7": {
-    "value": "Blokiraj kontakt izravnih poruka (prema javnom ključu) uz pošiljatelje kanala; blokirani kontakti nestaju s popisa razgovora, brojača nepročitanih i obavijesti dok se ne odblokiraju. Postavke → Blokirani korisnici sada navodi oboje (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_3f7e8bc25b": {
     "value": "Aplikacija sada prikazuje obavijest kad je tablica kontakata čvora puna i ne može automatski dodati kontakt koji je čula. Ovo je prije prolazilo neprimijećeno.",
     "_ai": true,
@@ -18255,18 +17910,8 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_9898f9a978": {
-    "value": "Android: aplikacija više ne zapisuje dijagnostičku datoteku dnevnika (`kiekr-diagnose.txt`) u tvoju mapu Preuzimanja pri svakom pokretanju; ona koju je ostavila uklanja se jednom. Zapisi su i dalje dostupni pod Postavke → Pomoć i podrška → Podijeli dnevnike.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_00c81de551": {
     "value": "Popis razgovora: favoriti kanali, kontakti i sobe ponovno su prikvačeni na vrh (najnoviji prvi među njima) i nose zvjezdicu. Oznaka favorita izgubila je učinak na sortiranje od kolovoškog redizajna popisa (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_71887d94b3": {
-    "value": "Prijava poruke: ponovno uklonjena nakon povratnih informacija alfa testera. Blokiranje pošiljatelja ili kontakta izravnih poruka ostaje, a blokiranje više ne šalje blokiranu poruku KiekR timu (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -18287,16 +17932,6 @@
   },
   "changelog_entry_7f72c8e36d": {
     "value": "Vraćanje sigurnosne kopije zadržava tvoj identitet za prijenos zajednici (mapme.sh maper, analyzer, MQTT observer, meshcore.io): prelazak između Play i web APK-a ili na novi telefon više ne stvara drugog mapera (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_1ce244d4be": {
-    "value": "Android: aplikacija više ne drži CPU telefona budnim cijelu noć preko Bluetooth veze. Od 0.7.1 usluga povezivanja držala je CPU wake lock cijeli svoj životni vijek (čak i dok je parkirana čekajući isključen čvor), pa telefon nikad nije ulazio u suspend (izmjereno: 19 h 41 m na bateriji, nula suspenda; korisnik Pixela 10 Pro XL izgubio je 100 % → <10 % preko noći). Wake lock se sada drži samo dok je povezana WiFi/TCP companion veza, što je jedini slučaj kojem treba (kernel prekida suspendirani TCP socket unutar nekoliko sekundi); Bluetooth RX budi CPU sam preko Bluetooth kontrolera.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_36c2016083": {
-    "value": "Izbrisani kontakt ostaje izbrisan nakon vraćanja sigurnosne kopije: oznake „ne oživljavaj” putuju u sigurnosnoj kopiji, pa ga uvoz u načinu Zamjene (ili advert companiona koji stigne poslije) više ne može vratiti (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -18337,6 +17972,406 @@
   },
   "changelog_entry_81611c45de": {
     "value": "iOS: uključivanje doprinosa pokrivenosti sada traži lokaciju u pozadini onako kako iOS očekuje (privremeno „Uvijek” s naknadnim upitom koji prikazuje iOS) umjesto da stane na „While Using”.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_50a0dc38ad": {
+    "value": "Nadzirani način: osoba od povjerenja postavlja PIN te odobrava kanale i kontakte; aplikacija tada prikazuje samo te razgovore, a nove kontakte i kanale može dodavati samo osoba od povjerenja (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_42a8fc9cf0": {
+    "value": "Nadzirani način: osobe od povjerenja mogu uključiti GPS na čvoru i dobivaju jedno upozorenje o bateriji kad čvor padne ispod 20 posto, admin zaboravljeni PIN resetira putem radija, a odjeljak Ograničenja objašnjava što zaključavanje ne pokriva (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1aec63e856": {
+    "value": "Karta: čipovi vrsta iznad karte (Svi i četiri vrste čvorova), pribadače i klasteri u boji svoje vrste, a starost se prikazuje blijeđim pribadačama; dodir na pribadaču otvara karticu na dnu s imenom, hopovima, starošću i udaljenošću koja otvara čvor (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_631b3f0260": {
+    "value": "Uparivanje čvora: prozor za uparivanje navodi i Bluetooth uređaje s kojima je tvoj telefon već uparen (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_95cdae03a2": {
+    "value": "Uparivanje čvora: ako se nakon 8 sekundi ne pojavi nijedan čvor, prekidač „Prikaži sve Bluetooth uređaje” navodi obližnje uređaje s imenom i jakim signalom (najviše 10, najjači prvi) koje aplikacija nije mogla provjeriti; to pomaže telefonima i tabletima koji nikad ne vide najavu čvora (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8affb1c08a": {
+    "value": "Uparivanje čvora: ako odabrani uređaj nije MeshCore čvor ili je čvor u načinu ažuriranja, poruka to kaže umjesto da veza jednostavno ostane isključena (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_89c12f03f8": {
+    "value": "Tipkovnica: svaki zaslon s tekstualnim poljem ima gumb Gotovo iznad tipkovnice, a povlačenje popisa prema dolje također zatvara tipkovnicu; tvoj tekst ostaje, a Gotovo nikad ne šalje. U razgovoru nema gumba Gotovo (prekrio bi brojač znakova), pa tamo povuci popis poruka prema dolje (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_17195c1028": {
+    "value": "Tipkovnica: preimenovanje tvog čvora ili repetitora, dodavanje regije i potvrda tvorničkog resetiranja sada su prozori za unos: tipka Return samo zatvara tipkovnicu, a radnja se pokreće isključivo gumbom na vrhu (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1cec414f1c": {
+    "value": "Regije: kanali i kontakti mogu slati bez regije, čak i kad tvoj čvor ima zadanu regiju: odaberi „Bez regije” na popisu regija (uz zadanu regiju čvora potreban je firmware v12 ili noviji), traka razgovora to navodi, a primljena poruka kanala nudi „Odgovori bez regije” za jedan odgovor (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_125a9d364b": {
+    "value": "Moj čvor: redak „Sat čvora” u Postavkama pokazuje poklapa li se sat tvog čvora s telefonom, a kad sat ide naprijed (advertovi bi se mogli ignorirati) gornji redak s upozorenjem vodi do popravka sata (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fef20b5af4": {
+    "value": "Učitavanje u zajednicu: paketi observera i uzorci pokrivenosti nose radijske postavke na kojima su čuti, a paketi za analyzer.eu odbacuju se nakon 24 sata bez učitavanja. Nove instalacije učitavaju i preko mobilnih podataka (Samo Wi-Fi je isključeno); ažuriranje nikad ne mijenja tvoj odabir (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_15d4d517f9": {
+    "value": "Moj čvor: čip sata u zaglavlju, baner i dodir na „Sinkronizacija sata” su uklonjeni (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0555c2b477": {
+    "value": "Regije: popis kanala sada kanal bez vlastite regije naziva „Zadano za node” kao popis regija, a ne više „unscoped” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5a64d28901": {
+    "value": "Razgovori: avatari na popisu razgovora su prstenovi obojeni prema vrsti (izravni zeleni, soba ljubičasta, kanal neutralan); zelena sada znači samo osobu ili uživo, a brojač nepročitanih i vrijeme su neutralni (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4394a3eabb": {
+    "value": "Wi-Fi companion: aplikacija više ne drži telefon budnim cijelo vrijeme dok je povezan putem Wi-Fi-ja (Android), a nakon izgubljene Wi-Fi veze ponovno pokušava sve sporije, svakih 15 minuta nakon prvih 9 minuta, umjesto svakih 30 sekundi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_09faa0690f": {
+    "value": "Wi-Fi companion: kad ti Wi-Fi nestane, a telefon je na mobilnim podacima s VPN-om (na primjer WireGuard) prema tvojoj kućnoj mreži, aplikacija se sada sama ponovno povezuje s companionom s privatnom adresom kroz tunel (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f7623afd12": {
+    "value": "Uparivanje: uključivanje Bluetootha iz Moj čvor više ne pokreće skriveno skeniranje, a prozor za uparivanje pronalazi obližnje čvorove odmah nakon što odobriš dopuštenje za lokaciju, a ne tek nakon ponovnog pokretanja aplikacije (Android 8 do 11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4a4f883b14": {
+    "value": "Wi-Fi companion: aplikacija se više ne zamrzava („aplikacija ne reagira”) dok pokušava doći do izgubljenog Wi-Fi companiona na zauzetom telefonu (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8d9285d8ed": {
+    "value": "Wi-Fi companion: dodir na drugi Wi-Fi companion dok je jedan povezan sada se stvarno prebacuje na njega, a „Odspoji WiFi” potpuno prekida staru vezu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3a5f0bff2a": {
+    "value": "Razgovori: upisivanje @ u poruku kanala prikazuje popis poznatih pošiljatelja kanala; dodir na ime umeće @[Ime] i razmak (iOS dovršava na kraju teksta) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d787b0ea92": {
+    "value": "Traceroute: hop čiji prefiks dijele drugi poznati repetitori dobiva redak upozorenja s njihovim imenima (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3fac0d38ac": {
+    "value": "Postavke, Kanali: javni kanal uvijek ostaje na vrhu popisa, označen malom ikonom pribadače, bez obzira na redoslijed sortiranja (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cdf127d1ec": {
+    "value": "Postavke, Kanali: popis se može sortirati po imenu ili po zadnjoj aktivnosti; kanali instalirani na tvom čvoru ostaju na vrhu, a Android ih sada grupira kao iOS (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a06f223ace": {
+    "value": "Kontakti: gumb za dijeljenje kontakta sada uz QR kod nudi „Podijeli kao Advert s nultim preskokom”, što traži od tvog čvora da jednom pošalje advert tog kontakta radijem (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_33232f5fb3": {
+    "value": "Postavke: u odjeljku Izgled odaberi Celzije ili Fahrenheite za temperature senzora i čvorova (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ed2535c976": {
+    "value": "Razgovori: neposlani tekst sprema se po razgovoru i vraća se kad ga ponovno otvoriš; Postavke > Razgovori > Spremi skice to isključuje, a Izbriši sve skice ih briše (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b9816c6deb": {
+    "value": "Razgovori: parovi koordinata poput 53.550556,9.993333 u poruci su poveznice koje otvaraju aplikaciju karte na tom mjestu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c9e050613f": {
+    "value": "Kanali: poveznice za dijeljenje kanala i QR kodovi nose regiju kanala (region_scope), a uvoz takve poveznice postavlja regiju na novi kanal (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_06643be59c": {
+    "value": "Razgovori: adrese e-pošte u poruci su poveznice; nakon potvrde otvara se aplikacija za e-poštu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7aa9ddfd75": {
+    "value": "Detalji repetitora: pingiranje repetitora sada prvo upozorava ako drugi poznati repetitori ili sobni poslužitelji dijele njegov hop hash, jer bilo koji od njih može odgovoriti; „Ipak pingaj” šalje ping, Otkaži ne šalje ništa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_73f414b18a": {
+    "value": "Razgovori: polje za pretraživanje sada pronalazi i poruke u tvojim razgovorima i kanalima; pogodak otvara razgovor na toj poruci (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a0fa1d7601": {
+    "value": "Razgovori: gumb za slanje čeka jednu sekundu nakon svakog slanja, pa dvostruki dodir više ne objavljuje poruku dvaput (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_03bcec229a": {
+    "value": "Razgovori: Postavke > Razgovori > Zaslon > „Drži zaslon uključenim tijekom razgovora” (zadano isključeno) sprječava da se zaslon sam ugasi dok je razgovor otvoren i aplikacija je u prvom planu; uključeno je u sigurnosne kopije (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4a43db052": {
+    "value": "Razgovori: Postavke > Razgovori > Polje za poruku > „Fokusiraj polje za poruku pri otvaranju” (zadano isključeno) jednom prikazuje tipkovnicu kad otvoriš razgovor, i kad ima nepročitanih poruka, nikad kad dolaziš iz pogotka pretrage; uključeno je u sigurnosne kopije (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_028011b5d2": {
+    "value": "Razgovori: naslovna traka izravnog razgovora prikazuje avatar kontakta pokraj imena (isti okrugli avatar kao na popisu razgovora); dodir otvara detalje kontakta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_16d6b071a1": {
+    "value": "Razgovori i Postavke > Kanali: kanal s vlastitim ključem (koji se ne može izvesti iz imena, dakle ni #hashtag kanal ni Public) prikazuje ikonu lokota pokraj imena (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12778621ca": {
+    "value": "Traceroute i susjedi repetitora: trake signala pokraj svake SNR vrijednosti, prema pragovima i bojama iz Postavke > Prilagodba (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b17734196b": {
+    "value": "Moj čvor: kod fiksne dijeljene pozicije (GPS čvora isključen) novi gumb „Izbriši poziciju” nakon potvrde briše spremljenu poziciju (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b8fe4064ea": {
+    "value": "Moj čvor: birač pozicije može zalijepiti koordinate poput 53.5511, 9.9937 iz međuspremnika (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cb7c3ec64e": {
+    "value": "Moj čvor: novi redak „Povezanost” pri dnu pokazuje je li tvoj companion povezan putem Bluetootha ili Wi-Fi-ja (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7169fee227": {
+    "value": "Traceroute karta: oznaka svakog segmenta sada prikazuje i udaljenost između dva hopa, na primjer 12.3 dB · 340 m, kad oba imaju poznatu poziciju; hopovi bez GPS-a zadržavaju samo SNR (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0abee29dfd": {
+    "value": "Dodaj kontakt i Dodaj kanal mogu pročitati meshcore:// QR kod s fotografije ili snimke zaslona (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_69a876d3ca": {
+    "value": "Android: ponovni dodir na aktivnu karticu vraća na njezin prvi zaslon, a na prvom zaslonu pomiče popis na vrh, kao na iOS-u.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6607757800": {
+    "value": "Moj čvor: prekidač za isključivanje automatskog ponovnog povezivanja s Wi-Fi companionom (korisno kad ga dijeli drugi telefon) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8e3e8d6621": {
+    "value": "Postavke: nova stranica „Što je novo” navodi bilješke o izdanju svake verzije s datumom (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_35d07a8da7": {
+    "value": "Lociranje: redak pozicije u polju Lociranje sada prikazuje i nadmorsku visinu u cijelim metrima kad je čvor javi; visina 0 smatra se „nepoznatom” i izostavlja se (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12140b016e": {
+    "value": "Uparivanje čvora: prozor skeniranja pokazuje zašto se nijedan čvor ne pojavljuje (Bluetooth isključen, dopuštenje nedostaje, Bluetooth nedostupan ili neuspjelo skeniranje s kodom pogreške i gumbom Ponovno pokušaj) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_72dd78ebad": {
+    "value": "Android 12 i stariji: Postavke > Jezik sada navodi jezike aplikacije i prebacuje samo KiekR, kao jezik po aplikaciji na Androidu 13+ i iOS-u.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8f72dfc5f7": {
+    "value": "Radijske postavke prate službeni MeshCore popis: novi unosi Kanada, Kostarika, Mađarska / Slovačka, Nizozemska (Limburg) i SAD - južna Kalifornija, Brazil se pridružuje Australiji: SA, WA, Australija (Narrow) koristi coding rate 4/7, a nakon primjene postavke za koju službeni popis predlaže drugačiju širinu path-hasha aplikacija nudi ažuriranje te postavke (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8d4aa01349": {
+    "value": "Android: obavijesti istog kanala ili izravnog razgovora grupiraju se zajedno, kao na iOS-u.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4b9c8c5921": {
+    "value": "Razgovori: „+” pokraj polja za poruku umeće poziciju tvog čvora, tvoj kontakt ili spremljeni kontakt kao tekst u poruku, u formatu koji čita službena MeshCore aplikacija; ništa se ne šalje dok ne dodirneš slanje (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1ab76d400e": {
+    "value": "Postavke > Razgovori: po želji automatski briši poruke kanala starije od 7, 30, 90, 180 ili 365 dana pri otvaranju aplikacije (zadano: nikad; dijalog prvo prikazuje koliko poruka odlazi; izravne poruke i sobe nikad se ne diraju) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_420d40e1f9": {
+    "value": "mapme.sh aktivno mapiranje: mjesta se računaju kao posjećena samo dok je tvoj čvor povezan putem Bluetootha; bez čvora ili s Wi-Fi companionom negdje drugdje pozicija telefona više se ne prijavljuje kao posjećena i GPS se za nju više ne pokreće (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_03ea530395": {
+    "value": "Android: koordinate u polju Lociranje prikazivale su decimalni zarez na jezicima poput njemačkog i francuskog; sada koriste decimalnu točku kao na iOS-u.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_879474335b": {
+    "value": "Android: kod Wi-Fi companiona prekinuta veza zaustavljala je pozadinsku uslugu, pa se ponovno povezivala tek kad bi se aplikacija ponovno otvorila.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_995d1bacbb": {
+    "value": "Android: donji paneli nastavljali su poskakivati gore-dolje nakon brzog povlačenja.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cdc76cb749": {
+    "value": "Companion sat koji ide naprijed sada se popravlja s „Popravi sat” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4986dfc398": {
+    "value": "Moj čvor > Dijeljenje telemetrije: odaberi tko može od tvog čvora tražiti podatke o bateriji/statusu, lokaciji i senzorima (nitko, odabrani kontakti ili svi); detalji svakog kontakta pokazuju smije li trenutno pitati, s prekidačem kad su postavljeni odabrani kontakti (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9c057b2799": {
+    "value": "Android: izgled približen iOS-u: zaobljeni filtri i indikator kartice, okrugli obojeni avatari čvorova, prostraniji popisi, okrugli gumbi karte, tamna karta u tamnom načinu, zaglavlje detalja čvora na kartici.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_793511a011": {
+    "value": "iOS: Wi-Fi companion pokazivao je „Odspojeno” svaki put kad se aplikacija vratila iz pozadine: slanje je bilo blokirano, a dodir na čvor nije ponovno povezivao, iako su poruke i dalje stizale; veza se sada prikazuje kao povezana (i nakon dodira na Bluetooth companion dok je Bluetooth isključen).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ba602a293e": {
+    "value": "Pojam „sobni poslužitelj” sada je dosljedan na 23 jezika.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30b92f2a24": {
+    "value": "Popisi pristupa pročitani putem companion radija vraćali su se kao „nema odgovora” za većinu brojeva unosa (dopuna odgovora nije uklanjana); to je pogađalo i popis pristupa sobnog poslužitelja (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c8e62f16fb": {
+    "value": "Prozor „Izravno primanje” prikazuje RSSI pokraj SNR-a, po repetitoru i po paketu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d5a58ec089": {
+    "value": "Android: otvaranje razgovora s nepročitanim porukama ponovno staje na razdjelniku „Nove poruke”; učitavač starijih stranica pokretao se prije nego što se završilo pomicanje pri otvaranju.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e9fe505153": {
+    "value": "Prozor „Izravno primanje”: na malim telefonima ili s velikim tekstom „Paketi: N” se lomio na jedno slovo po retku; sada prelazi u zaseban redak (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cda13c1981": {
+    "value": "Razgovori: „Označi sve kao pročitano” u novom izborniku ⋮ pokraj ikone pretraživanja: briše sve oznake odjednom (uz potvrdu), korisno nakon uvoza sigurnosne kopije ili duže stanke (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3707d5c971": {
+    "value": "Kartica Čvorovi više se ne preračunava u pozadini za svaki pojedini dolazni paket (prijavio tester) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_01a054b4fa": {
+    "value": "iOS: detalji čvora. Dodir bilo gdje u retku „Advert · Osvježi sesiju” (i na „Advert”) otvarao je prozor za prijavu na repetitor, jer redak popisa prosljeđuje dodir gumbu retka; sada to radi samo sam gumb „Osvježi sesiju”.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_aa9e8ea320": {
+    "value": "Prozor izravnog primanja (dodir na čip signala u Razgovorima) je redizajniran: informativni redak na vrhu i jedan redak po repetitoru koji ostaje poravnat bez obzira na duljinu identifikatora (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_19f9f95b23": {
+    "value": "Izravno primanje: svaki redak prikazuje vrijeme zadnjeg čuvenja i broj „Paketi: N” te se proširuje na zadnjih 5 paketa s ID-om paketa koji se može kopirati; najviše 10 redaka repetitora, a repetitor poznat samo po kratkom, dvosmislenom identifikatoru označen je kao takav (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_52932e0159": {
+    "value": "Razgovor s izravnim porukama mogao je izgubiti tvoje poslane poruke: ako je čvor druge strane ponovno oglašen kao ne-osoba (npr. prebačen u način repetitora), periodično čišćenje zalutalih poruka brisalo je cijeli razgovor s njom, uključujući ono što si poslao. Sada uklanja samo poruke koje si primio, nikad one koje si poslao (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0a1bddfa5b": {
+    "value": "Pokrivenost na telefonima bez davatelja mrežne lokacije (GrapheneOS ili isključena Google Location Accuracy): od 0.7.2 svaki GPS fiks bio je odbijen i ništa se nije prikupljalo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b54184520e": {
+    "value": "Pokrivenost: na tim telefonima žive GPS pozicije (vlastite ili iz drugih aplikacija) ponovno se računaju, provjera nedostajućeg davatelja sada se pokreće jednom u dvije minute umjesto svakih 15 sekundi, a status učitavanja pokrivenosti navodi nedostajuću mrežnu lokaciju (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_33a79e537a": {
+    "value": "Android: otvaranje razgovora s nepročitanim porukama ponovno staje na razdjelniku „Nove poruke” i tamo ostaje. Od ranijeg popravka za praćenje novih poruka mogao je skočiti ravno na najnoviju poruku i sakriti razdjelnik.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_35c8ef8140": {
+    "value": "Zahtjevi repetitoru / sobnom poslužitelju za popis pristupa ili podatke o vlasniku sada odmah ne uspijevaju kad čvor odbije slanje, umjesto da se vrte do 25 do 60 s (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e6ecf6c24f": {
+    "value": "Pravila zajednice pri prvom pokretanju: kratak skup pravila (bez uznemiravanja, mržnje, prijetnji, nezakonitog sadržaja ili spama) koji se mora prihvatiti prije korištenja aplikacije; ponovno se mogu pročitati u Postavke > Pravila zajednice (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_690208c1d3": {
+    "value": "Blokiranje kontakta izravnih poruka (po javnom ključu) uz pošiljatelje kanala; blokirani kontakti nestaju s popisa razgovora, brojača nepročitanih i obavijesti dok se ne odblokiraju. Postavke > Blokirani korisnici sada navodi oboje (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e30657a12b": {
+    "value": "Android: aplikacija više pri svakom pokretanju ne zapisuje dijagnostičku datoteku dnevnika (`kiekr-diagnose.txt`) u tvoju mapu Preuzimanja; ona koju je ostavila jednom se uklanja. Dnevnici su i dalje dostupni u Postavke > Pomoć i podrška > Podijeli dnevnike.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6673933316": {
+    "value": "Android: telefon više ne ostaje budan cijelu noć preko Bluetooth veze, pa se baterija više ne prazni preko noći. Od 0.7.1 usluga veze držala je CPU stalno budnim; sada to čini samo dok je povezan Wi-Fi companion, jedini slučaj koji to treba.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_96539b3240": {
+    "value": "Kontakt koji si obrisao sada ostaje obrisan nakon vraćanja sigurnosne kopije: oznake koje pamte brisanje putuju u sigurnosnoj kopiji, pa ga uvoz u načinu Zamijeni (ili advert companiona koji stigne poslije) više ne može vratiti (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   }

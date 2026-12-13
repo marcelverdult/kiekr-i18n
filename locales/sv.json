@@ -17133,11 +17133,6 @@
     "_ai": true,
     "_seeded": "2026-12-11"
   },
-  "changelog_entry_9983a0e38c": {
-    "value": "Stödläge: en stödperson anger en PIN-kod och godkänner kanaler och kontakter; appen visar sedan bara de chattarna, och nya kontakter och kanaler kan bara läggas till av en stödperson. Stödpersoner kan slå på GPS på radion och får en enda batterivarning när radion går under 20 procent, en admin återställer en bortglömd PIN-kod via radion, och ett avsnitt Begränsningar anger vad låset inte täcker (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_5c4cdebf7c": {
     "value": "Min nod: en sida Batteriprofil per nod identifierar celltypen (LiPo 1S eller 2S, LiFePO4, inget batteri) utifrån mätvärdena, du kan välja den själv, och en repeater- eller rumsserversida visar batteriprocent när du har valt en celltyp där (iOS + Android).",
     "_ai": true,
@@ -17145,11 +17140,6 @@
   },
   "changelog_entry_631cfc0b32": {
     "value": "Batteri: välj Sparsam, Normal eller Snabb för hur ofta batteriet läses av, med sekunderna under Avancerat (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_0da2d16c28": {
-    "value": "Karta: typchips ovanför kartan (Alla och de fyra nodtyperna), nålar och kluster i färgen för sin typ där åldern visas som blekare nålar, och ett tryck på en nål visar ett kort längst ned med namn, hopp, ålder och avstånd som öppnar noden (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17183,16 +17173,6 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_6e432387c5": {
-    "value": "Parkoppla en nod: arket listar också de Bluetooth-enheter som din telefon har parkopplats med, och när ingen nod dyker upp efter 8 sekunder listar en växel ”Visa alla Bluetooth-enheter” enheter i närheten med ett namn och en stark signal (högst 10, starkaste först) som appen inte kunde kontrollera; det hjälper telefoner och surfplattor som aldrig ser nodens annonsering. När enheten du valde inte är en MeshCore-nod, eller noden är i uppdateringsläge, säger ett meddelande det i stället för att anslutningen bara förblir av (Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_b0881f0e7d": {
-    "value": "Tangentbord: varje skärm med ett textfält har en Klart-knapp ovanför tangentbordet, och att dra listan nedåt stänger också tangentbordet; din text finns kvar och Klart skickar aldrig. I en chatt finns ingen Klart-knapp (den skulle täcka teckenräknaren), så dra meddelandelistan nedåt där. Att byta namn på din nod eller en repeater, lägga till en region och bekräfta en fabriksåterställning sker nu i ark: Retur stänger bara tangentbordet, och åtgärden körs bara från knappen högst upp (iOS).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_4907e1169a": {
     "value": "Traceroute: repeatersidan har en rad ”Traceroute via känd väg” bredvid Ping när repeatern har en inlärd väg; den öppnar Traceroute-verktyget med den vägen och vägen tillbaka redan ifyllda, och skickar ingenting förrän du trycker på Kör traceroute (iOS + Android).",
     "_ai": true,
@@ -17213,11 +17193,6 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_0506746ff0": {
-    "value": "Regioner: kanaler och kontakter kan skicka utan region, även när din nod har en standardregion: välj ”Utan region” i regionlistan (med en standardregion på noden krävs firmware v12 eller nyare), chattfältet säger det, och ett mottaget kanalmeddelande erbjuder ”Svara utan region” för ett enskilt svar. Kanallistan kallar nu en kanal utan egen region ”Nodens standard” precis som regionlistan, inte längre ”unscoped” (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_c975eba7e8": {
     "value": "Traceroute: ”Ange prefix” lägger till ett hopp med dess hexprefix (till exempel A3) för en repeater som appen inte känner till; kända repeatrar med det prefixet listas under hoppet, och ett kort prefix gör att hela spårningen använder så många byte per hopp, vilket listan anger (iOS + Android).",
     "_ai": true,
@@ -17225,11 +17200,6 @@
   },
   "changelog_entry_383b561fa6": {
     "value": "Live-lokalisering: att stänga kartan avslutar inte längre en pågående livesession. Medan den pågår visar ett grönt fält ovanför flikfältet på varje skärm kontakten, återstående tid och en Stopp-knapp, och ett tryck på det öppnar kontaktens karta; sessionen slutar när du trycker på Stopp, de 15 minuterna har gått eller anslutningen avbryts (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_285fc6c7a9": {
-    "value": "Min nod: en rad ”Nodens klocka” i Inställningar visar om nodens klocka stämmer med telefonen, och när den går före (adverter kan ignoreras) leder en varningsrad högst upp till klockreparationen; klockchipet i rubriken, bannern och trycket på ”Klocksynkronisering” är borta (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17268,11 +17238,6 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_912568c96f": {
-    "value": "Uppladdning från användare: observatörspaket och täckningsprover bär med sig de radioinställningar de hördes på, och paket för analyzer.eu kastas efter 24 timmar utan uppladdning. Nya installationer laddar upp även över mobildata (endast WiFi är av); en uppdatering ändrar aldrig ditt val (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_c109703ce9": {
     "value": "Aviseringar: varningen för lågt batteri har en egen aviseringskategori ”Batteri lågt”, så att du kan stänga av eller ändra den i systeminställningarna utan att röra meddelandeaviseringarna (Android).",
     "_ai": true,
@@ -17280,11 +17245,6 @@
   },
   "changelog_entry_99b7c3f0c0": {
     "value": "Färger: Inställningar > Utseende och språk > Färger låter dig ändra appens färger, separat för ljust och mörkt, med en förinställning Hög kontrast, och exportera och importera dina färger som en fil (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_232a4ef7e0": {
-    "value": "Chattar: avatarer i chattlistan är ringar färgade efter slag (direkt grön, rum violett, kanal neutral); grönt betyder nu bara en person eller live, och olästräknaren och tiden är neutrala (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17313,18 +17273,8 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_c0e3f3782b": {
-    "value": "WiFi-companion: appen håller inte längre telefonen vaken hela tiden den är ansluten via WiFi (Android), och efter en förlorad WiFi-länk försöker den allt långsammare, var 15:e minut efter de första 9 minuterna, i stället för var 30:e sekund (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_b3c4b30295": {
     "value": "Repeater-konsol: kommandon hänger sig inte längre med en ändlös snurra när svaret på ett tidigare kommando försvann; väntande kommandon behåller den ordning du skickade dem i och får svar senast när anslutningen avslutas (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_0f647b1366": {
-    "value": "WiFi-companion: när ditt WiFi försvinner och telefonen är på mobildata med ett VPN (till exempel WireGuard) till ditt hemnätverk, ansluter appen nu själv igen till en companion med privat adress genom tunneln (Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17350,16 +17300,6 @@
   },
   "changelog_entry_eedaa8ce83": {
     "value": "Parkoppling: när den första anslutningen till en nod direkt efter skanningen misslyckas på vissa telefoner försöker appen med noden igen själv, och en misslyckad anslutning till en ny nod återansluter inte längre den förra i bakgrunden (Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_f26d0bc02a": {
-    "value": "Parkoppling: att slå på Bluetooth från Min nod startar inte längre en dold skanning, och parkopplingsarket hittar noder i närheten direkt efter att du gett platsbehörighet i stället för först efter en omstart av appen (Android 8 till 11).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_d996d31a0e": {
-    "value": "WiFi-companion: appen fryser inte längre (”appen svarar inte”) medan den försöker nå en förlorad WiFi-companion på en upptagen telefon (Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17430,11 +17370,6 @@
   },
   "changelog_entry_da2821e366": {
     "value": "Uppladdning från användare: en egen instans på samma server som en annan (till exempel med andra ämnen) tas inte längre bort efter en appuppdatering (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_fdde8f194f": {
-    "value": "WiFi-companion: att trycka på en annan WiFi-companion medan en är ansluten byter nu på riktigt till den, och ”Koppla från WiFi” avslutar den gamla anslutningen helt (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17513,188 +17448,13 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_8bace9e8ac": {
-    "value": "Chattar: att skriva @ i ett kanalmeddelande visar en lista över kanalens kända avsändare; ett tryck på ett namn infogar @[Namn] och ett mellanslag (iOS fyller i i slutet av texten) (iOS + Android) (dm_c-05).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_c7fb38d64e": {
-    "value": "Traceroute: ett hopp vars prefix andra kända repeatrar delar får en varningsrad som nämner dem (iOS + Android) (path-14).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_caae07bcfc": {
-    "value": "Inställningar, Kanaler: den publika kanalen ligger alltid överst i listan, markerad med en liten nålikon, oavsett sorteringsordning (iOS + Android) (chan-20).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_0744373934": {
-    "value": "Inställningar, Kanaler: listan kan sorteras efter namn eller senaste aktivitet; kanaler som är installerade på din nod ligger kvar överst, och Android grupperar dem nu som iOS (iOS + Android) (chan-11).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_666d64744d": {
-    "value": "Kontakter: dela-knappen för en kontakt erbjuder nu ”Dela som zero-hop-advert”, som ber din nod skicka kontaktens advert en gång över radion, bredvid QR-koden (iOS + Android) (impo-16).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_55241554e5": {
-    "value": "Inställningar: välj Celsius eller Fahrenheit för sensor- och nodtemperaturer under Utseende (iOS + Android) (tele-10).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_8ab73b30ab": {
-    "value": "Chattar: osänd text sparas per konversation och kommer tillbaka när du öppnar den igen; Inställningar > Chattar > Spara utkast stänger av det, Ta bort alla utkast rensar dem (iOS + Android) (dm_c-06).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_50521e496e": {
-    "value": "Chattar: koordinatpar som 53.550556,9.993333 i ett meddelande är länkar som öppnar kartappen på den platsen (iOS + Android) (dm_c-04).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_9fffe431e8": {
-    "value": "Kanaler: delade kanallänkar och QR-koder innehåller kanalens region (region_scope), och att importera en sådan länk sätter regionen på den nya kanalen (iOS + Android) (regi-04).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_01f082826d": {
-    "value": "Chattar: e-postadresser i ett meddelande är länkar; efter en bekräftelse öppnas e-postappen (iOS + Android) (dm_c-13).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_9f7f7d0dc4": {
-    "value": "Repeaterdetaljer: att pinga en repeater varnar nu först när andra kända repeatrar eller rumsservrar delar dess hopp-hash, eftersom vilken som helst av dem kan svara; ”Pinga ändå” skickar pingen, Avbryt skickar ingenting (iOS + Android) (path-32).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_ee4c63aee7": {
-    "value": "Chattar: sökfältet hittar nu också meddelanden i dina chattar och kanaler; en träff öppnar konversationen vid det meddelandet (iOS + Android) (dm_c-07).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_572aff59ce": {
-    "value": "Chattar: sändknappen väntar en sekund efter varje sändning, så att ett dubbeltryck inte längre postar ett meddelande två gånger (iOS + Android) (dm_c-11).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_f5bb0c5c40": {
-    "value": "Chattar: Inställningar > Chattar > Skärm > ”Håll skärmen på under en konversation” (av som standard) hindrar skärmen från att stängas av av sig själv medan en konversation är öppen och appen är i förgrunden; den ingår i säkerhetskopior (iOS + Android) (dm_c-10).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_f21de6cd54": {
-    "value": "Chattar: Inställningar > Chattar > Meddelandefält > ”Fokusera meddelandefältet vid öppning” (av som standard) tar fram tangentbordet en gång när du öppnar en konversation, även när den har olästa meddelanden, aldrig när du kommer från en sökträff; den ingår i säkerhetskopior (iOS + Android) (dm_c-02).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_b1a76a6031": {
-    "value": "Chattar: titelraden i en direktkonversation visar kontaktens avatar bredvid namnet (samma runda avatar som i chattlistan); ett tryck på den öppnar kontaktdetaljerna (iOS + Android) (dm_c-24).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_3b019f8c40": {
     "value": "Chattar: en kanal med aviseringar inställda på ”Av” visar en ikon med avstängd klocka i chattlistan (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_ebf0702d0f": {
-    "value": "Chattar och Inställningar > Kanaler: en kanal med egen nyckel (inte härledbar från namnet, alltså varken en #hashtag-kanal eller Public) visar en låsikon bredvid namnet (iOS + Android) (chan-21).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_3e7dd376de": {
-    "value": "Traceroute och repeatergrannar: signalstaplar bredvid varje SNR-värde, enligt tröskelvärdena och färgerna från Inställningar > Anpassning (iOS + Android) (path-30).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_4fb49de53f": {
-    "value": "Min nod: med en fast delad position (nodens GPS av) rensar en ny knapp ”Ta bort position” den sparade positionen efter en bekräftelse (iOS + Android) (devi-18).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_9d4ec4ff5c": {
-    "value": "Min nod: positionsväljaren kan klistra in koordinater som 53.5511, 9.9937 från urklipp (iOS + Android) (devi-27).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_5b1db9dd07": {
-    "value": "Min nod: en ny rad ”Anslutning” längst ned visar om din companion är länkad via Bluetooth eller WiFi (iOS + Android, conn-01).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_22c44ade39": {
-    "value": "Traceroute-karta: varje segmentetikett visar nu också avståndet mellan dess två hopp, till exempel 12.3 dB · 340 m, när båda har en känd position; hopp utan GPS behåller bara SNR (iOS + Android) (path-31).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_f6db696e8f": {
-    "value": "Lägg till kontakt och Lägg till kanal kan läsa en meshcore://-QR-kod från ett foto eller en skärmdump (iOS + Android) (impo-07).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_eda41ba45e": {
-    "value": "Android: att trycka på den aktiva fliken igen går tillbaka till dess första skärm, och på första skärmen rullas listan till toppen, som på iOS (ui_m-03).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_f857afaad2": {
-    "value": "Min nod: växel för att stänga av automatiska återanslutningar till en WiFi-companion (användbart när en annan telefon delar den) (iOS + Android, conn-04).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_12a91eed0c": {
-    "value": "Inställningar: en ny sida ”Nyheter” listar versionsanteckningarna för varje version med datum (iOS + Android) (ui_m-13).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_dd7f2feaac": {
-    "value": "Lokalisera: positionsraden i fältet Lokalisera visar nu också höjden i hela meter när noden rapporterar en; en höjd på 0 behandlas som ”okänd” och utelämnas (iOS + Android) (tele-21).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_3dbe222f77": {
-    "value": "Parkoppla en nod: skanningsarket visar varför ingen nod dyker upp (Bluetooth av, behörighet saknas, Bluetooth otillgängligt, eller en misslyckad skanning med sin felkod och en Försök igen-knapp) (iOS + Android, conn-12).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_d691a0f21e": {
-    "value": "Android 12 och äldre: Inställningar > Språk listar nu appens språk och byter bara KiekR, som appspråket i Android 13+ och iOS (ui_m-02).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_bb544ba6cc": {
-    "value": "Radioförinställningar följer den officiella MeshCore-listan: nya poster för Canada, Costa Rica, Hungary / Slovakia, Netherlands (Limburg) och USA - Southern California, Brazil ansluter till Australia: SA, WA, Australia (Narrow) använder kodningshastighet 4/7, och efter att en förinställning har tillämpats som den officiella listan föreslår en annan väghashbredd för erbjuder appen att uppdatera den inställningen (iOS + Android) (devi-04).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_5544f0f0dc": {
-    "value": "Android: aviseringar från samma kanal eller direktkonversation grupperas ihop, som på iOS (noti-07).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_23064af144": {
-    "value": "Chattar: ”+” bredvid meddelandefältet infogar din nods position, din egen kontakt eller en sparad kontakt som text i meddelandet, i det format som den officiella MeshCore-appen läser; ingenting skickas förrän du trycker på skicka (iOS + Android) (dm_c-03).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_e60ccf46f4": {
-    "value": "Inställningar > Chattar: ta valfritt automatiskt bort kanalmeddelanden äldre än 7, 30, 90, 180 eller 365 dagar när appen öppnas (standard: aldrig; en dialog visar först hur många meddelanden som försvinner; direktmeddelanden och rum berörs aldrig) (iOS + Android) (chan-02).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_aa66f0959d": {
     "value": "iOS: aviseringar visas nu också medan KiekR är öppen, till exempel ett meddelande från en annan chatt medan du läser en eller bläddrar i chattlistan; chatten du har öppen förblir tyst, som på Android.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_6d7492900a": {
-    "value": "mapme.sh aktiv kartläggning: platser räknas som besökta bara medan din nod är ansluten via Bluetooth; utan nod, eller med en WiFi-companion någon annanstans, rapporteras telefonens position inte längre som besökt och GPS körs inte längre för det (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_f5fa3f1895": {
-    "value": "Android: koordinaterna i fältet Lokalisera visades med decimalkomma på språk som tyska och franska; de använder nu decimalpunkt som på iOS (tele-21).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17735,11 +17495,6 @@
   },
   "changelog_entry_3abe770b0a": {
     "value": "Repeaterdetaljer: chipet Admin / Gäst visar nu också hur länge sedan du senast loggade in.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_d3e272a55d": {
-    "value": "Companionens klocka går före: en ny ”Reparera klockan” åtgärdar det för gott i stället för den omstart som aldrig hjälpte (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17790,16 +17545,6 @@
   },
   "changelog_entry_a6cf3f6996": {
     "value": "Android: krasch när systemet vägrade starta bakgrundstjänsten för anslutningen.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_23f8ea1384": {
-    "value": "Android: med en WiFi-companion stoppade en tappad länk bakgrundstjänsten, så den återanslöt först när appen öppnades igen.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_fbe5c20574": {
-    "value": "Android: bottenark fortsatte studsa upp och ned efter en snabb svepning.",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17858,11 +17603,6 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_83e58ada30": {
-    "value": "Min nod > Telemetridelning: välj vem som kan begära batteri/status, plats och sensordata från din nod (av, valda kontakter eller alla); varje kontakts detaljer visar om den för tillfället får fråga, med en växel när ”valda kontakter” är inställt (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_bd9f85716e": {
     "value": "Repeateradmin: hantera repeaterns åtkomstlista. Se vilka companions som har åtkomst (namn som slås upp från dina kontakter och hörda adverter), lägg till en companion genom att välja den eller ange dess nyckel, växla den mellan Admin och Läs, eller återkalla åtkomst (iOS + Android).",
     "_ai": true,
@@ -17885,11 +17625,6 @@
   },
   "changelog_entry_91f23f5979": {
     "value": "Live-lokalisering körs alltid hela 15 minuterna om du inte stoppar den; en obesvarad begäran visar bara ett tips. Den separata knappen ”Sök i meshen” är borta: den gjorde samma sak som ”Begär nu” (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_402985c0fd": {
-    "value": "Android: utseendet närmare iOS: filter och flikindikator i pillerform, runda färgade nodavatarer, rymligare listor, runda kartknappar, mörk karta i mörkt läge, nodens detaljrubrik på ett kort.",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17943,18 +17678,8 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_9c7ac62810": {
-    "value": "iOS: en WiFi-companion visade ”Frånkopplad” varje gång appen kom tillbaka från bakgrunden: sändning var blockerad och att trycka på noden återanslöt inte, trots att meddelanden fortsatte komma; länken visas nu som ansluten (också efter att en Bluetooth-companion tryckts medan Bluetooth är av).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_b19c9500df": {
     "value": "Rumsserver: efter att du loggat ut, eller efter att ha tagit bort din egen post ur åtkomstlistan, visade rumsskärmen fortfarande ”inloggad som admin” och erbjöd inget sätt att logga in igen (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_74038dced4": {
-    "value": "Flera språk kallade rumsservern något helt annat (t.ex. rumsservicepersonal, hotellrum, sovrum); termen är nu korrekt och enhetlig på 23 språk.",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17963,18 +17688,8 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_d72d9c06c1": {
-    "value": "Åtkomstlistor som lästes via en companionradio kom tillbaka som ”inget svar” för de flesta antal poster (svarets utfyllnad togs inte bort); detta påverkade också rumsserverns åtkomstlista (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_30cbe39a24": {
     "value": "Chattar: växeln ”Fäst favoriter överst” i ⋮-menyn. Av som standard: listan Alla sorteras åter enbart efter senaste meddelande; på fäster favoriter först som i 0.7.2/0.7.3. Följer med säkerhetskopian (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_6e679b5776": {
-    "value": "Arket ”Direktmottagning” visar RSSI bredvid SNR, per repeater och per paket (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -17983,18 +17698,8 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_3df103f3c1": {
-    "value": "Android: att öppna en chatt med olästa meddelanden hamnade någonstans mitt i historiken i stället för på avdelaren ”Nya meddelanden”: inläsningen av äldre sidor avfyrades innan rullningen vid öppning hade landat.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_7d9f4694a2": {
     "value": "iOS: att komma tillbaka till en öppen chatt (t.ex. vid byte av flik) hoppade listan tillbaka till den gamla avdelaren ”Nya meddelanden”.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_f1ab6b8cf6": {
-    "value": "Arket ”Direktmottagning”: på små telefoner eller med stor text bröts ”Paket: N” en bokstav per rad; det flyttas nu till en egen rad (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -18038,11 +17743,6 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_b2d55fadd0": {
-    "value": "Chattar: ”Markera alla som lästa” i den nya ⋮-menyn bredvid sökikonen: rensar alla märken på en gång (med en bekräftelse), praktiskt efter en import av säkerhetskopia eller en lång paus (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_a1a247e78b": {
     "value": "Bluetooth av namnges som det: Min nod och anslutningsbannern säger ”Bluetooth är av” i stället för ett nakent ”Frånkopplad”; på Android öppnar Anslut / Parkoppla / den nya tipsraden systemdialogen för att slå på Bluetooth och anslutningen fortsätter när det tillåtits (iOS visar tipset: iOS kan inte slå på Bluetooth åt dig).",
     "_ai": true,
@@ -18073,11 +17773,6 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_8da91773eb": {
-    "value": "Fliken Noder räknar inte längre om i bakgrunden för varje enskilt inkommande paket (TestFlight CPU-rapport) (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_38fc286a39": {
     "value": "iOS: rubriken ”Sökvägar och uppslag” i inställningarna är översatt.",
     "_ai": true,
@@ -18098,11 +17793,6 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_e2e065c63d": {
-    "value": "iOS: nodens detaljer. Att trycka var som helst i raden ”Advert · Uppdatera session” (även på ”Advert”) öppnade arket för repeater-inloggning, eftersom en List-rad vidarebefordrar sitt tryck till radens knapp; nu gör bara själva knappen ”Uppdatera session” det.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_f5a4d2ec71": {
     "value": "iOS: konfliktskärmens avsnittsrubriker och valknappar för kanalkonflikt var på engelska i alla språk; de är översatta nu, och långa etiketter bryts i stället för att klippas av.",
     "_ai": true,
@@ -18115,11 +17805,6 @@
   },
   "changelog_entry_26fcdde87a": {
     "value": "Repeater-konsol: att rensa gästlösenordet (`set guest.password ` utan något efter mellanslaget) hade ingen effekt. Det avslutande mellanslaget trimmades bort innan det nådde repeatern, som svarade ”unknown config”. Nu kommer det fram intakt. Ett vanligt, icke-tomt gästlösenord påverkas inte (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_507924fb10": {
-    "value": "Popupen för direktmottagning (tryck på signalchipet i Chattar) har gjorts om: en inforad överst, en rad per repeater som förblir justerad oavsett identifierarens längd, varje rad visar senast hörd tid och antalet ”Paket: N”, och kan fällas ut till de senaste 5 paketen med ett kopierbart paket-ID; begränsad till 10 repeaterrader, och en repeater som bara är känd under en kort, tvetydig identifierare markeras som sådan (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -18138,11 +17823,6 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_e8c7e79621": {
-    "value": "En direktkonversation kunde förlora dina egna SKICKADE meddelanden: om den andra sidans nod annonserades om som en icke-person (t.ex. växlad till repeaterläge) raderade den periodiska städningen av vilsna meddelanden hela konversationen med dem, inklusive det du hade skickat. Nu tas bara meddelanden bort som du har tagit emot, aldrig sådana du har skickat (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_9cabe45907": {
     "value": "Companionanslutna enheter (BLE): ett sällsynt radioavkodningsfel kunde ibland ge tillbaka ett förvanskat, binärt utseende meddelande när offlinemeddelandekön synkades efter en återanslutning. Det filtreras nu bort på samma sätt som redan gjordes för meddelanden som tas emot live, utan att resten av synkroniseringen stannar av (iOS + Android).",
     "_ai": true,
@@ -18153,23 +17833,8 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_a355426abe": {
-    "value": "Täckning på telefoner utan nätverksplatsleverantör (GrapheneOS, eller Google Location Accuracy avstängd): sedan 0.7.2 avvisades varje GPS-fix och ingenting samlades in, medan appen kontrollerade den saknade leverantören var 15:e s. Live-GPS-fixar (egna eller från andra appar) räknas igen, livskontrollen drar ned till en gång per två minuter, och statusen för Uppladdning av täckningsdata nämner den saknade nätverksplatsen (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_d2fc4be158": {
-    "value": "Android: att öppna en chatt med olästa meddelanden landar på avdelaren ”Nya meddelanden” igen och stannar där. Sedan åtgärden för att följa slutet kunde den hoppa direkt till det nyaste meddelandet och dölja avdelaren (testarrapport 2026-09-21).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_c86f2c4c27": {
     "value": "map.kiekr.app: att logga in på en repeater eller uppdatera dess grannlista laddar inte längre upp igen en firmwareversionssträng som cachats från ett tidigare besök. Den gamla strängen kunde få kartan att hoppa tillbaka till en äldre version precis efter att operatören hade rapporterat uppdateringen. Nu rapporterar bara en ny hämtning av ”Firmware version” den.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_eb09e734c6": {
-    "value": "Repeater- / rumsserverbegäranden om åtkomstlista eller ägarinfo misslyckas nu direkt när noden avvisar sändningen, i stället för att snurra i upp till 25 till 60 s (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -18228,16 +17893,6 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_ad3ef75593": {
-    "value": "Community-regler vid första start: en kort uppsättning regler (inga trakasserier, inget hat, inga hot, inget olagligt innehåll och ingen spam) som måste godkännas innan appen kan användas; läsbara igen under Inställningar > Community-regler (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_6fd9e04bd7": {
-    "value": "Blockera en direktmeddelandekontakt (via offentlig nyckel) utöver kanalavsändare; blockerade kontakter försvinner från chattlistan, olästa räkningar och aviseringar tills de avblockeras. Inställningar > Blockerade användare listar nu båda (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_3f7e8bc25b": {
     "value": "Appen visar nu ett meddelande när nodens kontakttabell är full och inte kan lägga till automatiskt en kontakt den hörde. Detta gick tidigare obemärkt förbi.",
     "_ai": true,
@@ -18248,18 +17903,8 @@
     "_ai": true,
     "_seeded": "2026-12-13"
   },
-  "changelog_entry_9898f9a978": {
-    "value": "Android: appen skriver inte längre en diagnostisk loggfil (`kiekr-diagnose.txt`) till din nedladdningsmapp vid varje start; den som blev kvar tas bort en gång. Loggar finns fortfarande under Inställningar > Hjälp och support > Dela loggar.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
   "changelog_entry_00c81de551": {
     "value": "Chattlistan: favoritkanaler, -kontakter och -rum är fästa överst igen (senaste först bland dem) och har en stjärna. Favoritflaggan hade tappat sin effekt på sorteringen sedan listredesignen i augusti (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_71887d94b3": {
-    "value": "Rapportera ett meddelande: borttaget igen efter återkoppling från alfatestare. Att blockera en avsändare eller en direktmeddelandekontakt finns kvar, och blockering skickar inte längre det blockerade meddelandet till KiekR-teamet (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -18280,16 +17925,6 @@
   },
   "changelog_entry_7f72c8e36d": {
     "value": "Att återställa en säkerhetskopia behåller din community-uppladdningsidentitet (mapme.sh-kartläggare, analyzer, MQTT-observatör, meshcore.io): att växla mellan Play- och webbplats-APK:n, eller flytta till en ny telefon, skapar inte längre en andra kartläggare (iOS + Android).",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_1ce244d4be": {
-    "value": "Android: appen håller inte längre telefonens CPU vaken hela natten över en Bluetooth-länk. Sedan 0.7.1 höll anslutningstjänsten ett CPU-wakelock under hela sin livstid (även medan den stod parkerad och väntade på en avstängd nod), så telefonen gick aldrig in i suspend (uppmätt: 19 h 41 m på batteri, noll suspend; en användare med Pixel 10 Pro XL förlorade 100 % → <10 % över natten). Wakelocket hålls nu bara medan en WiFi/TCP-companionlänk är ansluten, vilket är det enda fall som behöver det (kärnan kapar en suspenderad TCP-socket inom sekunder); Bluetooth RX väcker CPU:n via Bluetooth-kontrollern av sig själv.",
-    "_ai": true,
-    "_seeded": "2026-12-13"
-  },
-  "changelog_entry_36c2016083": {
-    "value": "En kontakt du raderade förblir raderad efter en återställning av säkerhetskopia: markörerna ”återuppliva inte” följer med i säkerhetskopian, så en import i läget Ersätt (eller en companion-advert som kommer efteråt) kan inte längre få tillbaka den (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   },
@@ -18330,6 +17965,406 @@
   },
   "changelog_entry_81611c45de": {
     "value": "iOS: att slå på täckningsbidrag begär nu bakgrundsplats på det sätt iOS förväntar sig (provisoriskt ”Alltid” med den uppföljande frågan som iOS visar) i stället för att stanna vid ”Under användning”.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_50a0dc38ad": {
+    "value": "Övervakat läge: en övervakare sätter en PIN-kod och godkänner kanaler och kontakter; appen visar sedan bara de chattarna, och nya kontakter och kanaler kan bara läggas till av en övervakare (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_42a8fc9cf0": {
+    "value": "Övervakat läge: övervakare kan slå på GPS på noden och får en enda batterivarning när noden går under 20 procent, en admin återställer en bortglömd PIN-kod via radion, och ett avsnitt Begränsningar säger vad låset inte täcker (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1aec63e856": {
+    "value": "Karta: typchips ovanför kartan (Alla och de fyra nodtyperna), nålar och kluster i typens färg med ålder som svagare nålar, och ett tryck på en nål visar ett kort längst ned med namn, hopp, ålder och avstånd som öppnar noden (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_631b3f0260": {
+    "value": "Parkoppla en nod: parkopplingsfönstret listar också de Bluetooth-enheter som din telefon redan är parkopplad med (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_95cdae03a2": {
+    "value": "Parkoppla en nod: när ingen nod dyker upp efter 8 sekunder listar en växlare ”Visa alla Bluetooth-enheter” enheter i närheten med namn och stark signal (högst 10, starkast först) som appen inte kunde kontrollera; det hjälper telefoner och surfplattor som aldrig ser nodens annonsering (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8affb1c08a": {
+    "value": "Parkoppla en nod: när enheten du valde inte är en MeshCore-nod, eller noden är i uppdateringsläge, säger ett meddelande det i stället för att anslutningen bara förblir av (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_89c12f03f8": {
+    "value": "Tangentbord: varje skärm med ett textfält har en Klart-knapp ovanför tangentbordet, och att dra listan nedåt stänger också tangentbordet; din text finns kvar och Klart skickar aldrig. I en chatt finns ingen Klart-knapp (den skulle täcka teckenräknaren), så dra meddelandelistan nedåt där (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_17195c1028": {
+    "value": "Tangentbord: att byta namn på din nod eller en repeater, lägga till en region och bekräfta en fabriksåterställning är nu inmatningsfönster: returtangenten stänger bara tangentbordet, och åtgärden körs bara från knappen högst upp (iOS).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1cec414f1c": {
+    "value": "Regioner: kanaler och kontakter kan skicka utan region, även när din nod har en standardregion: välj ”Utan region” i regionlistan (med en standardregion på noden krävs firmware v12 eller senare), chattfältet säger det, och ett mottaget kanalmeddelande erbjuder ”Svara utan region” för ett enstaka svar (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_125a9d364b": {
+    "value": "Min nod: en rad ”Nodens klocka” i Inställningar visar om nodens klocka stämmer med telefonen, och när den går före (adverter kan ignoreras) leder en varningsrad högst upp till klockreparationen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_fef20b5af4": {
+    "value": "Community-uppladdning: observer-paket och täckningsprover bär de radioinställningar de hördes med, och paket för analyzer.eu tas bort efter 24 timmar utan uppladdning. Nya installationer laddar upp även över mobildata (Endast Wi-Fi är av); en uppdatering ändrar aldrig ditt val (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_15d4d517f9": {
+    "value": "Min nod: klockchipet i rubriken, bannern och trycket på ”Klocksynkronisering” är borta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0555c2b477": {
+    "value": "Regioner: kanallistan kallar nu en kanal utan egen region ”Nodens standard” som regionlistan, inte längre ”unscoped” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_5a64d28901": {
+    "value": "Chattar: avatarer i chattlistan är ringar färgade efter slag (direkt grön, rum violett, kanal neutral); grönt betyder nu bara en person eller live, och räknaren för olästa och tiden är neutrala (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4394a3eabb": {
+    "value": "Wi-Fi-companion: appen håller inte längre telefonen vaken hela tiden den är ansluten via Wi-Fi (Android), och efter en förlorad Wi-Fi-länk försöker den allt långsammare, var 15:e minut efter de första 9 minuterna, i stället för var 30:e sekund (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_09faa0690f": {
+    "value": "Wi-Fi-companion: när ditt Wi-Fi släpper och telefonen är på mobildata med ett VPN (till exempel WireGuard) till ditt hemmanätverk ansluter appen nu själv igen genom tunneln till en companion med privat adress (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_f7623afd12": {
+    "value": "Parkoppling: att slå på Bluetooth från Min nod startar inte längre en dold sökning, och parkopplingsfönstret hittar noder i närheten direkt när du ger platsbehörighet i stället för först efter en omstart av appen (Android 8 till 11).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4a4f883b14": {
+    "value": "Wi-Fi-companion: appen fryser inte längre (”appen svarar inte”) medan den försöker nå en förlorad Wi-Fi-companion på en upptagen telefon (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8d9285d8ed": {
+    "value": "Wi-Fi-companion: att trycka på en annan Wi-Fi-companion medan en är ansluten byter nu på riktigt till den, och ”Koppla från Wi-Fi” avslutar den gamla anslutningen helt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3a5f0bff2a": {
+    "value": "Chattar: att skriva @ i ett kanalmeddelande visar en lista över kanalens kända avsändare; ett tryck på ett namn infogar @[Namn] och ett blanksteg (iOS slutför i slutet av texten) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d787b0ea92": {
+    "value": "Traceroute: ett hopp vars prefix delas av andra kända repeatrar får en varningsrad som nämner dem (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3fac0d38ac": {
+    "value": "Inställningar, Kanaler: den offentliga kanalen ligger alltid överst i listan, markerad med en liten nålikon, oavsett sorteringsordning (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cdf127d1ec": {
+    "value": "Inställningar, Kanaler: listan kan sorteras efter namn eller senaste aktivitet; kanaler som är installerade på din nod ligger kvar överst, och Android grupperar dem nu som iOS (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a06f223ace": {
+    "value": "Kontakter: delningsknappen för en kontakt erbjuder nu ”Dela som zero-hop-advert”, som ber din nod skicka kontaktens advert en gång över radion, bredvid QR-koden (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_33232f5fb3": {
+    "value": "Inställningar: välj Celsius eller Fahrenheit för sensor- och nodtemperaturer under Utseende (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ed2535c976": {
+    "value": "Chattar: osänd text sparas per konversation och kommer tillbaka när du öppnar den igen; Inställningar > Chattar > Spara utkast stänger av det, Ta bort alla utkast rensar dem (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b9816c6deb": {
+    "value": "Chattar: koordinatpar som 53.550556,9.993333 i ett meddelande är länkar som öppnar kartappen på den platsen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c9e050613f": {
+    "value": "Kanaler: delade kanallänkar och QR-koder bär kanalens region (region_scope), och att importera en sådan länk sätter regionen på den nya kanalen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_06643be59c": {
+    "value": "Chattar: e-postadresser i ett meddelande är länkar; efter en bekräftelse öppnas e-postappen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7aa9ddfd75": {
+    "value": "Repeaterdetaljer: att pinga en repeater varnar nu först när andra kända repeatrar eller rumsservrar delar dess hopphash, eftersom vilken som helst av dem kan svara; ”Pinga ändå” skickar pinget, Avbryt skickar ingenting (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_73f414b18a": {
+    "value": "Chattar: sökfältet hittar nu också meddelanden i dina chattar och kanaler; en träff öppnar konversationen vid det meddelandet (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_a0fa1d7601": {
+    "value": "Chattar: skicka-knappen väntar en sekund efter varje sändning, så ett dubbeltryck skickar inte längre ett meddelande två gånger (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_03bcec229a": {
+    "value": "Chattar: Inställningar > Chattar > Skärm > ”Håll skärmen på under en konversation” (av som standard) hindrar skärmen från att stängas av så länge en konversation är öppen och appen är i förgrunden; den ingår i säkerhetskopior (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e4a43db052": {
+    "value": "Chattar: Inställningar > Chattar > Meddelandefält > ”Fokusera meddelandefältet vid öppning” (av som standard) tar upp tangentbordet en gång när du öppnar en konversation, även när den har olästa meddelanden, aldrig när du kommer från en sökträff; den ingår i säkerhetskopior (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_028011b5d2": {
+    "value": "Chattar: titelraden i en direktkonversation visar kontaktens avatar bredvid namnet (samma runda avatar som i chattlistan); ett tryck på den öppnar kontaktdetaljerna (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_16d6b071a1": {
+    "value": "Chattar och Inställningar > Kanaler: en kanal med egen nyckel (som inte kan härledas från namnet, alltså varken en #hashtag-kanal eller Offentlig) visar en låsikon bredvid namnet (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12778621ca": {
+    "value": "Traceroute och repeatergrannar: signalstaplar bredvid varje SNR-värde, enligt tröskelvärdena och färgerna från Inställningar > Anpassning (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b17734196b": {
+    "value": "Min nod: med en fast delad position (nodens GPS av) rensar en ny knapp ”Ta bort position” den sparade positionen efter en bekräftelse (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b8fe4064ea": {
+    "value": "Min nod: positionsväljaren kan klistra in koordinater som 53.5511, 9.9937 från urklipp (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cb7c3ec64e": {
+    "value": "Min nod: en ny rad ”Anslutning” längst ned visar om din companion är länkad via Bluetooth eller Wi-Fi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_7169fee227": {
+    "value": "Traceroute-karta: varje segmentetikett visar nu också avståndet mellan de två hoppen, till exempel 12.3 dB · 340 m, när båda har en känd position; hopp utan GPS behåller bara SNR (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0abee29dfd": {
+    "value": "Lägg till kontakt och Lägg till kanal kan läsa en meshcore://-QR-kod från ett foto eller en skärmbild (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_69a876d3ca": {
+    "value": "Android: att trycka på den aktiva fliken igen går tillbaka till dess första skärm, och på första skärmen rullas listan till toppen, som på iOS.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6607757800": {
+    "value": "Min nod: en växlare för att stänga av automatiska återanslutningar till en Wi-Fi-companion (bra när en annan telefon delar den) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8e3e8d6621": {
+    "value": "Inställningar: en ny sida ”Nyheter” listar versionsanteckningarna för varje version med datum (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_35d07a8da7": {
+    "value": "Lokalisera: positionsraden i fältet Lokalisera visar nu också höjden i hela meter när noden rapporterar en; en höjd på 0 räknas som ”okänd” och utelämnas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_12140b016e": {
+    "value": "Parkoppla en nod: sökfönstret visar varför ingen nod dyker upp (Bluetooth av, behörighet saknas, Bluetooth otillgängligt, eller en misslyckad sökning med felkod och en Försök igen-knapp) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_72dd78ebad": {
+    "value": "Android 12 och äldre: Inställningar > Språk listar nu appens språk och byter bara språk för KiekR, som språk per app i Android 13+ och iOS.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8f72dfc5f7": {
+    "value": "Radioförinställningar följer den officiella MeshCore-listan: nya poster för Kanada, Costa Rica, Ungern / Slovakien, Nederländerna (Limburg) och USA - Södra Kalifornien, Brasilien ansluter till Australien: SA, WA, Australien (smal) använder kodningshastighet 4/7, och efter att du tillämpat en förinställning där den officiella listan föreslår en annan bredd på sökvägshashen erbjuder appen att uppdatera den inställningen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_8d4aa01349": {
+    "value": "Android: aviseringar från samma kanal eller direktkonversation grupperas nu, som på iOS.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4b9c8c5921": {
+    "value": "Chattar: ”+” bredvid meddelandefältet infogar din nods position, din egen kontakt eller en sparad kontakt som text i meddelandet, i det format som den officiella MeshCore-appen läser; inget skickas förrän du trycker på skicka (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_1ab76d400e": {
+    "value": "Inställningar > Chattar: ta eventuellt bort kanalmeddelanden som är äldre än 7, 30, 90, 180 eller 365 dagar automatiskt när appen öppnas (standard: aldrig; en dialogruta visar först hur många meddelanden som försvinner; direktmeddelanden och rum berörs aldrig) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_420d40e1f9": {
+    "value": "mapme.sh aktiv kartläggning: platser räknas som besökta bara medan din nod är ansluten via Bluetooth; utan nod, eller med en Wi-Fi-companion någon annanstans, rapporteras telefonens position inte längre som besökt och GPS körs inte längre för det (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_03ea530395": {
+    "value": "Android: koordinaterna i fältet Lokalisera visades med decimalkomma på språk som tyska och franska; nu används decimalpunkt som på iOS.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_879474335b": {
+    "value": "Android: med en Wi-Fi-companion stoppade en tappad länk bakgrundstjänsten, så den anslöt först igen när appen öppnades på nytt.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_995d1bacbb": {
+    "value": "Android: nedre paneler fortsatte att studsa upp och ned efter en snabb svepning.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cdc76cb749": {
+    "value": "En companion-klocka som går före åtgärdas nu med ”Reparera klockan” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_4986dfc398": {
+    "value": "Min nod > Telemetridelning: välj vem som får begära batteri-/statusdata, plats och sensordata från din nod (av, utvalda kontakter eller alla); varje kontakts detaljer visar om de för tillfället får fråga, med en växlare när utvalda kontakter är valt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_9c057b2799": {
+    "value": "Android: utseendet närmare iOS: rundade filter och flikindikator, runda färgade nodavatarer, rymligare listor, runda kartknappar, mörk karta i mörkt läge, nodens detaljhuvud på ett kort.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_793511a011": {
+    "value": "iOS: en Wi-Fi-companion visade ”Frånkopplad” varje gång appen kom tillbaka från bakgrunden: sändning blockerades och ett tryck på noden återanslöt inte, trots att meddelanden fortsatte komma in; länken visas nu som ansluten (även efter ett tryck på en Bluetooth-companion medan Bluetooth är av).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_ba602a293e": {
+    "value": "Termen ”rumsserver” är nu enhetlig på 23 språk.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_30b92f2a24": {
+    "value": "Åtkomstlistor som lästes via en companion-radio kom tillbaka som ”inget svar” för de flesta antal poster (svarets utfyllnad togs inte bort); det påverkade också rumsserverns åtkomstlista (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_c8e62f16fb": {
+    "value": "Fönstret ”Direktmottagning” visar RSSI bredvid SNR, per repeater och per paket (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_d5a58ec089": {
+    "value": "Android: att öppna en chatt med olästa meddelanden hamnar åter på avdelaren ”Nya meddelanden”; laddaren för äldre sidor löstes ut innan rullningen vid öppning hade landat.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e9fe505153": {
+    "value": "Fönstret ”Direktmottagning”: på små telefoner eller med stor text bröts ”Paket: N” med en bokstav per rad; det flyttas nu till en egen rad (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_cda13c1981": {
+    "value": "Chattar: ”Markera alla som lästa” i den nya ⋮-menyn bredvid sökikonen: rensar alla märken på en gång (med en bekräftelse), praktiskt efter en import av säkerhetskopia eller ett långt uppehåll (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_3707d5c971": {
+    "value": "Fliken Noder räknar inte längre om i bakgrunden för varje inkommande paket (rapporterat av en testare) (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_01a054b4fa": {
+    "value": "iOS: nodens detaljer. Ett tryck var som helst på raden ”Advert · Uppdatera sessionen” (även på ”Advert”) öppnade repeaterns inloggningsfönster, eftersom en listrad vidarebefordrar sitt tryck till radens knapp; nu gör bara själva knappen ”Uppdatera sessionen” det.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_aa9e8ea320": {
+    "value": "Fönstret för direktmottagning (tryck på signalchipet i Chattar) har gjorts om: en infoutrad högst upp och en rad per repeater som förblir justerad oavsett identifierarens längd (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_19f9f95b23": {
+    "value": "Direktmottagning: varje rad visar tidpunkten för senast hörd och ett antal ”Paket: N” och expanderas till de senaste 5 paketen med ett kopierbart paket-ID; högst 10 repeaterrader, och en repeater som bara är känd under en kort, tvetydig identifierare markeras som sådan (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_52932e0159": {
+    "value": "En direktmeddelandekonversation kunde förlora dina egna skickade meddelanden: om motpartens nod annonserades igen som icke-person (till exempel växlad till repeaterläge) raderade den periodiska städningen av lösa meddelanden hela konversationen med dem, inklusive det du hade skickat. Nu tas bara meddelanden bort som du har tagit emot, aldrig de du har skickat (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_0a1bddfa5b": {
+    "value": "Täckning på telefoner utan nätverksplatsleverantör (GrapheneOS, eller Googles platsnoggrannhet avstängd): sedan 0.7.2 avvisades varje GPS-fix och inget samlades in (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_b54184520e": {
+    "value": "Täckning: på de telefonerna räknas live-GPS-fixar (egna eller från andra appar) åter, kontrollen av den saknade leverantören körs nu en gång per två minuter i stället för var 15:e sekund, och statusen för Täckningsuppladdning nämner den saknade nätverksplatsen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_33a79e537a": {
+    "value": "Android: att öppna en chatt med olästa meddelanden hamnar åter på avdelaren ”Nya meddelanden” och stannar där. Sedan en tidigare rättning för att följa nya meddelanden kunde den hoppa direkt till det senaste meddelandet och dölja avdelaren.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_35c8ef8140": {
+    "value": "Repeater- / rumsserverförfrågningar om åtkomstlistan eller ägarinformation misslyckas nu direkt när noden avvisar sändningen, i stället för att snurra i upp till 25 till 60 s (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e6ecf6c24f": {
+    "value": "Community-regler vid första start: en kort uppsättning regler (ingen trakasserier, hat, hot, olagligt innehåll eller spam) som måste godkännas innan appen kan användas; kan läsas igen under Inställningar > Community-regler (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_690208c1d3": {
+    "value": "Blockera en direktmeddelandekontakt (via publik nyckel) utöver kanalavsändare; blockerade kontakter försvinner från chattlistan, räknare för olästa och aviseringar tills de avblockeras. Inställningar > Blockerade användare listar nu båda (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_e30657a12b": {
+    "value": "Android: appen skriver inte längre en diagnostisk loggfil (`kiekr-diagnose.txt`) till din mapp Nedladdningar vid varje start; den som blev kvar tas bort en gång. Loggar finns fortfarande under Inställningar > Hjälp och support > Dela loggar.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_6673933316": {
+    "value": "Android: telefonen förblir inte längre vaken hela natten över en Bluetooth-länk, så batteriet töms inte längre över natten. Sedan 0.7.1 höll anslutningstjänsten CPU:n vaken hela tiden; nu gör den det bara medan en Wi-Fi-companion är ansluten, det enda fall som behöver det.",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "changelog_entry_96539b3240": {
+    "value": "En kontakt som du har tagit bort förblir borttagen efter en återställning av säkerhetskopia: markörerna som minns borttagningen följer med i säkerhetskopian, så en import i läget Ersätt (eller en companion-advert som kommer efteråt) kan inte längre få tillbaka den (iOS + Android).",
     "_ai": true,
     "_seeded": "2026-12-13"
   }
