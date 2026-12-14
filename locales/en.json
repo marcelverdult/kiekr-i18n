@@ -3,7 +3,7 @@
     "language": "en",
     "managed_by": "kiekr-team",
     "name": "English",
-    "updated": "2026-12-13"
+    "updated": "2026-12-14"
   },
   "add_channel_duplicate_key": "This key already belongs to \"%1$s\".",
   "add_channel_generate_key": "Generate random key",
@@ -2826,7 +2826,6 @@
   "nodes_detail_region_unscoped_footer": "Flood messages to this contact go out without a region, even when your node has a default region.",
   "chat_scope_unscoped": "without region (channel setting)",
   "chat_menu_reply_without_region": "Reply without region",
-  "nodes_autoadd_banner_device_differs": "Your node uses different auto-add settings.",
   "nodes_autoadd_banner_device_ignores_filter": "Your node adds every advert type on its own, so the type filter does not apply there.",
   "nodes_autoadd_banner_hops_direct": "Only nodes heard directly.",
   "nodes_autoadd_banner_hops_limit": "Hop limit: %1$d",
@@ -3739,5 +3738,8 @@
   "changelog_entry_e30657a12b": "Android: the app no longer writes a diagnostic log file (`kiekr-diagnose.txt`) to your Downloads folder on every launch; the one it left behind is removed once. Logs are still available under Settings > Help & support > Share logs.",
   "changelog_entry_6673933316": "Android: the phone no longer stays awake all night over a Bluetooth link, so the battery no longer drains overnight. Since 0.7.1 the connection service kept the CPU awake all the time; it now does so only while a Wi-Fi companion is connected, the one case that needs it.",
   "changelog_entry_96539b3240": "A contact you deleted now stays deleted after a backup restore: the markers that remember the deletion travel in the backup, so a Replace-mode import (or a companion advert arriving afterward) can no longer bring it back (iOS + Android).",
-  "chat_detail_show_repeat_on_map": "Show this repeat on map"
+  "chat_detail_show_repeat_on_map": "Show this repeat on map",
+  "sharing_observer_confirm_title": "Switch to Observer?",
+  "sharing_identity_sheet_note": "Your IATA code is the 3-letter code of your nearest airport (e.g. HAM). The observer name appears next to your packets and always starts with “KiekR_”.",
+  "nodes_autoadd_banner_changed_elsewhere": "Your node's auto-add settings were changed by another app."
 }

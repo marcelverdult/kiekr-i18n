@@ -3,7 +3,7 @@
     "language": "it",
     "name": "Italiano",
     "managed_by": "community",
-    "updated": "2026-12-13"
+    "updated": "2026-12-14"
   },
   "add_channel_duplicate_key": {
     "value": "Questa chiave appartiene già a \"%1$s\".",
@@ -5468,7 +5468,7 @@
     "_seeded": "2026-07-01"
   },
   "settings_pathlookup_cache_footer": {
-    "value": "Aiuto all'apprendimento persistente per i casi di collisione dei prefissi: una volta che il selezionatore deterministico ha scelto un vincitore, la terna (prefisso, hop, chiave pubblica) viene aggiornata in modo che il successivo caso di parità con lo stesso prefisso venga risolto allo stesso modo.\n\nTTL della cache: per quanto tempo una voce rimane attiva senza essere riutilizzata. Impostazione predefinita: 30 giorni, intervallo: 1..=180.\n\nMargine di spareggio: quanto devono essere vicine le metriche di due candidati (in %%) prima che la cache risolva il pareggio. 0 disabilita il fallback della cache (si qualificano solo i pareggi esatti); 20 è il limite massimo. Impostazione predefinita 5 %.",
+    "value": "Aiuto all'apprendimento persistente per i casi di collisione dei prefissi: una volta che il selezionatore deterministico ha scelto un vincitore, la terna (prefisso, hop, chiave pubblica) viene aggiornata in modo che il successivo caso di parità con lo stesso prefisso venga risolto allo stesso modo.\n\nTTL della cache: per quanto tempo una voce rimane attiva senza essere riutilizzata. Impostazione predefinita: 30 giorni, intervallo: 1..=180.\n\nMargine di spareggio: quanto devono essere vicine le metriche di due candidati (in %%) prima che la cache risolva il pareggio. 0 disabilita il fallback della cache (si qualificano solo i pareggi esatti); 20 è il limite massimo. Impostazione predefinita 5 %%.",
     "_human": true
   },
   "settings_pathlookup_cache_header": {
@@ -12696,11 +12696,6 @@
     "_ai": true,
     "_seeded": "2026-10-28"
   },
-  "nodes_autoadd_banner_device_differs": {
-    "value": "Il tuo nodo usa impostazioni di aggiunta automatica diverse.",
-    "_ai": true,
-    "_seeded": "2026-10-29"
-  },
   "nodes_autoadd_banner_device_ignores_filter": {
     "value": "Il tuo nodo aggiunge da solo ogni tipo di advert, quindi il filtro dei tipi lì non si applica.",
     "_ai": true,
@@ -17026,5 +17021,20 @@
     "value": "Mostra questa ripetizione sulla mappa",
     "_ai": true,
     "_seeded": "2026-12-13"
+  },
+  "sharing_observer_confirm_title": {
+    "value": "Passare a Observer?",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "sharing_identity_sheet_note": {
+    "value": "Il tuo codice IATA è il codice di 3 lettere dell’aeroporto più vicino (ad es. HAM). Il nome dell’observer compare accanto ai tuoi pacchetti e inizia sempre con «KiekR_».",
+    "_ai": true,
+    "_seeded": "2026-12-13"
+  },
+  "nodes_autoadd_banner_changed_elsewhere": {
+    "value": "Le impostazioni di aggiunta automatica del tuo nodo sono state cambiate da un'altra app.",
+    "_ai": true,
+    "_seeded": "2026-12-14"
   }
 }
