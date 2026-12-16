@@ -18647,5 +18647,185 @@
     "value": "Itt nem lehet vezérlő- vagy láthatatlan karakter, az opciókban pedig nem lehet szóköz és vessző.",
     "_ai": true,
     "_seeded": "2026-12-15"
+  },
+  "nodes_region_def_menu": {
+    "value": "Fa létrehozása egyszerre",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_title": {
+    "value": "Fa létrehozása",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_input_label": {
+    "value": "Fa: soronként egy régió, az alrégiók behúzva, mint a region kimenetében",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_summary": {
+    "value": "Régiók: %1$d. Parancsok: %2$d. A mentés külön lépés marad.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_table": {
+    "value": "Táblázat utána: %1$d / %2$d régió.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_preview_header": {
+    "value": "Előnézet (még semmi sem lett elküldve)",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_existing": {
+    "value": "Már az átjátszón vannak: %1$s. Újra beállítódnak, és átveszik a flood jelzőt a fádból. A fában nem szereplő régiók változatlanok maradnak.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_moved": {
+    "value": "Új szülőt kapnak: %1$s.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_send": {
+    "value": "Parancsok küldése (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_progress": {
+    "value": "Parancs küldése: %1$d / %2$d",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_progress_hint": {
+    "value": "A következő parancs csak a válasz után megy ki. A Mégse a következő parancs előtt leállít.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_cancelled": {
+    "value": "Leállítva a(z) %1$d. parancs után (összesen: %2$d). A többi nem lett elküldve.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_failed": {
+    "value": "A(z) %1$d. parancs sikertelen (összesen: %2$d): %3$s",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_failed_hint": {
+    "value": "Az előtte lévő parancsok aktívak az átjátszón, de nincsenek mentve, és újraindításkor elvesznek. Semmi sem mentődik automatikusan. A „Fa újraolvasása” a valós állapotot mutatja.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_retry_from": {
+    "value": "Újra a(z) %1$d. parancstól",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_reread": {
+    "value": "Fa újraolvasása",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_done": {
+    "value": "Elfogadott parancsok: %1$d. Még nincs mentve, koppints a Mentés gombra.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_empty": {
+    "value": "A szöveg nem tartalmaz régiót.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_not_a_tree": {
+    "value": "A sorok nem alkotnak fát.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_bad_indent": {
+    "value": "A(z) %1$d. sor két szint között van behúzva. Minden szintet ugyanannyira húzz be, szóközökkel.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_duplicate": {
+    "value": "A(z) %1$s név kétszer szerepel a fában.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_table_full": {
+    "value": "Az átjátszó táblázatában ezután %1$d régió lenne. Legfeljebb %2$d fér bele.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_bad_name": {
+    "value": "A(z) %1$s nem érvényes régiónév.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_bad_name_def": {
+    "value": "A(z) %1$s név olyan karaktert tartalmaz, amelyet a region def nem tud átvinni (| vagy ,). Az egyes parancsok ettől még működnek.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_too_long": {
+    "value": "A(z) %1$s útvonala túl hosszú egyetlen parancssorhoz. Az egyes parancsok ettől még működnek.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_fallback_title": {
+    "value": "Helyette egyes parancsok",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_fallback_body": {
+    "value": "Parancsok: %1$d (régiónként egy region put, utána flood és home). Egy koppintás egymás után elküldi őket.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_send_fallback": {
+    "value": "Egyes parancsok küldése (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_no_def": {
+    "value": "Az átjátszó nem ismeri a region def parancsot (1.16 alatti firmware?). Az egyes parancsok ugyanezt teszik.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_change_tree": {
+    "value": "Fa módosítása",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_waiting": {
+    "value": "vár",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_running": {
+    "value": "küldés alatt",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_ok": {
+    "value": "elfogadva",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_failed": {
+    "value": "sikertelen",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_skipped": {
+    "value": "kihagyva",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_bytes": {
+    "value": "%1$d B",
+    "_ai": true,
+    "_seeded": "2026-12-16"
   }
 }

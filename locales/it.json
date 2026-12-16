@@ -17301,5 +17301,185 @@
     "value": "Qui niente caratteri di controllo o invisibili, e opzioni senza spazi né virgole.",
     "_ai": true,
     "_seeded": "2026-12-15"
+  },
+  "nodes_region_def_menu": {
+    "value": "Crea l'albero in un colpo solo",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_title": {
+    "value": "Crea albero",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_input_label": {
+    "value": "Albero: una regione per riga, sottoregioni rientrate come nell'output di region",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_summary": {
+    "value": "Regioni: %1$d. Comandi: %2$d. Il salvataggio resta un passaggio separato.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_table": {
+    "value": "Tabella dopo: %1$d di %2$d regioni.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_preview_header": {
+    "value": "Anteprima (non è ancora stato inviato nulla)",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_existing": {
+    "value": "Già sul ripetitore: %1$s. Vengono reimpostate e prendono il flag flood dal tuo albero. Le regioni che non sono nell'albero restano come sono.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_moved": {
+    "value": "Ricevono un nuovo genitore: %1$s.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_send": {
+    "value": "Invia comandi (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_progress": {
+    "value": "Invio del comando %1$d di %2$d in corso",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_progress_hint": {
+    "value": "Il comando successivo parte solo dopo la risposta. Annulla si ferma prima del comando successivo.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_cancelled": {
+    "value": "Interrotto dopo il comando %1$d di %2$d. Il resto non è stato inviato.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_failed": {
+    "value": "Comando %1$d di %2$d non riuscito: %3$s",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_failed_hint": {
+    "value": "I comandi precedenti sono attivi sul ripetitore ma non salvati, e un riavvio li scarta. Niente viene salvato automaticamente. «Rileggi albero» mostra lo stato reale.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_retry_from": {
+    "value": "Riprova dal comando %1$d",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_reread": {
+    "value": "Rileggi albero",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_done": {
+    "value": "Comandi accettati: %1$d. Non ancora salvato, tocca Salva.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_empty": {
+    "value": "Il testo non contiene nessuna regione.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_not_a_tree": {
+    "value": "Le righe non formano un albero.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_bad_indent": {
+    "value": "La riga %1$d è rientrata tra due livelli. Rientra ogni livello della stessa misura, con spazi.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_duplicate": {
+    "value": "Il nome %1$s compare due volte nell'albero.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_table_full": {
+    "value": "Dopo questa operazione la tabella del ripetitore conterrebbe %1$d regioni. Ne accetta al massimo %2$d.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_bad_name": {
+    "value": "Il nome %1$s non è un nome di regione valido.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_bad_name_def": {
+    "value": "Il nome %1$s contiene un carattere che region def non può trasportare (| o ,). I singoli comandi funzionano comunque.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_too_long": {
+    "value": "Il percorso di %1$s è troppo lungo per una riga di comando. I singoli comandi funzionano comunque.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_fallback_title": {
+    "value": "Invece, comandi singoli",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_fallback_body": {
+    "value": "Comandi: %1$d (un region put per regione, poi flood e home). Un tocco li invia uno dopo l'altro.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_send_fallback": {
+    "value": "Invia comandi singoli (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_no_def": {
+    "value": "Il ripetitore non conosce region def (firmware precedente alla 1.16?). I comandi singoli fanno lo stesso.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_change_tree": {
+    "value": "Modifica albero",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_waiting": {
+    "value": "in attesa",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_running": {
+    "value": "in invio",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_ok": {
+    "value": "accettato",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_failed": {
+    "value": "non riuscito",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_skipped": {
+    "value": "saltato",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_bytes": {
+    "value": "%1$d B",
+    "_ai": true,
+    "_seeded": "2026-12-16"
   }
 }

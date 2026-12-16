@@ -18647,5 +18647,185 @@
     "value": "Här inga styrtecken eller osynliga tecken, och alternativ utan mellanslag och kommatecken.",
     "_ai": true,
     "_seeded": "2026-12-15"
+  },
+  "nodes_region_def_menu": {
+    "value": "Skapa träd på en gång",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_title": {
+    "value": "Skapa träd",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_input_label": {
+    "value": "Träd: en region per rad, underregioner indragna som i utdata från region",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_summary": {
+    "value": "Regioner: %1$d. Kommandon: %2$d. Att spara förblir ett eget steg.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_table": {
+    "value": "Tabell efteråt: %1$d av %2$d regioner.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_preview_header": {
+    "value": "Förhandsvisning (inget har skickats ännu)",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_existing": {
+    "value": "Finns redan på repeatern: %1$s. De sätts på nytt och tar över flood-flaggan från ditt träd. Regioner som inte finns i trädet förblir som de är.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_moved": {
+    "value": "Får en ny överordnad: %1$s.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_send": {
+    "value": "Skicka kommandon (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_progress": {
+    "value": "Kommando %1$d av %2$d skickas",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_progress_hint": {
+    "value": "Nästa kommando går ut först efter svaret. Avbryt stoppar före nästa kommando.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_cancelled": {
+    "value": "Stoppat efter kommando %1$d av %2$d. Resten skickades inte.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_failed": {
+    "value": "Kommando %1$d av %2$d misslyckades: %3$s",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_failed_hint": {
+    "value": "Kommandona före det är aktiva på repeatern men inte sparade, och en omstart förkastar dem. Inget sparas automatiskt. ”Läs trädet igen” visar det verkliga läget.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_retry_from": {
+    "value": "Försök igen från kommando %1$d",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_reread": {
+    "value": "Läs trädet igen",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_done": {
+    "value": "Kommandon godkända: %1$d. Inte sparat än, tryck på Spara.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_empty": {
+    "value": "Texten innehåller ingen region.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_not_a_tree": {
+    "value": "Raderna bildar inget träd.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_bad_indent": {
+    "value": "Rad %1$d är indragen mellan två nivåer. Dra in varje nivå lika långt, med mellanslag.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_duplicate": {
+    "value": "Namnet %1$s förekommer två gånger i trädet.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_table_full": {
+    "value": "Repeaterns tabell skulle efteråt innehålla %1$d regioner. Den rymmer högst %2$d.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_bad_name": {
+    "value": "Namnet %1$s är inget giltigt regionnamn.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_bad_name_def": {
+    "value": "Namnet %1$s har ett tecken som region def inte kan bära (| eller ,). Enskilda kommandon fungerar ändå.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_too_long": {
+    "value": "Sökvägen för %1$s är för lång för en kommandorad. Enskilda kommandon fungerar ändå.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_fallback_title": {
+    "value": "Enskilda kommandon i stället",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_fallback_body": {
+    "value": "Kommandon: %1$d (ett region put per region, sedan flood och home). Ett tryck skickar dem efter varandra.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_send_fallback": {
+    "value": "Skicka enskilda kommandon (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_no_def": {
+    "value": "Repeatern känner inte till region def (firmware äldre än 1.16?). De enskilda kommandona gör samma sak.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_change_tree": {
+    "value": "Ändra trädet",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_waiting": {
+    "value": "väntar",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_running": {
+    "value": "skickas",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_ok": {
+    "value": "godkänt",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_failed": {
+    "value": "misslyckades",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_skipped": {
+    "value": "överhoppat",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_bytes": {
+    "value": "%1$d B",
+    "_ai": true,
+    "_seeded": "2026-12-16"
   }
 }

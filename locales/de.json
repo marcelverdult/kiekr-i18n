@@ -15536,5 +15536,149 @@
   "cli_custom_err_param_chars": {
     "value": "Hier keine Steuer- oder unsichtbaren Zeichen, Optionen ohne Leerzeichen und Komma.",
     "_human": true
+  },
+  "nodes_region_def_menu": {
+    "value": "Baum auf einmal anlegen",
+    "_human": true
+  },
+  "nodes_region_def_title": {
+    "value": "Baum anlegen",
+    "_human": true
+  },
+  "nodes_region_def_input_label": {
+    "value": "Baum: eine Region pro Zeile, Unterregionen eingerückt wie in der Ausgabe von region",
+    "_human": true
+  },
+  "nodes_region_def_summary": {
+    "value": "Regionen: %1$d. Befehle: %2$d. Speichern bleibt ein eigener Schritt.",
+    "_human": true
+  },
+  "nodes_region_def_table": {
+    "value": "Tabelle danach: %1$d von %2$d Regionen.",
+    "_human": true
+  },
+  "nodes_region_def_preview_header": {
+    "value": "Vorschau (noch nichts gesendet)",
+    "_human": true
+  },
+  "nodes_region_def_existing": {
+    "value": "Schon vorhanden: %1$s. Sie werden neu gesetzt und übernehmen das Flood-Flag aus deinem Baum. Regionen, die nicht im Baum stehen, bleiben unverändert.",
+    "_human": true
+  },
+  "nodes_region_def_moved": {
+    "value": "Bekommen eine neue Elternregion: %1$s.",
+    "_human": true
+  },
+  "nodes_region_def_send": {
+    "value": "Befehle senden (%1$d)",
+    "_human": true
+  },
+  "nodes_region_def_progress": {
+    "value": "Befehl %1$d von %2$d wird gesendet",
+    "_human": true
+  },
+  "nodes_region_def_progress_hint": {
+    "value": "Der nächste Befehl geht erst nach der Antwort raus. Abbrechen stoppt vor dem nächsten Befehl.",
+    "_human": true
+  },
+  "nodes_region_def_cancelled": {
+    "value": "Nach Befehl %1$d von %2$d gestoppt. Der Rest wurde nicht gesendet.",
+    "_human": true
+  },
+  "nodes_region_def_failed": {
+    "value": "Befehl %1$d von %2$d fehlgeschlagen: %3$s",
+    "_human": true
+  },
+  "nodes_region_def_failed_hint": {
+    "value": "Die Befehle davor gelten auf dem Repeater, sind aber nicht gespeichert, ein Neustart verwirft sie. Nichts wird automatisch gespeichert. „Baum neu lesen“ zeigt den echten Stand.",
+    "_human": true
+  },
+  "nodes_region_def_retry_from": {
+    "value": "Ab Befehl %1$d wiederholen",
+    "_human": true
+  },
+  "nodes_region_def_reread": {
+    "value": "Baum neu lesen",
+    "_human": true
+  },
+  "nodes_region_def_done": {
+    "value": "Befehle angenommen: %1$d. Noch nicht gespeichert, tippe auf Speichern.",
+    "_human": true
+  },
+  "nodes_region_def_refuse_empty": {
+    "value": "Der Text enthält keine Region.",
+    "_human": true
+  },
+  "nodes_region_def_refuse_not_a_tree": {
+    "value": "Die Zeilen ergeben keinen Baum.",
+    "_human": true
+  },
+  "nodes_region_def_refuse_bad_indent": {
+    "value": "Zeile %1$d ist zwischen zwei Ebenen eingerückt. Jede Ebene gleich weit einrücken, mit Leerzeichen.",
+    "_human": true
+  },
+  "nodes_region_def_refuse_duplicate": {
+    "value": "Der Name %1$s steht zweimal im Baum.",
+    "_human": true
+  },
+  "nodes_region_def_refuse_table_full": {
+    "value": "Die Tabelle des Repeaters hätte danach %1$d Regionen. Sie fasst höchstens %2$d.",
+    "_human": true
+  },
+  "nodes_region_def_refuse_bad_name": {
+    "value": "Der Name %1$s ist kein gültiger Regionsname.",
+    "_human": true
+  },
+  "nodes_region_def_refuse_bad_name_def": {
+    "value": "Der Name %1$s enthält ein Zeichen, das region def nicht tragen kann (| oder ,). Einzelbefehle gehen trotzdem.",
+    "_human": true
+  },
+  "nodes_region_def_refuse_too_long": {
+    "value": "Der Pfad von %1$s ist zu lang für eine Befehlszeile. Einzelbefehle gehen trotzdem.",
+    "_human": true
+  },
+  "nodes_region_def_fallback_title": {
+    "value": "Einzelbefehle statt dessen",
+    "_human": true
+  },
+  "nodes_region_def_fallback_body": {
+    "value": "Befehle: %1$d (ein region put je Region, dann Flood und Home). Ein Tipp sendet sie nacheinander.",
+    "_human": true
+  },
+  "nodes_region_def_send_fallback": {
+    "value": "Einzelbefehle senden (%1$d)",
+    "_human": true
+  },
+  "nodes_region_def_no_def": {
+    "value": "Der Repeater kennt region def nicht (Firmware unter 1.16?). Die Einzelbefehle machen dasselbe.",
+    "_human": true
+  },
+  "nodes_region_def_change_tree": {
+    "value": "Baum ändern",
+    "_human": true
+  },
+  "nodes_region_def_state_waiting": {
+    "value": "wartet",
+    "_human": true
+  },
+  "nodes_region_def_state_running": {
+    "value": "wird gesendet",
+    "_human": true
+  },
+  "nodes_region_def_state_ok": {
+    "value": "angenommen",
+    "_human": true
+  },
+  "nodes_region_def_state_failed": {
+    "value": "fehlgeschlagen",
+    "_human": true
+  },
+  "nodes_region_def_state_skipped": {
+    "value": "übersprungen",
+    "_human": true
+  },
+  "nodes_region_def_bytes": {
+    "value": "%1$d B",
+    "_human": true
   }
 }

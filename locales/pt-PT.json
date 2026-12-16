@@ -18653,5 +18653,185 @@
     "value": "Aqui sem carateres de controlo ou invisíveis, e opções sem espaços nem vírgulas.",
     "_ai": true,
     "_seeded": "2026-12-15"
+  },
+  "nodes_region_def_menu": {
+    "value": "Criar árvore de uma só vez",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_title": {
+    "value": "Criar árvore",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_input_label": {
+    "value": "Árvore: uma região por linha, sub-regiões com avanço como na saída de region",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_summary": {
+    "value": "Regiões: %1$d. Comandos: %2$d. Guardar continua a ser um passo separado.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_table": {
+    "value": "Tabela depois: %1$d de %2$d regiões.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_preview_header": {
+    "value": "Pré-visualização (ainda não foi enviado nada)",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_existing": {
+    "value": "Já no repetidor: %1$s. São definidas de novo e assumem a flag flood da tua árvore. As regiões que não estão na árvore ficam como estão.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_moved": {
+    "value": "Recebem um novo pai: %1$s.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_send": {
+    "value": "Enviar comandos (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_progress": {
+    "value": "A enviar o comando %1$d de %2$d",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_progress_hint": {
+    "value": "O comando seguinte só sai depois da resposta. Cancelar para antes do comando seguinte.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_cancelled": {
+    "value": "Parou após o comando %1$d de %2$d. O resto não foi enviado.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_failed": {
+    "value": "O comando %1$d de %2$d falhou: %3$s",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_failed_hint": {
+    "value": "Os comandos anteriores estão ativos no repetidor, mas não estão guardados, e um reinício descarta-os. Nada é guardado automaticamente. «Reler árvore» mostra o estado real.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_retry_from": {
+    "value": "Tentar novamente a partir do comando %1$d",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_reread": {
+    "value": "Reler árvore",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_done": {
+    "value": "Comandos aceites: %1$d. Ainda não guardado, toca em Guardar.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_empty": {
+    "value": "O texto não tem nenhuma região.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_not_a_tree": {
+    "value": "As linhas não formam uma árvore.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_bad_indent": {
+    "value": "A linha %1$d tem avanço entre dois níveis. Usa o mesmo avanço em cada nível, com espaços.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_duplicate": {
+    "value": "O nome %1$s aparece duas vezes na árvore.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_table_full": {
+    "value": "Depois disto, a tabela do repetidor teria %1$d regiões. Comporta no máximo %2$d.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_bad_name": {
+    "value": "O nome %1$s não é um nome de região válido.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_bad_name_def": {
+    "value": "O nome %1$s tem um caráter que o region def não consegue transportar (| ou ,). Os comandos individuais continuam a funcionar.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_too_long": {
+    "value": "O caminho de %1$s é demasiado longo para uma linha de comando. Os comandos individuais continuam a funcionar.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_fallback_title": {
+    "value": "Comandos individuais em vez disso",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_fallback_body": {
+    "value": "Comandos: %1$d (um region put por região, depois flood e home). Um toque envia-os um a seguir ao outro.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_send_fallback": {
+    "value": "Enviar comandos individuais (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_no_def": {
+    "value": "O repetidor não conhece region def (firmware anterior à 1.16?). Os comandos individuais fazem o mesmo.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_change_tree": {
+    "value": "Alterar árvore",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_waiting": {
+    "value": "em espera",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_running": {
+    "value": "a ser enviado",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_ok": {
+    "value": "aceite",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_failed": {
+    "value": "falhou",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_skipped": {
+    "value": "ignorado",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_bytes": {
+    "value": "%1$d B",
+    "_ai": true,
+    "_seeded": "2026-12-16"
   }
 }

@@ -17425,5 +17425,185 @@
     "value": "Ici, ni caractères de contrôle ni caractères invisibles, et des options sans espaces ni virgules.",
     "_ai": true,
     "_seeded": "2026-12-15"
+  },
+  "nodes_region_def_menu": {
+    "value": "Créer l'arbre d'un coup",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_title": {
+    "value": "Créer l'arbre",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_input_label": {
+    "value": "Arbre : une région par ligne, sous-régions en retrait comme dans la sortie de region",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_summary": {
+    "value": "Régions : %1$d. Commandes : %2$d. L'enregistrement reste une étape à part.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_table": {
+    "value": "Table ensuite : %1$d sur %2$d régions.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_preview_header": {
+    "value": "Aperçu (rien n'est encore envoyé)",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_existing": {
+    "value": "Déjà sur le répéteur : %1$s. Elles sont redéfinies et reprennent l'indicateur Flood de ton arbre. Les régions qui ne sont pas dans l'arbre restent telles quelles.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_moved": {
+    "value": "Reçoivent un nouveau parent : %1$s.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_send": {
+    "value": "Envoyer les commandes (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_progress": {
+    "value": "Envoi de la commande %1$d sur %2$d",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_progress_hint": {
+    "value": "La commande suivante part seulement après la réponse. Annuler s'arrête avant la commande suivante.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_cancelled": {
+    "value": "Arrêté après la commande %1$d sur %2$d. Le reste n'a pas été envoyé.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_failed": {
+    "value": "La commande %1$d sur %2$d a échoué : %3$s",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_failed_hint": {
+    "value": "Les commandes précédentes sont actives sur le répéteur mais non enregistrées, et un redémarrage les perd. Rien n'est enregistré automatiquement. « Relire l'arbre » affiche l'état réel.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_retry_from": {
+    "value": "Réessayer à partir de la commande %1$d",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_reread": {
+    "value": "Relire l'arbre",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_done": {
+    "value": "Commandes acceptées : %1$d. Pas encore enregistré, touche Enregistrer.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_empty": {
+    "value": "Le texte ne contient aucune région.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_not_a_tree": {
+    "value": "Les lignes ne forment pas un arbre.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_bad_indent": {
+    "value": "La ligne %1$d est en retrait entre deux niveaux. Mets chaque niveau en retrait de la même largeur, avec des espaces.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_duplicate": {
+    "value": "Le nom %1$s apparaît deux fois dans l'arbre.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_table_full": {
+    "value": "Ensuite, la table du répéteur contiendrait %1$d régions. Elle en accepte %2$d au maximum.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_bad_name": {
+    "value": "Le nom %1$s n'est pas un nom de région valide.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_bad_name_def": {
+    "value": "Le nom %1$s contient un caractère que region def ne peut pas transporter (| ou ,). Les commandes individuelles fonctionnent quand même.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_too_long": {
+    "value": "Le chemin de %1$s est trop long pour une seule ligne de commande. Les commandes individuelles fonctionnent quand même.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_fallback_title": {
+    "value": "Commandes individuelles à la place",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_fallback_body": {
+    "value": "Commandes : %1$d (un region put par région, puis flood et home). Une touche les envoie l'une après l'autre.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_send_fallback": {
+    "value": "Envoyer les commandes individuelles (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_no_def": {
+    "value": "Le répéteur ne connaît pas region def (micrologiciel antérieur à 1.16 ?). Les commandes individuelles font la même chose.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_change_tree": {
+    "value": "Modifier l'arbre",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_waiting": {
+    "value": "en attente",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_running": {
+    "value": "en cours d'envoi",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_ok": {
+    "value": "acceptée",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_failed": {
+    "value": "échec",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_skipped": {
+    "value": "ignorée",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_bytes": {
+    "value": "%1$d o",
+    "_ai": true,
+    "_seeded": "2026-12-16"
   }
 }

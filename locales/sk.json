@@ -18658,5 +18658,185 @@
     "value": "Tu žiadne riadiace ani neviditeľné znaky a voľby bez medzier a čiarok.",
     "_ai": true,
     "_seeded": "2026-12-15"
+  },
+  "nodes_region_def_menu": {
+    "value": "Vytvoriť strom naraz",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_title": {
+    "value": "Vytvoriť strom",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_input_label": {
+    "value": "Strom: jeden región na riadok, podregióny odsadené ako vo výstupe príkazu region",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_summary": {
+    "value": "Regióny: %1$d. Príkazy: %2$d. Uloženie zostáva samostatným krokom.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_table": {
+    "value": "Tabuľka potom: %1$d z %2$d regiónov.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_preview_header": {
+    "value": "Náhľad (zatiaľ nič nebolo odoslané)",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_existing": {
+    "value": "Už na opakovači: %1$s. Nastavia sa znova a prevezmú príznak flood z tvojho stromu. Regióny, ktoré v strome nie sú, zostanú nezmenené.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_moved": {
+    "value": "Dostanú nového rodiča: %1$s.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_send": {
+    "value": "Odoslať príkazy (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_progress": {
+    "value": "Odosiela sa príkaz %1$d z %2$d",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_progress_hint": {
+    "value": "Ďalší príkaz odíde až po odpovedi. Zrušiť zastaví pred ďalším príkazom.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_cancelled": {
+    "value": "Zastavené po príkaze %1$d z %2$d. Zvyšok nebol odoslaný.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_failed": {
+    "value": "Príkaz %1$d z %2$d zlyhal: %3$s",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_failed_hint": {
+    "value": "Predchádzajúce príkazy sú na opakovači aktívne, ale nie sú uložené, a reštart ich zahodí. Nič sa neukladá automaticky. „Znova načítať strom“ ukáže skutočný stav.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_retry_from": {
+    "value": "Skúsiť znova od príkazu %1$d",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_reread": {
+    "value": "Znova načítať strom",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_done": {
+    "value": "Prijaté príkazy: %1$d. Zatiaľ neuložené, ťukni na Uložiť.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_empty": {
+    "value": "Text neobsahuje žiadny región.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_not_a_tree": {
+    "value": "Riadky netvoria strom.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_bad_indent": {
+    "value": "Riadok %1$d je odsadený medzi dvoma úrovňami. Odsaď každú úroveň rovnako, medzerami.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_duplicate": {
+    "value": "Názov %1$s je v strome dvakrát.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_table_full": {
+    "value": "Tabuľka opakovača by potom obsahovala %1$d regiónov. Zmestí sa do nej najviac %2$d.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_bad_name": {
+    "value": "Názov %1$s nie je platný názov regiónu.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_bad_name_def": {
+    "value": "Názov %1$s obsahuje znak, ktorý region def neprenesie (| alebo ,). Jednotlivé príkazy fungujú aj tak.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_too_long": {
+    "value": "Cesta k %1$s je na jeden príkazový riadok príliš dlhá. Jednotlivé príkazy fungujú aj tak.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_fallback_title": {
+    "value": "Namiesto toho jednotlivé príkazy",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_fallback_body": {
+    "value": "Príkazy: %1$d (jeden region put na región, potom flood a home). Jedným ťuknutím sa odošlú jeden po druhom.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_send_fallback": {
+    "value": "Odoslať jednotlivé príkazy (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_no_def": {
+    "value": "Opakovač region def nepozná (firmware starší ako 1.16?). Jednotlivé príkazy robia to isté.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_change_tree": {
+    "value": "Zmeniť strom",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_waiting": {
+    "value": "čaká",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_running": {
+    "value": "odosiela sa",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_ok": {
+    "value": "prijaté",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_failed": {
+    "value": "zlyhalo",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_skipped": {
+    "value": "preskočené",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_bytes": {
+    "value": "%1$d B",
+    "_ai": true,
+    "_seeded": "2026-12-16"
   }
 }

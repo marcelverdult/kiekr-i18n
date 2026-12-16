@@ -18647,5 +18647,185 @@
     "value": "Tähän ei ohjaus- tai näkymättömiä merkkejä, ja valinnoissa ei välilyöntejä eikä pilkkuja.",
     "_ai": true,
     "_seeded": "2026-12-15"
+  },
+  "nodes_region_def_menu": {
+    "value": "Luo puu kerralla",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_title": {
+    "value": "Luo puu",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_input_label": {
+    "value": "Puu: yksi alue per rivi, aliset alueet sisennettyinä kuten region-komennon tulosteessa",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_summary": {
+    "value": "Alueita: %1$d. Komentoja: %2$d. Tallennus on edelleen oma vaiheensa.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_table": {
+    "value": "Taulukko jälkeenpäin: %1$d/%2$d aluetta.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_preview_header": {
+    "value": "Esikatselu (mitään ei ole vielä lähetetty)",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_existing": {
+    "value": "Jo toistimessa: %1$s. Ne asetetaan uudelleen ja ne ottavat flood-lipun puustasi. Alueet, jotka eivät ole puussa, pysyvät ennallaan.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_moved": {
+    "value": "Saavat uuden ylätason: %1$s.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_send": {
+    "value": "Lähetä komennot (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_progress": {
+    "value": "Komentoa %1$d/%2$d lähetetään",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_progress_hint": {
+    "value": "Seuraava komento lähtee vasta vastauksen jälkeen. Peruuta pysäyttää ennen seuraavaa komentoa.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_cancelled": {
+    "value": "Pysäytetty komennon %1$d/%2$d jälkeen. Loppuja ei lähetetty.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_failed": {
+    "value": "Komento %1$d/%2$d epäonnistui: %3$s",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_failed_hint": {
+    "value": "Aiemmat komennot ovat voimassa toistimessa mutta tallentamatta, ja uudelleenkäynnistys hylkää ne. Mitään ei tallenneta automaattisesti. ”Lue puu uudelleen” näyttää todellisen tilan.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_retry_from": {
+    "value": "Yritä uudelleen komennosta %1$d",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_reread": {
+    "value": "Lue puu uudelleen",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_done": {
+    "value": "Hyväksyttyjä komentoja: %1$d. Ei vielä tallennettu, napauta Tallenna.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_empty": {
+    "value": "Tekstissä ei ole aluetta.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_not_a_tree": {
+    "value": "Rivit eivät muodosta puuta.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_bad_indent": {
+    "value": "Rivi %1$d on sisennetty kahden tason väliin. Sisennä jokainen taso yhtä paljon, välilyönneillä.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_duplicate": {
+    "value": "Nimi %1$s on puussa kahdesti.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_table_full": {
+    "value": "Toistimen taulukossa olisi tämän jälkeen %1$d aluetta. Siihen mahtuu enintään %2$d.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_bad_name": {
+    "value": "Nimi %1$s ei ole kelvollinen alueen nimi.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_bad_name_def": {
+    "value": "Nimessä %1$s on merkki, jota region def ei voi kuljettaa (| tai ,). Yksittäiset komennot toimivat silti.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_too_long": {
+    "value": "Nimen %1$s polku on liian pitkä yhdelle komentoriville. Yksittäiset komennot toimivat silti.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_fallback_title": {
+    "value": "Yksittäiset komennot sen sijaan",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_fallback_body": {
+    "value": "Komentoja: %1$d (yksi region put aluetta kohti, sitten flood ja home). Yksi napautus lähettää ne peräkkäin.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_send_fallback": {
+    "value": "Lähetä yksittäiset komennot (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_no_def": {
+    "value": "Toistin ei tunne komentoa region def (laiteohjelmisto alle 1.16?). Yksittäiset komennot tekevät saman.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_change_tree": {
+    "value": "Muuta puuta",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_waiting": {
+    "value": "odottaa",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_running": {
+    "value": "lähetetään",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_ok": {
+    "value": "hyväksytty",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_failed": {
+    "value": "epäonnistui",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_skipped": {
+    "value": "ohitettu",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_bytes": {
+    "value": "%1$d B",
+    "_ai": true,
+    "_seeded": "2026-12-16"
   }
 }

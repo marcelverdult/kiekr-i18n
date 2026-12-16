@@ -18651,5 +18651,185 @@
     "value": "Tu bez znaków sterujących i niewidocznych, a opcje bez spacji i przecinków.",
     "_ai": true,
     "_seeded": "2026-12-15"
+  },
+  "nodes_region_def_menu": {
+    "value": "Utwórz drzewo naraz",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_title": {
+    "value": "Utwórz drzewo",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_input_label": {
+    "value": "Drzewo: jeden region w wierszu, podregiony z wcięciem jak w wyniku polecenia region",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_summary": {
+    "value": "Regiony: %1$d. Polecenia: %2$d. Zapis pozostaje osobnym krokiem.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_table": {
+    "value": "Tabela potem: %1$d z %2$d regionów.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_preview_header": {
+    "value": "Podgląd (nic jeszcze nie wysłano)",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_existing": {
+    "value": "Już na przekaźniku: %1$s. Zostaną ustawione ponownie i przejmą flagę flood z twojego drzewa. Regiony, których nie ma w drzewie, pozostają bez zmian.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_moved": {
+    "value": "Dostają nowy region nadrzędny: %1$s.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_send": {
+    "value": "Wyślij polecenia (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_progress": {
+    "value": "Wysyłanie polecenia %1$d z %2$d",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_progress_hint": {
+    "value": "Następne polecenie wyjdzie dopiero po odpowiedzi. Anuluj zatrzymuje przed następnym poleceniem.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_cancelled": {
+    "value": "Zatrzymano po poleceniu %1$d z %2$d. Reszta nie została wysłana.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_failed": {
+    "value": "Polecenie %1$d z %2$d nie powiodło się: %3$s",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_failed_hint": {
+    "value": "Poprzednie polecenia działają na przekaźniku, ale nie są zapisane, a ponowne uruchomienie je odrzuca. Nic nie zapisuje się automatycznie. „Wczytaj drzewo ponownie” pokazuje prawdziwy stan.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_retry_from": {
+    "value": "Ponów od polecenia %1$d",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_reread": {
+    "value": "Wczytaj drzewo ponownie",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_done": {
+    "value": "Przyjęte polecenia: %1$d. Jeszcze nie zapisano, stuknij Zapisz.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_empty": {
+    "value": "Tekst nie zawiera żadnego regionu.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_not_a_tree": {
+    "value": "Wiersze nie tworzą drzewa.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_bad_indent": {
+    "value": "Wiersz %1$d ma wcięcie między dwoma poziomami. Wcinaj każdy poziom tak samo, spacjami.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_duplicate": {
+    "value": "Nazwa %1$s występuje w drzewie dwa razy.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_table_full": {
+    "value": "Po tym tabela przekaźnika zawierałaby %1$d regionów. Mieści najwyżej %2$d.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_bad_name": {
+    "value": "Nazwa %1$s nie jest prawidłową nazwą regionu.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_bad_name_def": {
+    "value": "Nazwa %1$s zawiera znak, którego region def nie przeniesie (| lub ,). Pojedyncze polecenia mimo to działają.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_refuse_too_long": {
+    "value": "Ścieżka dla %1$s jest za długa na jeden wiersz polecenia. Pojedyncze polecenia mimo to działają.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_fallback_title": {
+    "value": "Zamiast tego pojedyncze polecenia",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_fallback_body": {
+    "value": "Polecenia: %1$d (jeden region put na region, potem flood i home). Jedno stuknięcie wysyła je kolejno.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_send_fallback": {
+    "value": "Wyślij pojedyncze polecenia (%1$d)",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_no_def": {
+    "value": "Przekaźnik nie zna region def (firmware starszy niż 1.16?). Pojedyncze polecenia robią to samo.",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_change_tree": {
+    "value": "Zmień drzewo",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_waiting": {
+    "value": "oczekuje",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_running": {
+    "value": "wysyłane",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_ok": {
+    "value": "przyjęte",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_failed": {
+    "value": "niepowodzenie",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_state_skipped": {
+    "value": "pominięte",
+    "_ai": true,
+    "_seeded": "2026-12-16"
+  },
+  "nodes_region_def_bytes": {
+    "value": "%1$d B",
+    "_ai": true,
+    "_seeded": "2026-12-16"
   }
 }
