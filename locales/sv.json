@@ -3,7 +3,7 @@
     "language": "sv",
     "name": "Svenska",
     "managed_by": "community",
-    "updated": "2026-12-15"
+    "updated": "2026-12-17"
   },
   "add_channel_duplicate_key": {
     "value": "Den här nyckeln tillhör redan ”%1$s”.",
@@ -19027,5 +19027,85 @@
     "value": "Det gick inte att skicka inställningen till companion.",
     "_ai": true,
     "_seeded": "2026-12-16"
+  },
+  "changelog_entry_2e613212de": {
+    "value": "Sidor för repeater, rumsserver och sensor: reglaget ”Upprepningsläge” är borta, så ett enda tryck kan inte längre koppla bort en nod från meshnätet; CLI-konsolen accepterar fortfarande `set repeat` (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_886c3cea71": {
+    "value": "Återställning av säkerhetskopia: CLI-konsolen och paletten visar nu de återställda egna kommandona direkt, och en redigering efteråt skriver inte längre de gamla kommandona över dem (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_61d42cde10": {
+    "value": "Noder: adverten från din egen nod, hörd tillbaka via en repeater, lägger inte längre till din egen nod som ny kontakt och syns inte längre i nodlistan eller i dess räknare (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_d43d1b9b94": {
+    "value": "Repeatersidan: nedräkningskortet för hämtning av administratörsregioner står inte längre på 0 s i en halv minut; det räknar genom båda försöken, och när en långsam repeater överskrider nedräkningen visas ”Väntar fortfarande på svar” (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_60239b97f5": {
+    "value": "Återställning av säkerhetskopia: egna kommandon med samma namn som ett inbyggt kommando, till exempel region def, återställs inte längre, och bannern listar vilka som hoppades över (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_d076b6363d": {
+    "value": "Sidan för repeater och rumsserver: batteriplattan visar bara spänningen, procenten för den valda cellen står bredvid stapeln, plattorna ”Batteri” och ”Signal” är lika höga, och på smala skärmar eller med stor text står de under varandra så att inget värde skärs av (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_70dce031f3": {
+    "value": "Min nod: ett kort visar hur många av kontaktplatserna companion-enheten använder, en banderoll i ”Min nod” och ”Noder” visas när listan är full, och ett blad förklarar vad du kan göra, bland annat reglaget ”Skriv över äldsta kontakt” med en bekräftelse (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_5e09c13c3a": {
+    "value": "Konsol: ett delat skript kan ha med egna kommandon, importbladet listar dem och en rad under ”Mina skript” erbjuder ”Ångra”; ett standardpaket lägger till MeshCores övriga fjärrkommandon som knappar, i skript och som inskrivna kommandon (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_8923175ecb": {
+    "value": "Delning: läget ”Wardriver” heter nu ”Coverage”, när du väljer det slås bara KiekR Coverage Map på, bladet har inga inmatningsfält längre och hjälptexten är ny (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_1c462f793a": {
+    "value": "Konsol: ett eget kommando kan inte längre få namnet på ett inbyggt, paket- eller blockerat kommando, varje fall har ett eget meddelande, och storleksmeddelandet nämner båda talen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_fdf2d71909": {
+    "value": "Inställningar: det tomma sensorsegmentet är borta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_8d5366161c": {
+    "value": "Delning: när du bekräftar läget Coverage blir det tidigare läget inte längre kvar på, raden med Coverage-inställningar visas och väljaren stängs (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_6212989d3c": {
+    "value": "Konsol: ett skript som använder ett eget kommando, till exempel region def, avvisas inte längre vid import, och dess QR-kod visas igen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_93797d3e24": {
+    "value": "Karta: nodkortet visar avståndet i enheten för din region, inte längre mil på en metrisk telefon (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_c84ec1db9c": {
+    "value": "Chattar: i chattlistan skärs typchipet, till exempel \"Inte på noden\", inte längre av eller bryts mitt i ordet vid stora textstorlekar och täcker inte längre namnet; när raden är för smal flyttas chipet ner till en andra rad (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "nodes_banner_still_waiting": {
+    "value": "Väntar fortfarande på svar",
+    "_ai": true,
+    "_seeded": "2026-12-17"
   }
 }

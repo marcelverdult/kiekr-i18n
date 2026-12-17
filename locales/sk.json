@@ -3,7 +3,7 @@
     "language": "sk",
     "name": "Slovenčina",
     "managed_by": "community",
-    "updated": "2026-12-15"
+    "updated": "2026-12-17"
   },
   "add_channel_duplicate_key": {
     "value": "Tento kľúč už patrí k „%1$s“.",
@@ -19038,5 +19038,85 @@
     "value": "Nastavenie sa nepodarilo odoslať do companion.",
     "_ai": true,
     "_seeded": "2026-12-16"
+  },
+  "changelog_entry_2e613212de": {
+    "value": "Stránky opakovača, izbového servera a senzora: prepínač „Režim opakovania“ zmizol, takže jedno ťuknutie už nemôže odrezať uzol od siete mesh; konzola CLI naďalej prijíma `set repeat` (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_886c3cea71": {
+    "value": "Obnovenie zo zálohy: konzola CLI a paleta teraz hneď zobrazujú obnovené vlastné príkazy a neskoršia úprava ich už neprepíše starými príkazmi (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_61d42cde10": {
+    "value": "Uzly: advert tvojho vlastného uzla, zachytený späť cez opakovač, už nepridáva tvoj uzol ako nový kontakt a už sa nezobrazuje v zozname uzlov ani v jeho počítadlách (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_d43d1b9b94": {
+    "value": "Stránka opakovača: karta odpočtu pri načítaní administrátorských regiónov už nestojí pol minúty na 0 s; odpočítava oba pokusy, a keď pomalý opakovač odpočet presiahne, zobrazí „Stále čakám na odpoveď“ (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_60239b97f5": {
+    "value": "Obnovenie zo zálohy: vlastné príkazy pomenované ako vstavaný príkaz, napríklad region def, sa už neobnovujú a hlásenie uvádza, ktoré boli preskočené (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_d076b6363d": {
+    "value": "Stránka opakovača a izbového servera: dlaždica batérie ukazuje len napätie, percento zvoleného článku stojí vedľa ukazovateľa, dlaždice „Batéria“ a „Signál“ sú rovnako vysoké a na úzkych obrazovkách alebo pri veľkom texte stoja pod sebou, aby sa žiadna hodnota neorezala (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_70dce031f3": {
+    "value": "Môj uzol: karta ukazuje, koľko miest pre kontakty využíva companion zariadenie, banner v „Môj uzol“ a „Uzly“ sa zobrazí, keď je zoznam plný, a hárok vysvetľuje, čo môžeš urobiť, vrátane prepínača „Prepísať najstarší kontakt“ s potvrdením (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_5e09c13c3a": {
+    "value": "Konzola: zdieľaný skript môže priniesť vlastné príkazy, importný hárok ich vypisuje a riadok pod „Moje skripty“ ponúka „Vrátiť späť“; hotový balík pridáva ostatné vzdialené príkazy MeshCore ako tlačidlá, v skriptoch aj ako písané príkazy (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_8923175ecb": {
+    "value": "Zdieľanie: režim „Wardriver“ sa teraz volá „Coverage“, jeho výberom sa zapne iba KiekR Coverage Map, hárok už nemá žiadne vstupné polia a text nápovedy je nový (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_1c462f793a": {
+    "value": "Konzola: vlastný príkaz už nemôže dostať názov vstavaného, balíkového alebo blokovaného príkazu, každý prípad má vlastné hlásenie a hlásenie o veľkosti uvádza obe čísla (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_fdf2d71909": {
+    "value": "Nastavenia: prázdny segment senzorov zmizol (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_8d5366161c": {
+    "value": "Zdieľanie: potvrdenie režimu Coverage už nenecháva zapnutý predchádzajúci režim, zobrazí sa riadok nastavení Coverage a výber sa zatvorí (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_6212989d3c": {
+    "value": "Konzola: skript, ktorý používa vlastný príkaz, napríklad region def, sa pri importe už neodmieta a jeho QR kód sa opäť zobrazuje (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_93797d3e24": {
+    "value": "Mapa: karta uzla zobrazuje vzdialenosť v jednotke tvojho regiónu, už nie míle na telefóne s metrickou sústavou (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_c84ec1db9c": {
+    "value": "Čety: v zozname četov sa štítok typu, napríklad „Nie je na uzle“, pri veľkom písme už neorezáva ani nezalamuje uprostred slova a už neprekrýva meno; keď je riadok príliš úzky, štítok sa presunie na druhý riadok (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "nodes_banner_still_waiting": {
+    "value": "Stále čakám na odpoveď",
+    "_ai": true,
+    "_seeded": "2026-12-17"
   }
 }

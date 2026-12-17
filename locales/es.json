@@ -3,7 +3,7 @@
     "language": "es",
     "name": "Español",
     "managed_by": "community",
-    "updated": "2026-12-15"
+    "updated": "2026-12-17"
   },
   "add_channel_duplicate_key": {
     "value": "Esta clave ya pertenece a «%1$s».",
@@ -17768,5 +17768,85 @@
     "value": "No se pudo enviar el ajuste al companion.",
     "_ai": true,
     "_seeded": "2026-12-16"
+  },
+  "changelog_entry_2e613212de": {
+    "value": "Páginas de repetidor, servidor de sala y sensor: el interruptor «Modo de repetición» ya no existe, así que un solo toque ya no puede dejar un nodo fuera de la malla; la consola CLI sigue aceptando `set repeat` (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_886c3cea71": {
+    "value": "Restauración de copia de seguridad: la consola CLI y la paleta muestran ahora al instante los comandos propios restaurados, y una edición posterior ya no los sobrescribe con los comandos antiguos (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_61d42cde10": {
+    "value": "Nodos: el anuncio de tu propio nodo, escuchado de vuelta a través de un repetidor, ya no añade tu propio nodo como contacto nuevo y ya no aparece en la lista de nodos ni en sus contadores (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_d43d1b9b94": {
+    "value": "Página del repetidor: la tarjeta de cuenta atrás de la consulta de la región de administración ya no se queda en 0 s durante medio minuto; cuenta a lo largo de los dos intentos y, cuando un repetidor lento tarda más que la cuenta atrás, muestra «Aún esperando una respuesta» (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_60239b97f5": {
+    "value": "Restauración de copia de seguridad: los comandos propios con el nombre de un comando integrado, por ejemplo region def, ya no se restauran, y el aviso indica cuáles se omitieron (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_d076b6363d": {
+    "value": "Página del repetidor y del servidor de sala: el mosaico de batería muestra solo el voltaje, el porcentaje de la celda elegida aparece junto a la barra, los mosaicos «Batería» y «Señal» tienen la misma altura y, en pantallas estrechas o con texto grande, se colocan uno debajo del otro para que no se corte ningún valor (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_70dce031f3": {
+    "value": "Mi nodo: una tarjeta muestra cuántos de sus lugares de contacto usa el companion, aparece un aviso en Mi nodo y en Nodos cuando la lista está llena, y una hoja explica qué puedes hacer, incluido el interruptor “Sobrescribir el contacto más antiguo” con confirmación (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_5e09c13c3a": {
+    "value": "Consola: un script compartido puede traer sus propios comandos, la hoja de importación los enumera y una línea bajo Mis scripts ofrece Deshacer, y un paquete básico añade los demás comandos remotos de MeshCore como botones, en scripts y como comandos escritos (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_8923175ecb": {
+    "value": "Compartir: el modo “Wardriver” ahora se llama “Coverage”, al elegirlo se activa solo el KiekR Coverage Map, la hoja ya no tiene campos de entrada y el texto de ayuda es nuevo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_1c462f793a": {
+    "value": "Consola: un comando propio ya no puede llevar el nombre de un comando integrado, de un paquete o bloqueado, cada caso tiene su propio mensaje y el mensaje de tamaño nombra los dos números (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_fdf2d71909": {
+    "value": "Ajustes: el segmento de sensores vacío ya no aparece (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_8d5366161c": {
+    "value": "Compartir: al confirmar el modo Coverage ya no queda activado el modo anterior, aparece la fila de ajustes de Coverage y el selector se cierra (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_6212989d3c": {
+    "value": "Consola: un script que usa un comando propio, por ejemplo `region def`, ya no se rechaza al importarlo, y su código QR vuelve a mostrarse (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_93797d3e24": {
+    "value": "Mapa: la tarjeta del nodo muestra la distancia en la unidad de tu región, ya no en millas en un móvil con sistema métrico (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_c84ec1db9c": {
+    "value": "Chats: en la lista de chats, la etiqueta de tipo, por ejemplo «No está en el nodo», ya no se corta ni se parte dentro de la palabra con tamaños de texto grandes y ya no tapa el nombre; si la fila es demasiado estrecha, la etiqueta pasa a una segunda línea (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "nodes_banner_still_waiting": {
+    "value": "Aún esperando una respuesta",
+    "_ai": true,
+    "_seeded": "2026-12-17"
   }
 }

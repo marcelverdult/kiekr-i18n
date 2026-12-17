@@ -3,7 +3,7 @@
     "language": "pl",
     "name": "Polski",
     "managed_by": "community",
-    "updated": "2026-12-15"
+    "updated": "2026-12-17"
   },
   "add_channel_duplicate_key": {
     "value": "Ten klucz należy już do „%1$s”.",
@@ -19031,5 +19031,85 @@
     "value": "Nie udało się wysłać ustawienia do companiona.",
     "_ai": true,
     "_seeded": "2026-12-16"
+  },
+  "changelog_entry_2e613212de": {
+    "value": "Strony przekaźnika, serwera pokojowego i czujnika: przełącznik „Tryb powtarzania” zniknął, więc jedno dotknięcie nie może już odciąć węzła od sieci mesh; konsola CLI nadal przyjmuje `set repeat` (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_886c3cea71": {
+    "value": "Przywracanie kopii zapasowej: konsola CLI i paleta od razu pokazują przywrócone własne polecenia, a późniejsza edycja nie nadpisuje ich już starymi poleceniami (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_61d42cde10": {
+    "value": "Węzły: ogłoszenie twojego własnego węzła, usłyszane z powrotem przez przekaźnik, nie dodaje już twojego węzła jako nowego kontaktu i nie pojawia się już na liście węzłów ani w jej licznikach (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_d43d1b9b94": {
+    "value": "Strona przekaźnika: karta odliczania pobierania regionu administracyjnego nie stoi już pół minuty na 0 s; odlicza przez obie próby, a gdy wolny przekaźnik potrzebuje więcej czasu niż odliczanie, pokazuje „Nadal czekam na odpowiedź” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_60239b97f5": {
+    "value": "Przywracanie kopii zapasowej: własne polecenia o nazwie takiej jak polecenie wbudowane, na przykład region def, nie są już przywracane, a baner wymienia, które pominięto (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_d076b6363d": {
+    "value": "Strona przekaźnika i serwera pokojowego: kafelek baterii pokazuje samo napięcie, procent wybranego ogniwa stoi obok paska, kafelki „Bateria” i „Sygnał” mają taką samą wysokość, a na wąskich ekranach lub przy dużym tekście stoją jeden pod drugim, żeby żadna wartość nie została ucięta (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_70dce031f3": {
+    "value": "Mój węzeł: karta pokazuje, ile jego miejsc na kontakty zajmuje companion, w Mój węzeł i Węzły pojawia się baner, gdy lista jest pełna, a arkusz wyjaśnia, co możesz zrobić, w tym przełącznik „Nadpisz najstarszy kontakt” z potwierdzeniem (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_5e09c13c3a": {
+    "value": "Konsola: udostępniony skrypt może przynieść własne polecenia, arkusz importu je wylicza, a wiersz pod Moje skrypty oferuje Cofnij, zaś podstawowy pakiet dodaje pozostałe zdalne polecenia MeshCore jako przyciski, w skryptach i jako wpisywane polecenia (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_8923175ecb": {
+    "value": "Udostępnianie: tryb „Wardriver” nazywa się teraz „Coverage”, jego wybór włącza tylko KiekR Coverage Map, arkusz nie ma już pól do wpisywania, a tekst podpowiedzi jest nowy (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_1c462f793a": {
+    "value": "Konsola: własne polecenie nie może już nosić nazwy polecenia wbudowanego, z pakietu ani zablokowanego, każdy przypadek ma osobny komunikat, a komunikat o rozmiarze podaje obie liczby (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_fdf2d71909": {
+    "value": "Ustawienia: pusty segment czujników zniknął (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_8d5366161c": {
+    "value": "Udostępnianie: potwierdzenie trybu Coverage nie zostawia już włączonego poprzedniego trybu, pojawia się wiersz ustawień Coverage, a selektor się zamyka (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_6212989d3c": {
+    "value": "Konsola: skrypt używający własnego polecenia, na przykład `region def`, nie jest już odrzucany przy imporcie, a jego kod QR znowu się wyświetla (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_93797d3e24": {
+    "value": "Mapa: karta węzła pokazuje odległość w jednostce twojego regionu, a nie w milach na telefonie z systemem metrycznym (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_c84ec1db9c": {
+    "value": "Czaty: na liście czatów chip typu, na przykład „Nie na węźle”, przy dużych rozmiarach tekstu nie jest już ucinany ani łamany w środku słowa i nie zasłania już nazwy; gdy wiersz jest zbyt wąski, chip przechodzi do drugiej linii (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "nodes_banner_still_waiting": {
+    "value": "Nadal czekam na odpowiedź",
+    "_ai": true,
+    "_seeded": "2026-12-17"
   }
 }

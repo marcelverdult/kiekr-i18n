@@ -3,7 +3,7 @@
     "language": "hu",
     "name": "Magyar",
     "managed_by": "community",
-    "updated": "2026-12-15"
+    "updated": "2026-12-17"
   },
   "add_channel_duplicate_key": {
     "value": "Ez a kulcs már a „%1$s” tulajdonát képezi.",
@@ -19027,5 +19027,85 @@
     "value": "A beállítást nem sikerült elküldeni a companionnak.",
     "_ai": true,
     "_seeded": "2026-12-16"
+  },
+  "changelog_entry_2e613212de": {
+    "value": "Átjátszó, szobai szerver és érzékelő oldalak: az „Ismétlési mód” kapcsoló megszűnt, így egyetlen koppintással már nem lehet egy csomópontot lekapcsolni a hálóról; a CLI konzol továbbra is elfogadja a `set repeat` parancsot (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_886c3cea71": {
+    "value": "Biztonsági mentés visszaállítása: a CLI konzol és a paletta mostantól azonnal listázza a visszaállított saját parancsokat, és egy későbbi szerkesztés már nem írja rájuk a régi parancsokat (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_61d42cde10": {
+    "value": "Csomópontok: a saját csomópontod advertje, amely átjátszón keresztül hallható vissza, már nem adja hozzá a saját csomópontodat új kapcsolatként, és nem jelenik meg a Csomópontok listában vagy annak számlálóiban (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_d43d1b9b94": {
+    "value": "Átjátszó oldal: az admin régiólekérés visszaszámláló kártyája már nem áll fél percig 0 s-on; végigszámol mindkét próbálkozáson, és ha egy lassú átjátszó túllépi a visszaszámlálást, azt mutatja: „Még várunk a válaszra” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_60239b97f5": {
+    "value": "Biztonsági mentés visszaállítása: a beépített paranccsal azonos nevű saját parancsok, például region def, már nem állnak vissza, és a banner felsorolja, melyeket hagyott ki (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_d076b6363d": {
+    "value": "Átjátszó és szobai szerver oldal: az akkumulátor csempe csak a feszültséget mutatja, a kiválasztott cella százaléka a sáv mellett áll, az Akkumulátor és a Jel csempe egyforma magas, keskeny képernyőn vagy nagy szövegnél pedig egymás alatt állnak, így egyetlen érték sem vágódik le (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_70dce031f3": {
+    "value": "Az én csomópontom: egy kártya megmutatja, hogy a társeszköz hány kapcsolati helyét használja, ha a lista megtelt, szalagcím jelenik meg az Az én csomópontom és a Csomópontok oldalon, egy lap pedig elmagyarázza, mit tehetsz, köztük a \"Legrégebbi kapcsolat felülírása\" kapcsolót megerősítéssel (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_5e09c13c3a": {
+    "value": "Konzol: egy megosztott szkript magával hozhatja saját parancsait, az importlap felsorolja őket, a \"Saját szkriptjeim\" alatti sor pedig felajánlja a \"Visszavonás\" lehetőséget, egy alapcsomag pedig a MeshCore további távoli parancsait adja hozzá gombokként, szkriptekben és begépelt parancsként is (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_8923175ecb": {
+    "value": "Megosztás: a \"Wardriver\" mód neve mostantól \"Coverage\", kiválasztásakor csak a KiekR Coverage Map kapcsol be, a lapon már nincsenek beviteli mezők, és a súgószöveg új (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_1c462f793a": {
+    "value": "Konzol: egy saját parancs már nem kaphatja egy beépített, csomagbeli vagy tiltott parancs nevét, minden esetnek saját üzenete van, a méretüzenet pedig mindkét számot megnevezi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_fdf2d71909": {
+    "value": "Beállítások: az üres szenzorszegmens megszűnt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_8d5366161c": {
+    "value": "Megosztás: a Coverage mód megerősítése már nem hagyja bekapcsolva az előző módot, megjelenik a Coverage beállítássora, és a választó bezárul (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_6212989d3c": {
+    "value": "Konzol: a saját parancsot használó szkriptet, például region def, már nem utasítja vissza az import, és a QR-kódja újra megjelenik (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_93797d3e24": {
+    "value": "Térkép: a csomópontkártya a régiód mértékegységében mutatja a távolságot, metrikus telefonon már nem mérföldben (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_c84ec1db9c": {
+    "value": "Csevegések: a csevegőlistában a típuscímke, például „Nem a csomóponton”, nagy szövegméretnél már nem vágódik le, nem törik meg a szó közepén, és már nem takarja el a nevet; ha a sor túl keskeny, a címke átkerül egy második sorba (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "nodes_banner_still_waiting": {
+    "value": "Még várunk a válaszra",
+    "_ai": true,
+    "_seeded": "2026-12-17"
   }
 }

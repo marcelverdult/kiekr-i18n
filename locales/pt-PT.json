@@ -3,7 +3,7 @@
     "language": "pt-PT",
     "name": "Português (Portugal)",
     "managed_by": "community",
-    "updated": "2026-12-15"
+    "updated": "2026-12-17"
   },
   "add_channel_duplicate_key": {
     "value": "Esta chave já pertence a «%1$s».",
@@ -19033,5 +19033,85 @@
     "value": "Não foi possível enviar a definição ao companion.",
     "_ai": true,
     "_seeded": "2026-12-16"
+  },
+  "changelog_entry_2e613212de": {
+    "value": "Páginas de repetidor, servidor de sala e sensor: o interruptor «Modo de repetição» foi removido, por isso um único toque já não pode isolar um nó da malha; a consola CLI continua a aceitar `set repeat` (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_886c3cea71": {
+    "value": "Restauro de cópia de segurança: a consola CLI e a paleta mostram agora logo os comandos próprios restaurados, e uma edição posterior já não os substitui pelos comandos antigos (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_61d42cde10": {
+    "value": "Nós: o anúncio do teu próprio nó, ouvido de volta através de um repetidor, já não adiciona o teu próprio nó como novo contacto e já não aparece na lista de nós nem nos respetivos contadores (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_d43d1b9b94": {
+    "value": "Página do repetidor: o cartão de contagem decrescente da obtenção da região de administração já não fica meio minuto parado em 0 s; conta ao longo das duas tentativas e, quando um repetidor lento demora mais do que a contagem, mostra «A aguardar uma resposta» (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_60239b97f5": {
+    "value": "Restauro de cópia de segurança: os comandos próprios com o nome de um comando integrado, por exemplo region def, já não são restaurados, e o aviso indica quais foram ignorados (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_d076b6363d": {
+    "value": "Página do repetidor e do servidor de sala: o bloco da bateria mostra apenas a tensão, a percentagem da célula escolhida fica junto à barra, os blocos «Bateria» e «Sinal» têm a mesma altura e, em ecrãs estreitos ou com texto grande, ficam um debaixo do outro para que nenhum valor seja cortado (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_70dce031f3": {
+    "value": "O meu nó: um cartão mostra quantos dos seus lugares de contacto o companion usa, aparece um aviso em O meu nó e em Nós quando a lista está cheia, e uma folha explica o que podes fazer, incluindo o interruptor “Substituir o contacto mais antigo” com confirmação (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_5e09c13c3a": {
+    "value": "Consola: um script partilhado pode trazer os seus próprios comandos, a folha de importação lista-os e uma linha em Os meus scripts oferece Desfazer, e um pacote base acrescenta os outros comandos remotos do MeshCore como botões, em scripts e como comandos escritos (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_8923175ecb": {
+    "value": "Partilha: o modo “Wardriver” passa a chamar-se “Coverage”, ao escolhê-lo só o KiekR Coverage Map é ligado, a folha já não tem campos de entrada e o texto de ajuda é novo (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_1c462f793a": {
+    "value": "Consola: um comando próprio já não pode ter o nome de um comando integrado, de pacote ou bloqueado, cada caso tem a sua própria mensagem e a mensagem de tamanho indica os dois números (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_fdf2d71909": {
+    "value": "Definições: o segmento de sensores vazio desapareceu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_8d5366161c": {
+    "value": "Partilha: ao confirmar o modo Coverage, o modo anterior já não fica ligado, a linha das definições de Coverage aparece e o seletor fecha (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_6212989d3c": {
+    "value": "Consola: um script que usa um comando próprio, por exemplo `region def`, já não é recusado na importação, e o respetivo código QR volta a aparecer (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_93797d3e24": {
+    "value": "Mapa: o cartão do nó mostra a distância na unidade da tua região, e já não em milhas num telemóvel com sistema métrico (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_c84ec1db9c": {
+    "value": "Chats: na lista de chats, o chip de tipo, por exemplo \"Não está no nó\", já não é cortado nem partido a meio da palavra com tamanhos de texto grandes e já não tapa o nome; quando a linha é demasiado estreita, o chip passa para uma segunda linha (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "nodes_banner_still_waiting": {
+    "value": "A aguardar uma resposta",
+    "_ai": true,
+    "_seeded": "2026-12-17"
   }
 }

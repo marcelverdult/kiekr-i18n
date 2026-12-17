@@ -3,7 +3,7 @@
     "language": "nl",
     "name": "Nederlands",
     "managed_by": "community",
-    "updated": "2026-12-15"
+    "updated": "2026-12-17"
   },
   "add_channel_duplicate_key": {
     "value": "Deze sleutel is al gekoppeld aan \"%1$s\".",
@@ -17764,5 +17764,85 @@
     "value": "De instelling kon niet naar de companion worden gestuurd.",
     "_ai": true,
     "_seeded": "2026-12-16"
+  },
+  "changelog_entry_2e613212de": {
+    "value": "Pagina's van repeater, room-server en sensor: de schakelaar \"Herhaalmodus\" is verdwenen, zodat één tik een node niet meer van de mesh kan afsnijden; de CLI-console accepteert nog steeds `set repeat` (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_886c3cea71": {
+    "value": "Back-up terugzetten: de CLI-console en het palet tonen de teruggezette eigen commando's nu meteen, en een latere wijziging overschrijft ze niet meer met de oude commando's (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_61d42cde10": {
+    "value": "Nodes: de advert van je eigen node, die via een repeater terug wordt gehoord, voegt je eigen node niet meer toe als nieuw contact en verschijnt niet meer in de nodelijst of de bijbehorende tellers (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_d43d1b9b94": {
+    "value": "Repeater-pagina: de aftelkaart van het ophalen van de beheerregio blijft niet meer een halve minuut op 0 s staan; hij telt door beide pogingen heen en als een trage repeater langer doet over het antwoord dan de aftelling duurt, staat er \"Wachten op antwoord\" (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_60239b97f5": {
+    "value": "Back-up terugzetten: eigen commando's die heten als een ingebouwd commando, bijvoorbeeld region def, worden niet meer teruggezet, en de banner laat zien welke zijn overgeslagen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_d076b6363d": {
+    "value": "Repeater- en room-serverpagina: de batterijtegel toont alleen de spanning, het percentage van de gekozen cel staat naast de balk, de tegels \"Batterij\" en \"Signaal\" zijn even hoog, en op smalle schermen of bij grote tekst staan ze onder elkaar zodat geen enkele waarde wordt afgesneden (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_70dce031f3": {
+    "value": "Mijn node: een kaart toont hoeveel van zijn contactplekken de companion gebruikt, in Mijn node en Nodes verschijnt een banner als de lijst vol is, en een sheet legt uit wat je kunt doen, inclusief de schakelaar “Oudste contact overschrijven” met bevestiging (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_5e09c13c3a": {
+    "value": "Console: een gedeeld script kan eigen commando’s meebrengen, het importsheet toont ze en een regel onder Mijn scripts biedt Ongedaan maken aan, en een standaardpakket voegt de overige remote-commando’s van MeshCore toe als knoppen, in scripts en als getypte commando’s (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_8923175ecb": {
+    "value": "Delen: de modus “Wardriver” heet nu “Coverage”, wie die kiest schakelt alleen de KiekR Coverage Map in, het sheet heeft geen invoervelden meer en de hulptekst is nieuw (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_1c462f793a": {
+    "value": "Console: een eigen commando mag niet meer de naam van een ingebouwd, pakket- of geblokkeerd commando dragen, elk geval heeft een eigen melding en de groottemelding noemt beide getallen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_fdf2d71909": {
+    "value": "Instellingen: het lege sensorsegment is verdwenen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_8d5366161c": {
+    "value": "Delen: als je de modus Coverage bevestigt, blijft de vorige modus niet meer aan staan, verschijnt de rij met Coverage-instellingen en sluit de keuzelijst (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_6212989d3c": {
+    "value": "Console: een script dat een eigen commando gebruikt, bijvoorbeeld `region def`, wordt bij het importeren niet meer geweigerd en de QR-code wordt weer getoond (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_93797d3e24": {
+    "value": "Kaart: de nodekaart toont de afstand in de eenheid van je regio, niet meer in mijlen op een telefoon met metrisch stelsel (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_c84ec1db9c": {
+    "value": "Chats: in de chatlijst wordt de typechip, bijvoorbeeld \"Niet op node\", bij grote tekstgroottes niet meer afgekapt of midden in het woord afgebroken en bedekt hij de naam niet meer; als de rij te smal is, springt de chip naar een tweede regel (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "nodes_banner_still_waiting": {
+    "value": "Wachten op antwoord",
+    "_ai": true,
+    "_seeded": "2026-12-17"
   }
 }

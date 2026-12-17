@@ -3,7 +3,7 @@
     "language": "en",
     "managed_by": "kiekr-team",
     "name": "English",
-    "updated": "2026-12-15"
+    "updated": "2026-12-17"
   },
   "add_channel_duplicate_key": "This key already belongs to \"%1$s\".",
   "add_channel_generate_key": "Generate random key",
@@ -3870,5 +3870,21 @@
   "contact_fill_confirm_title": "Overwrite the oldest contact?",
   "contact_fill_confirm_enable": "Enable",
   "contact_fill_cancel": "Cancel",
-  "contact_fill_overwrite_failed": "Could not send the setting to the companion."
+  "contact_fill_overwrite_failed": "Could not send the setting to the companion.",
+  "changelog_entry_2e613212de": "Repeater, room server and sensor pages: the \"Repeat mode\" switch is gone, so one tap can no longer cut a node off the mesh; the CLI console still accepts `set repeat` (iOS + Android).",
+  "changelog_entry_886c3cea71": "Backup restore: the CLI console and palette now list the restored own commands right away, and an edit afterwards no longer writes the old commands over them (iOS + Android).",
+  "changelog_entry_61d42cde10": "Nodes: the advert of your own node, heard back over a repeater, no longer adds your own node as a new contact and no longer shows up in the Nodes list or its counters (iOS + Android).",
+  "changelog_entry_d43d1b9b94": "Repeater page: the countdown card of the admin region fetch no longer sits on 0 s for half a minute; it counts through both attempts, and when a slow repeater outlasts the countdown it says \"Still waiting for a reply\" (iOS + Android).",
+  "changelog_entry_60239b97f5": "Backup restore: own commands named like a built-in command, for example region def, are no longer restored, and the banner lists which ones were skipped (iOS + Android).",
+  "changelog_entry_d076b6363d": "Repeater and room server page: the battery tile shows the voltage alone, the percent of the chosen cell stands next to the bar, the Battery and Signal tiles are equally high, and on narrow screens or large text they stand one under the other so no value is cut off (iOS + Android).",
+  "changelog_entry_70dce031f3": "My node: a card shows how many of its contact places the companion uses, a banner in My node and Nodes appears when the list is full, and a sheet explains what you can do, including the switch \"Overwrite oldest contact\" with a confirmation (iOS + Android).",
+  "changelog_entry_5e09c13c3a": "Console: a shared script can bring its own commands along, the import sheet lists them and a line under My scripts offers Undo, and a stock pack adds the other remote commands of MeshCore as buttons, in scripts and as typed commands (iOS + Android).",
+  "changelog_entry_8923175ecb": "Sharing: the mode \"Wardriver\" is now called \"Coverage\", choosing it switches on only the KiekR Coverage Map, the sheet has no input fields any more, and the hint text is new (iOS + Android).",
+  "changelog_entry_1c462f793a": "Console: an own command can no longer take the name of a built-in, pack or blocked command, each case has its own message, and the size message names both numbers (iOS + Android).",
+  "changelog_entry_fdf2d71909": "Settings: the empty sensor segment is gone (iOS + Android).",
+  "changelog_entry_8d5366161c": "Sharing: confirming the mode Coverage no longer leaves the previous mode on, the Coverage settings row shows up and the picker closes (Android).",
+  "changelog_entry_6212989d3c": "Console: a script that uses an own command, for example region def, is no longer refused on import, and its QR code shows again (iOS + Android).",
+  "changelog_entry_93797d3e24": "Map: the node card shows the distance in the unit of your region, no longer miles on a metric phone (Android).",
+  "changelog_entry_c84ec1db9c": "Chats: in the chat list the type chip, for example \"Not on node\", is no longer cut off or broken inside the word at large text sizes and no longer covers the name; when the row is too narrow, the chip moves to a second line (iOS + Android).",
+  "nodes_banner_still_waiting": "Still waiting for a reply"
 }

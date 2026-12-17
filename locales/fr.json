@@ -3,7 +3,7 @@
     "language": "fr",
     "name": "Français",
     "managed_by": "community",
-    "updated": "2026-12-15"
+    "updated": "2026-12-17"
   },
   "add_channel_duplicate_key": {
     "value": "Cette clé appartient déjà à « %1$s ».",
@@ -17805,5 +17805,85 @@
     "value": "Impossible d'envoyer le réglage au companion.",
     "_ai": true,
     "_seeded": "2026-12-16"
+  },
+  "changelog_entry_2e613212de": {
+    "value": "Pages des répéteurs, serveurs de room et capteurs : le commutateur « Mode de répétition » a disparu, si bien qu'une seule touche ne peut plus couper un nœud du mesh ; la console CLI accepte toujours `set repeat` (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_886c3cea71": {
+    "value": "Restauration de sauvegarde : la console CLI et la palette affichent désormais tout de suite les commandes personnelles restaurées, et une modification faite ensuite ne les écrase plus avec les anciennes commandes (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_61d42cde10": {
+    "value": "Nœuds : l'annonce de ton propre nœud, réentendue via un répéteur, n'ajoute plus ton propre nœud comme nouveau contact et n'apparaît plus dans la liste des nœuds ni dans ses compteurs (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_d43d1b9b94": {
+    "value": "Page du répéteur : la carte de compte à rebours de la récupération de la région d'administration ne reste plus bloquée sur 0 s pendant une demi-minute ; elle compte pendant les deux tentatives et, quand un répéteur lent dépasse le compte à rebours, elle affiche « Toujours en attente d'une réponse » (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_60239b97f5": {
+    "value": "Restauration de sauvegarde : les commandes personnelles qui portent le nom d'une commande intégrée, par exemple region def, ne sont plus restaurées, et la bannière indique lesquelles ont été ignorées (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_d076b6363d": {
+    "value": "Pages du répéteur et du serveur de room : la tuile de la batterie n'affiche plus que la tension, le pourcentage de la cellule choisie se trouve à côté de la barre, les tuiles « Batterie » et « Signal » ont la même hauteur et, sur les écrans étroits ou avec un texte agrandi, elles s'empilent l'une sous l'autre pour qu'aucune valeur ne soit coupée (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_70dce031f3": {
+    "value": "Mon nœud : une carte indique combien de ses emplacements de contacts le companion utilise, une bannière apparaît dans Mon nœud et dans Nœuds quand la liste est pleine, et une feuille explique ce que tu peux faire, dont l’interrupteur « Écraser le plus ancien contact » avec confirmation (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_5e09c13c3a": {
+    "value": "Console : un script partagé peut apporter ses propres commandes, la feuille d’import les liste et une ligne sous Mes scripts propose Annuler, et un pack de base ajoute les autres commandes distantes de MeshCore sous forme de boutons, dans les scripts et comme commandes saisies (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_8923175ecb": {
+    "value": "Partage : le mode « Wardriver » s’appelle désormais « Coverage », le choisir active uniquement la KiekR Coverage Map, la feuille n’a plus de champs de saisie et le texte d’aide est nouveau (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_1c462f793a": {
+    "value": "Console : une commande personnelle ne peut plus prendre le nom d’une commande intégrée, de pack ou bloquée, chaque cas a son propre message et le message de taille indique les deux nombres (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_fdf2d71909": {
+    "value": "Réglages : le segment capteurs vide a disparu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_8d5366161c": {
+    "value": "Partage : confirmer le mode Coverage ne laisse plus l’ancien mode activé, la ligne des réglages Coverage apparaît et le sélecteur se ferme (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_6212989d3c": {
+    "value": "Console : un script qui utilise une commande personnelle, par exemple `region def`, n’est plus refusé à l’import, et son code QR s’affiche de nouveau (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_93797d3e24": {
+    "value": "Carte : la fiche du nœud affiche la distance dans l’unité de ta région, et non plus en miles sur un téléphone en métrique (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_c84ec1db9c": {
+    "value": "Discussions : dans la liste des discussions, la puce de type, par exemple « Pas sur le nœud », n’est plus coupée ni cassée au milieu du mot avec les grandes tailles de texte et ne recouvre plus le nom ; quand la ligne est trop étroite, la puce passe sur une deuxième ligne (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "nodes_banner_still_waiting": {
+    "value": "Toujours en attente d'une réponse",
+    "_ai": true,
+    "_seeded": "2026-12-17"
   }
 }

@@ -3,7 +3,7 @@
     "language": "de",
     "name": "Deutsch",
     "managed_by": "kiekr-team",
-    "updated": "2026-12-15"
+    "updated": "2026-12-17"
   },
   "app_upgrade_body": {
     "value": "Öffne die App erneut, um die neue Version fertig zu laden.",
@@ -15840,6 +15840,85 @@
   },
   "contact_fill_overwrite_failed": {
     "value": "Die Einstellung konnte nicht an den Companion gesendet werden.",
+    "_human": true
+  },
+  "changelog_entry_2e613212de": {
+    "value": "Seiten für Repeater, Raum-Server und Sensoren: Der Schalter „Repeat-Modus“ ist entfernt, sodass ein einzelner Tipp einen Node nicht mehr vom Mesh abschneiden kann; die CLI-Konsole akzeptiert weiterhin `set repeat` (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_886c3cea71": {
+    "value": "Backup-Wiederherstellung: Die CLI-Konsole und die Palette zeigen die wiederhergestellten eigenen Befehle jetzt sofort an, und eine spätere Änderung überschreibt sie nicht mehr mit den alten Befehlen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_61d42cde10": {
+    "value": "Nodes: Der Advert deines eigenen Nodes, der über einen Repeater zurückgehört wird, legt deinen eigenen Node nicht mehr als neuen Kontakt an und erscheint nicht mehr in der Nodes-Liste oder deren Zählern (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_d43d1b9b94": {
+    "value": "Repeater-Seite: Die Countdown-Karte beim Abruf der Admin-Region bleibt nicht mehr eine halbe Minute auf 0 s stehen; sie zählt durch beide Versuche, und wenn ein langsamer Repeater den Countdown überdauert, zeigt sie „Warte noch auf eine Antwort“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_60239b97f5": {
+    "value": "Backup-Wiederherstellung: Eigene Befehle, die wie ein eingebauter Befehl heißen, zum Beispiel region def, werden nicht mehr wiederhergestellt, und das Banner nennt, welche übersprungen wurden (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_d076b6363d": {
+    "value": "Repeater- und Raum-Server-Seite: Die Batterie-Kachel zeigt nur die Spannung, der Prozentwert der gewählten Zelle steht neben dem Balken, die Kacheln „Batterie“ und „Signal“ sind gleich hoch, und auf schmalen Bildschirmen oder bei großer Schrift stehen sie untereinander, damit kein Wert abgeschnitten wird (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_70dce031f3": {
+    "value": "Mein Node: Eine Karte zeigt, wie viele seiner Kontaktplätze der Companion belegt, in Mein Node und Nodes erscheint ein Banner, wenn die Liste voll ist, und ein Sheet erklärt, was du tun kannst, darunter den Schalter „Ältesten Kontakt überschreiben“ mit Bestätigung (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_5e09c13c3a": {
+    "value": "Konsole: Ein geteiltes Script kann eigene Befehle mitbringen, das Import-Sheet listet sie auf, und eine Zeile unter Meine Scripts bietet Rückgängig an. Ein Standardpaket ergänzt die übrigen Remote-Befehle von MeshCore als Buttons, in Scripts und als getippte Befehle (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_8923175ecb": {
+    "value": "Teilen: Der Modus „Wardriver“ heißt jetzt „Coverage“, wer ihn wählt, schaltet nur die KiekR Coverage Map ein, das Sheet hat keine Eingabefelder mehr, und der Hinweistext ist neu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_1c462f793a": {
+    "value": "Konsole: Ein eigener Befehl darf nicht mehr den Namen eines eingebauten, Paket- oder gesperrten Befehls tragen, jeder Fall hat eine eigene Meldung, und die Größenmeldung nennt beide Zahlen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_fdf2d71909": {
+    "value": "Einstellungen: Das leere Sensor-Segment ist weg (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_8d5366161c": {
+    "value": "Teilen: Wer den Modus Coverage bestätigt, hat danach nicht mehr den vorherigen Modus an, die Zeile mit den Coverage-Einstellungen erscheint, und die Auswahl schließt sich (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_6212989d3c": {
+    "value": "Konsole: Ein Script, das einen eigenen Befehl nutzt, zum Beispiel `region def`, wird beim Import nicht mehr abgelehnt, und sein QR-Code wird wieder angezeigt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_93797d3e24": {
+    "value": "Karte: Die Node-Karte zeigt die Entfernung in der Einheit deiner Region, nicht mehr in Meilen auf einem metrischen Handy (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_c84ec1db9c": {
+    "value": "Chats: In der Chatliste wird der Typ-Chip, zum Beispiel „Nicht auf Node“, bei großer Schrift nicht mehr abgeschnitten oder mitten im Wort umgebrochen und verdeckt den Namen nicht mehr; ist die Zeile zu schmal, rutscht der Chip in eine zweite Zeile (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "nodes_banner_still_waiting": {
+    "value": "Warte noch auf eine Antwort",
     "_human": true
   }
 }

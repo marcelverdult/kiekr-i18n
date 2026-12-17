@@ -3,7 +3,7 @@
     "language": "fi",
     "name": "Suomi",
     "managed_by": "community",
-    "updated": "2026-12-15"
+    "updated": "2026-12-17"
   },
   "add_channel_duplicate_key": {
     "value": "Tämä avain kuuluu jo ”%1$s” -sivustolle.",
@@ -19027,5 +19027,85 @@
     "value": "Asetusta ei voitu lähettää companioniin.",
     "_ai": true,
     "_seeded": "2026-12-16"
+  },
+  "changelog_entry_2e613212de": {
+    "value": "Toistimen, huonepalvelimen ja anturin sivut: ”Toistotila”-kytkin on poistettu, joten yksi napautus ei voi enää katkaista solmua verkosta; CLI-konsoli hyväksyy edelleen komennon `set repeat` (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_886c3cea71": {
+    "value": "Varmuuskopion palautus: CLI-konsoli ja paletti listaavat nyt palautetut omat komennot heti, eikä myöhempi muokkaus enää kirjoita vanhoja komentoja niiden päälle (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_61d42cde10": {
+    "value": "Solmut: oman solmusi ilmoitus, joka kuuluu takaisin toistimen kautta, ei enää lisää omaa solmuasi uutena yhteystietona eikä näy Solmut-luettelossa tai sen laskureissa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_d43d1b9b94": {
+    "value": "Toistimen sivu: ylläpidon aluehaun laskurikortti ei enää jää puoleksi minuutiksi arvoon 0 s; se laskee läpi molemmat yritykset, ja kun hidas toistin ylittää laskennan, siinä lukee ”Odotetaan vielä vastausta” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_60239b97f5": {
+    "value": "Varmuuskopion palautus: sisäänrakennetun komennon nimisiä omia komentoja, esimerkiksi region def, ei enää palauteta, ja banneri luettelee, mitkä ohitettiin (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_d076b6363d": {
+    "value": "Toistimen ja huonepalvelimen sivu: akkuruutu näyttää pelkän jännitteen, valitun kennon prosentti on palkin vieressä, Akku- ja Signaali-ruudut ovat yhtä korkeat, ja kapeilla näytöillä tai suurella tekstillä ne ovat allekkain, jotta mikään arvo ei leikkaudu pois (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_70dce031f3": {
+    "value": "Oma solmu: kortti näyttää, kuinka monta yhteystietopaikkaa kumppanilaite käyttää, kun lista on täynnä, Oma solmu- ja Solmut-näkymissä näkyy banneri, ja sivu selittää, mitä voit tehdä, mukaan lukien kytkin \"Korvaa vanhin yhteystieto\" vahvistuksella (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_5e09c13c3a": {
+    "value": "Konsoli: jaettu skripti voi tuoda mukanaan omat komentonsa, tuontinäkymä listaa ne ja \"Omat skriptini\" -osion alla oleva rivi tarjoaa toiminnon \"Peruuta\", ja vakiopaketti lisää MeshCoren muut etäkomennot painikkeina, skripteihin ja kirjoitettaviksi komennoiksi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_8923175ecb": {
+    "value": "Jakaminen: tila \"Wardriver\" on nyt nimeltään \"Coverage\", sen valinta kytkee päälle vain KiekR Coverage Map -kartan, näkymässä ei ole enää syöttökenttiä ja vihjeteksti on uusi (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_1c462f793a": {
+    "value": "Konsoli: oma komento ei voi enää saada sisäänrakennetun, paketin tai estetyn komennon nimeä, jokaisella tapauksella on oma ilmoituksensa, ja kokoilmoitus mainitsee molemmat luvut (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_fdf2d71909": {
+    "value": "Asetukset: tyhjä anturisegmentti on poistunut (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_8d5366161c": {
+    "value": "Jakaminen: tilan Coverage vahvistaminen ei enää jätä edellistä tilaa päälle, Coverage-asetusrivi tulee näkyviin ja valitsin sulkeutuu (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_6212989d3c": {
+    "value": "Konsoli: skriptiä, joka käyttää omaa komentoa, esimerkiksi region def, ei enää hylätä tuotaessa, ja sen QR-koodi näkyy taas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_93797d3e24": {
+    "value": "Kartta: solmukortti näyttää etäisyyden alueesi yksikössä, ei enää maileja metrisellä puhelimella (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_c84ec1db9c": {
+    "value": "Keskustelut: keskusteluluettelossa tyyppichippiä, esimerkiksi \"Ei solmussa\", ei enää leikata eikä katkaista kesken sanan suurilla tekstikooilla, eikä se enää peitä nimeä; kun rivi on liian kapea, chippi siirtyy toiselle riville (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "nodes_banner_still_waiting": {
+    "value": "Odotetaan vielä vastausta",
+    "_ai": true,
+    "_seeded": "2026-12-17"
   }
 }

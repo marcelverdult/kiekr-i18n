@@ -3,7 +3,7 @@
     "language": "da",
     "name": "Dansk",
     "managed_by": "community",
-    "updated": "2026-12-15"
+    "updated": "2026-12-17"
   },
   "add_channel_duplicate_key": {
     "value": "Denne nøgle tilhører allerede »%1$s«.",
@@ -19027,5 +19027,85 @@
     "value": "Indstillingen kunne ikke sendes til companion.",
     "_ai": true,
     "_seeded": "2026-12-16"
+  },
+  "changelog_entry_2e613212de": {
+    "value": "Sider for repeater, rumserver og sensor: til/fra-knappen »Gentagelsestilstand« er fjernet, så ét tryk ikke længere kan skære en node af meshnettet; CLI-konsollen accepterer stadig `set repeat` (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_886c3cea71": {
+    "value": "Gendannelse af backup: CLI-konsollen og paletten viser nu de gendannede egne kommandoer med det samme, og en redigering bagefter skriver ikke længere de gamle kommandoer ind over dem (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_61d42cde10": {
+    "value": "Noder: adverten fra din egen node, hørt tilbage via en repeater, tilføjer ikke længere din egen node som ny kontakt og vises ikke længere i nodelisten eller dens tællere (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_d43d1b9b94": {
+    "value": "Repeater-siden: nedtællingskortet ved hentning af admin-regioner står ikke længere på 0 s i et halvt minut; det tæller gennem begge forsøg, og når en langsom repeater overskrider nedtællingen, står der »Venter stadig på svar« (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_60239b97f5": {
+    "value": "Gendannelse af backup: egne kommandoer med samme navn som en indbygget kommando, for eksempel region def, gendannes ikke længere, og banneret viser, hvilke der blev sprunget over (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_d076b6363d": {
+    "value": "Siden for repeater og rumserver: batterifeltet viser kun spændingen, procenten for den valgte celle står ved siden af bjælken, felterne »Batteri« og »Signal« er lige høje, og på smalle skærme eller med stor tekst står de under hinanden, så ingen værdi bliver skåret af (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_70dce031f3": {
+    "value": "Min node: et kort viser, hvor mange af kontaktpladserne companion-enheden bruger, et banner i »Min node« og »Noder« vises, når listen er fuld, og et ark forklarer, hvad du kan gøre, herunder til/fra-knappen »Overskriv ældste kontakt« med en bekræftelse (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_5e09c13c3a": {
+    "value": "Konsol: et delt script kan medbringe egne kommandoer, importarket viser dem, og en linje under »Mine scripts« tilbyder »Fortryd«; en standardpakke tilføjer MeshCores øvrige fjernkommandoer som knapper, i scripts og som indtastede kommandoer (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_8923175ecb": {
+    "value": "Deling: tilstanden »Wardriver« hedder nu »Coverage«, når du vælger den, slås kun KiekR Coverage Map til, arket har ikke længere inputfelter, og hjælpeteksten er ny (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_1c462f793a": {
+    "value": "Konsol: en egen kommando kan ikke længere få navnet på en indbygget, pakke- eller blokeret kommando, hvert tilfælde har sin egen meddelelse, og størrelsesmeddelelsen nævner begge tal (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_fdf2d71909": {
+    "value": "Indstillinger: det tomme sensorsegment er væk (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_8d5366161c": {
+    "value": "Deling: når du bekræfter tilstanden Coverage, bliver den tidligere tilstand ikke længere stående, rækken med Coverage-indstillinger vises, og vælgeren lukker (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_6212989d3c": {
+    "value": "Konsol: et script, der bruger en egen kommando, for eksempel region def, afvises ikke længere ved import, og dets QR-kode vises igen (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_93797d3e24": {
+    "value": "Kort: nodekortet viser afstanden i enheden for din region, ikke længere mil på en telefon med metrisk system (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "changelog_entry_c84ec1db9c": {
+    "value": "Chats: i chatlisten bliver typechippen, for eksempel \"Ikke på node\", ikke længere afskåret eller brudt midt i ordet ved store tekststørrelser og dækker ikke længere navnet; når rækken er for smal, flytter chippen ned på en anden linje (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-17"
+  },
+  "nodes_banner_still_waiting": {
+    "value": "Venter stadig på svar",
+    "_ai": true,
+    "_seeded": "2026-12-17"
   }
 }
