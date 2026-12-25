@@ -3,7 +3,7 @@
     "language": "pl",
     "name": "Polski",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-25"
   },
   "add_channel_duplicate_key": {
     "value": "Ten klucz należy już do „%1$s”.",
@@ -19171,5 +19171,30 @@
     "value": "Mój węzeł: przy największym rozmiarze tekstu na wąskich ekranach nazwa węzła dostaje własny wiersz o pełnej szerokości zamiast być ucinana do jednej litery, a wiersz sygnału zawija się zamiast ucinać wartość w dBm (Android).",
     "_ai": true,
     "_seeded": "2026-12-19"
+  },
+  "changelog_entry_694a169277": {
+    "value": "Logowanie do przekaźnika: aplikacja nie zapisuje już starej zapamiętanej ścieżki z powrotem do companiona, gdy węzeł poznał nową, więc logowanie po „Zresetuj ścieżkę” nie trafia już na martwą trasę i nie kończy się komunikatem „Brak odpowiedzi od przekaźnika” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_2c8d83e316": {
+    "value": "Strona przekaźnika: po udanym zalogowaniu „Odśwież sesję” za każdym razem ponownie otwiera arkusz logowania; wcześniej arkusz znikał od razu, aż do opuszczenia strony i powrotu na nią (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_7d4c41e8a8": {
+    "value": "Import pliku JSON z oficjalnej aplikacji: kontakty ze ścieżkami 2- lub 3-bajtowymi zachowują swoją ścieżkę (była odrzucana z ostrzeżeniem „musi mieć 1 bajt”), gwiazdki ulubionych są przejmowane, a „Scal zamiast zastępować” nie pomija już kanałów, które istnieją tylko we wbudowanym katalogu kanałów; kanał zachowany, bo masz już jeden z innym kluczem, jest wymieniony w banerze importu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_e5598b2f2f": {
+    "value": "Węzły: włączenie gwiazdki ulubionych lub dodanie węzła do companiona nie ustawia już jego czasu „Ostatnio słyszane” na teraz; węzeł, który companion już przechowuje, zachowuje czas zgłoszony przez companiona (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_3110fbf7bf": {
+    "value": "Companion Wi-Fi: po zmianie na inną sieć Wi-Fi, na przykład nazwę 5 GHz tego samego routera albo przekaźnik z własną nazwą, aplikacja znowu sama łączy się z ostatnio używanym companionem; wcześniej czekała, aż wrócisz do pierwszej sieci (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   }
 }

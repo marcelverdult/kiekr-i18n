@@ -3,7 +3,7 @@
     "language": "ro",
     "name": "Română",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-25"
   },
   "add_channel_duplicate_key": {
     "value": "Această cheie aparține deja site-ului „%1$s”.",
@@ -19174,5 +19174,30 @@
     "value": "Nodul meu: la cea mai mare dimensiune a textului pe ecrane înguste, numele nodului primește propriul rând pe toată lățimea în loc să fie tăiat la o singură literă, iar rândul semnalului se împarte pe mai multe rânduri în loc să taie valoarea în dBm (Android).",
     "_ai": true,
     "_seeded": "2026-12-19"
+  },
+  "changelog_entry_694a169277": {
+    "value": "Autentificări pe repetor: aplicația nu mai scrie înapoi în companion o cale veche memorată după ce nodul a aflat una nouă, așa că o autentificare după „Resetare cale” nu mai dă peste un traseu mort și nu se mai termină cu „Niciun răspuns de la repetor” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_2c8d83e316": {
+    "value": "Pagina repetorului: după o autentificare reușită, „Reîmprospătează sesiunea” deschide din nou foaia de autentificare de fiecare dată; înainte, foaia dispărea imediat, până când părăseai pagina și reveneai (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_7d4c41e8a8": {
+    "value": "Importul fișierului JSON al aplicației oficiale: contactele cu căi de 2 sau 3 octeți își păstrează calea (era eliminată cu avertismentul „trebuie să aibă 1 octet”), stelele de favorit sunt preluate, iar „Îmbinare în loc de înlocuire” nu mai omite canalele care există doar în catalogul de canale încorporat; un canal păstrat pentru că ai deja unul cu altă cheie este menționat în bannerul de import (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_e5598b2f2f": {
+    "value": "Noduri: activarea unei stele de favorit sau adăugarea unui nod în companion nu mai setează ora „Auzit ultima dată” la acum; un nod pe care companionul îl deține deja păstrează ora raportată de companion (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_3110fbf7bf": {
+    "value": "Companion Wi-Fi: după o schimbare către altă rețea Wi-Fi, de exemplu numele de 5 GHz al aceluiași router sau un repetor cu nume propriu, aplicația se reconectează din nou singură la ultimul companion folosit; înainte aștepta până te întorceai la prima rețea (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   }
 }

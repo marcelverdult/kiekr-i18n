@@ -3,7 +3,7 @@
     "language": "hr",
     "name": "Hrvatski",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-25"
   },
   "add_channel_duplicate_key": {
     "value": "Ovaj ključ već pripada \"%1$s\".",
@@ -19174,5 +19174,30 @@
     "value": "Moj čvor: pri najvećoj veličini teksta na uskim zaslonima naziv čvora dobiva vlastiti redak pune širine umjesto da se skrati na jedno slovo, a redak signala prelama se umjesto da odreže vrijednost u dBm (Android).",
     "_ai": true,
     "_seeded": "2026-12-19"
+  },
+  "changelog_entry_694a169277": {
+    "value": "Prijave na repetitor: aplikacija više ne upisuje staru pohranjenu putanju natrag na companion nakon što je čvor naučio novu, pa se prijava nakon „Resetiraj putanju“ više ne zaglavi na mrtvoj ruti i ne završava s „Nema odgovora od repetitora“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_2c8d83e316": {
+    "value": "Stranica repetitora: nakon uspješne prijave „Osvježi sesiju“ svaki put ponovno otvara list za prijavu; prije je list odmah nestajao sve dok ne napustiš stranicu i ne vratiš se na nju (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_7d4c41e8a8": {
+    "value": "Uvoz JSON datoteke službene aplikacije: kontakti s putanjama od 2 ili 3 bajta zadržavaju svoju putanju (ranije je bila odbačena uz upozorenje „mora biti 1 bajt“), zvjezdice favorita se preuzimaju, a „Spajanje umjesto zamjene“ više ne preskače kanale koji postoje samo u ugrađenom katalogu kanala; kanal koji je zadržan jer već imaš jedan s drugim ključem navodi se u traci uvoza (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_e5598b2f2f": {
+    "value": "Čvorovi: uključivanje zvjezdice favorita ili dodavanje čvora na companion više ne postavlja njegovo vrijeme „posljednji put čuto“ na sadašnje; čvor koji companion već drži zadržava vrijeme koje je companion prijavio (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_3110fbf7bf": {
+    "value": "WiFi companion: nakon prelaska na drugu WiFi mrežu, na primjer na 5 GHz naziv istog usmjernika ili na repetitor s vlastitim nazivom, aplikacija se opet sama povezuje sa zadnje korištenim companionom; prije je čekala dok se ne vratiš na prvu mrežu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   }
 }

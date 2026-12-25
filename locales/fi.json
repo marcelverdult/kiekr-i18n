@@ -3,7 +3,7 @@
     "language": "fi",
     "name": "Suomi",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-25"
   },
   "add_channel_duplicate_key": {
     "value": "Tämä avain kuuluu jo ”%1$s” -sivustolle.",
@@ -19167,5 +19167,30 @@
     "value": "Oma solmu: suurimmalla tekstikoolla kapeilla näytöillä solmun nimi saa oman täysleveän rivin sen sijaan, että se katkaistaisiin yhteen kirjaimeen, ja signaalirivi rivittyy sen sijaan, että dBm-arvo leikattaisiin pois (Android).",
     "_ai": true,
     "_seeded": "2026-12-19"
+  },
+  "changelog_entry_694a169277": {
+    "value": "Toistimen kirjautuminen: sovellus ei enää kirjoita vanhaa tallennettua reittiä takaisin companioniin sen jälkeen, kun solmu on oppinut uuden, joten kirjautuminen kohdan ”Nollaa reitti” jälkeen ei enää törmää kuolleeseen reittiin eikä pääty tekstiin ”Ei vastausta toistimelta” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_2c8d83e316": {
+    "value": "Toistimen sivu: onnistuneen kirjautumisen jälkeen ”Päivitä istunto” avaa kirjautumisarkin joka kerta uudelleen; aiemmin arkki katosi heti, kunnes poistuit sivulta ja palasit (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_7d4c41e8a8": {
+    "value": "Viralliseen sovellukseen kuuluvan JSON-tiedoston tuonti: yhteystiedot, joiden reitit ovat 2 tai 3 tavua, säilyttävät reittinsä (se hylättiin varoituksella ”täytyy olla 1 tavu”), suosikkitähdet otetaan mukaan, ja ”Yhdistä korvaamisen sijaan” ei enää ohita kanavia, jotka ovat vain sisäänrakennetussa kanavaluettelossa; kanava, joka säilytettiin, koska sinulla on jo sellainen toisella avaimella, mainitaan tuonnin bannerissa (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_e5598b2f2f": {
+    "value": "Solmut: suosikkitähden kytkeminen päälle tai solmun lisääminen companioniin ei enää aseta sen aikaa ”Viimeksi kuultu” nykyhetkeen; solmu, jonka companion jo pitää hallussaan, säilyttää ajan, jonka companion ilmoitti (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_3110fbf7bf": {
+    "value": "Wi-Fi-companion: kun vaihdat toiseen Wi-Fi-verkkoon, esimerkiksi saman reitittimen 5 GHz:n nimeen tai toistimeen, jolla on oma nimi, sovellus yhdistää taas itse viimeksi käytettyyn companioniin; aiemmin se odotti, kunnes palasit ensimmäiseen verkkoon (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   }
 }

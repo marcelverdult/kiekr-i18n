@@ -3,7 +3,7 @@
     "language": "de",
     "name": "Deutsch",
     "managed_by": "kiekr-team",
-    "updated": "2026-12-19"
+    "updated": "2026-12-25"
   },
   "app_upgrade_body": {
     "value": "Öffne die App erneut, um die neue Version fertig zu laden.",
@@ -15975,5 +15975,30 @@
     "value": "Mein Node: Bei der größten Textgröße auf schmalen Bildschirmen bekommt der Node-Name eine eigene Zeile in voller Breite, statt auf einen einzelnen Buchstaben gekürzt zu werden, und die Signalzeile wird umgebrochen, statt den dBm-Wert abzuschneiden (Android).",
     "_ai": true,
     "_seeded": "2026-12-19"
+  },
+  "changelog_entry_694a169277": {
+    "value": "Repeater-Anmeldung: Die App schreibt keinen alten gespeicherten Pfad mehr zurück auf den Companion, nachdem der Node einen neuen gelernt hat, sodass eine Anmeldung nach „Pfad zurücksetzen“ nicht mehr auf eine tote Route läuft und mit „Keine Antwort vom Repeater“ endet (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_2c8d83e316": {
+    "value": "Repeater-Seite: Nach einer erfolgreichen Anmeldung öffnet „Sitzung aktualisieren“ das Anmelde-Sheet jedes Mal erneut; vorher verschwand das Sheet sofort, bis du die Seite verlassen hast und zurückgekommen bist (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_7d4c41e8a8": {
+    "value": "Import der JSON-Datei der offiziellen App: Kontakte mit Pfaden aus 2 oder 3 Byte behalten ihren Pfad (er wurde mit der Warnung „muss 1 Byte sein“ verworfen), Favoriten-Sterne werden übernommen, und „Zusammenführen statt ersetzen“ überspringt keine Kanäle mehr, die nur im eingebauten Kanalkatalog existieren; ein Kanal, der behalten wurde, weil du schon einen mit anderem Schlüssel hast, wird im Import-Banner genannt (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_e5598b2f2f": {
+    "value": "Nodes: Wer einen Favoriten-Stern einschaltet oder einen Node zum Companion hinzufügt, setzt dessen Zeit „Zuletzt gehört“ nicht mehr auf jetzt; ein Node, den der Companion schon hält, behält die Zeit, die der Companion gemeldet hat (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_3110fbf7bf": {
+    "value": "WLAN-Companion: Nach einem Wechsel in ein anderes WLAN, zum Beispiel den 5-GHz-Namen desselben Routers oder einen Repeater mit eigenem Namen, verbindet sich die App wieder von selbst mit dem zuletzt benutzten Companion; vorher wartete sie, bis du ins erste Netz zurückgekehrt bist (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   }
 }

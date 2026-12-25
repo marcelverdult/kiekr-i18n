@@ -3,7 +3,7 @@
     "language": "et",
     "name": "Eesti",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-25"
   },
   "add_channel_duplicate_key": {
     "value": "See võti kuulub juba „%1$s“-le.",
@@ -19168,5 +19168,30 @@
     "value": "Minu sõlm: suurimal teksti suurusel kitsastel ekraanidel saab sõlme nimi oma täislaiuses rea, selle asemel et lõigata ühe tähe peale, ja signaalirida murdub, selle asemel et dBm-väärtust ära lõigata (Android).",
     "_ai": true,
     "_seeded": "2026-12-19"
+  },
+  "changelog_entry_694a169277": {
+    "value": "Repiitri sisselogimine: rakendus ei kirjuta enam vana salvestatud teed companioni tagasi pärast seda, kui sõlm on õppinud uue, nii et sisselogimine pärast „Tee taastamine“ ei jookse enam surnud marsruudile ega lõpe teatega „Repeaterilt ei tulnud vastust“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_2c8d83e316": {
+    "value": "Repiitri leht: pärast edukat sisselogimist avab „Värskenda seanssi“ sisselogimislehe iga kord uuesti; varem kadus leht kohe, kuni lahkusid lehelt ja tulid tagasi (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_7d4c41e8a8": {
+    "value": "Ametliku rakenduse JSON-faili import: 2- või 3-baidiste teedega kontaktid säilitavad oma tee (see jäeti ära hoiatusega „peab olema 1 bait“), lemmiktähed võetakse üle ning „Ühenda, mitte asenda“ ei jäta enam vahele kanaleid, mis on olemas ainult sisseehitatud kanalikataloogis; kanal, mis jäeti alles, kuna sul on juba selline teise võtmega, on nimetatud impordi bänneril (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_e5598b2f2f": {
+    "value": "Sõlmed: lemmiktähe sisselülitamine või sõlme lisamine companionile ei sea enam selle aega „Viimati kuuldud“ praeguseks; sõlm, mida companion juba hoiab, säilitab aja, mille companion teatas (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_3110fbf7bf": {
+    "value": "Wi-Fi companion: pärast vahetust teisele Wi-Fi võrgule, näiteks sama ruuteri 5 GHz nimele või oma nimega repiitrile, ühendub rakendus viimati kasutatud companioniga jälle ise; varem ootas see, kuni läksid tagasi esimesse võrku (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   }
 }

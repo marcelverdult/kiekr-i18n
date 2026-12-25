@@ -3,7 +3,7 @@
     "language": "it",
     "name": "Italiano",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-25"
   },
   "add_channel_duplicate_key": {
     "value": "Questa chiave appartiene già a \"%1$s\".",
@@ -17821,5 +17821,30 @@
     "value": "Il mio nodo: alla dimensione del testo più grande sugli schermi stretti, il nome del nodo ha una riga propria a tutta larghezza invece di ridursi a una sola lettera, e la riga del segnale va a capo invece di tagliare il valore in dBm (Android).",
     "_ai": true,
     "_seeded": "2026-12-19"
+  },
+  "changelog_entry_694a169277": {
+    "value": "Accessi al repeater: l’app non riscrive più sul companion un vecchio percorso salvato dopo che il nodo ne ha imparato uno nuovo, così un accesso dopo «Reset percorso» non finisce più su una strada morta e non termina con «Nessuna risposta dal repeater» (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_2c8d83e316": {
+    "value": "Pagina del repeater: dopo un accesso riuscito, «Aggiorna sessione» riapre ogni volta il foglio di accesso; prima il foglio spariva subito finché non uscivi dalla pagina e ci tornavi (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_7d4c41e8a8": {
+    "value": "Importazione del file JSON dell’app ufficiale: i contatti con percorsi di 2 o 3 byte mantengono il loro percorso (veniva scartato con l’avviso «deve essere di 1 byte»), le stelle dei preferiti vengono riprese e «Unisci invece di sostituire» non salta più i canali che esistono solo nel catalogo canali integrato; un canale mantenuto perché ne hai già uno con un’altra chiave viene nominato nel banner di importazione (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_e5598b2f2f": {
+    "value": "Nodi: attivare la stella di un preferito o aggiungere un nodo al companion non imposta più a ora il suo orario di «ultimo ascolto»; un nodo che il companion già contiene mantiene l’orario riportato dal companion (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_3110fbf7bf": {
+    "value": "Companion Wi-Fi: dopo il passaggio a un’altra rete Wi-Fi, per esempio il nome a 5 GHz dello stesso router o un repeater con un nome proprio, l’app si riconnette di nuovo da sola all’ultimo companion usato; prima aspettava finché non tornavi alla prima rete (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   }
 }

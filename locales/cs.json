@@ -3,7 +3,7 @@
     "language": "cs",
     "name": "Čeština",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-25"
   },
   "add_channel_duplicate_key": {
     "value": "Tento klíč již patří k „%1$s“.",
@@ -19177,5 +19177,30 @@
     "value": "Můj uzel: při největší velikosti textu na úzkých displejích dostane název uzlu vlastní řádek v plné šířce místo oříznutí na jediné písmeno a řádek se signálem se zalamuje místo oříznutí hodnoty v dBm (Android).",
     "_ai": true,
     "_seeded": "2026-12-19"
+  },
+  "changelog_entry_694a169277": {
+    "value": "Přihlášení k opakovači: aplikace už nezapisuje do companionu starou uloženou cestu poté, co se uzel naučil novou, takže přihlášení po „Obnovit cestu“ už nenarazí na mrtvou trasu a nekončí hlášením „Žádná odpověď od opakovače“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_2c8d83e316": {
+    "value": "Stránka opakovače: po úspěšném přihlášení „Obnovit relaci“ pokaždé znovu otevře přihlašovací list; dříve list okamžitě zmizel, dokud jsi stránku neopustil a nevrátil se (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_7d4c41e8a8": {
+    "value": "Import JSON souboru oficiální aplikace: kontakty s cestami o 2 nebo 3 bajtech si cestu ponechají (dříve se zahodila s varováním „musí mít 1 bajt“), oblíbené hvězdičky se převezmou a „Sloučit místo nahrazení“ už nepřeskakuje kanály, které existují jen ve vestavěném katalogu kanálů; kanál, který zůstal zachován, protože už jeden s jiným klíčem máš, je uveden v hlášení o importu (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_e5598b2f2f": {
+    "value": "Uzly: zapnutí oblíbené hvězdičky nebo přidání uzlu do companionu už nenastaví jeho čas „Naposledy slyšeno“ na teď; uzel, který companion už drží, si ponechá čas, který companion nahlásil (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_3110fbf7bf": {
+    "value": "Wi-Fi companion: po přechodu na jinou Wi-Fi síť, například na název téhož routeru v pásmu 5 GHz nebo na opakovač s vlastním názvem, se aplikace k naposledy použitému companionu zase připojí sama; dříve čekala, dokud ses nevrátil do první sítě (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   }
 }

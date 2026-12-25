@@ -3,7 +3,7 @@
     "language": "en",
     "managed_by": "kiekr-team",
     "name": "English",
-    "updated": "2026-12-19"
+    "updated": "2026-12-25"
   },
   "add_channel_duplicate_key": "This key already belongs to \"%1$s\".",
   "add_channel_generate_key": "Generate random key",
@@ -3898,5 +3898,10 @@
   "changelog_entry_15b5d5f5d7": "Settings > Channels and chats: the channel row and the retention picker (for example \"Never delete\") are readable at the largest accessibility text size, words no longer break letter by letter and the channel icon is no longer cut off (iOS).",
   "changelog_entry_b53ec9dd4a": "Colors page: at the largest text size on narrow screens the Light/Dark switch and role names such as \"Workable signal\" no longer break in the middle of a word (Android).",
   "changelog_entry_105d124b9e": "Settings: at the largest text size on narrow screens the \"Support development\" row no longer breaks in the middle of a word, and long row titles such as \"Contacts and blocked users\" wrap completely instead of ending in an ellipsis (Android).",
-  "changelog_entry_f92e1bb462": "My node: at the largest text size on narrow screens the node name gets its own full-width line instead of being cut to a single letter, and the signal line wraps instead of cutting the dBm value (Android)."
+  "changelog_entry_f92e1bb462": "My node: at the largest text size on narrow screens the node name gets its own full-width line instead of being cut to a single letter, and the signal line wraps instead of cutting the dBm value (Android).",
+  "changelog_entry_694a169277": "Repeater logins: the app no longer writes an old stored path back to the companion after the node learned a new one, so a login after \"Reset path\" no longer runs into a dead route and ends with \"No answer\" (iOS + Android)",
+  "changelog_entry_2c8d83e316": "Repeater page: after a successful login, \"Refresh session\" opens the login sheet again every time; before, the sheet vanished at once until you left the page and came back (Android).",
+  "changelog_entry_7d4c41e8a8": "Import of the official app's JSON file: contacts with 2 or 3 byte paths keep their path (it was dropped with the warning \"must be 1 byte\"), favourite stars are taken over, and \"Merge instead of replace\" no longer skips channels that only exist in the built-in channel catalogue; a channel kept because you already have one with another key is named in the import banner (iOS + Android)",
+  "changelog_entry_e5598b2f2f": "Nodes: turning on a favourite star or adding a node to the companion no longer sets its \"last heard\" time to now; a node the companion already holds keeps the time the companion reported (iOS + Android)",
+  "changelog_entry_3110fbf7bf": "WiFi companion: after a change to another WiFi network, for example the 5 GHz name of the same router or a repeater with its own name, the app reconnects to the last used companion by itself again; before it waited until you went back to the first network (iOS + Android)."
 }

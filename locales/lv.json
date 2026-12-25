@@ -3,7 +3,7 @@
     "language": "lv",
     "name": "Latviešu",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-25"
   },
   "add_channel_duplicate_key": {
     "value": "Šī atslēga jau pieder „%1$s“.",
@@ -19174,5 +19174,30 @@
     "value": "Mans mezgls: ar lielāko teksta izmēru šaurās ekrānos mezgla nosaukums iegūst savu pilna platuma rindu, nevis tiek saīsināts līdz vienam burtam, un signāla rinda tiek pārnesta, nevis noņem dBm vērtību (Android).",
     "_ai": true,
     "_seeded": "2026-12-19"
+  },
+  "changelog_entry_694a169277": {
+    "value": "Atkārtotāja pieteikšanās: lietotne vairs neraksta veco saglabāto ceļu atpakaļ companion pēc tam, kad mezgls ir iemācījies jaunu, tāpēc pieteikšanās pēc „Atjaunot ceļu“ vairs nenonāk strupceļā un nebeidzas ar „Nav atbildes no atkārtotāja“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_2c8d83e316": {
+    "value": "Atkārtotāja lapa: pēc sekmīgas pieteikšanās „Atjaunot sesiju“ katru reizi atkal atver pieteikšanās logu; agrāk logs uzreiz pazuda, līdz tu pameti lapu un atgriezies (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_7d4c41e8a8": {
+    "value": "Oficiālās lietotnes JSON faila imports: kontakti ar 2 vai 3 baitu ceļiem saglabā savu ceļu (agrāk tas tika izmests ar brīdinājumu „jābūt 1 baitam“), izlases zvaigznītes tiek pārņemtas, un „Apvienot, nevis aizstāt“ vairs neizlaiž kanālus, kas pastāv tikai iebūvētajā kanālu katalogā; kanāls, kas paturēts tāpēc, ka tev jau ir viens ar citu atslēgu, tiek nosaukts importa joslā (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_e5598b2f2f": {
+    "value": "Mezgli: ieslēdzot izlases zvaigznīti vai pievienojot mezglu companion, tā laiks „pēdējo reizi dzirdēts“ vairs netiek iestatīts uz tagadni; mezgls, ko companion jau glabā, saglabā laiku, ko ziņoja companion (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_3110fbf7bf": {
+    "value": "Wi-Fi companion: pēc pārslēgšanās uz citu Wi-Fi tīklu, piemēram, tā paša maršrutētāja 5 GHz nosaukumu vai atkārtotāju ar savu nosaukumu, lietotne atkal pati pieslēdzas pēdējam lietotajam companion; agrāk tā gaidīja, līdz atgriezies pirmajā tīklā (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   }
 }

@@ -3,7 +3,7 @@
     "language": "nl",
     "name": "Nederlands",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-25"
   },
   "add_channel_duplicate_key": {
     "value": "Deze sleutel is al gekoppeld aan \"%1$s\".",
@@ -17904,5 +17904,30 @@
     "value": "Mijn node: bij de grootste tekstgrootte op smalle schermen krijgt de naam van de node een eigen regel over de volle breedte in plaats van te worden ingekort tot één letter, en de signaalregel loopt door op de volgende regel in plaats van de dBm-waarde af te kappen (Android).",
     "_ai": true,
     "_seeded": "2026-12-19"
+  },
+  "changelog_entry_694a169277": {
+    "value": "Repeater-logins: de app schrijft een oud opgeslagen pad niet meer terug naar de companion nadat de node een nieuw pad heeft geleerd, zodat een login na „Pad resetten” niet meer op een dode route uitkomt en eindigt met „Geen antwoord van de repeater” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_2c8d83e316": {
+    "value": "Repeaterpagina: na een geslaagde login opent „Sessie vernieuwen” het loginvenster elke keer opnieuw; eerder verdween het venster meteen totdat je de pagina verliet en terugkwam (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_7d4c41e8a8": {
+    "value": "Import van het JSON-bestand van de officiële app: contacten met paden van 2 of 3 byte behouden hun pad (het werd weggelaten met de waarschuwing „moet 1 byte zijn”), favorietensterren worden overgenomen en „Samenvoegen in plaats van vervangen” slaat kanalen die alleen in de ingebouwde kanaalcatalogus bestaan niet meer over; een kanaal dat is behouden omdat je er al een hebt met een andere sleutel, wordt genoemd in de importbanner (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_e5598b2f2f": {
+    "value": "Nodes: het inschakelen van een favorietenster of het toevoegen van een node aan de companion zet de tijd „laatst gehoord” niet meer op nu; een node die de companion al bevat, behoudt de tijd die de companion heeft gemeld (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_3110fbf7bf": {
+    "value": "WiFi-companion: na een wissel naar een ander WiFi-netwerk, bijvoorbeeld de 5 GHz-naam van dezelfde router of een repeater met een eigen naam, verbindt de app zich vanzelf weer met de laatst gebruikte companion; eerder wachtte hij tot je teruggaat naar het eerste netwerk (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   }
 }

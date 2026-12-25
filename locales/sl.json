@@ -3,7 +3,7 @@
     "language": "sl",
     "name": "Slovenščina",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-25"
   },
   "add_channel_duplicate_key": {
     "value": "Ta ključ že pripada »%1$s«.",
@@ -19180,5 +19180,30 @@
     "value": "Moje vozlišče: pri največji velikosti besedila na ozkih zaslonih dobi ime vozlišča lastno vrstico v polni širini, namesto da bi bilo skrajšano na eno črko, vrstica s signalom pa se prelomi, namesto da bi odrezala vrednost v dBm (Android).",
     "_ai": true,
     "_seeded": "2026-12-19"
+  },
+  "changelog_entry_694a169277": {
+    "value": "Prijave na ponavljalnik: aplikacija ne zapisuje več stare shranjene poti nazaj v companion, potem ko se je vozlišče naučilo novo, zato prijava po »Ponastavi pot« ne naleti več na mrtvo traso in se ne konča z »Ni odgovora ponavljalnika« (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_2c8d83e316": {
+    "value": "Stran ponavljalnika: po uspešni prijavi »Osveži sejo« vsakič znova odpre list za prijavo; prej je list takoj izginil, dokler nisi zapustil strani in se vrnil (Android)",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_7d4c41e8a8": {
+    "value": "Uvoz datoteke JSON uradne aplikacije: stiki s potmi dolžine 2 ali 3 bajte obdržijo pot (prej je bila zavržena z opozorilom »mora biti 1 bajt«), zvezdice priljubljenih se prevzamejo, »Združi namesto zamenjaj« pa ne preskoči več kanalov, ki obstajajo samo v vgrajenem katalogu kanalov; kanal, ki je ohranjen, ker že imaš enega z drugim ključem, je imenovan v obvestilu uvoza (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_e5598b2f2f": {
+    "value": "Vozlišča: vklop zvezdice priljubljenih ali dodajanje vozlišča v companion ne nastavi več njegovega časa »Zadnjič slišano« na zdaj; vozlišče, ki ga companion že hrani, obdrži čas, ki ga je sporočil companion (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_3110fbf7bf": {
+    "value": "Companion prek Wi-Fi: po spremembi na drugo omrežje Wi-Fi, na primer na 5 GHz ime istega usmerjevalnika ali na ponavljalnik z lastnim imenom, se aplikacija spet sama poveže z nazadnje uporabljenim companionom; prej je čakala, dokler se nisi vrnil v prvo omrežje (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   }
 }

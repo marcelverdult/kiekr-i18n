@@ -3,7 +3,7 @@
     "language": "sk",
     "name": "Slovenčina",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-25"
   },
   "add_channel_duplicate_key": {
     "value": "Tento kľúč už patrí k „%1$s“.",
@@ -19178,5 +19178,30 @@
     "value": "Môj uzol: pri najväčšej veľkosti textu na úzkych displejoch dostane názov uzla vlastný riadok v plnej šírke namiesto orezania na jedno písmeno a riadok so signálom sa zalamuje namiesto orezania hodnoty v dBm (Android).",
     "_ai": true,
     "_seeded": "2026-12-19"
+  },
+  "changelog_entry_694a169277": {
+    "value": "Prihlásenia na opakovač: aplikácia už nezapisuje späť do companiona starú uloženú cestu po tom, čo uzol zistil novú, takže prihlásenie po „Obnoviť cestu“ už nenarazí na mŕtvu trasu a nekončí sa správou „Žiadna odpoveď od opakovača“ (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_2c8d83e316": {
+    "value": "Stránka opakovača: po úspešnom prihlásení „Obnoviť reláciu“ vždy znova otvorí prihlasovací hárok; predtým hárok okamžite zmizol, kým si neopustil stránku a nevrátil sa späť (Android)",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_7d4c41e8a8": {
+    "value": "Import súboru JSON z oficiálnej aplikácie: kontakty s 2- alebo 3-bajtovými cestami si cestu ponechajú (predtým sa zahodila s upozornením „musí mať 1 bajt“), hviezdičky obľúbených sa prevezmú a „Zlúčiť namiesto nahradiť“ už nevynecháva kanály, ktoré existujú len vo vstavanom katalógu kanálov; kanál ponechaný preto, že už máš jeden s iným kľúčom, je uvedený v bannere importu (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_e5598b2f2f": {
+    "value": "Uzly: zapnutie hviezdičky obľúbených alebo pridanie uzla do companiona už nenastaví jeho čas „Naposledy počuté“ na teraz; uzol, ktorý companion už drží, si ponechá čas, ktorý companion nahlásil (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_3110fbf7bf": {
+    "value": "Companion cez Wi-Fi: po prechode na inú sieť Wi-Fi, napríklad na 5 GHz názov toho istého routera alebo na opakovač s vlastným názvom, sa aplikácia opäť sama pripojí k naposledy použitému companionu; predtým čakala, kým sa nevrátiš do prvej siete (iOS + Android)",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   }
 }

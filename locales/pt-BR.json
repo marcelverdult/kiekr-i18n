@@ -3,7 +3,7 @@
     "language": "pt-BR",
     "name": "Português (Brasil)",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-25"
   },
   "add_channel_duplicate_key": {
     "value": "Essa chave já pertence a \"%1$s\".",
@@ -19169,5 +19169,30 @@
     "value": "Meu nó: no maior tamanho de texto em telas estreitas, o nome do nó ganha uma linha própria em largura total em vez de ser cortado para uma única letra, e a linha do sinal quebra em vez de cortar o valor em dBm (Android).",
     "_ai": true,
     "_seeded": "2026-12-19"
+  },
+  "changelog_entry_694a169277": {
+    "value": "Logins em repetidores: o aplicativo não grava mais de volta no companion um caminho antigo armazenado depois que o nó aprendeu um novo, então um login após «Redefinir caminho» não cai mais numa rota morta e termina com «Sem resposta do repetidor» (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_2c8d83e316": {
+    "value": "Página do repetidor: depois de um login bem-sucedido, «Atualizar sessão» abre a folha de login de novo todas as vezes; antes, a folha sumia na hora até você sair da página e voltar (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_7d4c41e8a8": {
+    "value": "Importação do arquivo JSON do aplicativo oficial: contatos com caminhos de 2 ou 3 bytes mantêm o caminho (ele era descartado com o aviso «deve ter 1 byte»), as estrelas de favoritos são aproveitadas, e «Mesclar em vez de substituir» não ignora mais canais que só existem no catálogo de canais integrado; um canal mantido porque você já tem um com outra chave é citado no banner de importação (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_e5598b2f2f": {
+    "value": "Nós: ativar uma estrela de favorito ou adicionar um nó ao companion não define mais o horário de «Ouvido por último» como agora; um nó que o companion já guarda mantém o horário informado pelo companion (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_3110fbf7bf": {
+    "value": "Companion Wi-Fi: depois de uma mudança para outra rede Wi-Fi, por exemplo o nome de 5 GHz do mesmo roteador ou um repetidor com nome próprio, o aplicativo volta a se reconectar sozinho ao último companion usado; antes ele esperava até você voltar à primeira rede (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   }
 }

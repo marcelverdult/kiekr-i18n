@@ -3,7 +3,7 @@
     "language": "fr",
     "name": "Français",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-25"
   },
   "add_channel_duplicate_key": {
     "value": "Cette clé appartient déjà à « %1$s ».",
@@ -17945,5 +17945,30 @@
     "value": "Mon nœud : à la plus grande taille de texte sur les écrans étroits, le nom du nœud occupe sa propre ligne sur toute la largeur au lieu d’être réduit à une seule lettre, et la ligne du signal passe à la ligne au lieu de couper la valeur en dBm (Android).",
     "_ai": true,
     "_seeded": "2026-12-19"
+  },
+  "changelog_entry_694a169277": {
+    "value": "Connexion au répéteur : l'app n'écrit plus dans le companion un ancien chemin enregistré après que le nœud en a appris un nouveau, si bien qu'une connexion après « Réinitialiser le chemin » ne tombe plus sur une route morte et ne se termine plus par « Pas de réponse du répéteur » (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_2c8d83e316": {
+    "value": "Page du répéteur : après une connexion réussie, « Actualiser la session » rouvre à chaque fois la feuille de connexion ; avant, la feuille disparaissait aussitôt, jusqu'à ce que tu quittes la page et reviennes (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_7d4c41e8a8": {
+    "value": "Import du fichier JSON de l'app officielle : les contacts avec des chemins de 2 ou 3 octets gardent leur chemin (il était abandonné avec l'avertissement « doit faire 1 octet »), les étoiles de favoris sont reprises, et « Fusionner au lieu de remplacer » n'ignore plus les canaux qui n'existent que dans le catalogue de canaux intégré ; un canal conservé parce que tu en as déjà un avec une autre clé est nommé dans la bannière d'import (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_e5598b2f2f": {
+    "value": "Nœuds : activer l'étoile de favori ou ajouter un nœud au companion ne règle plus son heure « Dernière écoute » sur maintenant ; un nœud que le companion détient déjà garde l'heure que le companion a signalée (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_3110fbf7bf": {
+    "value": "Companion Wi-Fi : après un passage à un autre réseau Wi-Fi, par exemple le nom 5 GHz du même routeur ou un répéteur avec son propre nom, l'app se reconnecte de nouveau toute seule au dernier companion utilisé ; avant, elle attendait que tu reviennes sur le premier réseau (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   }
 }

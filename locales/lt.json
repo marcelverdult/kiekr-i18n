@@ -3,7 +3,7 @@
     "language": "lt",
     "name": "Lietuvių",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-25"
   },
   "add_channel_duplicate_key": {
     "value": "Šis raktas jau priklauso „%1$s“.",
@@ -19176,5 +19176,30 @@
     "value": "Mano mazgas: didžiausiu teksto dydžiu siaurguose ekranuose mazgo pavadinimas gauna savo viso pločio eilutę, užuot sutrumpintas iki vienos raidės, o signalo eilutė lūžta, užuot nukirpusi dBm reikšmę (Android).",
     "_ai": true,
     "_seeded": "2026-12-19"
+  },
+  "changelog_entry_694a169277": {
+    "value": "Kartotuvo prisijungimai: programėlė nebeįrašo senojo išsaugoto kelio atgal į companion, kai mazgas jau išmoko naują, todėl prisijungimas po „Atkurti kelią“ nebepatenka į neveikiantį kelią ir nebesibaigia pranešimu „Iš kartotuvo negautas atsakymas“ (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_2c8d83e316": {
+    "value": "Kartotuvo puslapis: po sėkmingo prisijungimo „Atnaujinti sesiją“ kaskart vėl atidaro prisijungimo lapą; anksčiau lapas iškart dingdavo, kol išeidavai iš puslapio ir grįždavai (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_7d4c41e8a8": {
+    "value": "Oficialiosios programėlės JSON failo importas: kontaktai su 2 ar 3 baitų keliais išsaugo savo kelią (anksčiau jis būdavo atmetamas su įspėjimu „turi būti 1 baitas“), mėgstamiausių žvaigždutės perimamos, o „Sujungti, o ne pakeisti“ nebepraleidžia kanalų, kurie egzistuoja tik integruotame kanalų kataloge; kanalas, paliktas todėl, kad jau turi kitą su kitu raktu, įvardijamas importo juostoje (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_e5598b2f2f": {
+    "value": "Mazgai: įjungus mėgstamiausio žvaigždutę arba pridėjus mazgą į companion, jo „paskutinį kartą girdėta“ laikas nebenustatomas į dabartinį; mazgas, kurį companion jau turi, išlaiko laiką, kurį pranešė companion (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_3110fbf7bf": {
+    "value": "Wi-Fi companion: persijungus į kitą Wi-Fi tinklą, pavyzdžiui, to paties maršrutizatoriaus 5 GHz pavadinimą arba kartotuvą su savo pavadinimu, programėlė vėl pati prisijungia prie paskutinio naudoto companion; anksčiau ji laukdavo, kol grįši į pirmąjį tinklą (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   }
 }

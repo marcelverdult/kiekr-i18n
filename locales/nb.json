@@ -3,7 +3,7 @@
     "language": "nb",
     "name": "Norsk bokmål",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-25"
   },
   "add_channel_duplicate_key": {
     "value": "Denne nøkkelen tilhører allerede «%1$s».",
@@ -18439,5 +18439,30 @@
     "value": "Min node: på den største tekststørrelsen på smale skjermer får nodenavnet sin egen linje i full bredde i stedet for å bli kuttet til én bokstav, og signallinjen brytes i stedet for å kutte dBm-verdien (Android).",
     "_ai": true,
     "_seeded": "2026-12-19"
+  },
+  "changelog_entry_694a169277": {
+    "value": "Repeater-innlogginger: appen skriver ikke lenger en gammel lagret rute tilbake til companion-enheten etter at noden har lært en ny, så en innlogging etter «Tilbakestill rute» løper ikke lenger inn i en død rute og ender med «Ingen svar fra repeateren» (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_2c8d83e316": {
+    "value": "Repeater-siden: etter en vellykket innlogging åpner «Oppdater økt» innloggingsarket igjen hver gang; før forsvant arket med en gang, helt til du forlot siden og kom tilbake (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_7d4c41e8a8": {
+    "value": "Import av den offisielle appens JSON-fil: kontakter med 2 eller 3 byte lange ruter beholder ruten sin (den ble forkastet med advarselen «må være 1 byte»), favorittstjerner blir tatt med, og «Slå sammen i stedet for å erstatte» hopper ikke lenger over kanaler som bare finnes i den innebygde kanalkatalogen; en kanal som ble beholdt fordi du allerede har en med en annen nøkkel, nevnes i importbanneret (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_e5598b2f2f": {
+    "value": "Noder: å slå på en favorittstjerne eller legge en node til companion-enheten setter ikke lenger «sist hørt»-tiden til nå; en node som companion-enheten allerede har, beholder tiden companion-enheten meldte (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_3110fbf7bf": {
+    "value": "Wi-Fi-companion: etter et bytte til et annet Wi-Fi-nettverk, for eksempel 5 GHz-navnet til samme ruter eller en repeater med eget navn, kobler appen seg til den sist brukte companion-enheten igjen av seg selv; før ventet den til du gikk tilbake til det første nettverket (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   }
 }

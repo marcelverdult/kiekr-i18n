@@ -3,7 +3,7 @@
     "language": "hu",
     "name": "Magyar",
     "managed_by": "community",
-    "updated": "2026-12-19"
+    "updated": "2026-12-25"
   },
   "add_channel_duplicate_key": {
     "value": "Ez a kulcs már a „%1$s” tulajdonát képezi.",
@@ -19167,5 +19167,30 @@
     "value": "Az én csomópontom: a legnagyobb szövegméretnél keskeny képernyőn a csomópont neve saját, teljes szélességű sort kap ahelyett, hogy egyetlen betűre vágódna, a jelsor pedig tördelődik, ahelyett hogy levágná a dBm-értéket (Android).",
     "_ai": true,
     "_seeded": "2026-12-19"
+  },
+  "changelog_entry_694a169277": {
+    "value": "Átjátszó-bejelentkezések: az alkalmazás már nem írja vissza a régi, eltárolt útvonalat a companionra, miután a csomópont újat tanult, így az „Útvonal visszaállítása” utáni bejelentkezés nem fut bele halott útvonalba, és nem ér véget ezzel: „Nincs válasz az átjátszótól” (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_2c8d83e316": {
+    "value": "Átjátszó oldala: sikeres bejelentkezés után a „Munkamenet frissítése” minden alkalommal újra megnyitja a bejelentkezési lapot; korábban a lap azonnal eltűnt, amíg el nem hagytad az oldalt, majd vissza nem tértél (Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_7d4c41e8a8": {
+    "value": "A hivatalos alkalmazás JSON-fájljának importja: a 2 vagy 3 bájtos útvonalú kontaktok megtartják az útvonalukat (korábban a „1 bájtosnak kell lennie” figyelmeztetéssel elvetette), a kedvenccsillagok átkerülnek, az „Összevonás a cserélés helyett” pedig már nem hagyja ki azokat a csatornákat, amelyek csak a beépített csatornakatalógusban léteznek; az a csatorna, amely azért maradt meg, mert már van egy másik kulcsú, név szerint szerepel az importálási szalagcímben (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_e5598b2f2f": {
+    "value": "Csomópontok: a kedvenccsillag bekapcsolása vagy egy csomópont companionhoz adása már nem állítja a „utoljára hallott” idejét a jelenlegire; a companion által már tárolt csomópont megtartja azt az időt, amelyet a companion jelentett (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
+  },
+  "changelog_entry_3110fbf7bf": {
+    "value": "Wi-Fi companion: ha másik Wi-Fi hálózatra váltasz, például ugyanannak az útválasztónak az 5 GHz-es nevére, vagy egy saját nevű átjátszóra, az alkalmazás újra magától csatlakozik az utoljára használt companionhoz; korábban megvárta, amíg visszatértél az első hálózatra (iOS + Android).",
+    "_ai": true,
+    "_seeded": "2026-12-25"
   }
 }
